@@ -58,7 +58,7 @@ The same rules run in the application G2B. It takes the papers by email, phone o
 
 ## Limits
 
-- **All papers are drawn by us.** No full set of real truck papers with stamps and handwriting was tested.
+- **Most papers are drawn by us.** On three filled e-way bills from the government's manual, 16 of 26 values were accepted and right, 3 accepted and wrong, 7 went to a person. 18 casual phone photos of our papers on a screen gave 5 of 5 right decisions. No full set of real truck papers with stamps and handwriting was tested.
 - **The same digit several times in a row is Patram's weak spot.** On 48 new trucks drawn to be hard, the application let 1 of 24 problem trucks go: the lorry receipt had one digit too many.
 - **The look behind page 3 is careful.** It took a harmless weighment slip for a lorry receipt on 2 of 10 good trucks.
 - **No clerk has used it yet.** We do not know how often papers are wrong or how much time it saves.

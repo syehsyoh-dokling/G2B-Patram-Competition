@@ -47,13 +47,24 @@ The clean trucks that a person had to look at: 6 of 24. These 75 trucks ran with
 
 **Speed and cost.** Track 1 costs 65 credits for a truck in the Playground. For bills on one Tesla T4 in 4-bit: 1.78 pages a minute, median 28 seconds a page, 280 INR for 1,000 pages, and 98.1% of values right against 97.9% in FP16. That was measured on 36 bills with version 2 of the reader; for newer versions we estimate 45 seconds and 370 INR.
 
+## Real Indian documents and phone photos
+
+Most test papers are synthetic, because the rules forbid real PAN and bank data. These were not:
+
+| Test | Result |
+|---|---|
+| 4 official circulars about trucks, 22 pages, Hindi and English, 30 questions | 25 right, 2 wrong answers shown (first run) |
+| 3 filled e-way bills in the government's own manual, 26 values | 16 accepted and right, 3 accepted and wrong, 7 to a person (first run) |
+| 5 rulings of the Allahabad High Court, 30 values | Patram alone 28 right; G2B 30, after a repair made on the same five |
+| 18 casual phone photos of our own papers on a laptop screen, 5 trucks | 124 of 125 values right at the first look; 5 of 5 decisions right |
+
 ## What we learned
 
 Patram reads well: 99.2% of the values on 126 trucks were right at the first look. It decides badly: asked in one word whether a truck may leave, it let all 78 problem trucks go. Reading twice is not enough either, because it repeats its mistakes. The gain comes from checks in code, a second narrow look, and the freedom to say "a person must look".
 
 ## Honest limits
 
-- **Our test papers are synthetic,** also the bills from the public dataset. No set of real truck papers with stamps and handwriting, and no real crumpled bill, was tested.
+- **Most test papers are synthetic,** also the 120 bills from the public dataset. Not tested: a full set of real truck papers with stamps and handwriting, printed papers photographed with a phone, and real crumpled bills.
 - **Nobody uses it yet:** no transport company, no shop owner. No accountant has checked the reports.
 - **It can miss.** On 48 trucks drawn to be hard the application let 1 of 24 problem trucks go: one digit too many in a long number. 0 of 36 means that the true share is below about 8%, not zero.
 - **No gain on the public benchmark of Track 2:** 42% right on ViDoRe V3 against 39% with OCR, which is not proven. CORD-v2 has not run.
