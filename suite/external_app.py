@@ -16,7 +16,7 @@ from pathlib import Path
 import httpx
 import uvicorn
 from fastapi import FastAPI, File, Form, Header, UploadFile
-from fastapi.responses import FileResponse, HTMLResponse, JSONResponse
+from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, RedirectResponse
 
 SAMPLE = Path(__file__).resolve().parent / "samples" / "purchase_order.pdf"
 MOST = 15_000_000
@@ -47,6 +47,8 @@ def make(g2b: str, hosts: set[str]) -> FastAPI:
     async def rules(request, call_next):
         if request.url.hostname not in hosts:
             return JSONResponse({"detail": "wrong host"}, 403)
+        if request.headers.get("x-forwarded-proto", "https") != "https":  # a key must not travel without encryption
+            return RedirectResponse(f"https://{request.url.hostname}/", 308) if request.method == "GET" else JSONResponse({"detail": "Use https"}, 403)
         r = await call_next(request)
         r.headers["Content-Security-Policy"] = "default-src 'self'; style-src 'unsafe-inline'; frame-ancestors 'none'"
         r.headers["Cache-Control"] = "no-store"

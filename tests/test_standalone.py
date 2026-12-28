@@ -102,6 +102,14 @@ def test_the_address_for_programs_answers_nothing_else(server, monkeypatch):
         assert c.post("/api/setup", json={}, headers=h).status_code == 404 and c.get("/api/purchase-orders/1", headers=h).status_code == 401
 
 
+def test_nothing_is_answered_without_encryption(server):
+    with server("own") as c:
+        r = c.get("/", headers={"x-forwarded-proto": "http"}, follow_redirects=False)
+        assert (r.status_code, r.headers["location"]) == (308, "https://g2b.example.org/")
+        assert c.post("/api/login", json={"email": "a@b.example", "password": "x"}, headers={"x-forwarded-proto": "http"}).status_code == 403
+        assert "max-age" in c.get("/", headers={"x-forwarded-proto": "https"}).headers["strict-transport-security"]
+
+
 def test_the_other_program_hands_the_key_on_and_keeps_nothing(monkeypatch):
     import httpx
     from suite import external_app

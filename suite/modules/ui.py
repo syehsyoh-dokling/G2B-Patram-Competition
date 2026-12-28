@@ -13,7 +13,7 @@
   /api/arrivals          the log of the gate: each truck with day, time, plate, papers and result; as a table, as CSV, and as a short report
   /api/phones            phones with the G2B app; /api/phone/... is what the app itself may do: join with a code, hand over papers and pictures
   /api/phone/...         a phone of the transport side: papers, gate; a phone of the shop: bills, entry, shop (suite/accounts.py)
-  /api/documents         another program hands over documents for the library, with a key made on the page Archive
+  /api/documents         another program hands over documents for the library, with a key made in System Settings, Document Upload
   /api/purchase-orders   another program hands over a purchase order or contract, with the same kind of key
   /api/freight-pay/{id}  the second payment of a trip: its transport, with the amount worked out by the module freight
   /api/po/{id}/send      a purchase order goes to its vendor by mail, or a person says that it was sent by hand; refused if it is another vendor than the one on the order
@@ -81,6 +81,10 @@ async def only_this_page(request: Request, call_next):
     # Another web page open in the same browser must not be able to read or change anything here.
     if request.url.hostname not in HOSTS:
         return JSONResponse({"detail": "wrong host"}, 403)
+    if ONLINE and request.headers.get("x-forwarded-proto", "https") != "https":  # the web server in front says that it came in without encryption
+        if request.method == "GET" and request.url.hostname != API_HOST:
+            return Response(status_code=308, headers={"Location": f"https://{request.url.hostname}/"})
+        return JSONResponse({"detail": "Use https"}, 403)
     if API_HOST and request.url.hostname == API_HOST and not re.fullmatch(r"/api/(documents|purchase-orders)(/.*)?", path):
         return JSONResponse({"detail": "This address is for other programs: /api/purchase-orders and /api/documents, each with a key"}, 404)
     if path == "/hooks/google":  # the way back from Google carries no cookie; its state proves that it was started here
@@ -94,7 +98,7 @@ async def only_this_page(request: Request, call_next):
     if re.fullmatch(r"/api/(documents|purchase-orders)(/.*)?", path):  # another program: no cookie, but its own key
         request.state.program = accounts.program(request.headers.get("authorization", ""))
         if not request.state.program:
-            return JSONResponse({"detail": "This key is not known. Make one in G2B on the page Archive"}, 401)
+            return JSONResponse({"detail": "This key is not known. Root makes one in G2B: System Settings, Document Upload"}, 401)
         return await call_next(request)
     if request.method != "GET" and request.headers.get(mark) != "1":
         return JSONResponse({"detail": "wrong page"}, 403)
@@ -104,6 +108,8 @@ async def only_this_page(request: Request, call_next):
     if request.state.who and path not in OPEN and (no := accounts.may(request.state.who, request.method, path)):
         return JSONResponse({"detail": no}, 403)
     r = await call_next(request)
+    if ONLINE:
+        r.headers["Strict-Transport-Security"] = "max-age=2592000"
     r.headers["Content-Security-Policy"] = "default-src 'self'; img-src 'self' data: blob:; frame-ancestors 'self'"
     r.headers["X-Content-Type-Options"] = "nosniff"
     r.headers["Cache-Control"] = "private, max-age=3600" if r.headers.get("content-type", "").startswith("image/") else "no-store"  # pages never change
