@@ -584,7 +584,8 @@ def check(txn: str) -> dict:
         out |= {"auto": False}
     elif not d["order_id"]:
         if d["number"]:
-            out["findings"].append({"key": "number", "text": f"The invoice names the order {d['number']}, which is not on the list. Add it, or choose the right one.", "stop": out["needed"]})
+            no = next((o for o in rows("SELECT * FROM orders WHERE state='cancelled' ORDER BY id DESC") if rules.key_of(o["vals"] or o["read"] or {"values": {}}) == rules.code(d["number"])), None)
+            out["findings"].append({"key": "number", "text": f"The invoice names the order {d['number']}, which " + ("was refused here and is not in use. Ask the purchase desk before anything is paid." if no else "is not on the list. Add it, or choose the right one."), "stop": out["needed"]})
         elif out["needed"] and out["ready"]:
             out["findings"].append({"key": "none", "text": "This purchase has no purchase order or contract yet.", "stop": True})
         out["choices"] = [{"id": o["id"], "number": o["vals"]["values"]["order_number"], "vendor": o["vals"]["values"]["vendor_name"], "same": rules.of_vendor(brief(o), facts)} for o in rows("SELECT * FROM orders WHERE state='open' ORDER BY id DESC")]

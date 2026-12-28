@@ -71,6 +71,16 @@ def test_an_order_is_used_up_by_the_payment_and_not_by_the_number_of_the_purchas
     assert not c.get("/v1/deliveries/TX-000002").json()["stop"]  # the one that was there first keeps its place
 
 
+def test_an_invoice_for_an_order_that_was_refused_says_so(orders, monkeypatch):
+    c, m = orders, sys.modules["suite.modules.orders"]
+    c.post("/v1/written", json={"values": {**V, "order_number": "PO-7"}, "lines": [LINE], "required": [], "auto": False, "once": True})  # from the first order on, one is needed
+    m.run("INSERT INTO orders (created, kind, origin, name, pages, state, read) VALUES ('x','po','upload','x',1,'cancelled',?)", (json.dumps({"values": {"order_number": "PO-9"}, "lines": []}),))
+    tell(c, "TX-000001")
+    m.run("UPDATE deliveries SET number='PO-9', order_id=NULL WHERE txn='TX-000001'")
+    x = m.check("TX-000001")
+    assert x["stop"] and "refused here" in x["why"][0]
+
+
 def test_a_line_without_a_price_is_a_question():
     from suite import orders as O
     c = {"kind": "contract", "state": "open", "once": False, "values": V, "lines": [{"description": "Hex bolt M10", "rate": "10"}]}
