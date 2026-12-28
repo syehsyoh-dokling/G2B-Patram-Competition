@@ -37,11 +37,12 @@ def day(d: str) -> str:
     return f"{x.day} {x:%B %Y}" + (f" at {x:%H:%M}" if len(d) > 10 else "")
 
 
-def look(number: str, purchases: list[dict], gate: list[dict], rulings: list[dict], reports: list[dict]) -> dict:
-    """purchases: rows of suite/report.py; gate: rows of the arrival log; rulings and reports: public texts that G2B holds, with their numbers"""
+def look(number: str, purchases: list[dict], gate: list[dict], rulings: list[dict] | None, reports: list[dict], endings: list[dict] = (), pages: list[dict] = ()) -> dict:
+    """purchases: rows of suite/report.py; gate: rows of the arrival log; rulings and reports: public texts with their truck numbers, None if they could not be asked;
+    endings: rulings that print only the last four digits; pages: other pages of the archive that print the number"""
     mine = sorted((r for r in purchases if number in [plain(x) for x in r["vehicle"].split(" or ")]), key=lambda r: (r["started"], r["txn"]), reverse=True)
     seen = sorted((g for g in gate if g["plate"] and plain(g["plate"]) == number), key=lambda g: g["at"], reverse=True)
-    public = [{"title": x["title"], "site": x["site"], "date": x.get("date"), "url": x["url"], "text": x.get("said") or x.get("sentence") or ""} for x in (*rulings, *reports) if x["number"] == number]
+    public = [{"title": x["title"], "site": x["site"], "date": x.get("date"), "url": x["url"], "text": x.get("said") or x.get("sentence") or ""} for x in (*(rulings or ()), *reports) if x["number"] == number]
     near = sorted({plain(x) for r in purchases for x in r["vehicle"].split(" or ") if x and almost(plain(x), number)} | {plain(g["plate"]) for g in gate if g["plate"] and almost(plain(g["plate"]), number)})
     facts = []
     if mine:
@@ -58,13 +59,20 @@ def look(number: str, purchases: list[dict], gate: list[dict], rulings: list[dic
         facts.append(f"Truck {number} has no history in G2B: no paper names it, and the gate camera has not seen it.")
     if public:
         facts.append(f"{len(public)} public text{'s' * (len(public) != 1)} in G2B name{'s' * (len(public) == 1)} this number. That alone says nothing about the truck of today.")
-    elif not mine and not seen:
-        facts.append("No court ruling and no news report that G2B holds names this number.")
+    if pages:
+        where = [f"{p['name']}, page {p['page']}" for p in pages[:3]]
+        facts.append(f"The number is also printed in the archive: {'; '.join(where)}.")
+    if endings and not mine:
+        facts.append(f"A court ruling prints only the last four digits {number[-4:]}; it may be about this truck or another one.")
+    if rulings is None:
+        facts.append("The rulings and reports could not be asked just now.")
+    elif not (public or pages or endings or mine or seen):
+        facts.append("The number was not found in the documents, rulings and reports that G2B has read.")
     if near and not mine:
         facts.append(f"A number that differs in one character is known: {', '.join(near[:3])}.")
     spaced = " ".join(NUMBER.fullmatch(number).groups())
     q = quote(f'"{spaced}" OR "{number}"')
-    return {"number": number, "known": bool(mine or seen), "facts": facts, "public": public, "gate": [{"at": g["at"][:16], "result": g["result"], "source": g["source"]} for g in seen[:10]],
+    return {"number": number, "known": bool(mine or seen), "facts": facts, "public": public + [{k: x[k] for k in ("title", "site", "date", "url")} | {"text": x["said"]} for x in endings], "pages": list(pages), "gate": [{"at": g["at"][:16], "result": g["result"], "source": g["source"]} for g in seen[:10]],
             "purchases": [{k: r[k] for k in ("txn", "started", "vendor", "gstin", "invoice", "state", "amount", "paid", "freight")} | {"stand": STAND[r["state"]]} for r in mine[:10]],
             "links": [{"what": "Owner, permit and insurance (VAHAN)", "url": "https://vahan.parivahan.gov.in/nrservices/"}, {"what": "E-way bill", "url": "https://ewaybillgst.gov.in"},
                       {"what": "News with this number", "url": f"https://news.google.com/search?q={q}&hl=en-IN&gl=IN"}, {"what": "Court rulings with this number", "url": f"https://indiankanoon.org/search/?formInput={quote(chr(34) + spaced + chr(34))}"}]}

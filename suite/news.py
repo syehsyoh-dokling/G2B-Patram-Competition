@@ -228,6 +228,19 @@ def of_rulings() -> list[dict]:
     return out
 
 
+def of_endings(number: str) -> list[dict]:
+    """Rulings that print only the last four digits of a truck: they may mean this truck, or another one with the same ending."""
+    return [{"digits": r[k], "url": r["url"], "title": f"{r['case']}, {r['number']}", "site": r["court"], "date": r["decided"],
+             "said": f"The ruling prints only the last four digits, {r[k]}, so it may be another truck." + (f" The e-way bill showed {r['written']} instead of {r['right']}." if r["written"] and r["right"] else "")}
+            for r in rulings.known() for k in ("written", "right") if r["kind"] == "VEHICLE" and re.fullmatch(r"\d{4}", str(r[k] or "")) and plain(number).endswith(r[k])]
+
+
+def printed(number: str) -> re.Pattern:
+    """One truck number, however a page writes it: DL1AA5332, DL-01 AA 5332."""
+    state, office, letters, digits = NUMBER.fullmatch(plain(number)).groups()
+    return re.compile(rf"(?<![A-Z0-9]){state}[\s./-]*0?{int(office)}[\s./-]*{letters}[\s./-]*{digits}(?!\d)", re.I)
+
+
 class Watch:
     """The reports and the notes, beside the archive."""
 

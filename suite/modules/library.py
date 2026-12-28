@@ -647,9 +647,18 @@ class Looked(BaseModel):
 
 
 @app.get("/v1/news")
-def news_list():
-    """The reports a person gave, and the notes made from them. The court rulings that name a truck are asked too."""
-    return {"reports": watch.reports(), "rulings": news.of_rulings(), "notes": watch.notes(), "live": LIVE}
+def news_list(number: str = Query("", max_length=20)):
+    """The reports a person gave, and the notes made from them. The court rulings that name a truck are asked too. With a number: also the pages of the archive that print it."""
+    out = {"reports": watch.reports(), "rulings": news.of_rulings(), "notes": watch.notes(), "live": LIVE}
+    if not number:
+        return out
+    if not news.NUMBER.fullmatch(news.plain(number)):
+        raise HTTPException(422, "this is no truck number")
+    look, pages = news.printed(number), {}
+    for r in store.rows("SELECT d.id, d.name, p.page, p.text FROM pieces p JOIN documents d ON d.id=p.doc WHERE d.way<>'trip' AND d.state='ready' AND p.text LIKE ? ORDER BY d.id, p.page", (f"%{news.plain(number)[-4:]}%",)):
+        if look.search(r["text"]):
+            pages.setdefault((r["id"], r["page"]), r["name"])
+    return {**out, "endings": news.of_endings(number), "pages": [{"id": i, "page": p, "name": n.rpartition("/")[2]} for (i, p), n in pages.items()][:10]}
 
 
 @app.post("/v1/news", status_code=201)

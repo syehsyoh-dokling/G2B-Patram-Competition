@@ -77,6 +77,7 @@ function truckCard(question, x) {
   return el("article", {class: "step"}, el("h3", {}, question), el("div", {}, el("p", {class: "answer"}, x.text), by(x.by),
     x.purchases.length ? el("ul", {class: "plain"}, x.purchases.map(p => el("li", {}, el("a", {href: "#/tx/" + p.txn}, p.txn), ` ${[p.vendor || p.gstin, p.invoice, p.stand].filter(Boolean).join(", ")}`))) : "",
     x.gate.length ? el("p", {}, "At the gate: ", x.gate.map(g => `${g.at.replace("T", " ")} (${g.result})`).join("; ")) : "",
+    x.pages.map(p => el("p", {}, out(`/api/library/v1/pages/D${p.id}-${p.page}`, `${p.name}, page ${p.page}`))),
     x.public.map(p => el("p", {}, out(p.url, p.title), ` ${[p.site, p.date && date(p.date)].filter(Boolean).join(", ")}. ${p.text}`)),
     el("details", {open: !x.known}, el("summary", {}, "Look outside G2B"), el("p", {class: "muted"}, "G2B does not follow trucks on the road. These public sites open in a new tab with this number; some ask for a sign-in or a picture puzzle."),
       el("ul", {}, x.links.map(l => el("li", {}, out(l.url, l.what)))),

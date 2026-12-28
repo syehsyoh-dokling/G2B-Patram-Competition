@@ -988,11 +988,11 @@ async def truck(x: About):
     except HTTPException:  # no camera module
         gate = []
     try:
-        w = (await ask("library", "GET", "v1/news")).json()
+        w = (await ask("library", "GET", f"v1/news?number={number}")).json()
         reports = [{**n, "title": r.get("title") or r["url"], "site": r["site"], "date": r.get("date"), "url": r["url"]} for r in w["reports"] for n in r.get("numbers", [])]
     except HTTPException:
-        w, reports = {"rulings": []}, []
-    out = truck_status.look(number, all_, gate, w["rulings"], reports)
+        w, reports = None, []
+    out = truck_status.look(number, all_, gate, w["rulings"] if w else None, reports, *((w["endings"], w["pages"]) if w else ()))
     try:
         said = (await ask("trucks", "POST", "v1/report", json={"facts": out["facts"], "about": "truck", "must": [number, *([] if out["known"] else ["no history"])]})).json()
     except HTTPException:
