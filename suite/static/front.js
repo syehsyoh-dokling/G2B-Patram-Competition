@@ -31,16 +31,21 @@ function entry(front) {  // the form on the right: log in, make the first accoun
   if (JOINING) return el("form", {onsubmit: go("join", () => ({email: get("email"), code: get("code"), password: get("password")}))},
     el("h2", {}, "Your first login"), el("p", {class: "muted"}, "Root of your company gave you a code. It works once."), field("email", "Email", {type: "email", autocomplete: "username"}), field("code", "Code", {autocomplete: "one-time-code", spellcheck: "false", maxlength: 40}),
     field("password", "Your own password, at least 10 characters", {type: "password", minlength: 10, autocomplete: "new-password"}), say, el("button", {}, "Log in"), el("button", {type: "button", class: "plainlink", onclick: () => { JOINING = false; open(); }}, "Back"));
+  if (FORGOT) return el("form", {onsubmit: e => e.preventDefault()}, el("h2", {}, "Forgot your password?"),
+    el("p", {class: "muted"}, "Ask your supervisor, the person with the root account of your company, for a new code. They make it under User Management. Your old password works until you use the code."),
+    el("button", {type: "button", onclick: () => { FORGOT = false; JOINING = true; open(); }}, "I have a code"), el("button", {type: "button", class: "plainlink", onclick: () => { FORGOT = false; open(); }}, "Back"));
   return el("form", {onsubmit: go("login", () => ({email: get("email"), password: get("password")}))},
     el("h2", {}, "Log in"), field("email", "Email", {type: "email", autocomplete: "username"}), field("password", "Password", {type: "password", autocomplete: "current-password"}), say, el("button", {}, "Log in"),
-    front.accounts ? el("button", {type: "button", class: "plainlink", onclick: () => { JOINING = true; open(); }}, "I have a code") : "",
-    front.demo ? el("div", {class: "demo"}, el("p", {}, "No account yet? The demo works with sample papers and saved answers."), code(), el("button", {type: "button", class: "quiet", onclick: go("demo", () => ({start: start()}))}, "Enter the demo"),
+    front.accounts ? [el("button", {type: "button", class: "plainlink", onclick: () => { FORGOT = true; open(); }}, "Forgot password?"),
+      el("p", {class: "muted"}, "No account yet? Contact your supervisor: they create your account and give you a code. ", el("button", {type: "button", class: "plainlink inline", onclick: () => { JOINING = true; open(); }}, "I have a code"))] : "",
+    front.visit ? el("div", {class: "demo"}, el("button", {type: "button", class: "quiet", onclick: go("demo", () => ({}))}, "Demo only"), el("p", {class: "muted"}, "No account needed. Sample papers and saved answers, apart from the real company.")) : "",
+    front.demo ? el("div", {class: "demo"}, el("p", {}, "The demo works with sample papers and saved answers."), code(), el("button", {type: "button", class: "quiet", onclick: go("demo", () => ({start: start()}))}, "Enter the demo"),
       el("p", {}, "It opens as root, who sees everything. Or see what one account below it sees:"), el("p", {class: "chips"}, [["transport", "Truck company"], ["goods", "Distributor"], ["office", "Operations"]].map(([k, t]) => el("button", {type: "button", class: "quiet small", onclick: go("demo", () => ({part: k, start: start()}))}, t)))) : "");
 }
 
 // Step 0: the truck arrives. 1 to 9: waiting, reading, result for each paper. 10: rest. 11: the truck drives through, or back.
 const TIMES = [2600, 900, 1100, 800, 900, 1100, 800, 900, 1100, 800, 20000, 1200], REST = 10;
-let stopGate = () => {}, JOINING = false;
+let stopGate = () => {}, JOINING = false, FORGOT = false;
 
 function gateScene(company) {
   const names = ["Tax invoice", "E-way bill", "Lorry receipt"], quiet = matchMedia("(prefers-reduced-motion: reduce)");

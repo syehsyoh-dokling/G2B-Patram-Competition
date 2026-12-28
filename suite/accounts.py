@@ -32,6 +32,7 @@ ON = os.environ.get("SUITE_LOGIN", "on") != "off"
 HOURS = 12
 SAMPLE = {"name": "Tapti Wholesale", "about": "Hardware and steel fasteners for shops and workshops", "city": "Surat, Gujarat", "gstin": "24ZZZFJ9904E4ZQ", "contact": "Receiving gate open 7 am to 8 pm"}
 PARTS = {"transport": "Truck company", "goods": "Distributor and warehouse", "office": "Operations"}
+VISITOR = "visitor"  # of the open demo; may release a payment there, which goes to the bank of the demo on the same computer
 DEMO = "demo"  # the account of the demo has no password and exists in demo mode only
 
 lock = threading.RLock()
@@ -120,7 +121,7 @@ def who(key: str | None) -> dict | None:
     if not key:
         return None
     with lock:
-        r = db.execute("SELECT s.email, s.name, COALESCE(p.parts, s.parts) AS parts, COALESCE(p.pays, s.parts='*') AS pays FROM sessions s LEFT JOIN people p ON p.email=s.email WHERE s.key=? AND s.until>?",
+        r = db.execute("SELECT s.email, s.name, COALESCE(p.parts, s.parts) AS parts, COALESCE(p.pays, s.parts='*' OR s.email='visitor') AS pays FROM sessions s LEFT JOIN people p ON p.email=s.email WHERE s.key=? AND s.until>?",
                        (hashlib.sha256(key.encode()).hexdigest(), time.time())).fetchone()  # what a person may do is looked up each time, so a change counts at once
     return {"email": r["email"], "name": r["name"], "root": r["parts"] == "*", "parts": list(PARTS) if r["parts"] == "*" else r["parts"].split(","), "pays": bool(r["pays"])} if r else None
 
@@ -165,6 +166,8 @@ def enter_demo(part: str = "") -> str:
     """The demo opens as root, or as the account of one part, to show what that one sees."""
     if not demo():
         raise HTTPException(403, "there is no demo account in this mode")
+    if part == "visitor":  # from the internet (suite/visitors.py): sees every part of the company, but is no root
+        return session(VISITOR, "Demo visitor", ",".join(PARTS))
     return session(DEMO, f"Demo, {PARTS[part]}" if part else "Demo user, root", part or "*")
 
 
@@ -183,7 +186,7 @@ def change(email: str, p: Password) -> None:
 
 # ---------------------------------------------------------------- the people below root
 class Demo(BaseModel):
-    part: Literal["", "transport", "goods", "office"] = ""
+    part: Literal["", "transport", "goods", "office", "visitor"] = ""
     start: str = Field("", max_length=100)
 
 

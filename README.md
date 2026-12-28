@@ -142,7 +142,7 @@ How to use G2B every day, from the first setting to a finished purchase: [`suite
 **It can start earlier, with the purchase order.** Upload one, write one in G2B, or put the mailbox of G2B in the copy (CC) when you mail it to your vendor. Every invoice is then compared with it (vendor, articles, prices, quantities), and a purchase waits until every paper you ticked is there.
 On 40 new drawn orders, 1,148 of 1,169 values were read right, and 223 of 224 invoices that break their order were stopped. [How it works](suite/README.md#the-purchase-order-what-every-purchase-is-held-against)
 
-To see the scenes of the video about the archive and the status of a truck again, without a key: `python suite/record_scenes.py`. With `--check` it plays all thirteen and compares them.
+To see the scenes of the video about the archive and the status of a truck again, without a key: `python suite/record_scenes.py`. With `--check` it plays all thirteen and compares them. The same data opens at https://g2b.muwahid.org with the button "Demo only", as long as the laptop behind it is on.
 
 ## The four tracks
 

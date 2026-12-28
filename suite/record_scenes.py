@@ -106,15 +106,19 @@ def main() -> int:
     ap.add_argument("--port", type=int, default=8400)
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--again", action="store_true", help="begin with empty data")
+    ap.add_argument("--visitors", action="store_true", help="for the button \"Demo only\" of a G2B on the internet (run.py --demo-at): with a login, always with fresh data, and without any key")
     a = ap.parse_args()
-    if a.again or a.check:
-        shutil.rmtree(DATA, ignore_errors=True)
-    p = subprocess.Popen([sys.executable, "suite/run.py", "--mode", "demo", "--no-login", "--data", str(DATA), "--port", str(a.port)], cwd=ROOT, env={**os.environ, "PYTHONUTF8": "1"}, stdout=subprocess.DEVNULL)
+    data = DATA.with_name("scenes_open") if a.visitors else DATA  # a check must not empty the data that visitors use
+    if a.again or a.check or a.visitors:
+        shutil.rmtree(data, ignore_errors=True)
+    p = subprocess.Popen([sys.executable, "suite/run.py", "--mode", "demo", *([] if a.visitors else ["--no-login"]), "--data", str(data), "--port", str(a.port)], cwd=ROOT, env={**os.environ, "PYTHONUTF8": "1", **({"G2B_KEYS": str(data / "no_keys")} if a.visitors else {})}, stdout=subprocess.DEVNULL)
     try:
         app = App(f"http://127.0.0.1:{a.port}")
         for _ in range(90):
             try:
-                if all(app.http.get(f"/api/{m}/health").status_code == 200 for m in ("trucks", "invoices", "library", "camera", "transactions")):
+                if a.visitors:
+                    app.http.post("/api/demo", json={})
+                if app.http.get("/api/health").status_code == 200 and all(m["ok"] for m in app.http.get("/api/health").json()["modules"].values()):
                     break
             except httpx.HTTPError:
                 pass

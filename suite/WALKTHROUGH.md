@@ -297,6 +297,8 @@ There are three ways to add your own documents: upload, API with a key, and a fo
 
 ### 4.8 Bill a customer, and see the money of the whole company
 
+The first page also has **Forgot password?**, which says whom to ask for a new code. On a G2B on the internet it ends with **Demo only**: a second G2B with sample papers and saved answers, apart from the real company, where settings, folders and users stay closed (`run.py --demo-at`, [`visitors.py`](visitors.py)).
+
 1. Log out. On the first page press **Truck company** under "Enter the demo". This account sees one group, **Books & Ledger**, with four pages: Customer Billing, General Ledger, Financial Statements and Journal Entry.
 2. **Customer Billing**, **Add a price by hand**: from Maharashtra, to Gujarat, for one tonne, 2100, from day 1 April 2026.
 3. Press **Use the sample receipt**. Patram's saved reading fills in the route, 2,000 kg and LR-20936. Type a customer, for example Konkan Supplies, press **Work out the amount**: ₹4,200.00. Issue the bill, then press **The money came in**.

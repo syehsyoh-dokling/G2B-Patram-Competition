@@ -45,7 +45,7 @@ from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, Response
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from suite import accounts, pairing, payable, placement, report, truck_status
+from suite import accounts, pairing, payable, placement, report, truck_status, visitors
 from suite.common import AHEAD, ROOT, masked, today
 
 HERE = ROOT / "suite"
@@ -102,6 +102,10 @@ async def only_this_page(request: Request, call_next):
         return await call_next(request)
     if request.method != "GET" and request.headers.get(mark) != "1":
         return JSONResponse({"detail": "wrong page"}, 403)
+    if visitors.wants(request):
+        if (r := await visitors.hand_on(request)) is not None:
+            r.headers["Strict-Transport-Security"] = "max-age=2592000"
+            return r
     request.state.who = accounts.who(request.cookies.get(COOKIE))
     if not request.state.who and path not in OPEN and not path.startswith("/static/") and not (request.method == "GET" and path.startswith(SHOWN)):
         return JSONResponse({"detail": "log in first"}, 401)
@@ -149,6 +153,7 @@ async def health():
 def signed_in(key: str) -> JSONResponse:
     r = JSONResponse({"ok": True})
     r.set_cookie(COOKIE, key, max_age=accounts.HOURS * 3600, httponly=True, samesite="strict", secure=ONLINE.startswith("https"))
+    r.delete_cookie(visitors.COOKIE)  # a person who logs in leaves the open demo
     return r
 
 
@@ -162,7 +167,7 @@ def here(request: Request, code: str | None = None) -> bool:
 @app.get("/api/front")
 def front(request: Request):
     """What the page shows before anybody has logged in."""
-    return {"app": (HERE / "static" / "g2b.apk").exists(), "company": accounts.company(), "who": request.state.who, "login": accounts.ON, "accounts": not accounts.empty(), "first": accounts.empty() and not accounts.demo() and here(request), "demo": accounts.demo() and here(request), "code": bool(ONLINE)}
+    return {"app": (HERE / "static" / "g2b.apk").exists(), "company": accounts.company(), "who": request.state.who, "login": accounts.ON, "accounts": not accounts.empty(), "first": accounts.empty() and not accounts.demo() and here(request), "demo": accounts.demo() and here(request), "code": bool(ONLINE), "visit": bool(visitors.AT)}
 
 
 @app.post("/api/setup")
@@ -208,7 +213,9 @@ def people_remove(x: Email, request: Request):
 
 
 @app.post("/api/demo")
-def demo(request: Request, x: accounts.Demo | None = None):
+async def demo(request: Request, x: accounts.Demo | None = None):
+    if visitors.AT:
+        return await visitors.enter(ONLINE.startswith("https"))
     if not here(request, x.start if x else ""):
         raise HTTPException(403, "The start code is not right" if ONLINE else "The demo opens on the computer where G2B runs")
     return signed_in(accounts.enter_demo(x.part if x else ""))
