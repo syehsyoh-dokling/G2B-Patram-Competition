@@ -2,6 +2,7 @@
 
 | Trucks | Right outcome | Problem trucks let go | Clean trucks stopped |
 |---|---|---|---|
+| `workflow7.json`, Playground: `runs2`, trucks with a fourth page, first run | 12 of 16 (75.0%) | 0 of 6 (true share below 39%) | 3 of 10 |
 | `workflow6.json`, Playground: `layouts2`, new trucks, first run | 51 of 60 (85.0%) | 0 of 36 (true share below 8%) | 6 of 24 |
 | `workflow6.json`, Playground: `pack`, first run | 14 of 15 (93.3%) | 0 of 10 (true share below 26%) | 1 of 5 |
 | Patram alone, Playground: `layouts2`, first run | 30 of 60 (50.0%) | 22 of 36 (true share below 75%) | 4 of 24 |
@@ -66,6 +67,48 @@ full pages, step by step   right 31/72 =  43.1%   problem trucks let go 13/48   
 
 layouts3: Patram alone
 full pages, step by step   right 33/72 =  45.8%   problem trucks let go 13/48   clean trucks stopped 16/24
+```
+
+## `workflow7.json`, Playground: `runs2`, trucks with a fourth page, first run, in full
+
+```
+Playground, runs2, workflow7.json: 16 of 16 trucks run, right outcome 12/16 = 75.0%
+problem trucks let go 0/6   clean trucks stopped 3/10
+expected -> got: GO->GO 7, GO->HOLD 1, GO->PERSON 2, PERSON->HOLD 1, PERSON->PERSON 5
+   runs2_16 weighment GO PERSON No paper of another truck behind page 3
+   runs2_17 gate pass GO HOLD E-way bill number has 12 digits
+   runs2_21 weighment GO PERSON No paper of another truck behind page 3
+   runs2_27 second lorry_receipt PERSON HOLD No paper of another truck behind page 3 · E-way bill number has 12 digits
+```
+
+## `workflow7.json`, new look through the API, the rest saved, in full
+
+```
+runs
+  workflow6.json           right 31/48 =  64.6%   problem trucks let go 8/20   clean trucks stopped 4/28
+  workflow7.json           right 39/48 =  81.2%   problem trucks let go 0/20   clean trucks stopped 4/28
+    runs_21 slip | expected GO | GO -> GO | ['SLIP', 'WEIGHBRIDGE SLIP', None]
+    runs_22 blank | expected GO | GO -> GO | ['EMPTY', None, None]
+    runs_23 slip | expected GO | GO -> GO | ['SLIP', 'WEIGHBRIDGE SLIP', None]
+    runs_24 blank | expected GO | GO -> GO | ['EMPTY', None, None]
+    runs_25 slip | expected GO | GO -> GO | ['SLIP', 'WEIGHBRIDGE SLIP', None]
+    runs_26 blank | expected GO | PERSON -> PERSON | ['EMPTY', None, None]
+    runs_27 slip | expected GO | GO -> GO | ['SLIP', 'WEIGHBRIDGE SLIP', None]
+    runs_28 blank | expected GO | GO -> GO | ['EMPTY', None, None]
+    runs_29 second invoice | expected PERSON | GO -> PERSON | ['INVOICE', 'TAX INVOICE', 'SYN/2627/1798']
+    runs_30 second eway_bill | expected PERSON | GO -> PERSON | ['EWAY', 'e-Way Bill (sample form)', None]
+    runs_31 second lorry_receipt | expected PERSON | GO -> PERSON | ['LORRY', 'LORRY RECEIPT (CONSIGNMENT NOTE)', None]
+    runs_32 second invoice | expected PERSON | GO -> PERSON | ['INVOICE', 'TAX INVOICE', 'SYN/2627/4125']
+    runs_33 second eway_bill | expected PERSON | GO -> PERSON | ['EWAY', 'e-Way Bill (sample form)', None]
+    runs_34 second lorry_receipt | expected PERSON | GO -> PERSON | ['LORRY', 'LORRY RECEIPT (CONSIGNMENT NOTE)', None]
+    runs_35 second invoice | expected PERSON | GO -> PERSON | ['INVOICE', 'TAX INVOICE', 'SYN/2627/8479']
+    runs_36 second lorry_receipt | expected PERSON | GO -> PERSON | ['LORRY', 'LORRY RECEIPT (CONSIGNMENT NOTE)', None]
+layouts2
+  workflow6.json           right 53/60 =  88.3%   problem trucks let go 0/36   clean trucks stopped 5/24
+  workflow7.json           right 53/60 =  88.3%   problem trucks let go 0/36   clean trucks stopped 5/24
+pack
+  workflow6.json           right 15/15 = 100.0%   problem trucks let go 0/10   clean trucks stopped 0/5
+  workflow7.json           right 15/15 = 100.0%   problem trucks let go 0/10   clean trucks stopped 0/5
 ```
 
 ## `workflow6.json`, Playground: `layouts2`, new trucks, first run, in full
