@@ -122,8 +122,8 @@ const home = m => m === "transport" ? "payments" : m;  // the module that keeps 
 async function note(link, r) {  // the newest state of a record, written to the table
   const [status, summary] = r.state === "removed" ? ["stop", REMOVED] : judge(link.module, r);
   if (status === link.status && summary === (link.summary || "")) return;
+  Object.assign(link, {status, summary});  // the page shows it at once
   await call("transactions/v1/status", {module: link.module, record_id: link.record_id, status, summary});
-  Object.assign(link, {status, summary});
 }
 async function record(link) {
   let r;
@@ -148,11 +148,13 @@ const sync = () => once(async () => {
   lost.sort((a, b) => a[0] === b[0] ? a[1].id - b[1].id : (a[1].created || "") < (b[1].created || "") ? -1 : 1);
   for (const [m, r] of lost) await join(m === "transport" ? r.bill.txn : null, m, r.id, r.name).catch(e => { if (e.status !== 409) throw e; });
   if (lost.length) list = await call("transactions/v1/transactions");
+  const notes = [];
   for (const l of list.flatMap(t => t.links)) {
     const rows = lists[l.module], r = rows && rows.find(x => x.id === l.record_id);
-    if (r) await note(l, r);
-    else if (rows && l.module === "books") await note(l, {state: "removed"});
+    const was = l.status + l.summary, sent = r ? note(l, r) : rows && l.module === "books" ? note(l, {state: "removed"}) : null;
+    if (sent) { sent.catch(() => {}); if (l.status + l.summary !== was) notes.push(sent); }
   }
+  if (notes.length <= 24) await Promise.all(notes);  // after another program brought hundreds of papers, the page does not wait for the table
   tally(list);
   return list;
 });

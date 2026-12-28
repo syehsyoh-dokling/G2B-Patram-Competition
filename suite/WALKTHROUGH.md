@@ -1,5 +1,38 @@
 # How to use G2B
 
+## Demo access & Testing
+
+| | |
+|---|---|
+| **Live application** | **https://g2b.muwahid.org**, then the button **Demo only**. No account, no key, nothing to install |
+| **Video** | *(link follows: the video is being uploaded)* |
+| **Source code** | https://github.com/syehsyoh-dokling/G2B-Patram-Competition |
+| **Test results** | the button **Test results (demo only): see here** on the first page, or System Settings → Accuracy Results |
+| **Track 1 in the Playground** | import [`workflow6.json`](../track1/dispatch/workflow6.json) and follow [this page](../WALKTHROUGH.md) |
+
+**G2B in one minute.** A wholesaler in India receives goods by truck and pays for them later. G2B follows one purchase under one number: the order or contract, the papers of the truck, the invoice, the books and the payment. Patram 1.5 reads the papers, the program
+checks and calculates, and Patram words the result. What does not fit is stopped with its reason. What is not certain goes to a person.
+
+**What you see in the demo.** You enter as a visitor of an invented company, Tapti Wholesale, on 18 December 2026. More than 100 purchases are there already: paid, waiting, held and refused.
+
+**Five things to try, about five minutes:**
+
+| | Open | Do | You should see |
+|---|---|---|---|
+| 1 | Truck Tracking → Gate Clearance | choose "Vehicle numbers differ", **Use sample** | the truck is held, and the two numbers stand side by side |
+| 2 | Invoices & Payments → Invoice Verification | choose "Round-off too large", **Use sample** | the invoice is not accepted, with the amount that is wrong |
+| 3 | System Settings → Upload Any Document | choose "All papers of a new vendor in one PDF", **Use sample** | one PDF becomes a vendor, a bank paper that waits for a person, and a price list in the archive |
+| 4 | Live Archive → Ask Patram | press one of the prepared questions | an answer with the page it comes from |
+| 5 | Reconciliation → Payment History | open a purchase | its way from the papers to the payment |
+
+**Good to know**
+
+- **Everybody shares the demo.** Papers may bring goods in only once, so "Papers agree" goes to a person if somebody used it before you. The data are renewed when the server restarts.
+- **The demo replays Patram's answers** to the sample papers; they were saved when the hosted Patram read them. Everything after the answers runs live. Your own papers need Patram itself: `--mode hosted` with your key, or `--mode own` on your GPU.
+- **All papers, companies, accounts and banks are invented**, and no real money moves.
+- **"Your first login"** on the first page is for people whom a company has invited. A visitor does not need it.
+- **Without the internet:** the three lines below start the same program on your own computer.
+
 *Verify Prior to Pay.* From the first login to a paid truck, in the order in which a company would do it:
 
 1. **[One time setup](#part-1-one-time-setup)**: login, settings, people.

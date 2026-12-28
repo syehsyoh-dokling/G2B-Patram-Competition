@@ -139,7 +139,7 @@ On 40 new drawn orders, 1,148 of 1,169 values were read right, and 223 of 224 in
 
 To see the scenes of the video about the archive and the status of a truck again, without a key: `python suite/record_scenes.py`. With `--check` it plays all thirteen and compares them.
 
-**A company with 111 purchases, without a key:** `python suite/simulate.py` fills the demo through its own API in about five minutes, so every page of the menu has something to show: payments that are paid, waiting, approved, returned by the bank or refused, trucks that are held or still on the road, orders, transport, customer bills and the books. With `--check` it compares each of the 50 new purchases with the end that was written down before. All papers are drawn and a program plays the person. The same data opens at https://g2b.muwahid.org with the button "Demo only", as long as the laptop behind it is on.
+**A company with 111 purchases, without a key:** `python suite/simulate.py` fills the demo through its own API in about five minutes, so every page of the menu has something to show: payments that are paid, waiting, approved, returned by the bank or refused, trucks that are held or still on the road, orders, transport, customer bills and the books. With `--check` it compares each of the 50 new purchases with the end that was written down before. All papers are drawn and a program plays the person. The same data opens at https://g2b.muwahid.org with the button "Demo only"; it runs on a server.
 
 ## The four tracks
 

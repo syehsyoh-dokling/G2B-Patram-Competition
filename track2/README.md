@@ -36,7 +36,7 @@ From the folder of this repository:
 
 ```
 pip install -r track2/requirements.txt
-python track2/evaluate.py                       # all tables from the saved answers, one to two minutes: no key, no model, no GPU
+python track2/evaluate.py                       # all tables from the saved answers, one to two minutes: no key, no model, no GPU. Sets 1, 2, 3 and 5 are scored with the program of today, which has learned from them; their first readings are in the table below
 python track2/evaluate.py --short               # the first lines of each
 python track2/ask.py "What is the fee for an income certificate now?"
 python track2/ask.py --folder D:/my_documents "Who pays half of the fee?"     # your own PDFs, scans and photos
