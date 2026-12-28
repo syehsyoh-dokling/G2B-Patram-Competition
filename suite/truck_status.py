@@ -32,23 +32,39 @@ def asked(question: str) -> str | None:
     return number if not rest or STATE.search(question) else None
 
 
+STATES = ("on hold", "stopped", "rejected", "in order", "ready for", "finished", "paid", "safe", "stolen", "fake", "suspicious", "therefore")
+
+
+def not_said(facts: list[str]) -> tuple:
+    """Words about the state of a truck that the facts do not hold: an answer with one of them is refused."""
+    known = " ".join(facts).lower()
+    return tuple((rf"\b{w}\b", f"'{w}' is not in the facts") for w in STATES if w not in known)
+
+
 def day(d: str) -> str:
     x = datetime.fromisoformat(d) if len(d) > 10 else date.fromisoformat(d)
     return f"{x.day} {x:%B %Y}" + (f" at {x:%H:%M}" if len(d) > 10 else "")
 
 
+def on(row: dict) -> list[str]:
+    """Every truck number that was read on the papers of a purchase, also the one that does not agree with the others."""
+    return [plain(x) for x in dict.fromkeys((*row["vehicle"].split(" or "), *row.get("numbers", ()))) if x]
+
+
 def look(number: str, purchases: list[dict], gate: list[dict], rulings: list[dict] | None, reports: list[dict], endings: list[dict] = (), pages: list[dict] = ()) -> dict:
     """purchases: rows of suite/report.py; gate: rows of the arrival log; rulings and reports: public texts with their truck numbers, None if they could not be asked;
     endings: rulings that print only the last four digits; pages: other pages of the archive that print the number"""
-    mine = sorted((r for r in purchases if number in [plain(x) for x in r["vehicle"].split(" or ")]), key=lambda r: (r["started"], r["txn"]), reverse=True)
+    mine = sorted((r for r in purchases if number in on(r)), key=lambda r: (r["started"], r["txn"]), reverse=True)
     seen = sorted((g for g in gate if g["plate"] and plain(g["plate"]) == number), key=lambda g: g["at"], reverse=True)
     public = [{"title": x["title"], "site": x["site"], "date": x.get("date"), "url": x["url"], "text": x.get("said") or x.get("sentence") or ""} for x in (*(rulings or ()), *reports) if x["number"] == number]
-    near = sorted({plain(x) for r in purchases for x in r["vehicle"].split(" or ") if x and almost(plain(x), number)} | {plain(g["plate"]) for g in gate if g["plate"] and almost(plain(g["plate"]), number)})
+    near = sorted({plain(x) for r in purchases for x in on(r) if almost(x, number)} | {plain(g["plate"]) for g in gate if g["plate"] and almost(plain(g["plate"]), number)})
     facts = []
     if mine:
         r = mine[0]
         facts.append(f"Truck {number} stands on the papers of {len(mine)} purchase{'s' * (len(mine) != 1)} in G2B.")
-        facts.append(f"The newest is {r['txn']}" + (f", tax invoice {r['invoice']}" if r["invoice"] else "") + f"; its papers came in on {day(r['started'])}. {STAND[r['state']].capitalize()}.")
+        facts.append(f"The newest is {r['txn']}" + (f", tax invoice {r['invoice']}" if r["invoice"] else "") + f"; entered in G2B on {day(r['started'])}. {STAND[r['state']].capitalize()}.")
+        if len(on(r)) > 1:
+            facts.append(f"Different truck numbers were read on its papers: {' and '.join(on(r))}.")
         if (r["trucks"] or {}).get("text"):
             facts.append(f"Gate: {r['trucks']['text'].rstrip('.')}.")
     if seen:
@@ -72,7 +88,8 @@ def look(number: str, purchases: list[dict], gate: list[dict], rulings: list[dic
         facts.append(f"A number that differs in one character is known: {', '.join(near[:3])}.")
     spaced = " ".join(NUMBER.fullmatch(number).groups())
     q = quote(f'"{spaced}" OR "{number}"')
-    return {"number": number, "known": bool(mine or seen), "facts": facts, "public": public + [{k: x[k] for k in ("title", "site", "date", "url")} | {"text": x["said"]} for x in endings], "pages": list(pages), "gate": [{"at": g["at"][:16], "result": g["result"], "source": g["source"]} for g in seen[:10]],
+    must = [number, *(["camera"] if seen else []), *(on(mine[0])[:3] if mine and len(on(mine[0])) > 1 else []), *([] if mine or seen else ["no history"])]  # what the answer may not leave out
+    return {"number": number, "known": bool(mine or seen), "facts": facts, "must": list(dict.fromkeys(must)), "public": public + [{k: x[k] for k in ("title", "site", "date", "url")} | {"text": x["said"]} for x in endings], "pages": list(pages), "gate": [{"at": g["at"][:16], "result": g["result"], "source": g["source"]} for g in seen[:10]],
             "purchases": [{k: r[k] for k in ("txn", "started", "vendor", "gstin", "invoice", "state", "amount", "paid", "freight")} | {"stand": STAND[r["state"]]} for r in mine[:10]],
             "links": [{"what": "Owner, permit and insurance (VAHAN)", "url": "https://vahan.parivahan.gov.in/nrservices/"}, {"what": "E-way bill", "url": "https://ewaybillgst.gov.in"},
                       {"what": "News with this number", "url": f"https://news.google.com/search?q={q}&hl=en-IN&gl=IN"}, {"what": "Court rulings with this number", "url": f"https://indiankanoon.org/search/?formInput={quote(chr(34) + spaced + chr(34))}"}]}

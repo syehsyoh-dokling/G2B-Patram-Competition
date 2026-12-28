@@ -48,7 +48,7 @@ def rows(transactions: list[dict], gate: list[dict], bills: list[dict], payments
         moved = moved if freight and freight["state"] == "paid" else {}
         gstin = asked.get("supplier_gstin") or v.get("supplier_gstin") or g.get("seller")
         amount = asked.get("grand_total") or v.get("grand_total")
-        out.append({"txn": t["txn_id"], "started": t["created"][:16], "vendor": name.get(gstin) or asked.get("supplier_name") or v.get("supplier_name") or "", "gstin": gstin or "", "vehicle": g.get("vehicle") or " or ".join(g.get("vehicles", [])),
+        out.append({"txn": t["txn_id"], "started": t["created"][:16], "vendor": name.get(gstin) or asked.get("supplier_name") or v.get("supplier_name") or "", "gstin": gstin or "", "vehicle": g.get("vehicle") or " or ".join(g.get("vehicles", [])), "numbers": g.get("vehicles", []),
                     "invoice": asked.get("invoice_number") or v.get("invoice_number") or g.get("invoice") or "", "amount": float(amount) if amount else None, "arrived": (g.get("arrived") or "")[:16],
                     **{m: step[m] and {"status": step[m]["status"], "text": step[m]["summary"] or ""} for m in LINE}, "due": (p.get("result") or {}).get("due") or "", "paid": (p.get("paid") or "")[:10] if p.get("state") == "paid" else "",
                     "reference": (p.get("reference") or "") if p.get("state") == "paid" else "", "freight": freight and freight["state"], "carrier": (cost.get("supplier_name") or ((j or {}).get("read") or {}).get("transporter") or "") if freight else "",

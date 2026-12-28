@@ -21,7 +21,7 @@ from typing import Annotated, Literal
 from fastapi import Form, HTTPException, UploadFile
 from pydantic import BaseModel, Field
 
-from suite import arrival, rulings
+from suite import arrival, rulings, truck_status
 from suite import plate as gate
 from suite.common import AHEAD, MAX_BYTES, ROOT, NotInDemo, most, paper_module, patram, patram_text, to_pages
 
@@ -198,14 +198,14 @@ class Facts(BaseModel):
 
 
 TASKS = {"arrivals": "Write a short report for the manager of the warehouse, in full sentences: how many trucks came, how many were in order, and each truck that was not, with its number and the reason.",
-         "truck": "Somebody asks how things stand with this one truck. Answer in two or three full sentences, from these facts only. Do not guess where the truck is."}
+         "truck": "Somebody asks how things stand with this one truck. Answer in full sentences, from these facts only. Do not guess where the truck is, and add no conclusion."}
 
 
 @app.post("/v1/report")
 def report(f: Facts):
     """The log is counted by the program; Patram puts it into words, and every number is checked."""
     try:
-        said = say(patram_text(), TASKS[f.about], f.facts, f.must, most_words=130)
+        said = say(patram_text(), TASKS[f.about], f.facts, f.must, most_words=130, forbid=truck_status.not_said(f.facts) if f.about == "truck" else ())
         return {"text": said.text, "by": said.by}
     except Exception as exc:  # the demo, or Patram did not answer: the facts of the program stand for themselves
         if not isinstance(exc, NotInDemo):

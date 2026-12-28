@@ -25,6 +25,11 @@ def test_a_truck_with_a_history():
     assert x["known"] and "TX-000003" in said and "on hold" in said and "18 December 2026 at 10:20" in said and "no history" not in said
 
 
+def test_the_other_number_of_a_truck_on_hold_is_known_too():
+    x = t.look("RJ17BJ1605", [{**ROW, "vehicle": "RJ17BJ1650", "numbers": ["RJ17BJ1605", "RJ17BJ1650"]}], [], [], [])
+    assert x["known"] and "RJ17BJ1650 and RJ17BJ1605" in " ".join(x["facts"]) and {"RJ17BJ1605", "RJ17BJ1650"} <= set(x["must"])
+
+
 def test_a_truck_without_a_history_says_so_and_names_public_places():
     ruling = {"number": "UP32AB1234", "title": "Case 1", "site": "High Court", "date": "2025-01-02", "url": "https://example.org/a", "said": "The e-way bill showed a wrong number."}
     x = t.look("UP32AB1234", [ROW], [], [ruling], [])
@@ -40,3 +45,10 @@ def test_a_truck_without_a_history_says_so_and_names_public_places():
 @pytest.mark.parametrize("text, there", [("vehicle DL1 AA 5332 was", True), ("DL-01-AA-5332", True), ("dl1aa5332.", True), ("DL1 AA 53321", False), ("DL11 AA 5332", False), ("DL1 AB 5332", False)])
 def test_a_number_is_found_however_the_page_writes_it(text, there):
     assert bool(news.printed("DL1AA5332").search(text)) is there
+
+
+def test_an_answer_may_not_add_a_state_that_no_record_gives():
+    from engines.say import problems
+    facts = t.look("UP32AB1234", [ROW], [], [], [])["facts"]
+    assert not problems(" ".join(facts), facts, [], forbid=t.not_said(facts), most_words=130)
+    assert problems(" ".join(facts) + " Therefore, the truck is on hold.", facts, [], forbid=t.not_said(facts), most_words=130)

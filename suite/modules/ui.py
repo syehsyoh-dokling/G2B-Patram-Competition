@@ -994,7 +994,7 @@ async def truck(x: About):
         w, reports = None, []
     out = truck_status.look(number, all_, gate, w["rulings"] if w else None, reports, *((w["endings"], w["pages"]) if w else ()))
     try:
-        said = (await ask("trucks", "POST", "v1/report", json={"facts": out["facts"], "about": "truck", "must": [number, *([] if out["known"] else ["no history"])]})).json()
+        said = (await ask("trucks", "POST", "v1/report", json={"facts": out["facts"], "about": "truck", "must": out["must"]})).json()
     except HTTPException:
         said = {"text": " ".join(out["facts"]), "by": "engine"}
     return {**out, "text": said["text"], "by": said["by"]}

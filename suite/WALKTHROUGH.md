@@ -274,6 +274,8 @@ The demo also shows, for each of eleven pages of the menu, one question in Engli
 
 **Ask about a truck.** Type its number, or "What is the status of truck MH19DA2278?", here or in the search of the dashboard. The answer comes from the records of G2B: its purchases, what the gate said, and when the camera saw it. A truck without a record gets "no history", the rulings, reports and archive pages in G2B that print the number (or, in a ruling, only its last four digits), and links to VAHAN, the e-way bill site, news and court rulings. G2B does not follow a truck on the road and does not search the web by itself: you open the links.
 
+**All scenes of the video, without a key:** `python suite/record_scenes.py` starts the demo with four trucks, one invoice, a gate picture and the sample archive, and prints what to type on both pages of Live Archive. `--check` plays all thirteen scenes and compares them.
+
 ### 4.7 The archive: find a paper, and find what does not fit
 
 1. Open **Live Archive → Document Library** and press **Add the sample archive**, if part 2 did not add it: an invented supplier with a contract, two price memos, a gate rule and a freight notice in Hindi.
