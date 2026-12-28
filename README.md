@@ -17,6 +17,26 @@ From the truck's papers to the payment, one unique ID follows the purchase throu
 
 ![Patram reads three papers, rules check them, and the answer is GO, HOLD or PERSON](docs/flow.png)
 
+## Results at a glance: the Playground and our own web application
+
+Every row compares the same papers. **Passed** means the answer that was written down before anything was read.
+
+| Where it ran | Tested | Patram alone | Patram + orchestration | Passed, ours |
+|---|---|---|---|---|
+| **BharatGen Playground:** new trucks, papers in other layouts | 60 trucks | 30 passed; **22 of 36** problem trucks let go | **51 passed; 0 of 36** let go | 85% |
+| **BharatGen Playground:** the pack for the jury | 15 trucks | 7 passed; **8 of 10** let go | **14 passed; 0 of 10** let go | 93% |
+| **Our web application G2B:** the same new trucks | 60 trucks | 30 passed; 12 of 36 let go ¹ | **59 passed; 0 of 36** let go | 98% |
+| **G2B:** the same pack | 15 trucks | 9 passed; 0 of 10 let go ¹ | **15 passed; 0 of 10** let go | 100% |
+| **G2B:** every truck that ever ran in the Playground ² | 283 trucks | 141 passed; 25 of 176 let go ¹ | **280 passed; 0 of 176** let go | 99% |
+| **G2B:** 96 trucks drawn to be hard | 96 trucks | not tested | **84 passed; 1 of 44** let go | 88% |
+| **G2B:** from the truck to the payment, three runs | 120 purchases | not tested | **120 passed; 0 of 54** problem purchases paid | 100% |
+| **G2B:** 40 purchases with the troubles the organisers name | 40 purchases | 0 of 19 good ones paid, 0 of 21 bad ones | **17 of 19** good ones paid, **0 of 21** bad ones | 95% |
+
+¹ Patram alone got the same pages and all rules through the hosted API: G2B itself never lets Patram decide.
+² Most of these were seen while we built G2B, so the row shows equal treatment, not fresh accuracy.
+
+In the Playground, Patram alone had all three pages and all rules in one Extract block ([`patram_alone.json`](track1/dispatch/patram_alone.json)); our workflow is [`workflow6.json`](track1/dispatch/workflow6.json). **Tracks 2, 3 and 4 were not tested in the Playground,** neither alone nor with orchestration: they are programs, and their results stand in the steps below.
+
 ## The process, step by step, with its results
 
 One purchase keeps one ID from the order to the payment. Each step below says what happens, then how it did in tests. **Patram alone** means that Patram gets the same pages and decides or fills in by itself. **Patram + orchestration** is G2B: Patram reads, engines check, Patram words the result.
@@ -52,12 +72,13 @@ Patram reads invoice, e-way bill and lorry receipt; rules compare them: GO, HOLD
 | | Patram alone, best of three ways of asking | Patram + orchestration |
 |---|---|---|
 | **60 trucks, papers in other layouts**, `workflow6.json`, the one we submit, through the API | 36 right, 1 of 36 problem trucks let go, 17 of 24 clean ones stopped | **53 right, 0 of 36 let go, 5 of 24 stopped** |
-| The first 32 of them in the BharatGen Playground itself | not run there | 28 right, 0 of 18 let go, 2 of 14 stopped |
+| The same 60 in the BharatGen Playground itself | 30 right, **22 of 36 let go**, 4 of 24 stopped (one way of asking) | **51 right, 0 of 36 let go, 6 of 24 stopped** |
+| The [pack of 15 trucks](track1/dispatch/pack/README.md) in the Playground | 7 right, 8 of 10 let go, 0 of 5 stopped | **14 right, 0 of 10 let go, 1 of 5 stopped** |
 | 75 trucks in the Playground, `workflow4.json`, one layout | not run there | 74 right, 0 of 52 let go, 1 of 23 stopped |
 | 504 trucks at the gate of the application, one layout, read once before by an older version | not run | 497 right, 0 of 312 let go, 3 of 192 stopped |
 | [48 trucks drawn to be hard](track1/dispatch/HISTORY.md#96-trucks-drawn-to-be-hard-28-december-2026) | not run | 40 right, **1 of 24 let go**, 6 of 24 stopped |
 
-**Progress:** `workflow4.json` was right on every truck of one layout, but on only 15 of 30 in other layouts. `workflow5.json` had 28 of 30 through the API and 24 of 30 in the Playground. `workflow6.json` is the one we submit. **Still open:** 28 of the 60 trucks and the pack of 15 in the Playground.
+**Progress:** `workflow4.json` was right on every truck of one layout, but on only 15 of 30 in other layouts. `workflow5.json` had 28 of 30 through the API and 24 of 30 in the Playground. `workflow6.json` is the one we submit. All 60 trucks and the pack of 15 have now run with it in the Playground.
 With 0 of 36, the true share let go is below about 10%, not zero.
 
 ### 4. The truck at the gate (Track 1)
@@ -206,6 +227,7 @@ The demo replays answers that Patram gave for the sample papers; everything afte
 | Track | Asked for | In this repository |
 |---|---|---|
 | 1 | the workflow file | [`track1/dispatch/workflow6.json`](track1/dispatch/workflow6.json) |
+| all | write-up of at most two pages | [Track 1](writeup/TRACK1.pdf), [Track 2](writeup/TRACK2.pdf), [Track 3](writeup/TRACK3.pdf), [Track 4](writeup/TRACK4.pdf) |
 | 1 | at least 15 test cases, with the expected outcome written before the run | [15 trucks as PDF](track1/dispatch/pack/README.md) with [`expected.csv`](track1/dispatch/pack/expected.csv) |
 | 1 | a results table | [in the Playground itself](track1/dispatch/README.md#in-the-playground-itself), with the version of the workflow beside every run |
 | 2 | a system that answers with page citations, a public benchmark, another way of reading | [`track2/README.md`](track2/README.md), [public benchmark](track2/README.md#a-public-benchmark), plain OCR as the other way |
@@ -244,7 +266,7 @@ These are published cases. We have not interviewed clerks, and we do not know ho
 - **A fourth page.** The Playground workflow reads pages 1 to 3 only. In a test with saved answers it let 8 of 8 trucks go that carried a paper of another truck on page 4. The application reads up to three pages more and sends such a truck to a person.
 - **The app on a phone** is built and can be installed, but we have not tried it on a real phone at a real gate.
 - **No users yet.** We do not know how many minutes a clerk needs for a truck today. In the runs from truck to payment the person was played by a program.
-- **Not run yet:** 28 of the 60 new trucks and the pack of 15 with `workflow6.json` in the Playground, and the CORD-v2 benchmark of Track 3.
+- **Not run yet:** the CORD-v2 benchmark of Track 3.
 - **Weaker spots:** Hindi bills (4 of 60 with a wrong date or shop name taken as sure, no wrong amount) and hard questions about documents (12 of 66 without a right answer, 11 of them with none).
 - **Languages:** documents are read best in English and Hindi. Questions in Gujarati, Tamil, Bengali, Telugu and Kannada were 7 of 12 right at first; after a repair 20 of 20 new ones, but only about bills and terms like ours.
 - **Not worked out:** GST on transport, discounts in the contract check, several companies in one installation.
@@ -276,5 +298,7 @@ python -m pytest -q tests track2 track4               # about four to seven minu
 [All commands](DETAILS.md#repeat-the-results), and [how to run Patram on your own GPU](DETAILS.md#self-hosting).
 
 ## Data and licences
+
+**The code and the papers we drew are free to use under the [MIT licence](LICENSE).** What others made keeps its own: Patram 1.5 the licence of BharatGen; the public invoices, the benchmark pages and the gate films we tested with are under CC BY 4.0 (sources in the README of each track).
 
 All documents in this repository are synthetic or openly licensed. The official manual, the circulars and the rulings are not in it; the programs name their public addresses. No real Aadhaar, PAN, bank or medical documents are used. The application uses the fonts Barlow and Barlow Condensed (SIL Open Font License 1.1, `suite/static/fonts/OFL.txt`).

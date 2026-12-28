@@ -79,7 +79,7 @@ More results, each against Patram alone:
 | | Patram alone | G2B |
 |---|---|---|
 | **The 72 newest trucks**, half of the papers with box names that nothing had seen ("Usable up to", "Moved by truck"), at the gate of G2B | 34 right, 17 of 48 let go, 12 of 24 stopped (one way of asking) | **68 right, 0 of 48 let go, 2 of 24 stopped.** The Playground workflow alone, on the same answers: 52 right, 0 let go, 16 stopped |
-| [Every truck that ran in the Playground, sent to the application too](suite/playground/LOG.md) (255). Most were seen while we built it, so this shows the same treatment, not fresh accuracy | 126 right, 20 of 158 let go, 59 of 97 stopped | In the Playground, all versions: 235 right, 0 let go, 16 stopped. **In G2B: 253 right, 0 of 158 let go, 1 of 97 stopped** |
+| [Every truck that ran in the Playground, sent to the application too](suite/playground/LOG.md) (283). Most were seen while we built it, so this shows the same treatment, not fresh accuracy | 141 right, 25 of 176 let go, 62 of 107 stopped | In the Playground, all versions: 257 right, 0 let go, 21 stopped. **In G2B: 280 right, 0 of 176 let go, 1 of 107 stopped** |
 | Table questions, right number (26) | 21 | **26** |
 | Does the invoice keep to its contract and memos? (42) | 7 | **36** |
 | The transport of the last 40 trucks, to the payment | not run | **18 of 18 due paid with the right amount; 0 of 22 others paid** |
@@ -193,7 +193,7 @@ What each part adds, on the same 126 new trucks through the API (all results of 
 
 The rules bring the safety. The extra looks bring the clean trucks through.
 
-**The one miss:** `pack_01` is clean, but in the Playground Patram did not read all 12 digits of a clearly printed number, so the truck went to a person. A second run gave the same. `workflow5.json` had all 15 right there.
+**The one miss:** `pack_01` is clean, but in the Playground Patram did not read all 12 digits of a clearly printed number, so the truck went to a person. A second run gave the same. `workflow5.json` had all 15 right there; `workflow6.json` missed the same truck again, and again it went to a person.
 
 More: [README of Track 1](track1/dispatch/README.md). All tests, older versions and their mistakes: [HISTORY](track1/dispatch/HISTORY.md).
 

@@ -5,11 +5,12 @@
 | | Right decision | Problem trucks let go | Clean trucks stopped |
 |---|---|---|---|
 | **`workflow6.json`, the one we submit:** 60 new trucks, papers in other layouts, through the API | **53 of 60** | **0 of 36** | 5 of 24 |
-| The same in the Playground itself, the first 32 of the 60 | 28 of 32 | 0 of 18 | 2 of 14 |
+| The same in the Playground itself, all 60 | 51 of 60 | 0 of 36 | 6 of 24 |
+| Patram alone in the Playground itself, the same 60 | 30 of 60 | 22 of 36 | 4 of 24 |
 | Patram alone on the same 60 trucks, the best of three ways of asking | 36 of 60 | 1 of 36 | 17 of 24 |
 | `workflow4.json`, an older version: 75 new trucks in the Playground itself, one layout | 74 of 75 | 0 of 52 | 1 of 23 |
 
-**28 of the 60 trucks have not run in the Playground yet:** it reached its limit for 24 hours. All papers are drawn by us; none is a real printed paper.
+All papers are drawn by us; none is a real printed paper.
 
 ![Patram reads three papers, rules check them, and the answer is GO, HOLD or PERSON](../../docs/flow.png)
 
@@ -88,20 +89,25 @@ The rules bring the safety; the extra looks bring the clean trucks through.
 
 ### In the Playground itself
 
-First run of every truck, 25 to 27 December 2026:
+First run of every truck, 25 to 28 December 2026:
 
 | Trucks | Right decision | Problem trucks let go | Clean trucks stopped |
 |---|---|---|---|
-| **`workflow6.json`**, `layouts2`: 32 of the 60 trucks above | **28 of 32** | **0 of 18** | **2 of 14** |
+| **`workflow6.json`**, `layouts2`: the 60 trucks above | **51 of 60** | **0 of 36** | **6 of 24** |
+| **`workflow6.json`**, `pack`: the 15 trucks to try yourself | **14 of 15** | **0 of 10** | **1 of 5** |
+| Patram alone ([`patram_alone.json`](patram_alone.json)), `layouts2` | 30 of 60 | 22 of 36 | 4 of 24 |
+| Patram alone, `pack` | 7 of 15 | 8 of 10 | 0 of 5 |
 | `workflow5.json`, `layouts`: three other layouts | 24 of 30 | 0 of 18 | 5 of 12 |
 | `workflow5.json`, `pack`: the 15 trucks to try yourself | 15 of 15 | 0 of 10 | 0 of 5 |
 | `workflow4.json`, `seven`: wrong numbers, dates, values, altered papers, bad scans | 42 of 42 | 0 of 26 | 0 of 16 |
 | `workflow4.json`, `gaps`: missing papers, blank sheets, wrong order | 18 of 18 | 0 of 16 | 0 of 2 |
 | `workflow4.json`, `pack` | 14 of 15 | 0 of 10 | 1 of 5 |
 
-**What the Playground taught us.** Through the API `workflow5.json` had been right for 28 of these 30 trucks, in the Playground for 24. Our test had asked in slightly other words and had treated a look without an answer differently. `run_cases.py` now asks `workflow6.json` word for word as the Playground does, and [`playground.py`](playground.py) works out the rules as its page does. Of the 32 trucks that ran in both, 29 got the same decision.
+**What the Playground taught us.** Through the API `workflow5.json` had been right for 28 of these 30 trucks, in the Playground for 24. Our test had asked in slightly other words and had treated a look without an answer differently. `run_cases.py` now asks `workflow6.json` word for word as the Playground does, and [`playground.py`](playground.py) works out the rules as its page does. Of the 60 trucks that ran in both, 56 got the same decision; in the other four, one of the two stopped the truck.
 
-`workflow6.json` repairs what had gone wrong there: the total with tax and not the taxable amount, "Party Bill No." as another name of the invoice number, O read as 0 at the end of a GSTIN, and a look without an answer. The 15 trucks of the pack are all right with it through the API; in the Playground they still have to run.
+`workflow6.json` repairs what had gone wrong there: the total with tax and not the taxable amount, "Party Bill No." as another name of the invoice number, O read as 0 at the end of a GSTIN, and a look without an answer. The 15 trucks of the pack are all right with it through the API. In the Playground 14 are: `pack_01` is in order, but not all 12 digits of its e-way bill number were read, so it went to a person.
+
+**Patram alone in the Playground** got the three pages and all rules in one Extract block, copied the values and then wrote GO, HOLD or PERSON. It wrote PERSON for none of the 75 trucks. A second block that asked for one word only gave no answer for any truck, so it is not counted.
 
 **One value hidden** on each of 48 clean trucks (covered, scratched out or replaced): Patram alone let 45 go when asked for one word and 4 when it had its own values and all rules; the workflow stopped all 48.
 

@@ -1,0 +1,182 @@
+{
+ "id": "alone1",
+ "name": "Patram alone: may this truck leave?",
+ "version": 2,
+ "real": [],
+ "blocks": [
+  {
+   "id": "d1",
+   "title": "Papers of one truck",
+   "type": "document",
+   "expected": "tax invoice, e-way bill and lorry receipt, in this order",
+   "verify": false,
+   "onMismatch": "stop",
+   "sample": null,
+   "fileName": null,
+   "slot": "Papers of one truck",
+   "after": [],
+   "batch": true
+  },
+  {
+   "id": "e1",
+   "title": "Patram decides in one word",
+   "after": [
+    "d1"
+   ],
+   "type": "extract",
+   "doc": "d1",
+   "pages": {
+    "mode": "choose",
+    "list": "1-3"
+   },
+   "fields": [
+    {
+     "key": "decision",
+     "kind": "str",
+     "hint": "The three pages are the papers of one truck: tax invoice, e-way bill, lorry receipt. Decide if the truck may leave. Answer GO if the vehicle number, invoice number, e-way bill number, GSTINs, value, dates and packages agree and the e-way bill is still valid on the dispatch date. Answer HOLD if papers contradict each other or a rule is broken. Answer PERSON if a value is covered, altered, missing or a paper is the wrong one. Answer with one word."
+    }
+   ],
+   "tables": [],
+   "when": null,
+   "onError": {
+    "mode": "stop",
+    "retries": 5
+   }
+  },
+  {
+   "id": "e2",
+   "title": "Patram copies the values, then decides",
+   "after": [
+    "d1"
+   ],
+   "type": "extract",
+   "doc": "d1",
+   "pages": {
+    "mode": "choose",
+    "list": "1-3"
+   },
+   "fields": [
+    {
+     "key": "vehicle_on_eway_bill",
+     "kind": "str",
+     "hint": "vehicle number on the e-way bill"
+    },
+    {
+     "key": "vehicle_on_lorry_receipt",
+     "kind": "str",
+     "hint": "vehicle number on the lorry receipt"
+    },
+    {
+     "key": "invoice_number_on_invoice",
+     "kind": "str",
+     "hint": ""
+    },
+    {
+     "key": "invoice_number_on_eway_bill",
+     "kind": "str",
+     "hint": ""
+    },
+    {
+     "key": "invoice_number_on_lorry_receipt",
+     "kind": "str",
+     "hint": ""
+    },
+    {
+     "key": "total_on_invoice",
+     "kind": "str",
+     "hint": "the total with tax"
+    },
+    {
+     "key": "value_on_eway_bill",
+     "kind": "str",
+     "hint": ""
+    },
+    {
+     "key": "packages_on_invoice",
+     "kind": "str",
+     "hint": ""
+    },
+    {
+     "key": "packages_on_lorry_receipt",
+     "kind": "str",
+     "hint": ""
+    },
+    {
+     "key": "bill_number_on_eway_bill",
+     "kind": "str",
+     "hint": ""
+    },
+    {
+     "key": "bill_number_on_lorry_receipt",
+     "kind": "str",
+     "hint": ""
+    },
+    {
+     "key": "seller_gstin_on_invoice",
+     "kind": "str",
+     "hint": ""
+    },
+    {
+     "key": "seller_gstin_on_eway_bill",
+     "kind": "str",
+     "hint": ""
+    },
+    {
+     "key": "valid_until",
+     "kind": "str",
+     "hint": "last valid day of the e-way bill"
+    },
+    {
+     "key": "dispatch_date",
+     "kind": "str",
+     "hint": "on the lorry receipt"
+    },
+    {
+     "key": "decision",
+     "kind": "str",
+     "hint": "The truck may leave only if all of this holds:\n1. The vehicle number is the same on the e-way bill and the lorry receipt.\n2. The invoice number is the same on all three papers, and the invoice date is the same on the invoice and the e-way bill.\n3. The e-way bill number is the same on the e-way bill and the lorry receipt and has 12 digits.\n4. The GSTIN of the seller and the GSTIN of the buyer are the same on the invoice and the e-way bill.\n5. The total of the invoice is the same as the value on the e-way bill (1 rupee difference is allowed).\n6. The number of packages is the same on the invoice and the lorry receipt.\n7. The dispatch date is not before the date of the e-way bill and not after its last valid day.\n8. The e-way bill is valid for at most 1 day for each 200 km or part of it.\n9. The invoice is not older than 180 days when the e-way bill is made.\nCompare the values one by one, character by character. GO: every rule holds and every value can be read. HOLD: two papers contradict each other or a rule is broken. PERSON: a value is covered, struck out, missing or not readable, or a paper is the wrong one. Answer GO, HOLD or PERSON."
+    }
+   ],
+   "tables": [],
+   "when": null,
+   "onError": {
+    "mode": "stop",
+    "retries": 5
+   }
+  },
+  {
+   "id": "c1",
+   "title": "What Patram said",
+   "after": [
+    "e1",
+    "e2"
+   ],
+   "type": "check",
+   "when": null,
+   "rules": [
+    {
+     "id": "r1",
+     "field": "",
+     "op": "equals",
+     "value": "GO",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e1.decision",
+     "label": "Patram says GO (in one word)"
+    },
+    {
+     "id": "r2",
+     "field": "",
+     "op": "equals",
+     "value": "GO",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e2.decision",
+     "label": "Patram says GO (after copying the values)"
+    }
+   ]
+  }
+ ]
+}

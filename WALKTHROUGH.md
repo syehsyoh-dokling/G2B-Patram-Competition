@@ -9,6 +9,7 @@
 | **Live application** | **https://g2b.muwahid.org**, then the button **Demo only**. No account, no key, nothing to install |
 | **Video** | *(link follows: the video is being uploaded)* |
 | **Source code** | https://github.com/syehsyoh-dokling/G2B-Patram-Competition |
+| **Write-ups**, two pages each | [Track 1](writeup/TRACK1.pdf), [Track 2](writeup/TRACK2.pdf), [Track 3](writeup/TRACK3.pdf), [Track 4](writeup/TRACK4.pdf) |
 | **Test results** | the button **Test results (demo only): see here** on the first page, or System Settings → Accuracy Results |
 | **Track 1 in the Playground** | import [`workflow6.json`](track1/dispatch/workflow6.json) and follow [this page](track1/dispatch/WALKTHROUGH.md) |
 

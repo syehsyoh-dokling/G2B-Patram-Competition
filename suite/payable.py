@@ -128,7 +128,10 @@ def copy_of(bill: dict, p: dict) -> str:
 
 
 def alike(bill: dict, p: dict) -> bool:
-    """Numbers that differ only by letters and digits that look the same, such as O and 0, or of which one is missing."""
+    """Numbers that differ only by letters and digits that look the same, such as O and 0, or of which one is missing, or where one is the other with a short ending: A-17 and A-17/1."""
+    short, long = sorted(((x["invoice_number"] or "").upper().strip() for x in (bill, p)), key=len)
+    if number(short) and long.startswith(short) and re.match(r"\s*[-/.(_ ]\s*\w{1,2}\)?$", long[len(short):]):
+        return True
     a, b = (number(x["invoice_number"]).translate(str.maketrans("OQDILSBZG", "000115826")) for x in (bill, p))
     return not a or not b or a == b
 

@@ -32,9 +32,10 @@ so this pack fits into one account. All papers are invented.
 
 | | Came out as planned |
 |---|---|
-| `workflow6.json`, the one we submit | not run there yet, the limit for 24 hours was reached. Through the API, asked in the same words: 15 of 15 |
+| `workflow6.json`, the one we submit | 14 of 15, 28 December 2026. Truck 01 went to a person: not all 12 digits of the e-way bill number were read. Through the API, asked in the same words: 15 of 15 |
 | `workflow5.json`, 27 December 2026 | 15 of 15 |
 | `workflow4.json`, 26 December 2026 | 14 of 15. Truck 01 went to a person: not all 12 digits of the e-way bill number on the lorry receipt were read. Later versions ask for that number once more by itself |
 
 The table and the papers stayed as they were.
-Patram asked for one word about one picture was right for 5 of the 15 and let 9 of the 10 problem trucks go.
+Patram alone in the Playground ([`patram_alone.json`](../patram_alone.json), all rules given) was right for 7 of the 15 and let 8 of the 10 problem trucks go.
+Through the API, asked for one word about one picture, it was right for 5 of the 15 and let 9 of the 10 problem trucks go.

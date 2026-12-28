@@ -50,11 +50,12 @@ Hard cases that must pass: exactly 200 or 400 km, last valid day, spaces in the 
 
 | | Right outcome | Problem trucks let go | Clean trucks stopped |
 |---|---|---|---|
-| Playground, trucks 01 to 32 | 28 of 32 | 0 of 18 | 2 of 14 |
+| Playground, all 60 | 51 of 60 | 0 of 36 | 6 of 24 |
+| Patram alone, Playground, all 60 | 30 of 60 | 22 of 36 | 4 of 24 |
 | API, all 60 | 53 of 60 | 0 of 36 | 5 of 24 |
 
-- Trucks 33 to 60 were started too, but the Playground answered "That is the limit for 24 hours". They read nothing.
-- 29 of the 32 trucks got the same decision in both; in the other three one of the two sent the truck to a person.
+- Trucks 01 to 32 ran on 27 December, 33 to 60 on 28 December at 19:50, because the Playground had answered "That is the limit for 24 hours". Patram alone ran on 28 December.
+- 56 of the 60 trucks got the same decision in both; in the other four one of the two stopped the truck. One of these was a HOLD on a truck in order: the e-way bill number on the lorry receipt was misread.
 - All misses in the API have form D of the lorry receipt or the e-way bill. Two of the three looks ask for a "Booking Date", the words of form B, and did not take the "Pick-up Date" of form D; the first look, without those words, did. So naming the label of one form can hurt on another. We found this after the test and left the workflow as it was.
 - `baseline.py` and `evaluate.py` learned the new set after the freeze; the workflow, `run_cases.py` and `playground.py` did not change.
 

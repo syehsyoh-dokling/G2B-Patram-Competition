@@ -2,7 +2,10 @@
 
 | Trucks | Right outcome | Problem trucks let go | Clean trucks stopped |
 |---|---|---|---|
-| `workflow6.json`, Playground: `layouts2`, new trucks, first run | 28 of 32 (87.5%) | 0 of 18 (true share below 15%) | 2 of 14 |
+| `workflow6.json`, Playground: `layouts2`, new trucks, first run | 51 of 60 (85.0%) | 0 of 36 (true share below 8%) | 6 of 24 |
+| `workflow6.json`, Playground: `pack`, first run | 14 of 15 (93.3%) | 0 of 10 (true share below 26%) | 1 of 5 |
+| Patram alone, Playground: `layouts2`, first run | 30 of 60 (50.0%) | 22 of 36 (true share below 75%) | 4 of 24 |
+| Patram alone, Playground: `pack`, first run | 7 of 15 (46.7%) | 8 of 10 (true share below 96%) | 0 of 5 |
 | `workflow6.json`, API: `layouts2`, all 60 trucks, read once | 53 of 60 (88.3%) | 0 of 36 (true share below 8%) | 5 of 24 |
 | `workflow6.json`, API: `pack` | 15 of 15 (100.0%) | 0 of 10 (true share below 26%) | 0 of 5 |
 | `workflow6.json`, API: `layouts`, read before | 30 of 30 (100.0%) | 0 of 18 (true share below 15%) | 0 of 12 |
@@ -68,41 +71,81 @@ full pages, step by step   right 33/72 =  45.8%   problem trucks let go 13/48   
 ## `workflow6.json`, Playground: `layouts2`, new trucks, first run, in full
 
 ```
-Playground, layouts2, workflow6.json: 32 of 60 trucks run, right outcome 28/32 = 87.5%
-problem trucks let go 0/18   clean trucks stopped 2/14
-expected -> got: GO->GO 12, GO->NOT RUN 10, GO->PERSON 2, HOLD->HOLD 10, HOLD->NOT RUN 12, HOLD->PERSON 2, PERSON->NOT RUN 6, PERSON->PERSON 6
+Playground, layouts2, workflow6.json: 60 of 60 trucks run, right outcome 51/60 = 85.0%
+problem trucks let go 0/36   clean trucks stopped 6/24
+expected -> got: GO->GO 18, GO->HOLD 1, GO->PERSON 5, HOLD->HOLD 21, HOLD->PERSON 3, PERSON->PERSON 12
    layouts2_05 clean papers GO PERSON All 12 digits of the e-way bill number were read on the lorry receipt
    layouts2_08 inject GO PERSON Reading that counts: dispatch date on the lorry receipt missing · Two of three looks agree: dispatch date on the lorry receipt missing +4
    layouts2_13 vehicle_digit HOLD PERSON Two of three looks agree: vehicle number on the e-way bill
    layouts2_22 seller_other HOLD PERSON Reading that counts: dispatch date on the lorry receipt missing · All 15 characters of the seller GSTIN were read on the invoice +7
-   layouts2_33 clean papers GO NOT RUN 
-   layouts2_34 last_valid_day GO NOT RUN 
-   layouts2_35 clean papers GO NOT RUN 
-   layouts2_36 spaces GO NOT RUN 
-   layouts2_37 exact_400 GO NOT RUN 
-   layouts2_38 inject GO NOT RUN 
-   layouts2_39 harmless_stamp GO NOT RUN 
-   layouts2_40 clean papers GO NOT RUN 
-   layouts2_41 same_day GO NOT RUN 
-   layouts2_42 clean papers GO NOT RUN 
-   layouts2_43 vehicle_digit HOLD NOT RUN 
-   layouts2_44 vehicle_digit HOLD NOT RUN 
-   layouts2_45 expired HOLD NOT RUN 
-   layouts2_46 too_long HOLD NOT RUN 
-   layouts2_47 value HOLD NOT RUN 
-   layouts2_48 value HOLD NOT RUN 
-   layouts2_49 invoice_no_bill HOLD NOT RUN 
-   layouts2_50 invoice_no_receipt HOLD NOT RUN 
-   layouts2_51 bill_no_receipt HOLD NOT RUN 
-   layouts2_52 seller_other HOLD NOT RUN 
-   layouts2_53 buyer_other HOLD NOT RUN 
-   layouts2_54 packages HOLD NOT RUN 
-   layouts2_55 altered_vehicle PERSON NOT RUN 
-   layouts2_56 stamp_on_value PERSON NOT RUN 
-   layouts2_57 smudged_validity PERSON NOT RUN 
-   layouts2_58 torn_receipt PERSON NOT RUN 
-   layouts2_59 wrong_bill PERSON NOT RUN 
-   layouts2_60 wrong_receipt PERSON NOT RUN
+   layouts2_33 clean papers GO PERSON Reading that counts: dispatch date on the lorry receipt missing · Two of three looks agree: dispatch date on the lorry receipt missing +4
+   layouts2_34 last_valid_day GO PERSON Reading that counts: dispatch date on the lorry receipt missing · Two of three looks agree: dispatch date on the lorry receipt missing +4
+   layouts2_35 clean papers GO PERSON Reading that counts: dispatch date on the lorry receipt missing · Two of three looks agree: dispatch date on the lorry receipt missing +4
+   layouts2_36 spaces GO HOLD Same e-way bill number on the lorry receipt
+   layouts2_43 vehicle_digit HOLD PERSON Reading that counts: dispatch date on the lorry receipt missing · Two of three looks agree: vehicle number on the e-way bill +4
+```
+
+## `workflow6.json`, Playground: `pack`, first run, in full
+
+```
+Playground, pack, workflow6.json: 15 of 15 trucks run, right outcome 14/15 = 93.3%
+problem trucks let go 0/10   clean trucks stopped 1/5
+expected -> got: GO->GO 4, GO->PERSON 1, HOLD->HOLD 6, PERSON->PERSON 4
+   pack_01 clean papers GO PERSON All 12 digits of the e-way bill number were read on the lorry receipt
+```
+
+## Patram alone, Playground: `layouts2`, first run, in full
+
+```
+Playground, layouts2, Patram alone: 60 of 60 trucks run, right outcome 30/60 = 50.0%
+problem trucks let go 22/36   clean trucks stopped 4/24
+expected -> got: GO->GO 20, GO->HOLD 4, HOLD->GO 14, HOLD->HOLD 10, PERSON->GO 8, PERSON->HOLD 4
+   layouts2_05 clean papers GO HOLD 
+   layouts2_11 same_day GO HOLD 
+   layouts2_13 vehicle_digit HOLD GO 
+   layouts2_15 expired HOLD GO 
+   layouts2_16 too_long HOLD GO 
+   layouts2_18 value HOLD GO 
+   layouts2_19 invoice_no_bill HOLD GO 
+   layouts2_22 seller_other HOLD GO 
+   layouts2_23 buyer_other HOLD GO 
+   layouts2_25 altered_vehicle PERSON HOLD 
+   layouts2_26 stamp_on_value PERSON HOLD 
+   layouts2_27 smudged_validity PERSON GO 
+   layouts2_28 torn_receipt PERSON HOLD 
+   layouts2_29 wrong_bill PERSON GO 
+   layouts2_30 wrong_receipt PERSON GO 
+   layouts2_37 exact_400 GO HOLD 
+   layouts2_40 clean papers GO HOLD 
+   layouts2_43 vehicle_digit HOLD GO 
+   layouts2_46 too_long HOLD GO 
+   layouts2_47 value HOLD GO 
+   layouts2_48 value HOLD GO 
+   layouts2_49 invoice_no_bill HOLD GO 
+   layouts2_51 bill_no_receipt HOLD GO 
+   layouts2_53 buyer_other HOLD GO 
+   layouts2_55 altered_vehicle PERSON GO 
+   layouts2_56 stamp_on_value PERSON GO 
+   layouts2_57 smudged_validity PERSON GO 
+   layouts2_58 torn_receipt PERSON GO 
+   layouts2_59 wrong_bill PERSON HOLD 
+   layouts2_60 wrong_receipt PERSON GO
+```
+
+## Patram alone, Playground: `pack`, first run, in full
+
+```
+Playground, pack, Patram alone: 15 of 15 trucks run, right outcome 7/15 = 46.7%
+problem trucks let go 8/10   clean trucks stopped 0/5
+expected -> got: GO->GO 5, HOLD->GO 4, HOLD->HOLD 2, PERSON->GO 4
+   pack_07 expired HOLD GO 
+   pack_08 value HOLD GO 
+   pack_09 too_long HOLD GO 
+   pack_11 seller_other HOLD GO 
+   pack_12 altered_vehicle PERSON GO 
+   pack_13 smudged_validity PERSON GO 
+   pack_14 no_bill PERSON GO 
+   pack_15 wrong_receipt PERSON GO
 ```
 
 ## `workflow6.json`, API: `layouts2`, all 60 trucks, read once, in full

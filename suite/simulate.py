@@ -216,6 +216,10 @@ def basics(app) -> None:
         for n, s in enumerate(states):
             app.http.post("/api/freight/v1/rates", json={"transporter": f"{who} (SYNTHETIC)" if n or who[0] != "S" else who, "from_place": s, "to_place": "Gujarat", "per": "tonne", "price": f"{1850 + 640 * n + 90 * len(who)}.00", "valid_from": "2026-04-01", "valid_until": "2027-03-31"})
     app.http.post("/api/ledger/v1/samples", json={})  # the demo only
+    for who, name, parts, pays in (("ledger", "Accounts clerk", ["goods", "office"], False), ("payments", "Payments clerk", ["goods"], True), ("fleet", "Transport manager", ["transport"], False)):
+        app.http.post("/api/people", json={"email": f"{who}@tapti-wholesale.example", "name": name, "parts": parts, "pays": pays})
+    # the sample figures are those of a small shop; a company that buys for this much began with more money
+    app.post("/api/ledger/v1/entries", json={"kind": "capital", "date": "2026-10-01", "amount": 4500000, "way": "bank", "unit": "goods", "note": "Simulation: money of the owner", "once": "simulation-capital"})
     for s in app.get("/api/inbox/v1/sources")["sources"]:
         app.http.post(f"/api/inbox/v1/sources/{s['id']}/check")
 

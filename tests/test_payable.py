@@ -383,3 +383,12 @@ def test_the_standing_approval_does_not_reach_back(client):
     first = c.post("/v1/auto", json=a).json()
     assert first["from"] and c.post("/v1/auto", json={**a, "limit": 2e7}).json()["from"] == first["from"]  # another limit does not begin it anew
     c.post("/v1/auto", json={**a, "on": False})
+
+
+def test_the_same_bill_with_an_ending_is_asked_about():
+    """A-17 and A-17/1 with the same day and amount: a person compares the two pictures. Another day, amount or number raises no question."""
+    old = {**BILL, "invoice_number": "A-17", "approved": "2026-12-12", "payment": "PY-1"}
+    for n in ("A-17/1", "A-17-A", "a-17 (2)"):
+        assert go({"invoice_number": n}, paid=[old])["outcome"] == "PERSON", n
+    assert go({"invoice_number": "A-171"}, paid=[old])["outcome"] == go({"invoice_number": "A-18"}, paid=[old])["outcome"] == "READY"
+    assert go({"invoice_number": "A-17/1", "grand_total": 5000.0}, paid=[old])["outcome"] == "READY"

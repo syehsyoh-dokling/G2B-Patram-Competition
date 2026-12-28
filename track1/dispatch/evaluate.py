@@ -20,6 +20,9 @@ HERE = Path(__file__).resolve().parent
 API, PLAY = "run_cases.py", "score_playground.py"
 JOBS = [  # name in the table, script, arguments
     ("`workflow6.json`, Playground: `layouts2`, new trucks, first run", PLAY, "--set layouts2 --version 6"),
+    ("`workflow6.json`, Playground: `pack`, first run", PLAY, "--set pack --version 6"),
+    ("Patram alone, Playground: `layouts2`, first run", PLAY, "--set layouts2 --alone"),
+    ("Patram alone, Playground: `pack`, first run", PLAY, "--set pack --alone"),
     ("`workflow6.json`, API: `layouts2`, all 60 trucks, read once", API, "--set layouts2 --flow workflow6.json"),
     ("`workflow6.json`, API: `pack`", API, "--set pack --flow workflow6.json"),
     ("`workflow6.json`, API: `layouts`, read before", API, "--set layouts --flow workflow6.json"),
@@ -55,7 +58,7 @@ JOBS = [  # name in the table, script, arguments
 def run(job) -> dict:
     name, script, args = job
     args = args.split()
-    if script == PLAY and not (HERE / f"playground_{args[1]}{'_v' + args[3] if len(args) > 3 else ''}.csv").exists():
+    if script == PLAY and not (HERE / f"playground_{args[1]}{'_alone' if '--alone' in args else '_v' + args[3] if len(args) > 3 else ''}.csv").exists():
         return {"name": name, "script": script, "text": "not run in the Playground yet", "error": None, "missing": True}
     x = subprocess.run([sys.executable, str(HERE / script), *args, *(["--from-cache"] if script == API else [])], cwd=HERE.parents[1], capture_output=True,
                        text=True, encoding="utf-8", env={**os.environ, "PYTHONUTF8": "1"})

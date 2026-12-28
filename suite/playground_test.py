@@ -127,7 +127,7 @@ def log() -> None:
     pass_ = lambda r, k: r[k] == "GO"  # noqa: E731
     line = lambda name, c: f"| {name} | {c['right']} of {c['n']} | {c['let_go']} of {c['bad']} | {c['stopped']} of {c['good']} |"  # noqa: E731
     out = ["# The trucks of the Playground, sent to G2B itself", "",
-           f"{len(b)} trucks: every set that ran in the BharatGen Playground, and those still waiting for its daily limit. G2B got the same PDF files through its own address. Made by `suite/playground_test.py`; `--log` scores the saved answers again without a key.", "",
+           f"{len(b)} trucks: every set that ran in the BharatGen Playground, and eight of the set `three` that only G2B got: the Playground had reached its daily limit. G2B got the same PDF files through its own address. Made by `suite/playground_test.py`; `--log` scores the saved answers again without a key.", "",
            "Most of these trucks were seen while the program was built. This shows that G2B treats them as the Playground does; it is no fresh test of accuracy.", "",
            f"**The {len(both)} trucks that ran in both:** the same answer (GO, HOLD or PERSON) for {sum(r['playground'] == r['g2b'] for r in both)}; the same for the driver (may leave or not) for {sum(pass_(r, 'playground') == pass_(r, 'g2b') for r in both)}.", "",
            "| Those trucks | Right decision | Problem trucks let go | Clean trucks stopped |", "|---|---|---|---|",

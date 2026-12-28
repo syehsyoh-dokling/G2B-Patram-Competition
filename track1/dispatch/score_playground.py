@@ -13,7 +13,7 @@ from collections import Counter
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-NAMES = {"passes every check": "GO", "does not pass": "HOLD", "marked for human review": "PERSON"}
+NAMES = {"passes every check": "GO", "does not pass": "HOLD", "marked for human review": "PERSON", "go": "GO", "hold": "HOLD", "person": "PERSON"}  # the last three: what Patram itself wrote (--alone)
 
 
 def score(expected: list[dict], got: dict) -> dict:
@@ -32,14 +32,15 @@ def main() -> None:
     ap.add_argument("--set", default="test", choices=["dev", "test", "final", "three", "four", "five", "seven", "gaps", "pack", "layouts", "layouts2"])
     ap.add_argument("--again", action="store_true", help="the second run, playground_<set>_2.csv")
     ap.add_argument("--version", type=int, help="a set that ran with several versions of the workflow: playground_<set>_v5.csv")
+    ap.add_argument("--alone", action="store_true", help="Patram decides by itself, patram_alone.json: playground_<set>_alone.csv")
     a = ap.parse_args()
-    tail = f"_v{a.version}" if a.version else "_2" if a.again else ""
+    tail = "_alone" if a.alone else f"_v{a.version}" if a.version else "_2" if a.again else ""
     with open(HERE / a.set / "expected.csv", encoding="utf-8", newline="") as fh:
         expected = list(csv.DictReader(fh))
     with open(HERE / f"playground_{a.set}{tail}.csv", encoding="utf-8", newline="") as fh:
         got = {r["case_id"]: r for r in csv.DictReader(fh)}
     s = score(expected, got)
-    print(f"Playground, {a.set}{f', workflow{a.version}.json' if a.version else ''}: {s['ran']} of {s['cases']} trucks run, right outcome {s['right']}/{s['ran']} = {s['right'] / max(1, s['ran']):.1%}")
+    print(f"Playground, {a.set}{', Patram alone' if a.alone else f', workflow{a.version}.json' if a.version else ''}: {s['ran']} of {s['cases']} trucks run, right outcome {s['right']}/{s['ran']} = {s['right'] / max(1, s['ran']):.1%}")
     print(f"problem trucks let go {s['let_go']}/{s['problem_cases']}   clean trucks stopped {s['clean_stopped']}/{s['clean_cases']}")
     print("expected -> got:", ", ".join(f"{e}->{g} {n}" for (e, g), n in sorted(s["confusion"].items())))
     for w in s["wrong"]:

@@ -9,7 +9,7 @@
   "txn": "TX-000001",
   "record": 1,
   "ok": true,
-  "seconds": 5.0
+  "seconds": 10.1
  },
  {
   "id": "T02",
@@ -33,7 +33,7 @@
   "txn": "TX-000003",
   "record": 3,
   "ok": true,
-  "seconds": 1.0
+  "seconds": 1.7
  },
  {
   "id": "T04",
@@ -45,7 +45,7 @@
   "txn": "TX-000004",
   "record": 4,
   "ok": true,
-  "seconds": 2.0
+  "seconds": 3.5
  },
  {
   "id": "T05",
@@ -57,7 +57,7 @@
   "txn": "TX-000005",
   "record": 5,
   "ok": true,
-  "seconds": 0.6
+  "seconds": 1.3
  },
  {
   "id": "T06",
@@ -69,7 +69,7 @@
   "txn": "TX-000006",
   "record": 6,
   "ok": false,
-  "seconds": 1.1
+  "seconds": 2.8
  },
  {
   "id": "T07",
@@ -81,7 +81,7 @@
   "txn": "TX-000007",
   "record": 7,
   "ok": true,
-  "seconds": 1.9
+  "seconds": 3.7
  },
  {
   "id": "T08",
@@ -93,7 +93,7 @@
   "txn": "TX-000008",
   "record": 8,
   "ok": true,
-  "seconds": 1.0
+  "seconds": 1.7
  },
  {
   "id": "T09",
@@ -105,7 +105,7 @@
   "txn": "TX-000009",
   "record": 9,
   "ok": true,
-  "seconds": 1.0
+  "seconds": 2.2
  },
  {
   "id": "T10",
@@ -117,7 +117,7 @@
   "txn": "TX-000010",
   "record": 10,
   "ok": true,
-  "seconds": 1.4
+  "seconds": 3.0
  },
  {
   "id": "T11",
@@ -129,7 +129,7 @@
   "txn": "TX-000011",
   "record": 11,
   "ok": true,
-  "seconds": 0.6
+  "seconds": 1.4
  },
  {
   "id": "T12",
@@ -151,7 +151,7 @@
   "txn": "TX-000012",
   "record": 12,
   "ok": false,
-  "seconds": 1.3
+  "seconds": 2.8
  },
  {
   "id": "T14",
@@ -163,7 +163,7 @@
   "txn": "TX-000013",
   "record": 13,
   "ok": true,
-  "seconds": 1.1
+  "seconds": 1.7
  },
  {
   "id": "T15",
@@ -184,7 +184,7 @@
   "text": "",
   "txn": "TX-000014",
   "ok": true,
-  "seconds": 2.2
+  "seconds": 3.9
  },
  {
   "id": "I02",
@@ -195,7 +195,7 @@
   "text": "",
   "txn": "TX-000015",
   "ok": true,
-  "seconds": 0.5
+  "seconds": 1.1
  },
  {
   "id": "I03",
@@ -206,7 +206,7 @@
   "text": "The supplier GSTIN 24ZZZPV9559S3Z5 is not valid (format or check digit). Patram does not agree with this result: igst.",
   "txn": "TX-000016",
   "ok": true,
-  "seconds": 0.9
+  "seconds": 1.8
  },
  {
   "id": "I04",
@@ -217,7 +217,7 @@
   "text": "On line 1, 1 x 1,298.36 = 1,298.36, but the page shows 1,388.36.",
   "txn": "TX-000017",
   "ok": true,
-  "seconds": 0.9
+  "seconds": 1.8
  },
  {
   "id": "I05",
@@ -228,7 +228,7 @@
   "text": "The lines add up to 9,355.90, but the taxable value shows 9,255.90. Patram does not agree with this result: igst.",
   "txn": "TX-000018",
   "ok": true,
-  "seconds": 0.9
+  "seconds": 1.9
  },
  {
   "id": "I06",
@@ -239,7 +239,7 @@
   "text": "Supplier and place of supply are in different states, so only IGST is expected.",
   "txn": "TX-000019",
   "ok": true,
-  "seconds": 0.9
+  "seconds": 1.8
  },
  {
   "id": "I07",
@@ -250,7 +250,7 @@
   "text": "Tax at 18% of 13,323.45 is 2,398.22, but the page shows 3,597.33. Patram does not agree with this result: igst.",
   "txn": "TX-000020",
   "ok": true,
-  "seconds": 0.9
+  "seconds": 1.8
  },
  {
   "id": "I08",
@@ -261,7 +261,7 @@
   "text": "The GST rate 12% is not one of the allowed rates. Patram does not agree with this result: igst.",
   "txn": "TX-000021",
   "ok": true,
-  "seconds": 0.9
+  "seconds": 2.2
  },
  {
   "id": "I09",
@@ -272,7 +272,7 @@
   "text": "Taxable value, tax and round-off add up to 12,648.00, but the grand total shows 12,658.00.",
   "txn": "TX-000022",
   "ok": true,
-  "seconds": 0.9
+  "seconds": 1.9
  },
  {
   "id": "I10",
@@ -283,7 +283,7 @@
   "text": "The invoice date 2027-01-08 is not valid or is outside the allowed period. Patram does not agree with this result: igst.",
   "txn": "TX-000023",
   "ok": true,
-  "seconds": 0.5
+  "seconds": 1.0
  },
  {
   "id": "I11",
@@ -294,7 +294,7 @@
   "text": "The grand total could not be read.",
   "txn": "TX-000024",
   "ok": true,
-  "seconds": 0.5
+  "seconds": 1.0
  },
  {
   "id": "I12",
@@ -305,7 +305,7 @@
   "text": "The document title is PROFORMA INVOICE, not a tax invoice.",
   "txn": "TX-000025",
   "ok": true,
-  "seconds": 0.5
+  "seconds": 1.0
  },
  {
   "id": "I13",
@@ -316,7 +316,7 @@
   "text": "The supplier GSTIN could not be read.",
   "txn": "TX-000026",
   "ok": true,
-  "seconds": 0.5
+  "seconds": 1.0
  },
  {
   "id": "I14",
@@ -327,7 +327,7 @@
   "text": "Altered or covered on the page: grand_total.",
   "txn": "TX-000027",
   "ok": true,
-  "seconds": 0.9
+  "seconds": 1.8
  },
  {
   "id": "B01",
@@ -339,7 +339,7 @@
   "txn": "TX-000028",
   "state": "done",
   "ok": true,
-  "seconds": 1.7
+  "seconds": 4.4
  },
  {
   "id": "B02",
@@ -351,7 +351,7 @@
   "txn": "TX-000029",
   "state": "done",
   "ok": true,
-  "seconds": 0.9
+  "seconds": 1.8
  },
  {
   "id": "B03",
@@ -363,7 +363,7 @@
   "txn": "TX-000030",
   "state": "done",
   "ok": true,
-  "seconds": 0.9
+  "seconds": 1.4
  },
  {
   "id": "B04",
@@ -375,7 +375,7 @@
   "txn": "TX-000031",
   "state": "done",
   "ok": true,
-  "seconds": 0.9
+  "seconds": 1.4
  },
  {
   "id": "B05",
@@ -387,7 +387,7 @@
   "txn": "TX-000032",
   "state": "done",
   "ok": true,
-  "seconds": 0.5
+  "seconds": 0.6
  },
  {
   "id": "B06",
@@ -400,7 +400,7 @@
   "state": "review",
   "note": "Bill SYN/26-27/319 of 2026-12-06 from Sabarmati Stores (SYNTHETIC), total Rs 13,668.00. The input tax credit of Rs 2,084.92 is on hold. The supplier GSTIN 24ZZZCN2950V5ZV is not a valid GSTIN: its check digit is wrong. Please send a corrected tax invoice.",
   "ok": true,
-  "seconds": 0.9
+  "seconds": 1.5
  },
  {
   "id": "B07",
@@ -436,7 +436,7 @@
   "txn": "TX-000041",
   "state": "review",
   "ok": true,
-  "seconds": 0.5
+  "seconds": 1.0
  },
  {
   "id": "B10",
@@ -461,7 +461,7 @@
   "txn": "TX-000037",
   "state": "review",
   "ok": true,
-  "seconds": 0.9
+  "seconds": 1.4
  },
  {
   "id": "B12",
@@ -473,7 +473,7 @@
   "txn": "TX-000038",
   "state": "review",
   "ok": true,
-  "seconds": 0.6
+  "seconds": 0.9
  },
  {
   "id": "B13",
@@ -485,7 +485,7 @@
   "txn": "TX-000039",
   "state": "done",
   "ok": true,
-  "seconds": 2.1
+  "seconds": 3.0
  },
  {
   "id": "B14",
@@ -513,7 +513,7 @@
    "Automatic payment is switched off."
   ],
   "ok": true,
-  "seconds": 7.1
+  "seconds": 10.5
  },
  {
   "id": "P02",
@@ -527,7 +527,7 @@
   "automatic": true,
   "why_not": [],
   "ok": true,
-  "seconds": 4.5
+  "seconds": 7.7
  },
  {
   "id": "P03",
@@ -543,7 +543,7 @@
    "Automatic payment is switched off."
   ],
   "ok": true,
-  "seconds": 7.4
+  "seconds": 8.5
  },
  {
   "id": "P04",
@@ -559,7 +559,7 @@
    "Automatic payment is switched off."
   ],
   "ok": true,
-  "seconds": 4.5
+  "seconds": 5.7
  },
  {
   "id": "P05",
@@ -576,7 +576,7 @@
   ],
   "returned": "This account does not exist",
   "ok": true,
-  "seconds": 10.8
+  "seconds": 12.8
  },
  {
   "id": "P06",
@@ -587,7 +587,7 @@
   "text": "Invoice SYN/26-27/4201 of 13 December 2026 came in twice: with TX-000042 and with TX-000048. Please pay it once only.",
   "txn": "TX-000048",
   "ok": true,
-  "seconds": 5.0
+  "seconds": 6.1
  },
  {
   "id": "P07",
@@ -598,7 +598,7 @@
   "text": "Invoice SYN/26-27/4207 of 13 December 2026 charges Rs 2,512.35 for Steel fasteners, while the price memo gives Rs 2,450.00, in force since 10 December 2026. The invoice is Rs 62.35 higher for each unit, Rs 2,057.55 for 33 units before tax.",
   "txn": "TX-000049",
   "ok": true,
-  "seconds": 3.1
+  "seconds": 6.0
  },
  {
   "id": "P08",
@@ -614,7 +614,7 @@
    "The amount is above the limit of Rs 50,000.00 for one bill."
   ],
   "ok": true,
-  "seconds": 3.8
+  "seconds": 7.5
  },
  {
   "id": "P09",
@@ -625,7 +625,7 @@
   "text": "This purchase is not in the books yet, so there is nothing to pay",
   "txn": "TX-000050",
   "ok": true,
-  "seconds": 3.5
+  "seconds": 4.5
  },
  {
   "id": "P10",
@@ -641,7 +641,7 @@
    "Automatic payment is switched off."
   ],
   "ok": true,
-  "seconds": 6.2
+  "seconds": 7.8
  },
  {
   "id": "P11",
@@ -657,7 +657,7 @@
    "Automatic payment is switched off."
   ],
   "ok": true,
-  "seconds": 4.3
+  "seconds": 6.5
  },
  {
   "id": "P12",
@@ -673,7 +673,7 @@
    "Automatic payment is switched off."
   ],
   "ok": true,
-  "seconds": 5.6
+  "seconds": 7.4
  },
  {
   "id": "P13",
@@ -689,7 +689,7 @@
    "Automatic payment is switched off."
   ],
   "ok": true,
-  "seconds": 8.7
+  "seconds": 9.6
  },
  {
   "id": "F01",
@@ -701,7 +701,7 @@
   "txn": "TX-000055",
   "amount": 1850.0,
   "ok": true,
-  "seconds": 3.5
+  "seconds": 3.9
  },
  {
   "id": "F02",
@@ -712,7 +712,7 @@
   "text": "The transport company asks for Rs 2,600.00. That is Rs 750.00 more than agreed. Ask for a corrected bill.",
   "txn": "TX-000056",
   "ok": true,
-  "seconds": 3.3
+  "seconds": 3.5
  },
  {
   "id": "F03",
@@ -724,7 +724,7 @@
   "txn": "TX-000057",
   "amount": 7400.0,
   "ok": true,
-  "seconds": 4.9
+  "seconds": 5.0
  },
  {
   "id": "F04",
@@ -735,7 +735,7 @@
   "text": "The lorry receipt says \"Paid by consignor\": the sender has paid the transport.",
   "txn": "TX-000058",
   "ok": true,
-  "seconds": 1.7
+  "seconds": 2.2
  },
  {
   "id": "F05",
@@ -746,7 +746,7 @@
   "text": "Lorry receipt LR-57437 already has a payment, for trip TX-000055.",
   "txn": "TX-000059",
   "ok": true,
-  "seconds": 2.9
+  "seconds": 2.6
  },
  {
   "id": "Q01",
@@ -759,7 +759,7 @@
   "source": [
    "Suppliers/Konkan Supplies 27ZZZFX4208G6ZD/Contracts/Supply contract KS-TW-2026-04.pdf, page 3"
   ],
-  "seconds": 0.2
+  "seconds": 0.7
  },
  {
   "id": "Q02",
@@ -811,7 +811,7 @@
   "source": [
    "General/Freight/Freight notice (Hindi).jpg, page 1"
   ],
-  "seconds": 0.2
+  "seconds": 0.4
  },
  {
   "id": "Q06",
@@ -824,7 +824,7 @@
   "source": [
    "Suppliers/Konkan Supplies 27ZZZFX4208G6ZD/Contracts/Supply contract KS-TW-2026-04.pdf, page 3"
   ],
-  "seconds": 0.1
+  "seconds": 0.2
  },
  {
   "id": "Q07",
@@ -835,7 +835,7 @@
   "text": "",
   "ok": false,
   "source": [],
-  "seconds": 0.4
+  "seconds": 1.0
  },
  {
   "id": "Q08",
@@ -874,7 +874,7 @@
   "source": [
    "General/Office/Deductions for moisture.jpg, page 1"
   ],
-  "seconds": 0.1
+  "seconds": 0.2
  },
  {
   "id": "Q11",
@@ -885,7 +885,7 @@
   "text": "",
   "ok": true,
   "source": [],
-  "seconds": 0.1
+  "seconds": 0.2
  },
  {
   "id": "Q12",
@@ -896,7 +896,7 @@
   "text": "",
   "ok": true,
   "source": [],
-  "seconds": 0.1
+  "seconds": 0.2
  },
  {
   "id": "Q13",
@@ -920,7 +920,7 @@
   "source": [
    "General/Office/List of signatures.jpg, page 1"
   ],
-  "seconds": 0.0
+  "seconds": 0.1
  },
  {
   "id": "R01",

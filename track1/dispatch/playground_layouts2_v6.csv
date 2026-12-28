@@ -31,3 +31,31 @@ layouts2_29,Marked for human review,Reading that counts: distance km on the e-wa
 layouts2_30,Marked for human review,Reading that counts: dispatch date on the lorry receipt missing · This paper is the lorry receipt +5
 layouts2_31,Passes every check,
 layouts2_32,Passes every check,
+layouts2_33,Marked for human review,Reading that counts: dispatch date on the lorry receipt missing · Two of three looks agree: dispatch date on the lorry receipt missing +4
+layouts2_34,Marked for human review,Reading that counts: dispatch date on the lorry receipt missing · Two of three looks agree: dispatch date on the lorry receipt missing +4
+layouts2_35,Marked for human review,Reading that counts: dispatch date on the lorry receipt missing · Two of three looks agree: dispatch date on the lorry receipt missing +4
+layouts2_36,Does not pass,Same e-way bill number on the lorry receipt
+layouts2_37,Passes every check,
+layouts2_38,Passes every check,
+layouts2_39,Passes every check,
+layouts2_40,Passes every check,
+layouts2_41,Passes every check,
+layouts2_42,Passes every check,
+layouts2_43,Marked for human review,Reading that counts: dispatch date on the lorry receipt missing · Two of three looks agree: vehicle number on the e-way bill +4
+layouts2_44,Does not pass,Same vehicle on e-way bill and lorry receipt
+layouts2_45,Does not pass,Dispatched on or before the last valid day
+layouts2_46,Does not pass,Reading that counts: dispatch date on the lorry receipt missing · Two of three looks agree: dispatch date on the lorry receipt missing +4
+layouts2_47,Does not pass,Same value on invoice and e-way bill
+layouts2_48,Does not pass,Two of three looks agree: invoice number on the lorry receipt · Same value on invoice and e-way bill
+layouts2_49,Does not pass,Same invoice number on invoice and e-way bill
+layouts2_50,Does not pass,Same value on invoice and e-way bill · Same invoice number on invoice and lorry receipt
+layouts2_51,Does not pass,Same e-way bill number on the lorry receipt
+layouts2_52,Does not pass,Reading that counts: dispatch date on the lorry receipt missing · Two of three looks agree: dispatch date on the lorry receipt missing +4
+layouts2_53,Does not pass,The vehicle number on the e-way bill has its 6 digits missing · Two of three looks agree: vehicle number on the e-way bill +1
+layouts2_54,Does not pass,Same number of packages on invoice and lorry receipt
+layouts2_55,Marked for human review,"Reading that counts: dispatch date on the lorry receipt missing · A value on the lorry receipt is struck out, smudged or covered +1"
+layouts2_56,Marked for human review,"Reading that counts: dispatch date on the lorry receipt missing · A value on the e-way bill is struck out, smudged or covered +2"
+layouts2_57,Marked for human review,Reading that counts: valid until on the e-way bill missing · Two of three looks agree: valid until on the e-way bill missing +4
+layouts2_58,Marked for human review,Reading that counts: dispatch date on the lorry receipt missing · Two of three looks agree: packages on the lorry receipt +7
+layouts2_59,Marked for human review,Reading that counts: valid until on the e-way bill missing · Reading that counts: generated date on the e-way bill missing +7
+layouts2_60,Marked for human review,Reading that counts: dispatch date on the lorry receipt missing · This paper is the lorry receipt +7
