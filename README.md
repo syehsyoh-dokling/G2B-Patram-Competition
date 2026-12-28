@@ -79,7 +79,7 @@ Patram reads invoice, e-way bill and lorry receipt; rules compare them: GO, HOLD
 | [48 trucks drawn to be hard](track1/dispatch/HISTORY.md#96-trucks-drawn-to-be-hard-28-december-2026) | not run | 40 right, **1 of 24 let go**, 6 of 24 stopped |
 
 **Progress:** `workflow4.json` was right on every truck of one layout, but on only 15 of 30 in other layouts. `workflow5.json` had 28 of 30 through the API and 24 of 30 in the Playground. With `workflow6.json` all 60 trucks and the pack of 15 ran in the Playground. `workflow7.json`, the one we submit, also sees a foreign paper behind page 3.
-With 0 of 36, the true share let go is below about 10%, not zero.
+With 0 of 36, the true share let go is below about 8% (95% confidence), not zero.
 
 ### 4. The truck at the gate (Track 1)
 
