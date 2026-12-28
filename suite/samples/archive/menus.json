@@ -1,0 +1,35 @@
+[
+ {"menu": "POs & Contracts", "ask": [
+  {"q": "Until which day does the supply contract with Konkan Supplies run?", "is": "31 March 2027"},
+  {"q": "कोंकण सप्लाइज़ के अनुबंध में एंकर बोल्ट M12 के एक पैकेज की कीमत कितनी है?", "is": "4,120"}]},
+ {"menu": "Document Inbox", "ask": [
+  {"q": "How many days before its first day must a price memo of the seller be sent?", "is": "seven|7"},
+  {"q": "मूल्य ज्ञापन KS/PM/31 किस तारीख का है?", "is": "1 December 2026|1 दिसंबर 2026"}]},
+ {"menu": "Gate Clearance", "ask": [
+  {"q": "What must people wear inside Gate 2?", "is": "elmet"},
+  {"q": "कोंकण सप्लाइज़ का माल किस शहर के गोदाम में पहुँचाया जाता है?", "is": "Surat|सूरत"}]},
+ {"menu": "Dispatch Approval", "ask": [
+  {"q": "Which weight counts in the transport contract with Sagar Goods Carriers?", "is": "orry receipt"},
+  {"q": "सागर गुड्स कैरियर्स का परिवहन अनुबंध किस तारीख तक मान्य है?", "is": "31 March 2027|31 मार्च 2027"}]},
+ {"menu": "Arrival Log", "ask": [
+  {"q": "At what time does unloading start at Gate 2, and when does it end?", "is": "18:15"},
+  {"q": "गेट 2 पर ट्रकों से माल कितने बजे तक उतारा जाता है?", "is": "18:15"}]},
+ {"menu": "Document Library", "ask": [
+  {"q": "What did one package of steel fasteners cost under the price memo of June 2025?", "is": "3,090"},
+  {"q": "मूल्य ज्ञापन KS/PM/12 किस तारीख का है?", "is": "2 June 2025|2 जून 2025"}]},
+ {"menu": "Ask Patram", "ask": [
+  {"q": "What does a pallet of cement cost?", "is": null},
+  {"q": "सूरत से जलगांव का भाड़ा पहले प्रति टन कितना था?", "is": "2,210"}]},
+ {"menu": "Invoice Verification", "ask": [
+  {"q": "What does one package of steel fasteners cost from 10 December 2026?", "is": "2,450"},
+  {"q": "अनुबंध KS/TW/2026/04 में गैल्वनाइज़्ड तार के एक रोल की कीमत क्या है?", "is": "1,865.50"}]},
+ {"menu": "Vendor Directory", "ask": [
+  {"q": "What is the GSTIN of Konkan Supplies?", "is": "27ZZZFX4208G6ZD"},
+  {"q": "देर से डिलीवरी होने पर कोंकण सप्लाइज़ हर पूरे हफ्ते के लिए कितने प्रतिशत क्रेडिट देता है?", "is": "1.5"}]},
+ {"menu": "Supplier Payments", "ask": [
+  {"q": "Within how many days after the goods were accepted does the buyer pay?", "is": "30"},
+  {"q": "टूटे हुए पैकेज की सूचना कितने घंटे के अंदर देनी है?", "is": "48"}]},
+ {"menu": "Freight & Rates", "ask": [
+  {"q": "What does Sagar Goods Carriers charge for one tonne from Madhya Pradesh to Gujarat?", "is": "2,240"},
+  {"q": "सूरत से जलगांव का नया भाड़ा कितना है?", "is": "2,340"}]}
+]

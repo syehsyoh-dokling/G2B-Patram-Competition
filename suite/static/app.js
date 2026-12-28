@@ -218,7 +218,7 @@ function pageNew() {
 }
 
 async function pageLibrary(turn) {
-  const [list, old, examples] = await Promise.all([sync(), call("library/v1/records"), call("library/v1/examples")]);
+  const [list, old, examples, menus] = await Promise.all([sync(), call("library/v1/records"), call("library/v1/examples"), call("library/v1/examples/menus").catch(() => [])]);
   if (turn !== showing) return;
   const home = Object.fromEntries(list.flatMap(t => t.links.filter(l => l.module === "library").map(l => [l.record_id, t])));
   const q = el("input", {type: "text", maxlength: "500", placeholder: "A question in English or Hindi", "aria-label": "Question"});
@@ -226,10 +226,12 @@ async function pageLibrary(turn) {
     await once(async () => join(null, "library", (await call("library/v1/records", {question: q.value})).id, q.value));
     draw();
   });
+  const tryIt = x => el("button", {type: "button", lang: /[\u0900-\u097f]/.test(x) ? "hi" : null, onclick: ev => { q.value = x; ask(ev); }}, x);
   main.replaceChildren(el("h1", {}, "Ask Patram"), el("p", {class: "lead"}, "Every answer names its page; if your ", el("a", {href: "#/archive"}, "archive"), " does not hold it, it says so."),
     el("div", {class: "talk"}, el("div", {}, el("form", {onsubmit: ask}, q, el("button", {}, "Ask")),
         old.map(r => el("section", {class: "said2"}, answerCard(r), home[r.id] && where(home[r.id].links) ? el("p", {class: "muted"}, "Asked for the purchase ", el("a", {href: "#/tx/" + home[r.id].txn_id}, home[r.id].txn_id)) : ""))),
-      el("aside", {class: "tries"}, el("h2", {}, "Try one of these"), examples.map(x => el("button", {type: "button", onclick: ev => { q.value = x; ask(ev); }}, x)))));
+      el("aside", {class: "tries"}, el("h2", {}, "Try one of these"),
+        menus.length ? menus.map(m => { const a = [...document.querySelectorAll("#nav a")].find(x => x.textContent.trim().startsWith(m.menu)); return el("section", {}, el("h3", {}, a ? el("a", {href: a.getAttribute("href")}, m.menu) : m.menu), m.ask.map(tryIt)); }) : examples.map(tryIt))));
 }
 
 function pageBooks(id) {  // register, export and questions about it; the module's own page

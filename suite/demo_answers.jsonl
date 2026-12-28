@@ -509,3 +509,237 @@
 {"key": "93c58b6905184fe9a89b08fb1e83ea1d", "text": "Invoice SYN/26-27/2938 of 7 December 2026 came in twice: with TX-000001 and with TX-000002. Please pay it once only."}
 {"key": "719e1ab860f58d6496f78ff720e3f9fd", "text": "OTHER"}
 {"key": "3b38da89546159d3d572524bfefd4f1a", "text": "ORDER"}
+{"key": "25a1a19527f8645645940a4e9782b943", "text": "```json\n{\"answer\": \"7 days\", \"calculation\": null, \"pages\": [1], \"evidence\": \"A change of price needs a written memo of the seller, sent at least seven days before its first day.\"}\n```"}
+{"key": "b63ed9072afef8e3eb87227b4bfc8c98", "text": "seven days"}
+{"key": "3f10b14ddfe78e1cb4de9d1b227feccf", "text": "THING: the time before a price memo must be sent, measured in days.\nPRINTED: \"A change of price needs a written memo of the seller, sent at least seven days before its first day.\" (page 1)\nRULES: The only rule that mentions the time before a memo is sent is the one above, which requires the memo to be sent at least seven days before its first day.\nSUM: The question asks for the number of days before the first day the memo must be sent, which is exactly what the rule states.\nANSWER: 7 days"}
+{"key": "641bd6f2e8b46f7b9b20cc069af6bfcf", "text": "What is the price of a package of M12 encoder bolts under the Konkan Supply Agreement?"}
+{"key": "a5df7c613fd7119f0a88290f488698f6", "text": "Konkan, Splays, Anubandh, M12, Paket, Ki, Kita, Hai?"}
+{"key": "e20a0b32a02660758c36fa1504339b89", "text": "What is the price of one package of M12 encoder bolts under the Konkan Supply Agreement?"}
+{"key": "caf84feac13dc3a209313d97967ab8d9", "text": "{\"answer\": null, \"calculation\": null, \"pages\": [], \"evidence\": null}"}
+{"key": "f1d8604ff4b82d3d56aa393581c64579", "text": "{\"answer\": \"4,120.00\", \"calculation\": null, \"pages\": [2], \"evidence\": \"Contract KS/TW/2026/04, page 2. Prices in rupees for one package, before GST.\\n| Article | HSN | Unit | Price (Rs) |\\n|---|---|---|---|\\n| Steel fasteners | 7318 | package | 3,313.64 |\\n| Anchor bolts M12 | 7318 | package | 4,120.00 |\\n| Galvanised wire | 7217 | roll | 1,865.50 |\"}"}
+{"key": "a94d24d58b1db1f2f2eb453e9b040f6b", "text": "What is the price of M12 anchor bolts per package in the Konkan Supplies contract?"}
+{"key": "caf84feac13dc3a209313d97967ab8d9", "text": "{\"answer\": null, \"calculation\": null, \"pages\": [], \"evidence\": null}"}
+{"key": "f1d8604ff4b82d3d56aa393581c64579", "text": "{\"answer\": \"4,120.00\", \"calculation\": null, \"pages\": [2], \"evidence\": \"Contract KS/TW/2026/04, page 2. Prices in rupees for one package, before GST.\\n| Article | HSN | Unit | Price (Rs) |\\n|---|---|---|---|\\n| Steel fasteners | 7318 | package | 3,313.64 |\\n| Anchor bolts M12 | 7318 | package | 4,120.00 |\\n| Galvanised wire | 7217 | roll | 1,865.50 |\"}"}
+{"key": "a94d24d58b1db1f2f2eb453e9b040f6b", "text": "What is the price of M12 anchor bolts per package in the Konkan Supplies contract?"}
+{"key": "557ee7394089951c49b55612d024261f", "text": "{\"answer\": \"4,120.00 per package\", \"calculation\": null, \"pages\": [2], \"evidence\": \"Anchor bolts M12 | 7318 | package | 4,120.00\"}"}
+{"key": "557ee7394089951c49b55612d024261f", "text": "{\"answer\": \"4,120.00 per package\", \"calculation\": null, \"pages\": [2], \"evidence\": \"Anchor bolts M12 | 7318 | package | 4,120.00\"}"}
+{"key": "c161694e04edbf3d1a121d3b25bd2b9f", "text": "What is the price of one package of M12 anchor bolts in the Konkan Supply Contract?"}
+{"key": "3fb5895405d35a91a8ff14dc321bf1e5", "text": "{\"answer\": \"4,120.00\", \"calculation\": null, \"pages\": [2], \"evidence\": \"Anchor bolts M12 | 7318 | package | 4,120.00\"}"}
+{"key": "d9da10ee434979466a23bf82b61f8244", "text": "4,120.00"}
+{"key": "e27640e7106893a8d157971aa6b15935", "text": "{\"answer\": \"31 March 2027\", \"calculation\": null, \"pages\": [2], \"evidence\": \"1. This contract runs from 1 April 2026 to 31 March 2027.\"}"}
+{"key": "66ec89e57feaea022a6fe8e0a2491be3", "text": "31 March 2027"}
+{"key": "1f0ac11090984c33b500698dfd4e8b64", "text": "THING: the supply contract with Konkan Supplies (the contract's end date).\nPRINTED: \"This contract runs from 1 April 2026 to 31 March 2027.\" (page 1)\nRULES:\n- Rule 1: contract runs from 1 April 2026 to 31 March 2027.\n- Rule 2: prices in price memo No. KS/PM/31 are only for steel fasteners from 10 December 2026; all other prices stay as in contract KS/TW/2026/04.\n- Rule 3: price memo is dated 1 December 2026, before the contract's end date.\nSUM: contract end date = 31 March 2027.\nANSWER: 31 March 2027"}
+{"key": "f2c14d52d29920173606d7f847f22813", "text": "What is the date of the value announcement KS/PM/31?"}
+{"key": "b2dd7260424f5fe7ea46c5bede2a83a6", "text": "Value, announcement, KS/PM/31, what date is it?"}
+{"key": "1ef0ff62b447bec847013c49c4b555c2", "text": "What is the date of the price announcement KS/PM/31?"}
+{"key": "beee4cb1001472aa477c45a1e2d70425", "text": "{\"answer\": \"1 December 2026\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Date: 1 December 2026\"}"}
+{"key": "e1bc78177fd72ea5556fbbcd748241ab", "text": "{\"answer\": \"1 December 2026\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Date: 1 December 2026\"}"}
+{"key": "2cd6ab8de8c82da67d3f4b50085a4598", "text": "What date is the value announcement KS/PM/31?"}
+{"key": "ec2320edb653c4469bc5a6104228d3bb", "text": "{\"answer\": \"1 December 2026\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Date: 1 December 2026\"}"}
+{"key": "ac668e7a76a67858fb2349a8270c14f5", "text": "{\"answer\": \"1 December 2026\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Date: 1 December 2026\"}"}
+{"key": "7ae1852fa210e99b989e08d9e1d9ee94", "text": "What date is the value announcement KS/PM/31?"}
+{"key": "d0bb593f6d57cbe5651b3220632e7fdf", "text": "{\"answer\": \"1 December 2026\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Date: 1 December 2026\"}"}
+{"key": "be3209e9dab35658b9cc3e385497004a", "text": "{\"answer\": \"1 December 2026\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Date: 1 December 2026\"}"}
+{"key": "4b9f180808420b395e4cd7320fb6baf6", "text": "What is the date of the price memo KS/PM/31?"}
+{"key": "8dfd5ef910f7fdacaccdbb5c77e91f06", "text": "{\"answer\": \"1 December 2026\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Date: 1 December 2026\"}"}
+{"key": "9fa6cebdcde835c9a607d45420602f47", "text": "1 December 2026"}
+{"key": "dc6650ee602902c08a6d480f1b471118", "text": "{\"answer\": \"helmets and safety shoes\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Helmets and safety shoes are needed inside gate.\"}"}
+{"key": "353115c1592a15e65dba639dea02200f", "text": "Helmets and safety shoes"}
+{"key": "91ef716d7f4c17bdf9b96ff6b48227c4", "text": "**THING:** Helmets and safety shoes\n**PRINTED:** \"Helmets and safety shoes are needed inside gate.\"\n**RULES:** \"Trucks are unloaded from 07:30 to 18:15, Monday to Saturday.\" (No mention of helmets/safety shoes)\n**SUM:** none\n**ANSWER:** Helmets and safety shoes are needed inside Gate 2."}
+{"key": "3fddf46109138e95e02f72c19c02e9e1", "text": "Where is the supply of Konkan spices delivered to the godowns in the city?"}
+{"key": "306c39a9d9dcda072d34190808937908", "text": "Konkan, supply, goods, which, city, godam, reached, is, sent"}
+{"key": "4fbbfd72012be907240385595df1e1b0", "text": "Where is the cargo from the Konkan Supply shipped to in Godam?"}
+{"key": "9c5457c5397581fb2440b8ed14f91f15", "text": "{\"answer\": null, \"calculation\": null, \"pages\": [], \"evidence\": null}"}
+{"key": "2cef7c73b3f9bd0c5c7950a36b5ca78b", "text": "{\"answer\": \"Maharashtra\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Plot 14, Industrial Area, Maharashtra (27). GSTIN 27ZZZFX4208G6ZD\"}"}
+{"key": "4ff13fa25b5c91e814ee40f0676e8ef2", "text": "Which city's godam does Konkan supply reach?"}
+{"key": "9c5457c5397581fb2440b8ed14f91f15", "text": "{\"answer\": null, \"calculation\": null, \"pages\": [], \"evidence\": null}"}
+{"key": "2cef7c73b3f9bd0c5c7950a36b5ca78b", "text": "{\"answer\": \"Maharashtra\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Plot 14, Industrial Area, Maharashtra (27). GSTIN 27ZZZFX4208G6ZD\"}"}
+{"key": "4ff13fa25b5c91e814ee40f0676e8ef2", "text": "Which city's godam does Konkan supply reach?"}
+{"key": "30ccf22c8738c4ece12a31bdbd1b966c", "text": "{\"answer\": \"Surat\", \"calculation\": null, \"pages\": [2], \"evidence\": \"2. The seller delivers the goods of page 2 to the warehouse of the buyer in Surat.\"}"}
+{"key": "30ccf22c8738c4ece12a31bdbd1b966c", "text": "{\"answer\": \"Surat\", \"calculation\": null, \"pages\": [2], \"evidence\": \"2. The seller delivers the goods of page 2 to the warehouse of the buyer in Surat.\"}"}
+{"key": "1190f9dd6f7fa3b15d7a6181e113b24a", "text": "{\"answer\": \"Maharashtra\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Plot 14, Industrial Area, Maharashtra (27).\"}"}
+{"key": "955e5ec762558c481e909d2e3a4ed19d", "text": "not on this page"}
+{"key": "22a7632b9d97447fda352d714407fa18", "text": "{\"answer\": \"Surat\", \"calculation\": null, \"pages\": [1], \"evidence\": \"2. The seller delivers the goods of page 2 to the warehouse of the buyer in Surat.\"}"}
+{"key": "f2c7c0833ca2ffca935ffc3c7002cbe8", "text": "Surat"}
+{"key": "c7137cf9c5596200296e3ef0e5fb4701", "text": "Where is the cargo from Konkan Supply delivered to the godown in which city?"}
+{"key": "8b959469d12ee40c368eb6acbe70e437", "text": "{\"answer\": \"Surat\", \"calculation\": null, \"pages\": [2], \"evidence\": \"2. The seller delivers the goods of page 2 to the warehouse of the buyer in Surat.\"}"}
+{"key": "8613163ac649df8a22a247ea456b6552", "text": "Surat"}
+{"key": "1c7f1e410f624659bc4ba8e82dcc9f6e", "text": "{\"answer\": \"weight on the lorry receipt\", \"calculation\": null, \"pages\": [1], \"evidence\": \"The weight on the lorry receipt counts.\"}"}
+{"key": "7423c31682d1aca1572005c9b9c622fa", "text": "The weight on the lorry receipt."}
+{"key": "04c598c01141fd1eb4ce1d14869ea42e", "text": "THING: the weight on the lorry receipt\nPRINTED: \"The weight on the lorry receipt counts.\" (page 1)\nRULES: \"The weight on the lorry receipt counts.\" (page 1)\nSUM: none\nANSWER: the weight on the lorry receipt counts (in kg)"}
+{"key": "675f3a596188ae9ec6a2bb47efb29f9d", "text": "When will the contract for transporting sea goods to Korea be valid?"}
+{"key": "c4c9ed0de2fb029fa8ccc49c6df5b3e6", "text": "Ocean, goods, carriers, transportation, agreement, until, valid, which, date"}
+{"key": "1b255c3ff653907f00f41e58f83e9710", "text": "When will the transport contract for sea goods carriers be valid?"}
+{"key": "994aa2c304200174cce01329b3284f5b", "text": "{\"answer\": null, \"calculation\": null, \"pages\": [], \"evidence\": null}"}
+{"key": "12998254fc5bb569e154a5ca8f913a0e", "text": "{\"answer\": \"1 April 2026 to 31 March 2027\", \"calculation\": null, \"pages\": [1], \"evidence\": \"1. This contract is valid from 1 April 2026 to 31 March 2027.\"}"}
+{"key": "554a871341a53b445e619a760cad97bc", "text": "Until which date is the transportation agreement for ocean goods carriers valid?"}
+{"key": "82d47d0da1e815d12eb0ac998ee0978c", "text": "{\"answer\": null, \"calculation\": null, \"pages\": [], \"evidence\": null}"}
+{"key": "25b019833b4abfc7801341e08a70c7d3", "text": "{\"answer\": \"31 March 2027\", \"calculation\": null, \"pages\": [1], \"evidence\": \"1. This contract is valid from 1 April 2026 to 31 March 2027.\"}"}
+{"key": "83bdf84049dbbdd323f8dfaa05c49987", "text": "Until which date is the transportation agreement of Sagar Goods Carriers valid?"}
+{"key": "a367f68946fcb8234864e8048efb1c95", "text": "{\"answer\": \"31 March 2027\", \"calculation\": null, \"pages\": [1], \"evidence\": \"1. This contract is valid from 1 April 2026 to 31 March 2027.\"}"}
+{"key": "85f7975d3f79a29a0f5ed05b412e7772", "text": "{\"answer\": \"31 March 2027\", \"calculation\": null, \"pages\": [1], \"evidence\": \"1. This contract is valid from 1 April 2026 to 31 March 2027.\"}"}
+{"key": "47149b4002ae03ff8705e10a97fee3dd", "text": "When is the transport contract for sea goods carriers valid until?"}
+{"key": "1de324f9b431f1067cb58641403f4bf9", "text": "{\"answer\": \"31 March 2027\", \"calculation\": null, \"pages\": [1], \"evidence\": \"1. This contract is valid from 1 April 2026 to 31 March 2027.\"}"}
+{"key": "5e30bef18c96ce1ce102924a7ec49576", "text": "31 March 2027"}
+{"key": "30bd0d2ec5fdaa425c4f913b28fd5b1b", "text": "{\"answer\": \"07:30\", \"calculation\": null, \"pages\": [1], \"evidence\": \"1. Trucks are unloaded from 07:30 to 18:15, Monday to Saturday.\"}"}
+{"key": "37d3e5928e1869eaacd9355275096cb6", "text": "07:30"}
+{"key": "16509c061641f2ac5ab66a66dac9565f", "text": "{\"answer\": \"31 March 2026\", \"calculation\": null, \"pages\": [2], \"evidence\": \"This memo ends on 31 March 2026.\"}"}
+{"key": "3d9f1c3bc9f9a316135ec1ae8c5eac72", "text": "31 March 2026"}
+{"key": "2c141ce142d5df38a5a247382201db80", "text": "THING: time unloading starts and ends at Gate 2.\nPRINTED: \"Trucks are unloaded from 07:30 to 18:15, Monday to Saturday.\" (page 1)\nRULES: \"Trucks are unloaded from 07:30 to 18:15, Monday to Saturday.\" (page 1)\nSUM: none\nANSWER: 07:30 to 18:15"}
+{"key": "dd80aad0bb39d004e71b505626062c27", "text": "Unloading starts at 07:30 and ends at 18:15."}
+{"key": "83fa17aac7d3074f2f15ca892cee3a54", "text": "Unloading starts at 07:30 and ends at 18:15."}
+{"key": "308f666bcc5702a832be12ffe6b8a47b", "text": "07:30 to 18:15\n\nANSWER: 07:30 to 18:15"}
+{"key": "e554e18cbad9391f83565d4085ec97a3", "text": "How many hours after the second gate do trucks receive payment?"}
+{"key": "6fe8b3b9c0556843cc8f3a00c194879b", "text": "Gate, 2, how, many, hours, from, more, interest, truck, receives, money, do, you?"}
+{"key": "3cda2a693fd7bf50e2d630acf0e499b8", "text": "How many hours after the truck arrives at Gate 2 will it receive payment?"}
+{"key": "8e4050213931bc80e7c9af8544b0cac1", "text": "{\"answer\": null, \"calculation\": null, \"pages\": [], \"evidence\": null}"}
+{"key": "6fb3d778e9a0bb613fa8ab522635a540", "text": "{\"answer\": \"1,150 hours\", \"calculation\": \"5 hours * 1,150\", \"pages\": [1], \"evidence\": \"2. A truck that waits longer than 5 hours is paid Rs 1,150 for each further hour.\"}"}
+{"key": "fbf565db9a7d15b4236896e84166c4b9", "text": "How many hours from Gate 2 does the truck receive money if it waits more?"}
+{"key": "41d8dd222b72d351544bfb77ee165d9c", "text": "{\"answer\": null, \"calculation\": null, \"pages\": [], \"evidence\": null}"}
+{"key": "eb4b116264b7c31e7372a3aa2ee111a4", "text": "{\"answer\": \"1150 hours\", \"calculation\": \"1150\", \"pages\": [1], \"evidence\": \"2. A truck that waits longer than 5 hours is paid Rs 1,150 for each further hour.\"}"}
+{"key": "e5425b736d4995f476cff915cd5eaa2c", "text": "How many hours from Gate 2 does a truck receive money if it waits longer than 5 hours?"}
+{"key": "5b496eb76b52829b16fb7110103916f1", "text": "{\"answer\": \"5 hours\", \"calculation\": \"5 hours\", \"pages\": [1], \"evidence\": \"2. A truck that waits longer than 5 hours is paid Rs 1,150 for each further hour.\"}"}
+{"key": "70ff3edf1376f36e97ff3d5f0e98b4e0", "text": "{\"answer\": \"1 hour\", \"calculation\": \"1150 / 1150\", \"pages\": [1], \"evidence\": \"A truck that waits longer than 5 hours is paid Rs 1,150 for each further hour.\"}"}
+{"key": "5acb22ddccb647cd1befb9b7243f269d", "text": "```json\n{\"answer\": \"1150 रुपये\", \"calculation\": \"1150\", \"pages\": [1], \"evidence\": \"A truck that waits longer than 5 hours is paid Rs 1,150 for each further hour.\"}\n```"}
+{"key": "4a06d9d600aac77773a35d7a837ef69f", "text": "5"}
+{"key": "ee2ef7b20d9690e5cbf607785622dc75", "text": "{\"answer\": null, \"calculation\": null, \"pages\": [], \"evidence\": null}"}
+{"key": "0842f9243ec4f9135014a55719ea52a9", "text": "{\"answer\": null, \"calculation\": null, \"pages\": [], \"evidence\": null}"}
+{"key": "26e044e96b8cb7a66b1bd2992efc9011", "text": "How many hours after the truck arrives at Gate 2 will it receive payment?"}
+{"key": "e989859f7fa89d88c59736dc1c56ee87", "text": "{\"answer\": null, \"calculation\": null, \"pages\": [], \"evidence\": null}"}
+{"key": "6424466f8a4b2bd176272959ea92e946", "text": "{\"answer\": null, \"calculation\": null, \"pages\": [], \"evidence\": null}"}
+{"key": "535ee382bd95a77b7acccab487075d2f", "text": "{\"answer\": null, \"calculation\": null, \"pages\": [], \"evidence\": null}"}
+{"key": "95392ad9600e07fec54b5476852b6602", "text": "{\"answer\": null, \"calculation\": null, \"pages\": [], \"evidence\": null}"}
+{"key": "63c9facd59d1b65978dc0f9376bcbfba", "text": "THING: the time after the truck arrives at Gate 2 until it receives payment.\nPRINTED: \"A truck that waits longer than 5 hours is paid Rs 1,150 for each further hour.\" (page 1)\nRULES: (1) \"A truck that waits longer than 5 hours is paid Rs 1,150 for each further hour.\" (page 1) — Condition: truck waits longer than 5 hours. Question: does not mention waiting time, so not fulfilled.\nSUM: not applicable.\nANSWER: not found"}
+{"key": "2f0e136591c5fdbd63366b5ab1a9489b", "text": "not found"}
+{"key": "b76a13eaf18b0ecbda6acee7884146a5", "text": "5 hours"}
+{"key": "bb2a3bf01df278322a0722e46b70e5b1", "text": "Question: गेट 2 पर कितने घंटे से ज़्यादा इंतज़ार करने पर ट्रक को पैसे मिलते हैं? (in English: How many hours after the truck arrives at Gate 2 will it receive payment?)\nCopy the one row or sentence of the pages that answers this question, with the heading of its column. Then write on a new line ANSWER: and the answer in a few words, or ANSWER: not found.\n\nANSWER: 5 hours"}
+{"key": "78ed1acc657c16f89587ddc825e60c71", "text": "{\"answer\": \"Rs 3,090.00\", \"calculation\": null, \"pages\": [1], \"evidence\": \"From 15 June 2025 the price of steel fasteners is Rs 3,090.00 for one package.\"}"}
+{"key": "90aff0ab85310b7a3b331ed81a434985", "text": "Rs 3,090.00"}
+{"key": "c0d7e5beb64491521a664fa0f6d1b1ca", "text": "THING: one package of steel fasteners, June 2025\nPRINTED: \"From 15 June 2025 the price of steel fasteners is Rs 3,090.00 for one package.\" (page 1)\nRULES: The price memo of June 2025 is valid only from 15 June 2025 to 31 March 2026. The question asks about the price under this memo, so the date must be within this period.\nSUM: The price under the June 2025 memo is Rs 3,090.00.\nANSWER: Rs 3,090.00"}
+{"key": "a62b2d90c550068a36d41a9809654441", "text": "When did the June 2025 price announcement end?"}
+{"key": "2cc406f0ea716c5f2705f9ec1eb93f49", "text": "June, 2025, value, announcement, which, date, ended,"}
+{"key": "549690b79fce55413bd15382cf45a63c", "text": "When did the June 2025 price announcement end?"}
+{"key": "d0c3ca78065907348e40c4707a7495d6", "text": "{\"answer\": \"31 March 2026\", \"calculation\": null, \"pages\": [1], \"evidence\": \"This memo ends on 31 March 2026.\"}"}
+{"key": "5df69da661ba0330f46f2cfc44010d52", "text": "{\"answer\": \"31 March 2026\", \"calculation\": null, \"pages\": [1], \"evidence\": \"This memo ends on 31 March 2026.\"}"}
+{"key": "3ecbad7bf1194c5a9a2d8e1e6f060e03", "text": "Which date did the price announcement for June 2025 end?"}
+{"key": "8b54295e7b7cf0ad7d3be0c0b26ed698", "text": "{\"answer\": \"31 March 2026\", \"calculation\": null, \"pages\": [1], \"evidence\": \"This memo ends on 31 March 2026.\"}"}
+{"key": "54434daac71300b3c549df84ecb13df7", "text": "{\"answer\": \"31 March 2026\", \"calculation\": null, \"pages\": [1], \"evidence\": \"This memo ends on 31 March 2026.\"}"}
+{"key": "ca18bb58a70ce008941f8e93bd1016db", "text": "Which date did the value announcement end?"}
+{"key": "e3c201f177018af4f32847455965ece9", "text": "{\"answer\": \"31 March 2026\", \"calculation\": null, \"pages\": [1], \"evidence\": \"This memo ends on 31 March 2026.\"}"}
+{"key": "f121f4486b21f72664e954544fcfdbee", "text": "{\"answer\": \"31 March 2026\", \"calculation\": null, \"pages\": [1], \"evidence\": \"This memo ends on 31 March 2026.\"}"}
+{"key": "b7bcd0d17bc4f9f6ae8367de775ea01f", "text": "What was the price announcement completed on which date for June 2025?"}
+{"key": "50f8949cb78a1b2e3b61def51ab4fe39", "text": "{\"answer\": \"2 June 2025\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Date: 2 June 2025\"}"}
+{"key": "73768c8b9ccd920cc46781cfbf563346", "text": "2 June 2025"}
+{"key": "3787dda458a119d2ed13f2dd5d169797", "text": "THING: the price announcement completed on which date for June 2025.\nPRINTED: none\nRULES: none\nSUM: not found\nANSWER: not found"}
+{"key": "88481feacba1412a1208b0cbe5864e6e", "text": "not found"}
+{"key": "716edb68209f7c5001bbd2919fc2a906", "text": "not found"}
+{"key": "d7af44a82d30459874ccd036daaf737b", "text": "Date: 2 June 2025\n\nANSWER: 2 June 2025"}
+{"key": "e53ce8e8faba11c701268eb006d153a4", "text": "What was the price per ton of water from Surat to Jalgaon?"}
+{"key": "b53a90a4fc764653affc7c6522d5ba72", "text": "Surat, Jalgaon, rate, per ton, how much?"}
+{"key": "6773b27845773a06b17dfd1145aab4eb", "text": "What was the price per ton of water from Surat to Jalgaon before?"}
+{"key": "8a36f4539b78c373785147549447a7b5", "text": "{\"answer\": \"2,340 rupees per ton\", \"calculation\": null, \"pages\": [1], \"evidence\": \"10 दिसंबर 2026 से सूरत से जलगांव का भाड़ा 2,340 रुपये प्रति टन होगा.\"}"}
+{"key": "cee36fd581e345d615d436c40cb152cf", "text": "{\"answer\": \"2,210 rupees per ton\", \"calculation\": null, \"pages\": [1], \"evidence\": \"10 दिसंबर 2026 से सूरत से जलगांव का भाड़ा 2,340 रुपये प्रति टन होगा। पहले यह 2,210 रुपये प्रति टन था।\"}"}
+{"key": "b859442fbc9c91719c1f1c0746aa1d89", "text": "How much was the rate per ton from Surat to Jalgaon?"}
+{"key": "8a36f4539b78c373785147549447a7b5", "text": "{\"answer\": \"2,340 rupees per ton\", \"calculation\": null, \"pages\": [1], \"evidence\": \"10 दिसंबर 2026 से सूरत से जलगांव का भाड़ा 2,340 रुपये प्रति टन होगा.\"}"}
+{"key": "cee36fd581e345d615d436c40cb152cf", "text": "{\"answer\": \"2,210 rupees per ton\", \"calculation\": null, \"pages\": [1], \"evidence\": \"10 दिसंबर 2026 से सूरत से जलगांव का भाड़ा 2,340 रुपये प्रति टन होगा। पहले यह 2,210 रुपये प्रति टन था।\"}"}
+{"key": "b859442fbc9c91719c1f1c0746aa1d89", "text": "How much was the rate per ton from Surat to Jalgaon?"}
+{"key": "798dba8a6431aa46264800ff30235242", "text": "{\"answer\": \"2,340 rupees per ton\", \"calculation\": null, \"pages\": [1], \"evidence\": \"10 दिसंबर 2026 से सूरत से जलगांव का भाड़ा 2,340 रुपये प्रति टन होगा.\"}"}
+{"key": "798dba8a6431aa46264800ff30235242", "text": "{\"answer\": \"2,340 rupees per ton\", \"calculation\": null, \"pages\": [1], \"evidence\": \"10 दिसंबर 2026 से सूरत से जलगांव का भाड़ा 2,340 रुपये प्रति टन होगा.\"}"}
+{"key": "bcdf4c5f5c79345cdb3ee4f76d23635c", "text": "What was the price per ton for Surat to Jalgaon before the price hike?"}
+{"key": "dfbbd92c8069498e2db73b3150e3f851", "text": "{\"answer\": \"2,210 rupees per ton\", \"calculation\": null, \"pages\": [1], \"evidence\": \"10 दिसंबर 2026 से सूरत से जलगांव का भाड़ा 2,340 रुपये प्रति टन होगा। पहले यह 2,210 रुपये प्रति टन था।\"}"}
+{"key": "6c679d44f4c2fba27776f88bd171d4bc", "text": "2,210"}
+{"key": "845ace75a28ab3462667b6729238141e", "text": "**THING:** price per ton for Surat to Jalgaon before the price hike\n**PRINTED:** none\n**RULES:** none\n**SUM:** not found\n**ANSWER:** not found"}
+{"key": "31033a5507a6192bd982e3f9f529f779", "text": "2,210 रुपये प्रति टन"}
+{"key": "bc1ee4082e39dfc5f30496d1013ced7d", "text": "2,210 रुपये"}
+{"key": "aff3db3ae1d558ef267b92b9f7e2f313", "text": "10 दिसंबर 2026 से सूरत से जलगांव का भाड़ा 2,340 रुपये प्रति टन होगा। पहले यह 2,210 रुपये प्रति टन था।\n\nANSWER: 2,210 रुपये प्रति टन"}
+{"key": "d1b6796f6d45d8dc43ce991d725208c5", "text": "What is the cost of one roll of galvanized wire in the KS/TW/2026/04 contract?"}
+{"key": "3eddf278c9506b30801e5247e39ff306", "text": "agreement, KS/TW/2026/04, in, the, galvanized, steel, one, roll, of, the, cost, is, what, is, it?"}
+{"key": "7b40e2df516be11ce925a8bf05b8439b", "text": "What is the cost of one roll of galvanized wire according to the agreement KS/TW/2026/04?"}
+{"key": "3092b7f68d8a8cad9625674f93e60740", "text": "{\"answer\": \"1,865.50 rupees\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Galvanised wire | 7217 | roll | 1,865.50\"}"}
+{"key": "83f7a368cc83bb9f7e01505b7480d375", "text": "{\"answer\": \"1,865.50 Rs\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Galvanised wire | 7217 | roll | 1,865.50\"}"}
+{"key": "1787fab5436d465b1220deb3be151aa0", "text": "What is the cost of one roll of galvanized wire in agreement KS/TW/2026/04?"}
+{"key": "3092b7f68d8a8cad9625674f93e60740", "text": "{\"answer\": \"1,865.50 rupees\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Galvanised wire | 7217 | roll | 1,865.50\"}"}
+{"key": "83f7a368cc83bb9f7e01505b7480d375", "text": "{\"answer\": \"1,865.50 Rs\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Galvanised wire | 7217 | roll | 1,865.50\"}"}
+{"key": "1787fab5436d465b1220deb3be151aa0", "text": "What is the cost of one roll of galvanized wire in agreement KS/TW/2026/04?"}
+{"key": "b67d2ed02d3dddc9a1750fb2957bcf22", "text": "{\"answer\": \"1,865.50 rupees\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Galvanised wire | 7217 | roll | 1,865.50\"}"}
+{"key": "b67d2ed02d3dddc9a1750fb2957bcf22", "text": "{\"answer\": \"1,865.50 rupees\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Galvanised wire | 7217 | roll | 1,865.50\"}"}
+{"key": "533ddf8376cfe6e9f2ddcae466d399fb", "text": "What is the price of one roll of galvanised wire?"}
+{"key": "e2c02f366be0d8beb4479f6ca3f2fe8c", "text": "{\"answer\": \"1,865.50\", \"calculation\": null, \"pages\": [2], \"evidence\": \"Galvanised wire | 7217 | roll | 1,865.50\"}"}
+{"key": "33a3864e85173ee5cc8531fdfa2e256b", "text": "1,865.50"}
+{"key": "e236c466faf2bf36c61e17fca52ca1ea", "text": "{\"answer\": \"27ZZZFX4208G6ZD\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Plot 14, Industrial Area, Maharashtra (27). GSTIN 27ZZZFX4208G6ZD\"}"}
+{"key": "c0cc6ac549e4452454c8886fc86cdffb", "text": "27ZZZFX4208G6ZD"}
+{"key": "84615a6070c063f4f7c3789c719abfc4", "text": "THING: the GSTIN of Konkan Supplies.\nPRINTED: \"Seller: Konkan Supplies, GSTIN 27ZZZFX4208G6ZD\" (page 2).\nRULES: No rule in the document changes the GSTIN of Konkan Supplies.\nSUM: none.\nANSWER: 27ZZZFX4208G6ZD"}
+{"key": "0243ef83d23e0dd359c635ded7fada48", "text": "How much credit does Konkani Supplies give as a percentage for every week when it has been delayed for a long time?"}
+{"key": "0f4f0993c620fe01b91620408a00bdc2", "text": "for a long time, delivery, Konkan, supplies, every week, how much, credit, gives"}
+{"key": "c71052f077ea2a0ee05a99b5ac597cb1", "text": "How much credit does Konkan Supply give every week when delivery is delayed?"}
+{"key": "696975e8f98e7d350cc3b18fa4d4322f", "text": "{\"answer\": \"1.5 per cent per week\", \"calculation\": null, \"pages\": [2], \"evidence\": \"7. For a delivery that comes late the seller gives a credit of 1.5 per cent of its value for each full week, at most 6 per cent.\"}"}
+{"key": "259c362dd0d5bf506687bda5c3bfcb7d", "text": "{\"answer\": \"1.5 per cent\", \"calculation\": null, \"pages\": [2], \"evidence\": \"7. For a delivery that comes late the seller gives a credit of 1.5 per cent of its value for each full week, at most 6 per cent.\"}"}
+{"key": "3f1ee521310a84985490284b26995841", "text": "For a long time, delivery, Konkan, supplies, every week, how much, credit, gives?"}
+{"key": "28fdb09c435425743828d432f2282ea0", "text": "{\"answer\": \"1.5 per cent per week\", \"calculation\": \"1.5 per cent\", \"pages\": [2], \"evidence\": \"7. For a delivery that comes late the seller gives a credit of 1.5 per cent of its value for each full week, at most 6 per cent.\"}"}
+{"key": "c7589be4768ca6a5427f444ae1004a08", "text": "{\"answer\": \"1.5 per cent\", \"calculation\": null, \"pages\": [2], \"evidence\": \"7. For a delivery that comes late the seller gives a credit of 1.5 per cent of its value for each full week, at most 6 per cent.\"}"}
+{"key": "ee05eb2deef012e5b4fccc53a90c0f49", "text": "For a long time, delivery, Konkan, supplies, every week, how much, credit, gives"}
+{"key": "920ad0f870b82032e6294fee6011915f", "text": "{\"answer\": \"1.5 per cent per week\", \"calculation\": \"1.5 per cent per week\", \"pages\": [2], \"evidence\": \"7. For a delivery that comes late the seller gives a credit of 1.5 per cent of its value for each full week, at most 6 per cent.\"}"}
+{"key": "37c434da73e0012e13fe0c124eeae264", "text": "{\"answer\": \"1.5 per cent per week, at most 6 per cent\", \"calculation\": \"1.5 per cent per week, at most 6 per cent\", \"pages\": [2], \"evidence\": \"7. For a delivery that comes late the seller gives a credit of 1.5 per cent of its value for each full week, at most 6 per cent.\"}"}
+{"key": "f88900dcb0c234d3c7a89b32a656c0ca", "text": "How much credit does Konkan Supplies give per hour for late delivery?"}
+{"key": "6791d4ce17c68d36faa6aaae61170079", "text": "{\"answer\": null, \"calculation\": null, \"pages\": [], \"evidence\": null}"}
+{"key": "38c6513becdd4ab4b8f24672bd81a099", "text": "{\"answer\": null, \"calculation\": null, \"pages\": [], \"evidence\": null}"}
+{"key": "40e0e04ad03c2c1fc9d611a01bc5d51b", "text": "{\"answer\": null, \"calculation\": null, \"pages\": [], \"evidence\": null}"}
+{"key": "309fa80c2341c42623dfbbc1a8ceb303", "text": "{\"answer\": null, \"calculation\": null, \"pages\": [], \"evidence\": null}"}
+{"key": "588a78c90df3ef53e4a3c59fd943a4e0", "text": "THING: credit per hour for late delivery\nPRINTED: none\nRULES: \"For a delivery that comes late the seller gives a credit of 1.5 per cent of its value for each full week, at most 6 per cent.\" (page 3)\nSUM: 1.5% per week = 1.5%/7 per hour = 0.214% per hour\nANSWER: 0.214% per hour"}
+{"key": "c91563deba3c18e02fd0c3423893982f", "text": "not found"}
+{"key": "51aa4d118fe2972e1de5679dbf744dfc", "text": "not found"}
+{"key": "63412892d7ab9a9a582da004f6b302bf", "text": "ANSWER: 1.5 per cent per full week, at most 6 per cent"}
+{"key": "f3af24cd77d139e0f929be2feb1a8be7", "text": "{\"answer\": \"30 days\", \"calculation\": null, \"pages\": [2], \"evidence\": \"5. The buyer pays within 30 days after the goods were accepted.\"}"}
+{"key": "bbb59c2b4fcb2335945e2483ade5a985", "text": "30"}
+{"key": "8f9c247c28e5fb596901c9078c726d60", "text": "THING: the buyer paying after the goods were accepted.\nPRINTED: \"5. The buyer pays within 30 days after the goods were accepted.\" (page 3)\nRULES: \"5. The buyer pays within 30 days after the goods were accepted.\" (page 3)\nSUM: 30 days\nANSWER: 30 days"}
+{"key": "ba494b71bca48520257e417778f0fed9", "text": "How long should the information about the broken package be given?"}
+{"key": "2984d3ebe88ad0a4d09a83cf5e9a6625", "text": "broken, packages, information, how many hours, inside, give"}
+{"key": "a4f90cac75282a6580bfed6c9eede82f", "text": "How many hours do you need to report a broken package?"}
+{"key": "536a6b44e78a6a61d35d8c4755901958", "text": "{\"answer\": \"48 hours\", \"calculation\": null, \"pages\": [2], \"evidence\": \"Packages that arrive damaged are reported within 48 hours, with photos. The seller replaces them at no cost.\"}"}
+{"key": "7fcdbf71813317aae6cdd03d1cb4de7d", "text": "{\"answer\": \"48 hours\", \"calculation\": null, \"pages\": [3], \"evidence\": \"Packages that arrive damaged are reported within 48 hours, with photos. The seller replaces them at no cost.\"}"}
+{"key": "b043761c94d48054f411fbf037b6c190", "text": "How many hours must the information about broken packages be given inside?"}
+{"key": "75d3fd2279f0f41fc327767e06c3c9c2", "text": "{\"answer\": \"48 hours\", \"calculation\": null, \"pages\": [2], \"evidence\": \"Packages that arrive damaged are reported within 48 hours, with photos. The seller replaces them at no cost.\"}"}
+{"key": "a9dd30bd86bdb74923ce443fb86d22f7", "text": "```json\n{\"answer\": \"48 hours\", \"calculation\": null, \"pages\": [2], \"evidence\": \"Packages that arrive damaged are reported within 48 hours, with photos.\"}\n```"}
+{"key": "f73113aaa7ee007c50f7b5c7e62d1c60", "text": "How many hours must the information about broken packages be given inside?"}
+{"key": "699dd41c35fbb98b7afa6df19d4a3382", "text": "{\"answer\": \"48 hours\", \"calculation\": null, \"pages\": [2], \"evidence\": \"Packages that arrive damaged are reported within 48 hours, with photos. The seller replaces them at no cost.\"}"}
+{"key": "b5377ad6c9dfffc32eee4a9522c269fb", "text": "{\"answer\": \"48 hours\", \"calculation\": null, \"pages\": [2], \"evidence\": \"Packages that arrive damaged are reported within 48 hours, with photos.\"}"}
+{"key": "d1f39a8a913097d2f7e6f7da08d3797e", "text": "How many hours must the information about the broken package be given?"}
+{"key": "4abd0c411121a3922e2f758ceb3afc5e", "text": "{\"answer\": \"48 hours\", \"calculation\": null, \"pages\": [2], \"evidence\": \"Packages that arrive damaged are reported within 48 hours, with photos.\"}"}
+{"key": "e863262472427bc80ff14b014089dbf1", "text": "48"}
+{"key": "11c09d2c74cb3f025307f6ff300c0a22", "text": "{\"answer\": \"2,240.00 rupees\", \"calculation\": null, \"pages\": [1], \"evidence\": \"2. The customer pays these prices, in rupees and before GST:\\n| From | To | Price for | Price (Rs) |\\n|---|---|---|---|\\n| Maharashtra | Gujarat | one tonne | 1,850.00 |\\n| Madhya Pradesh | Gujarat | one tonne | 2,240.00 |\"}"}
+{"key": "f131344e145e2fdc4a30fa5e38c47ecc", "text": "2,240.00"}
+{"key": "5a51563b4df9bdddc38abed8f3795a96", "text": "THING: one tonne from Madhya Pradesh to Gujarat\nPRINTED: none\nRULES: none\nSUM: none\nANSWER: not found"}
+{"key": "7dcfad31fb75d38eb6472a2760224c89", "text": "2,240.00"}
+{"key": "bc48f95cb1912b81adc582a2eb36022c", "text": "2240.00"}
+{"key": "35d4cd26566fa00c6429a3a87aa6dbac", "text": "| From | To | Price for | Price (Rs) |\n|---|---|---|---|\n| Madhya Pradesh | Gujarat | one tonne | 2,240.00 |\n\nANSWER: 2,240.00"}
+{"key": "f4092e523a977ec8412478634fd73862", "text": "How much cargo is transported by trucks on Gate 2?"}
+{"key": "14ed18fbdde1b82941d3634a8e96ad20", "text": "Gate, 2, trucks, cargo, how much, is, taken, away, until, it, is, loaded, onto, the, truck, at, what, time, does, the, cargo, get, loaded, onto, the, truck, at, what, time, does, the, cargo, get, loaded, onto, the, truck, at, what, time, does, the, cargo, get, loaded, onto, the, truck, at, what, time, does, the, cargo, get, loaded, onto, the, truck,"}
+{"key": "effff9473b7e066046319517258c2fb2", "text": "How many trucks take out the goods from Gate 2?"}
+{"key": "0332c741c20202878370ac82972cbf6a", "text": "{\"answer\": null, \"calculation\": null, \"pages\": [], \"evidence\": null}"}
+{"key": "334af74ab7b02d1165843beefc98aac1", "text": "{\"answer\": \"07:30 to 18:15\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Trucks are unloaded from 07:30 to 18:15, Monday to Saturday.\"}"}
+{"key": "300d60c9468e68e69cc06ef70790ed1b", "text": "What time does the cargo get loaded onto the truck at Gate 2?"}
+{"key": "0332c741c20202878370ac82972cbf6a", "text": "{\"answer\": null, \"calculation\": null, \"pages\": [], \"evidence\": null}"}
+{"key": "334af74ab7b02d1165843beefc98aac1", "text": "{\"answer\": \"07:30 to 18:15\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Trucks are unloaded from 07:30 to 18:15, Monday to Saturday.\"}"}
+{"key": "300d60c9468e68e69cc06ef70790ed1b", "text": "What time does the cargo get loaded onto the truck at Gate 2?"}
+{"key": "b987c2534111bdcf040f6054de755725", "text": "{\"answer\": null, \"calculation\": null, \"pages\": [], \"evidence\": null}"}
+{"key": "b987c2534111bdcf040f6054de755725", "text": "{\"answer\": null, \"calculation\": null, \"pages\": [], \"evidence\": null}"}
+{"key": "8042a5aa981032a6d98ae3f64e931e4a", "text": "{\"answer\": null, \"calculation\": null, \"pages\": [], \"evidence\": null}"}
+{"key": "090e303ca179ad1a66751daddd2e63cf", "text": "```json\n{\"answer\": \"07:30 to 18:15\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Trucks are unloaded from 07:30 to 18:15, Monday to Saturday.\"}\n```"}
+{"key": "b8947bd3152f34f849b30d156fca4e2f", "text": "18:15"}
+{"key": "e7b1c745b8bc337da719f2c98b5ef8a8", "text": "At what time is the cargo unloaded from trucks at Gate 2?"}
+{"key": "b4ef5fe78af965d580b001576704d5ae", "text": "{\"answer\": \"07:30 to 18:15\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Trucks are unloaded from 07:30 to 18:15, Monday to Saturday.\"}"}
+{"key": "f4f234636e987c5da81e8679f5094375", "text": "07:30 to 18:15"}
+{"key": "65c656a8fab86007ddcb26e29c529aad", "text": "What is the date of the value announcement KS/PM/12?"}
+{"key": "4461f705e40e93d3fed0cbfb6ab3be80", "text": "Value, announcement, KS/PM/12, what date is it?"}
+{"key": "96fad61b7cd60b4fe719fd1540ba3331", "text": "What is the date of the price announcement KS/PM/12?"}
+{"key": "b04a9c0c48f7ff51606c4bedb6879aa9", "text": "{\"answer\": \"2 June 2025\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Date: 2 June 2025\"}"}
+{"key": "2347d4fd1e30af9bcd44aa7570671fc5", "text": "{\"answer\": \"2 June 2025\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Date: 2 June 2025\"}"}
+{"key": "8378242a180bf05d7fa135fa89adeb16", "text": "What date is the value announcement KS/PM/12?"}
+{"key": "34dbb445b51dcecff46d3490cc98ec0d", "text": "{\"answer\": \"2 June 2025\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Date: 2 June 2025\"}"}
+{"key": "64138a11bfa6b68a21ebd40bb40ace77", "text": "{\"answer\": \"2 June 2025\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Date: 2 June 2025\"}"}
+{"key": "1ccbcb8571b5fe2adaa981f528bcb553", "text": "What date is the value announcement KS/PM/12?"}
+{"key": "a4f10816057cc00aa41da18b756bc2e0", "text": "{\"answer\": \"2 June 2025\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Date: 2 June 2025\"}"}
+{"key": "3ceac1dd7e5c75a1d27f63cc822e0895", "text": "{\"answer\": \"2 June 2025\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Date: 2 June 2025\"}"}
+{"key": "8e0a979001f3613905af0f20dcc192e3", "text": "What is the date of the price memo KS/PM/12?"}
+{"key": "506d1bb2254e6acfc2cb88ba25b9e732", "text": "{\"answer\": \"2 June 2025\", \"calculation\": null, \"pages\": [1], \"evidence\": \"Date: 2 June 2025\"}"}
+{"key": "08417471aa4bb9537e322bd4d9032852", "text": "2 June 2025"}

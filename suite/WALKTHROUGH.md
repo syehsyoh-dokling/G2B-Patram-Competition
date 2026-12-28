@@ -270,6 +270,8 @@ Open **Live Archive → Ask Patram**.
 
 Each source is a link to its page.
 
+When the sample archive is there (4.7, step 1), the page shows other examples: for each of eleven pages of the menu one question in English and one in Hindi, such as "Within how many days after the goods were accepted does the buyer pay?" under **Supplier Payments**. One of them, the price of a pallet of cement, is not in the archive, and Patram says so.
+
 ### 4.7 The archive: find a paper, and find what does not fit
 
 1. Open **Live Archive → Document Library** and press **Add the sample archive**, if part 2 did not add it: an invented supplier with a contract, two price memos, a gate rule and a freight notice in Hindi.

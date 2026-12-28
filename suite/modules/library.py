@@ -421,6 +421,14 @@ def examples():
     return first + ([] if LIVE and store.rows("SELECT 1 FROM documents WHERE state='ready'") else [q["question"] for q in engine.load("test")[1] if q["id"] in ids] + list(sums))
 
 
+@app.get("/v1/examples/menus")
+def menus():
+    """For each page of the menu that the sample archive can help: one question in English, one in Hindi. Nothing, when the sample archive is not here."""
+    if not store.rows("SELECT 1 FROM documents WHERE state='ready' AND origin='sample' LIMIT 1"):
+        return []
+    return [{"menu": m["menu"], "ask": [x["q"] for x in m["ask"]]} for m in json.loads((SAMPLES / "menus.json").read_text(encoding="utf-8"))]
+
+
 # ---------------------------------------------------------------- documents
 def take(files: list[UploadFile], way: str, origin: str, folder: str) -> list[dict]:
     out = []

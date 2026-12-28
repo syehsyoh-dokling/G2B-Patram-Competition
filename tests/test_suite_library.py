@@ -67,3 +67,17 @@ def test_bars_are_drawn_although_the_page_forbids_inline_style():
     root = Path(__file__).resolve().parents[1]
     for f in ("suite/static/app.js", "track4/static/app.js"):
         assert 'k === "style") e.style.cssText = v' in (root / f).read_text(encoding="utf-8"), f
+
+
+def test_the_examples_for_the_menu(lib):
+    """One question in English and one in Hindi for each page, each page name as it stands in the menu."""
+    import html
+    import json
+    import re
+
+    root = Path(__file__).resolve().parents[1] / "suite"
+    page, menus = html.unescape((root / "static" / "index.html").read_text(encoding="utf-8")), json.loads((root / "samples" / "archive" / "menus.json").read_text(encoding="utf-8"))
+    for m in menus:
+        assert re.search(re.escape(m["menu"]) + r"\s*<", page), m["menu"]
+        assert [bool(re.search("[\u0900-\u097f]", x["q"])) for x in m["ask"]] == [False, True]
+    assert lib.get("/v1/examples/menus").json() == []  # the sample archive is not here
