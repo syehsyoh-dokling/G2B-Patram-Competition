@@ -58,4 +58,9 @@ def test_no_large_files_and_not_too_many(seen, monkeypatch):
 def test_a_visitor_is_no_root():
     who = {"root": False, "parts": list(accounts.PARTS), "pays": True}
     assert accounts.may(who, "POST", "/api/inbox/v1/sources") and accounts.may(who, "GET", "/api/people") and accounts.may(who, "GET", "/api/payments/v1/bank")
+    looks = {**who, "looks": True}  # the visitor of the open demo opens these pages, and changes nothing there
+    for path in ("/api/people", "/api/phones", "/api/programs", "/api/model", "/api/payments/v1/bank"):
+        assert not accounts.may(looks, "GET", path) and accounts.may(looks, "POST", path)
+    for path in ("/api/payments/v1/auto", "/api/passes/v1/account", "/api/orders/v1/must", "/api/camera/v1/folders", "/api/people/remove", "/api/phones/code"):
+        assert accounts.may(looks, "POST", path)
     assert not accounts.may(who, "POST", "/api/library/v1/records")

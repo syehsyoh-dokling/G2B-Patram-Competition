@@ -132,7 +132,7 @@ async def forward(module: str, path: str, request: Request) -> Response:
     h = {"Authorization": f"Bearer {TOKEN}", "Host": "localhost"}
     h.update({k: request.headers[k] for k in ("content-type", "x-bills", "x-hub-signature-256") if k in request.headers})
     if module in accounts.EACH_PART:  # whose entries this person may see and make
-        h.update({"x-parts": "*" if request.state.who["root"] else ",".join(request.state.who["parts"]), "x-by": quote(request.state.who["name"])})
+        h.update({"x-parts": "*" if request.state.who["root"] or request.state.who.get("looks") and request.method == "GET" else ",".join(request.state.who["parts"]), "x-by": quote(request.state.who["name"])})
     if module == "payments":  # who confirms an account, and who releases the money
         h["x-by"] = quote(request.state.who["email"])
     if module not in ADDRESS:

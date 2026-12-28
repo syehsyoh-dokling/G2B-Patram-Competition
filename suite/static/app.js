@@ -292,7 +292,7 @@ const again = () => { timer = setTimeout(() => typing() ? again() : draw(), 2000
 
 const sees = what => {  // which parts of the menu belong to this account; the server refuses the rest in any case
   const w = FRONT.who || {parts: []};
-  return w.root || what === "any" || (what === "papers" && w.email === "visitor") || (what === "sells" ? w.parts.some(p => p !== "office") : w.parts.includes(what));
+  return w.root || w.looks || what === "any" || (what === "papers" && w.email === "visitor") || (what === "sells" ? w.parts.some(p => p !== "office") : w.parts.includes(what));
 };
 
 async function draw() {

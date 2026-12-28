@@ -125,7 +125,8 @@ def who(key: str | None) -> dict | None:
                        (hashlib.sha256(key.encode()).hexdigest(), time.time())).fetchone()  # what a person may do is looked up each time, so a change counts at once
     if r and not r["known"] and r["email"] not in (DEMO, VISITOR):  # root removed this account, perhaps while it was logging in
         return None
-    return {"email": r["email"], "name": r["name"], "root": r["parts"] == "*", "parts": list(PARTS) if r["parts"] == "*" else r["parts"].split(","), "pays": bool(r["pays"])} if r else None
+    return {"email": r["email"], "name": r["name"], "root": r["parts"] == "*", "parts": list(PARTS) if r["parts"] == "*" else r["parts"].split(","), "pays": bool(r["pays"]),
+            "looks": r["email"] == VISITOR and demo()} if r else None  # looks: may open every page of the open demo, and changes no setting
 
 
 def leave(key: str | None) -> None:
@@ -168,7 +169,7 @@ def enter_demo(part: str = "") -> str:
     """The demo opens as root, or as the account of one part, to show what that one sees."""
     if not demo():
         raise HTTPException(403, "there is no demo account in this mode")
-    if part == "visitor":  # from the internet (suite/visitors.py): sees every part of the company, but is no root
+    if part == "visitor":  # from the internet (suite/visitors.py): sees every page, but is no root and changes no setting
         return session(VISITOR, "Demo visitor", ",".join(PARTS))
     return session(DEMO, f"Demo, {PARTS[part]}" if part else "Demo user, root", part or "*")
 
@@ -281,6 +282,7 @@ def join(x: Invited) -> str:
 EVERYBODY = {"front", "logout", "password", "health", "samples", "simulations", "evidence"}
 EACH_PART = {"ledger", "billing"}  # these modules get the parts of the person and show nothing else
 BUYING = {"trucks", "truck", "invoices", "library", "transactions", "inbox", "camera", "passes", "payments", "freight", "start", "waiting", "arrive", "arrivals", "arrivals.csv", "freight-pay", "orders", "po", "outside", "report", "report.csv"}
+LOOKED_AT = {"people", "phones", "programs", "model"}  # the settings that a visitor of the open demo sees; it has no key, no mailbox and no folder of anybody
 BANK_KEYS = re.compile(r"/api/payments/v1/bank(/|$)")  # not even to look at
 SETTING = re.compile(r"/api/(orders/v1/must|inbox/v1/(anything|sources(?!/\d+/check$)|rule|google)|payments/v1/auto|passes/v1/(people|account)|camera/v1/(cameras|folders)|library/v1/places)(/|$)")
 RELEASE = re.compile(r"/api/(payments/v1/(records/\d+/(approve|pay|paid|account|reject)|vendors/\d+/account)|orders/v1/deliveries/TX-\d+/accept|library/v1/matches/accept)$")
@@ -292,6 +294,8 @@ def may(who: dict, method: str, path: str) -> str:
         return ""
     first = path.split("/")[2] if path.startswith("/api/") else ""
     if path == "/" or path.startswith("/static/") or first in EVERYBODY or first in EACH_PART:
+        return ""
+    if who.get("looks") and method == "GET" and (first in LOOKED_AT or BANK_KEYS.match(path)):
         return ""
     if "goods" not in who["parts"] or not (path.startswith("/books/") or first in BUYING):
         return "This belongs to another account. Ask the root account of your company"

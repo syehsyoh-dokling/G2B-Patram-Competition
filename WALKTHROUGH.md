@@ -58,9 +58,9 @@ A program follows the guide click by click in Chrome and compares what it finds 
 | **Log in** | button **Demo only** | button **Enter the demo** |
 | **You are** | a visitor | root, the superadmin |
 | **What is there** | a company in full work, more than 100 purchases | an empty company: you begin at the beginning |
-| **Closed** | users, mailboxes, folders and keys | nothing |
+| **Settings and users** | every page can be opened, no change is kept | everything can be changed |
 
-**Only looking? Take the online demo** and try the five things above. **To follow this guide from the beginning, take your own computer:** settings and users can only be changed there.
+**Only looking? Take the online demo:** all pages of the menu are open, also the settings and users of 1.3 and 1.4. Changes to them are refused, because everybody shares the demo. **To do every step yourself, take your own computer.**
 
 ```bash
 pip install -r track2/requirements.txt -r track4/requirements.txt -r suite/requirements.txt

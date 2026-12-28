@@ -7,7 +7,7 @@ async function pageSettings(turn, tab) {
   tab = TABS[tab] ? tab : "start";
   const body = await TABS[tab][1]();
   if (turn !== showing) return;
-  main.replaceChildren(el("h1", {}, TABS[tab][0]), el("div", {class: "setbody"}, ...[body].flat()));
+  main.replaceChildren(el("h1", {}, TABS[tab][0]), FRONT.who && FRONT.who.looks && !["anything", "start"].includes(tab) ? el("p", {class: "muted"}, "Open demo: every page can be looked at. Changes are refused here, because everybody shares this demo; on your own computer everything can be tried.") : "", el("div", {class: "setbody"}, ...[body].flat()));
 }
 const input = (id, label, value, more, hint) => el("div", {class: "in"}, el("label", {for: id}, label), el("input", {id, type: "text", value: value ?? "", autocomplete: "off", spellcheck: "false", ...more}), hint ? el("small", {}, hint) : "");
 const val = id => document.getElementById(id).value.trim();

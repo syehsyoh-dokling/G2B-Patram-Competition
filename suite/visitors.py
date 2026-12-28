@@ -1,7 +1,7 @@
 """The button "Demo only" of a G2B on the internet: anybody may look, and nobody comes near the real company.
 
 A second G2B runs beside the first one, in demo mode: other data (the sample papers), saved answers, no key, no mail that leaves, a bank of its own on this computer.
-A visitor gets a cookie of its own, and every request with it goes to that second G2B. The visitor is no root: settings, folders, mailboxes and users stay closed.
+A visitor gets a cookie of its own, and every request with it goes to that second G2B. The visitor is no root: settings, folders, mailboxes and users can be looked at, and every change to them is refused, here and again in the demo.
 """
 from __future__ import annotations
 
