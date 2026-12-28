@@ -152,7 +152,7 @@ def test_no_payment_before_the_truck_has_come(monkeypatch):
     came = {"arrived": "ahead"}
 
     async def ask(module, method, path, **kw):
-        return R({"state": "done"} if module == "books" else {"state": "ready", "decision": None, "outcome": "GO", **came})
+        return R([] if "gate" in path else {"state": "done"} if module == "books" else {"state": "ready", "decision": None, "outcome": "GO", **came})
 
     monkeypatch.setattr(ui, "ask", ask)
     go = lambda: asyncio.run(ui.steps_passed({"steps": {"trucks": "ok", "books": "ok"}}, {"trucks": 1, "books": 1}))  # noqa: E731

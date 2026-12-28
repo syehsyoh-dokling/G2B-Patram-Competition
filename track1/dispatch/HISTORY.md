@@ -19,7 +19,7 @@ Hard cases that must pass: exactly 200 or 400 km, last valid day, spaces in the 
 | `seven` | 42 | result of `workflow4.json` in the Playground itself: new papers, made after its last change (`FROZEN_seven.txt`) |
 | `gaps` | 18 | a paper is missing, a sheet is blank, the papers lie in another order, or there is a fourth page; read once (`FROZEN_gaps.txt`) |
 | `hidden` | 48 | the 48 clean trucks of `six` again, one important value covered, scratched out or replaced on each; read once (`FROZEN_hidden.txt`): Patram alone let 45 go, the workflow stopped all 48: all to a person with our evaluator, 44 to a person and 4 on HOLD with the formulas of the Playground |
-| [`pack`](pack/README.md) | 15 | **to try it yourself**: all 15 trucks cost 900 of the 1,000 credits of a new account |
+| [`pack`](pack/README.md) | 15 | **to try it yourself**: all 15 trucks cost 975 of the 1,000 credits of a new account |
 | `layoutdev` | 12 | three other layouts of each paper, used to build `workflow5.json` |
 | `layouts` | 30 | **result of `workflow5.json`**: the same three layouts with new values, companies and mixes; read once, after its last change (`FROZEN_layouts.txt`). Afterwards used to build `workflow6.json` |
 | `layouts2` | 60 | **result of `workflow6.json`**: new papers in the three layouts and in a fourth, form D, that no version had seen (seed 270311); read once, after its last change (`FROZEN_layouts2.txt`) |

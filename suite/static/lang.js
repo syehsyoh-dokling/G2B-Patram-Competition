@@ -175,7 +175,7 @@ function turned(node) {
   node.childNodes.forEach(turned);
 }
 function tongue() {  // the switch; it stands on the first page and in the menu
-  const set = to => () => { try { localStorage.setItem("g2b-language", to); } catch { /* counts for this page only */ } location.reload(); };
+  const set = to => () => { try { localStorage.setItem("g2b-language", to); } catch { /* counts for this page only */ } if (typeof HANDED !== "undefined" && HANDED.rows && HANDED.rows.some(r => r.file)) return toast("Submit or remove the documents first: a change of language loads the page again"); location.reload(); };
   return el("div", {class: "tongue", role: "group", "aria-label": "Language"}, [["en", "English"], ["hi", "हिन्दी"]].map(([k, t]) => el("button", {type: "button", lang: k, class: k === TONGUE.now ? "" : "quiet", "aria-pressed": String(k === TONGUE.now), onclick: set(k)}, t)));
 }
 if (TONGUE.now === "hi") {

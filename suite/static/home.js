@@ -65,7 +65,7 @@ async function pageInbox(turn) {
     const begin = module => guarded(async () => { const r = await call("start/" + x.id, {module, arrived: day.value || null}); location.hash = r.order ? "#/po/" + r.order : "#/tx/" + r.txn_id; });
     const ahead = guarded(async () => { location.hash = "#/tx/" + (await call("start/" + x.id, {ahead: true})).txn_id; });
     const p = wait.papers.find(y => y.id === x.id), here = p ? p.trucks : [];
-    const fits = [x.pages === 3 || x.pages === 4 ? "trucks" : null, ...(x.pages === 1 ? ["invoices", "books"] : []), "orders"].filter(Boolean);
+    const fits = [x.channel === "manual" ? ["Tax invoice", "E-way bill", "Lorry receipt"].every(k => x.kinds.includes(k)) && "trucks" : x.pages === 3 || x.pages === 4 ? "trucks" : null, ...(x.pages === 1 ? ["invoices", "books"] : []), "orders"].filter(Boolean);
     return el("li", {class: "letter" + (open ? "" : " old")},
       el("div", {class: "thumbs"}, Array.from({length: x.pages}, (_, k) => el("a", {href: `/api/inbox/v1/items/${x.id}/files/${k + 1}`, target: "_blank"}, el("img", {src: `/api/inbox/v1/items/${x.id}/files/${k + 1}`, alt: `Page ${k + 1}`, loading: "lazy"}), el("small", {}, x.kinds[k] || "")))),
       el("div", {}, el("h2", {}, x.subject || ({folder: "Papers in the folder", phone: "Papers from the phone", manual: "Papers from the driver"}[x.channel] || "No subject")), el("p", {class: "muted"}, (inside.includes(x.channel) ? `${names[x.channel]} ${x.name}, ` : `${names[x.channel]} from ${x.name ? x.name + ", " : ""}${x.sender}, `) + `${date(x.received)} ${x.received.slice(11, 16)}`),

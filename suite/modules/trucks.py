@@ -1,6 +1,6 @@
 """Module "trucks" (Track 1): tax invoice + e-way bill + lorry receipt -> GO, HOLD or PERSON.
 
-The truck stands at the buyer's gate. The papers are checked by the file that we submit for the Patram Playground, track1/dispatch/workflow6.json: the same 12 questions
+The truck stands at the buyer's gate. The papers are checked as in the workflow for the Patram Playground, track1/dispatch/workflow6.json (the submitted workflow7.json adds a look at a fourth page): the same 12 questions
 and the same rules (track1/dispatch/any_layout.py). A value that the looks leave open, or that would stop the truck, is asked for again by itself (track1/dispatch/third.py);
 suite/arrival.py adds the day of arrival. Then the repair engine (Z3) finds the cheapest repair of the papers, and Patram writes the
 note for the gate.
@@ -198,10 +198,10 @@ def public(i: int):
 
 
 @app.get("/v1/gate")
-def gate_list(limit: int = 300):
+def gate_list(limit: int = 300, record: int | None = None):
     """In short, for the go-ahead and for the log of arrivals: which truck, which papers, and what was decided."""
     out = []
-    for r in db.rows("SELECT * FROM records WHERE state='ready' ORDER BY id DESC LIMIT ?", (most(limit),)):
+    for r in db.rows("SELECT * FROM records WHERE state='ready' AND (? IS NULL OR id=?) ORDER BY id DESC LIMIT ?", (record, record, most(limit))):
         x = r["result"]
         if "read" not in x:  # a record of an older version must not stop the list for all others
             continue

@@ -1,7 +1,7 @@
 """Pictures that lie at a web address: the cloud of a gate camera, a network disk with a web page, or any web server that lists a folder.
 
 Two kinds of list are understood: JSON, {"pictures": [{"name": "...", "url": "...", "at": "2026-12-18T09:12:00"}]} or just a list of names, and the page
-that a web server makes of a folder. Only pictures on the same server are taken, nothing is followed to another one, and nothing is ever written there.
+that a web server makes of a folder. A new picture needs a new name or another time in the list. Only pictures on the same server are taken, nothing is followed to another one, and nothing is ever written there.
 """
 from __future__ import annotations
 
@@ -10,6 +10,7 @@ import ipaddress
 import json
 import re
 import socket
+import time
 from dataclasses import dataclass
 from urllib.parse import unquote, urljoin, urlsplit
 
@@ -51,6 +52,7 @@ def allowed(address: str) -> None:
 
 def fetch(address: str, most: int) -> bytes:
     allowed(address)
+    end = time.monotonic() + 20  # also for a server that sends a few bytes now and then
     try:
         with httpx.stream("GET", address, timeout=8, follow_redirects=False) as r:
             if r.status_code != 200:
@@ -58,6 +60,8 @@ def fetch(address: str, most: int) -> bytes:
             data = b""
             for part in r.iter_bytes():
                 data += part
+                if time.monotonic() > end:
+                    raise WebError("The address answers too slowly")
                 if len(data) > most:
                     raise WebError("What lies at this address is too large")
             return data
@@ -84,4 +88,4 @@ def pictures(address: str) -> list[Picture]:
         u = urlsplit(full)
         if (u.scheme, u.netloc) == (here.scheme, here.netloc) and "." + u.path.rsplit(".", 1)[-1].lower() in PICTURES:
             out.append(Picture(unquote(name.rsplit("/", 1)[-1])[:120], full, at if isinstance(at, str) and re.fullmatch(r"\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d", at) else None))
-    return sorted(out, key=lambda p: (p.at or "", p.name))
+    return sorted(out, key=lambda p: (p.at or "", [(int(x), "") if x.isdigit() else (0, x.lower()) for x in re.split(r"(\d+)", p.name)]))  # img_100 comes after img_99

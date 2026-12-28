@@ -9,7 +9,7 @@
 | **Live application** | **https://g2b.muwahid.org**, then the button **Demo only**. No account, no key, nothing to install |
 | **Video** | **https://youtu.be/6277zZ02pHo**, 3 minutes |
 | **Source code** | https://github.com/syehsyoh-dokling/G2B-Patram-Competition |
-| **Write-ups**, two pages each | [Track 1](writeup/TRACK1.pdf), [Track 2](writeup/TRACK2.pdf), [Track 3](writeup/TRACK3.pdf), [Track 4](writeup/TRACK4.pdf) |
+| **Write-ups**, two pages each | [**All tracks, the one we submit**](writeup/G2B.pdf), [Track 1](writeup/TRACK1.pdf), [Track 2](writeup/TRACK2.pdf), [Track 3](writeup/TRACK3.pdf), [Track 4](writeup/TRACK4.pdf) |
 | **Test results** | **https://g2b.muwahid.org/#/results**, without an account; or the button **Test results (demo only): see here** on the first page, or System Settings → Accuracy Results |
 | **Track 1 in the Playground** | import [`workflow7.json`](track1/dispatch/workflow7.json) and follow [this page](track1/dispatch/WALKTHROUGH.md) |
 
@@ -119,7 +119,7 @@ With your own papers, start with `--mode hosted` (your key) or `--mode own` (Pat
 
 1. **User Management → Users & Roles**, press **Create user**. Enter name and email.
 2. Choose what this person sees: **Everything (root)**, or **A role below root**: gate guard, warehouse supervisor, purchase desk, accountant, finance manager, transport manager, auditor. The right side shows the menu this person will get. With **Own choice of parts** you tick the parts of the company yourself.
-3. Only root and the finance manager may release payments. A gate guard sees nothing about money; an auditor sees all parts and changes nothing. The server refuses the rest, not only the menu.
+3. Only root and the finance manager may release payments. A gate guard sees the papers and trucks at the gate, but no books, no payments and not the mailbox itself; an auditor sees all parts and changes nothing. The server refuses the rest, not only the menu.
 4. G2B shows a code, once. Give it to the person yourself; G2B sends no mail. It works once, for 24 hours.
 5. The person opens the first page, presses **I have a code**, enters email and code, and chooses a password of at least 10 characters. That is the page **Your first login**.
 

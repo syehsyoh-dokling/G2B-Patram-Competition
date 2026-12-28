@@ -1442,8 +1442,14 @@ async def steps_passed(bill: dict, last: dict[str, int]) -> None:
             raise HTTPException(409, f"the step {name} has not passed for this purchase")
         if m in last and m not in said:
             raise HTTPException(409, f"the payment does not name the step {name} of this purchase")
-    if "trucks" in last and (await ask("trucks", "GET", f"v1/records/{last['trucks']}")).json()["arrived"] == AHEAD:
-        raise HTTPException(409, "The truck has not come yet. The payment follows when the gate has seen it")
+    if "trucks" in last:
+        if (await ask("trucks", "GET", f"v1/records/{last['trucks']}")).json()["arrived"] == AHEAD:
+            raise HTTPException(409, "The truck has not come yet. The payment follows when the gate has seen it")
+        flat = lambda x: re.sub(r"[^A-Z0-9]", "", str(x or "").upper())  # noqa: E731
+        for r in (await ask("trucks", "GET", f"v1/gate?record={last['trucks']}")).json():  # the GO of one truck does not pay the goods of another
+            for name, gate, paid in (("invoice", r["invoice"], bill.get("invoice_number")), ("seller", r["seller"], bill.get("supplier_gstin"))):
+                if gate and paid and flat(gate) != flat(paid):
+                    raise HTTPException(409, f"The truck papers of this purchase name another {name} ({gate}) than the bill ({paid})")
 
 
 async def as_in_the_books(txn: str, bill: dict, links: list[dict]) -> None:

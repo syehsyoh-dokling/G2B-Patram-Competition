@@ -50,9 +50,9 @@ Tested on synthetic papers, on real public documents, and on phone photos. The t
 | 4. 288 new bills: a wrong value got through | 87 | **7** |
 | 4. 73 faulty bills among them: stopped | does not check | **73** |
 
-"Let go" counts trucks with a problem; "seen before" means that an earlier version had read them. G2B never lets Patram decide, so "Patram alone" beside the web application got the three pages and all rules through the API. Patram alone can be made careful: with its own values and all rules it let only 1 of the 36 go, but it stopped 17 of 24 clean trucks. Our workflow in the Playground stopped 6 of 24. The 75 trucks ran there with `workflow6.json`: the same twelve looks and rules. `workflow7.json`, the one we submit, adds the thirteenth look. On 16 more trucks with a fourth page it stopped all 6 with a foreign paper and 3 of 10 good ones; the daily limit of the Playground kept us from running the 75 again.
+"Let go" counts trucks with a problem; "seen before" means that an earlier version had read them. G2B never lets Patram decide, so "Patram alone" beside the web application got the three pages and all rules through the API. Patram alone can be made careful: with its own values and all rules it let only 1 of the 36 go, but it stopped 17 of 24 clean trucks. Our workflow in the Playground stopped 6 of 24. The 75 trucks ran there with `workflow6.json`: the same twelve looks and rules. `workflow7.json`, the one we submit, adds the thirteenth look. On 16 more trucks with a fourth page it stopped all 6 with a foreign paper and 3 of 10 good ones; of the pack it ran trucks 1 to 7, 6 right and none let go, until the Playground's daily limit stopped the run.
 
-**Speed and cost.** Track 1 costs 65 credits for a truck in the Playground. For bills on one Tesla T4 in 4-bit: 1.78 pages a minute, median 28 seconds a page, 280 INR for 1,000 pages, and 98.1% of values right against 97.9% in FP16. That was measured on 36 bills with version 2 of the reader; for newer versions we estimate 45 seconds and 370 INR.
+**Speed and cost.** By hand, one person of our team needed 10 to 12 minutes for the three papers of a truck; Patram's looks at them take 15 to 39 seconds. Track 1 costs 65 credits for a truck in the Playground. For bills on one Tesla T4 in 4-bit: 1.78 pages a minute, median 28 seconds a page, 280 INR for 1,000 pages, and 98.1% of values right against 97.9% in FP16. That was measured on 36 bills with version 2 of the reader; for newer versions we estimate 45 seconds and 370 INR.
 
 ## Real Indian documents and phone photos
 
@@ -60,7 +60,7 @@ Most test papers are synthetic, because the rules forbid real PAN and bank data.
 
 | Test | Patram alone | Patram + orchestration |
 |---|---|---|
-| **Real:** 4 official circulars about trucks, 22 pages, Hindi and English, 30 questions | not run | 25 right, 2 wrong answers shown (first run) |
+| **Real:** 4 official circulars about trucks, 22 pages, Hindi and English, 30 questions | not run | 25 right, 2 wrong answers shown (first run; later versions 3) |
 | **Real form:** 3 filled e-way bills in the government's manual, 26 values | 18 right, 8 wrong | 16 accepted and right, 3 accepted and wrong, 7 to a person (first run) |
 | **Real:** 5 rulings of the Allahabad High Court, 30 values | 28 right | 30 right, after a repair made on the same five |
 | **Phone:** 18 casual photos of our synthetic papers on a laptop screen, 5 trucks | 124 of 125 values right at the first look | 5 of 5 decisions right |

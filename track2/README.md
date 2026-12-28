@@ -50,7 +50,7 @@ Hindi got "not found". The first try gave 10.
 ## How it works
 
 1. **Read.** Patram reads each page as Markdown, HTML and JSON. OpenCV cuts out tables and charts, and Patram reads each one again.
-2. **Link.** From page 1 Patram copies number, date and "replaces No. ...". Code follows the link, so the newest circular is used: right page first in 93% instead of 29%.
+2. **Link.** From page 1 Patram copies number, date and "replaces No. ...". Code follows the link, so the newest circular is used: right page first in 93% instead of 29% (14 questions).
 3. **Find.** Word search (BM25 in DuckDB) over whole pages. A Hindi question is asked in six ways, three must agree, and once more with a better translation: Patram sees the titles and table rows of the documents, and code reads the day, the hour and
    everyday words from the Hindi.
 4. **Answer.** Patram answers from the text of the best pages and quotes the words. DuckDB calculates over tables.

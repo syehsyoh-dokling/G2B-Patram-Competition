@@ -100,7 +100,7 @@ First run of every truck, 25 to 28 December 2026:
 | **`workflow6.json`**, `layouts2`: the 60 trucks above | **51 of 60** | **0 of 36** | **6 of 24** |
 | **`workflow6.json`**, `pack`: the 15 trucks to try yourself | **14 of 15** | **0 of 10** | **1 of 5** |
 | **`workflow7.json`**, `runs2`: 16 trucks with a fourth page | 12 of 16 | **0 of 6** | 3 of 10 |
-| `workflow7.json`, `pack`: trucks 1 to 7, then the limit for 24 hours was reached | 6 of 7 | 0 of 2 | 1 of 5 |
+| `workflow7.json`, `pack`: trucks 1 to 7; stopped there by the Playground's limit for 24 hours, not by an error | 6 of 7 | 0 of 2 | 1 of 5 |
 | Patram alone ([`patram_alone.json`](patram_alone.json)), `layouts2` | 30 of 60 | 22 of 36 | 4 of 24 |
 | Patram alone, `pack` | 7 of 15 | 8 of 10 | 0 of 5 |
 | `workflow5.json`, `layouts`: three other layouts | 24 of 30 | 0 of 18 | 5 of 12 |

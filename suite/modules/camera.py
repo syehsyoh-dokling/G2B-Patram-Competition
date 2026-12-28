@@ -186,28 +186,40 @@ def look_into(f: dict) -> None:
             except (HTTPException, ValueError):
                 bad += 1
             run("INSERT OR IGNORE INTO seen VALUES (?,?)", (f["id"], key))
-        said = f"{new} new" + (f", {bad} could not be read" if bad else "") if new or bad else "" if f["said"] and "new" in f["said"] else "Connected, no picture yet"
+        said = f"{new} new" + (f", {bad} could not be read" if bad else "") if new or bad else "" if f["said"] and "new" in f["said"] else "Connected" if paths else "Connected, no picture yet"
     except (folders.FolderError, OSError) as exc:
         said = str(exc) if isinstance(exc, folders.FolderError) else "The folder cannot be read"
     if said and said != f["said"]:
         run("UPDATE folders SET said=?, since=? WHERE id=?", (said, now(), f["id"]))
 
 
-def look_at(f: dict, first: bool = False) -> None:
+tries: dict[tuple, int] = {}
+
+
+def look_at(f: dict) -> None:
     """New pictures of a web address. The address is only read."""
     new = bad = 0
     try:
         found = weblist.pictures(f["address"])
-        for p in found[-20:]:
+        have = {r["key"] for r in rows("SELECT key FROM seen WHERE folder=?", (-f["id"],))}
+        if not have:  # just connected: only the newest ones are read
+            for p in found[:-20]:
+                run("INSERT OR IGNORE INTO seen VALUES (?,?)", (-f["id"], f"link:{p.key}"))
+            found = found[-20:]
+        for p in [p for p in found if f"link:{p.key}" not in have][:20]:
             key = f"link:{p.key}"
-            if rows("SELECT 1 FROM seen WHERE folder=? AND key=?", (-f["id"], key)):
-                continue
             try:
                 at = datetime.fromisoformat(p.at).timestamp() if p.at else time.time()
                 photo(p.name, weblist.fetch(p.address, MAX_BYTES), at, f["name"])
                 new += 1
+            except weblist.WebError:  # one missing picture must not hold up the others; it is tried three times
+                tries[f["id"], key] = tries.get((f["id"], key), 0) + 1
+                if tries[f["id"], key] < 3:
+                    continue
+                bad += 1
             except (HTTPException, ValueError, OSError):
                 bad += 1
+            tries.pop((f["id"], key), None)
             run("INSERT OR IGNORE INTO seen VALUES (?,?)", (-f["id"], key))
         said = f"{new} new" + (f", {bad} could not be read" if bad else "") if new or bad else f["said"] if f["said"] and "new" in f["said"] else "Connected"
     except weblist.WebError as exc:

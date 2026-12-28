@@ -29,14 +29,26 @@ Every row compares the same papers. **Passed** means the answer that was written
 | **G2B:** trucks new to it, half of the papers in another layout | 72 trucks | 34 passed; 17 of 48 let go ¹ | **68 passed; 0 of 48** let go | 94% |
 | **G2B:** the same pack ² | 15 trucks | 9 passed; 0 of 10 let go ¹ | **15 passed; 0 of 10** let go | 100% |
 | **G2B:** every truck that ever ran in the Playground ² | 283 trucks | 141 passed; 25 of 176 let go ¹ | **280 passed; 0 of 176** let go | 99% |
-| **G2B:** 96 trucks drawn to be hard | 96 trucks | not tested | **84 passed; 1 of 44** let go | 88% |
+| **G2B:** 96 trucks drawn to be hard ³ | 96 trucks | not tested | **84 passed; 1 of 44** let go | 88% |
 | **G2B:** from the truck to the payment, three runs | 120 purchases | not tested | **120 passed; 0 of 54** problem purchases paid | 100% |
 | **G2B:** 40 purchases with the troubles the organisers name | 40 purchases | 0 of 19 good ones paid, 0 of 21 bad ones | **17 of 19** good ones paid, **0 of 21** bad ones | 95% |
 
 ¹ Patram alone got the same pages and all rules through the hosted API: G2B itself never lets Patram decide.
 ² Seen, all or most, while we built G2B: these rows show equal treatment, not fresh accuracy. The 72 trucks were new.
+³ Two sets of 48. At its first reading the older set let one more go, through a mistake of ours that is corrected: 2 of 44 at first sight.
 
-In the Playground, Patram alone had all three pages and all rules in one Extract block ([`patram_alone.json`](track1/dispatch/patram_alone.json)); ours was [`workflow6.json`](track1/dispatch/workflow6.json). We submit [`workflow7.json`](track1/dispatch/workflow7.json): the same twelve looks and rules, and a look at the pages behind the three papers. On 16 more trucks with a fourth page it stopped all 6 with a foreign paper and 3 of 10 good ones; the Playground's daily limit kept us from running the 75 again. **Tracks 2, 3 and 4 were not tested in the Playground,** neither alone nor with orchestration: they are programs, and their results stand in the steps below.
+**Real documents and phone photos.** Not only our own drawings: these came from Indian authorities or through a phone camera. They ran through the API and our application, not in the Playground.
+
+| Test | Patram alone | Patram + orchestration |
+|---|---|---|
+| **Real:** 4 official circulars about trucks, 22 pages, Hindi and English, 30 questions | not run | 25 right, 2 wrong shown (first run; later versions 3) |
+| **Real form:** 3 filled e-way bills in the government's manual, 26 values | 18 right, 8 wrong | 16 accepted and right, 3 accepted and wrong, 7 to a person (first run) |
+| **Real:** 5 rulings of the Allahabad High Court, 30 values | 28 right | 30 right, after a repair made on the same five |
+| **Phone:** 18 casual photos of our papers on a laptop screen, 5 trucks | 124 of 125 values right | 5 of 5 decisions right |
+
+**Time.** One person of our team needed about 4 minutes to check one paper by hand, and 10 to 12 minutes for the three papers of a truck. Patram's looks at the same three papers take [15 to 39 seconds](#time-and-cost-of-one-truck).
+
+In the Playground, Patram alone had all three pages and all rules in one Extract block ([`patram_alone.json`](track1/dispatch/patram_alone.json)); ours was [`workflow6.json`](track1/dispatch/workflow6.json). We submit [`workflow7.json`](track1/dispatch/workflow7.json): the same twelve looks and rules, and a look at the pages behind the three papers. On 16 more trucks with a fourth page it stopped all 6 with a foreign paper and 3 of 10 good ones; **of the pack for the jury it ran trucks 1 to 7: 6 right, neither of the 2 problem trucks let go. There the run was stopped by the Playground's daily limit** ("That is the limit for 24 hours"), not by an error of the workflow; trucks 8 to 15 and the 60 have not run with it. **Tracks 2, 3 and 4 were not tested in the Playground,** neither alone nor with orchestration: they are programs, and their results stand in the steps below.
 
 ## The process, step by step, with its results
 
@@ -205,7 +217,7 @@ All 18 steps, and which of them are new: [details](DETAILS.md#one-delivery-from-
 - **Online, nothing to install:** https://g2b.muwahid.org, button **Demo only**. In English or Hindi (menu, forms and the most used words).
 - **All test results, case by case, without an account:** https://g2b.muwahid.org/#/results
 - **How to use it,** from the address and the login to a paid purchase: [`WALKTHROUGH.md`](WALKTHROUGH.md).
-- **The workflow in the Playground,** three trucks with pictures: [`track1/dispatch/WALKTHROUGH.md`](track1/dispatch/WALKTHROUGH.md). The [pack of 15 trucks](track1/dispatch/pack/README.md) costs 900 of the 1,000 credits of a new account; its expected answers were written before any paper was read.
+- **The workflow in the Playground,** three trucks with pictures: [`track1/dispatch/WALKTHROUGH.md`](track1/dispatch/WALKTHROUGH.md). The [pack of 15 trucks](track1/dispatch/pack/README.md) costs 975 of the 1,000 credits of a new account; its expected answers were written before any paper was read.
 - **On your computer,** without a key or a GPU:
 
 ```bash
@@ -251,7 +263,7 @@ The official form is clearly harder than ours: in the first run 3 of its 26 valu
 | In the Playground | 65 credits: 13 looks at 5 credits; the rules are free |
 | Hosted API, 11 looks one after another (`workflow4.json`, one look less) | 15 to 39 seconds (median of three sets, waiting for the network and the server included; `python track1/dispatch/timing.py`) |
 | Your own GPU (Tesla T4, 4-bit) | **not measured for this workflow.** Our estimate is about 2 minutes and 1 INR: 12 looks x 11.5 seconds, the average time of a question in [Track 4](track4/DETAILS.md#speed-and-cost-on-a-stated-gpu), at 30 INR an hour |
-| By hand | about 2 to 4 minutes a paper, so 6 to 12 minutes for the three papers of a truck. This is the rough figure of one person of our team, not of a dispatch clerk. We found no published number |
+| By hand | about 4 minutes for one paper, 10 to 12 minutes for the three papers of a truck. One person of our team tried it; a dispatch clerk may be faster or slower. We found no published number |
 
 ## Why it matters
 
@@ -270,7 +282,7 @@ These are published cases. We have not interviewed clerks, and we do not know ho
 - **A number with the same digit several times in a row** is Patram's weak spot: 1118 is easily read as 118 or 11118. One receipt with a digit too many passed as right. A second problem truck passed the same day through a mistake of ours, which is corrected.
 - **Pages behind the papers.** `workflow7.json` looks at pages 4 to 8 and calls a person if a paper of another truck lies there. It sometimes takes a harmless weighment slip for a lorry receipt: 2 of 10 good trucks.
 - **The app on a phone** is built and can be installed, but we have not tried it on a real phone at a real gate.
-- **No users yet.** We do not know how many minutes a clerk needs for a truck today. In the runs from truck to payment the person was played by a program.
+- **No users yet.** The time by hand comes from one person of our team, not from a clerk at work. In the runs from truck to payment the person was played by a program.
 - **Not run yet:** the CORD-v2 benchmark of Track 3.
 - **Weaker spots:** Hindi bills (4 of 60 with a wrong date or shop name taken as sure, no wrong amount) and hard questions about documents (12 of 66 without a right answer, 11 of them with none).
 - **Languages:** documents are read best in English and Hindi. Questions in Gujarati, Tamil, Bengali, Telugu and Kannada were 7 of 12 right at first; after a repair 20 of 20 new ones, but only about bills and terms like ours.

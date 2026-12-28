@@ -16,7 +16,7 @@ import tempfile
 import threading
 import time
 from contextlib import asynccontextmanager
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
 from typing import Annotated, Literal
 from urllib.parse import quote, unquote, urlsplit
@@ -28,7 +28,7 @@ from fastapi.responses import FileResponse, Response
 from pydantic import BaseModel, Field
 
 from suite import anything, folders, mail_in, outside, pairing
-from suite.common import MAX_BYTES, MAX_PAGES, NotInDemo, data_folder, guard, masked, now, patram, to_images, to_pages
+from suite.common import MAX_BYTES, MAX_PAGES, NotInDemo, data_folder, guard, masked, now, patram, to_images, to_pages, today
 
 FOLDER = data_folder("inbox")
 RULE = {"start": False, "known": [], "bills": "invoices", "wait": True, "ahead": False, "minutes": 30, "days": 7}
@@ -255,7 +255,7 @@ def sort_brought(r: dict) -> None:
     missing = [BROUGHT[k] for k in ("INVOICE", "EWAY", "LORRY") if k not in kinds]
     try:
         _generate = _generate or patram()
-        for k in order:
+        for k in range(1, len(kinds) + 1):  # the other papers as well: a second lorry receipt must not stay unseen
             seen = mail_in.kind_of(_generate(file(i, k), mail_in.QUESTION, 12))
             if seen in ("INVOICE", "EWAY", "LORRY", "TRUCK") and seen != kinds[k - 1]:
                 other.append(f"Page {k} was given as {BROUGHT[kinds[k - 1]]}, Patram takes it for {BROUGHT[seen]}")
@@ -653,12 +653,17 @@ def manual(files: list[UploadFile], kinds: Annotated[list[str], Form()], vehicle
         if len(to_images([one])) != 1:
             raise HTTPException(422, f"{BROUGHT[k]}: this file has more than one page. Hand in one page for each paper")
     number_ = re.sub(r"[^A-Z0-9]", "", vehicle.upper())
-    at = now()
-    if day and day <= at[:10]:
-        at = day + at[10:]
+    at, came, late = now(), date.fromisoformat(day) if day else today(), ""
+    if not 0 <= (today() - came).days <= 7:
+        raise HTTPException(422, "The day of arrival can be today or one of the last seven days")
+    if came != today():  # said openly: the validity of the e-way bill hangs on this day
+        late = f", handed in {(today() - came).days} days later"
+    at = came.isoformat() + at[10:]
     key = secrets.token_hex(8)
-    put({"id": 0, "kind": "manual"}, "manual", mail_in.Letter(key, "gate", unquote(x_by) or "Gate desk", f"Truck {number_}" if number_ else "Papers handed in at the gate", at, got), kinds)
-    i = rows("SELECT MAX(id) AS i FROM items WHERE channel='manual'")[0]["i"]
+    x = mail_in.Letter(key, "gate", unquote(x_by) or "Gate desk", (f"Truck {number_}" if number_ else "Papers handed in at the gate") + late, at, got)
+    with lock:  # nobody else's papers may come between the two lines
+        put({"id": 0, "kind": "manual"}, "manual", x, kinds)
+        i = rows("SELECT MAX(id) AS i FROM items WHERE channel='manual'")[0]["i"]
     return item(i)
 
 
@@ -704,11 +709,14 @@ def claim(i: int, k: Kind):
     module = k.module or x["module"]
     if not module:
         raise HTTPException(422, "say what these papers are")
-    if not (3 <= (len(x["order"]) if module == x["module"] else x["pages"]) <= 4 if module == "trucks" else module == "orders" or x["pages"] == 1):
+    known_order = module == x["module"] or module == "trucks" and x["channel"] == "manual"  # a person named each page
+    if known_order and x["channel"] == "manual" and module == "trucks" and (missing := [BROUGHT[m] for m in ("INVOICE", "EWAY", "LORRY") if BROUGHT[m] not in x["kinds"]]):
+        raise HTTPException(422, "Missing: " + ", ".join(missing) + ". Hand in all three papers together")
+    if not (3 <= (len(x["order"]) if known_order else x["pages"]) <= 4 if module == "trucks" else module == "orders" or x["pages"] == 1):
         raise HTTPException(422, "The gate needs three papers, and a picture of the truck if there is one" if module == "trucks" else "This step takes one page")
     if not run("UPDATE items SET state='starting' WHERE id=? AND state IN ('ready','unclear')", (i,)).rowcount:
         raise HTTPException(409, "these papers were taken already")
-    return {**x, "module": module, "order": x["order"] if module == x["module"] else list(range(1, x["pages"] + 1))}
+    return {**x, "module": module, "order": x["order"] if known_order else list(range(1, x["pages"] + 1))}
 
 
 @app.post("/v1/items/{i}/started")

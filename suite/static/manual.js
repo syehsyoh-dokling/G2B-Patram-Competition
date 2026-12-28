@@ -9,7 +9,7 @@ const HANDED = {rows: null, vehicle: ""};  // what is chosen stays when the page
 function manualForm() {
   HANDED.rows = HANDED.rows || [{kind: "", file: null}];
   const list = el("ol", {class: "brought"}), say = el("p", {class: "muted", role: "status"}), send = el("button", {}, "Submit to the Document Inbox"), more = el("button", {type: "button", class: "quiet"}, "Add another document");
-  const day = el("input", {type: "date", value: TODAY, max: TODAY, "aria-label": "Day of arrival"}), vehicle = el("input", {type: "text", maxlength: 20, value: HANDED.vehicle, placeholder: "MH 19 DA 2278", "aria-label": "Number of the truck", oninput: ev => { HANDED.vehicle = ev.target.value; }});
+  const day = el("input", {type: "date", value: TODAY, max: TODAY, min: new Date(Date.parse(TODAY) - 7 * 864e5).toISOString().slice(0, 10), "aria-label": "Day of arrival"}), vehicle = el("input", {type: "text", maxlength: 20, value: HANDED.vehicle, placeholder: "MH 19 DA 2278", "aria-label": "Number of the truck", oninput: ev => { HANDED.vehicle = ev.target.value; }});
   const show = () => {
     const rows = HANDED.rows, taken = rows.map(r => r.kind);
     list.replaceChildren(...rows.map((r, i) => {

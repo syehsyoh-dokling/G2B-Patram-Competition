@@ -93,7 +93,7 @@ The organisers give no test papers for trucks, and the rules forbid real PAN and
 | 126 trucks, 378 papers | we, synthetic | 99.2% of values right at the first look; 85 of 126 decisions | 126 of 126 decisions |
 | 120 GST invoices | somebody else, public, also synthetic | 69.2% of decisions | 95.0% |
 | **3 filled e-way bills** in the official user manual (NIC), with NIC's test entries | **the government's system** | 18 of 26 values right, 8 wrong | first run: 16 accepted and right, 3 accepted and wrong, 7 to a person |
-| **4 official circulars** about trucks, 22 pages, Hindi and English | **Indian authorities** | not run | 19 of 24 answers right; 6 of 6 questions without an answer handled; 2 wrong answers shown in 30 |
+| **4 official circulars** about trucks, 22 pages, Hindi and English | **Indian authorities** | not run | 19 of 24 answers right; 6 of 6 questions without an answer handled; 2 wrong answers shown in 30 at the first run, 3 with the later versions |
 | **5 court rulings** about e-way bills | **Allahabad High Court** | 28 of 30 values | 30 of 30 on the same five, after a repair |
 | 5 public reports, 20 questions | European Union (ViDoRe V3) | | no better than plain OCR text |
 
@@ -204,7 +204,7 @@ One idea everywhere: **Patram copies what is printed, code does every check and 
 | Track | Folder | What it does | Main result on pages not used for building |
 |---|---|---|---|
 | 1 Playground | [`track1/dispatch`](track1/dispatch/README.md) | invoice + e-way bill + lorry receipt: may the truck leave? | see above |
-| 2 Documents | [`track2`](track2/README.md) | answers questions about circulars and names the page | wrong answers shown fall from 28% (plain OCR text) to 6%, with the right page cited; 72% of 80 answerable questions right, against 52%. Newest system on 66 new, harder questions, many with rules or in Hindi: 54 right and 1 wrong shown, the system before it 49 and 7. On 66 questions of a public benchmark, clean and worn pages: no gain over OCR. On four real circulars about trucks, two of them with Hindi pages: 19 of 24 right, 2 wrong answers shown in 30 |
+| 2 Documents | [`track2`](track2/README.md) | answers questions about circulars and names the page | wrong answers shown fall from 28% (plain OCR text) to 6%, with the right page cited; 72% of 80 answerable questions right, against 52%. Newest system on 66 new, harder questions, many with rules or in Hindi: 54 right and 1 wrong shown, the system before it 49 and 7. On 66 questions of a public benchmark, clean and worn pages: no gain over OCR. On four real circulars about trucks, two of them with Hindi pages: 19 of 24 right, 2 wrong answers shown in 30 at the first run, 3 with the later versions |
 | 3 Zero silent errors | [`track3`](track3/README.md) | GST invoice: approve, flag or review, a status for every value | 400 new invoices on 26 and 27 December: 2 of 212 wrong ones approved, 176 of 188 correct ones approved without a person, 8 of 9,549 values accepted and wrong (Patram alone: 589). All 1,060 invoices so far: 3 of 430 wrong ones approved |
 | 4 Built for Bharat | [`track4`](track4/README.md) | supplier bills to a purchase register for a small shop | a wrong value got through on 7 of 288 new bills, 5 of them among the 60 in Hindi; Patram alone: 87. After a repair, on 60 newer Hindi bills: 4, where the older version let 10 through. All 73 faulty bills were stopped, 185 of 215 correct ones needed nobody. On one Tesla T4 in 4-bit: 1.8 pages a minute, 280 INR for 1,000 pages, measured before the latest version, which asks more |
 
@@ -237,7 +237,7 @@ The shared code is in [`engines`](engines/__init__.py).
 ## Repeat the results
 
 Every raw answer of Patram is saved, so the tables can be made again without the model. Each track README has the command to read the pages again.
-On 26 December 2026 we ran all of these without a key and none failed. We compared the numbers of Track 1 with the tables again; those of the other tracks were compared on 24 and 25 December.
+On 26 December 2026 we ran all of these that existed then without a key and none failed; those of `workflow6.json`, `workflow7.json` and the later sets ran on 27 and 28 December. We compared the numbers of Track 1 with the tables again; those of the other tracks were compared on 24 and 25 December.
 `track2/evaluate.py` takes one to two minutes, the tests about four, the others a few seconds. One test file is skipped: it belongs to the first design and needs `requirements.txt`.
 
 ```bash
@@ -305,7 +305,7 @@ all 193 values of 10 invoices, and the same decision for all 10 trucks we compar
 
 - **Mostly synthetic papers.** The public and real documents we tested are listed [above](#4-synthetic-papers-beside-public-and-real-ones): few, and none of them is a full set of truck papers. We have not tested real handwritten or crumpled papers.
 - **Track 1 is not never wrong.** On the 210 older trucks it was built on, 6 decisions are still wrong; none of them lets a problem truck go.
-- **No users yet.** We have not interviewed users, and do not know how many minutes a clerk needs for a truck today.
+- **No users yet.** We have not interviewed users. By hand, one person of our team needed about 4 minutes for a paper and 10 to 12 for the three papers of a truck; a clerk may differ.
 - **Pictures of trucks** are stored on the computer that runs G2B. The program does not upload them to a cloud.
 - **Transport payment is new and little tested:** one run of 40 trucks to the sandbox bank (all right), and before it 60 drawn lorry receipts that gave 58 right answers and no wrong payment; 2 good ones went to a person because the route was read in two ways. Patram's first look with the same rules got all 60, so the second look brought nothing here. The amount on the transport company's own bill is typed by a person, the weight is the one printed on the lorry receipt, and GST on transport is not worked out.
 - **The accounts for a truck company, a distributor and operations are new:** they have our own tests with invented figures and no user yet. Uploaded income and expenses are money that has already moved; money still to be paid goes through the checks before payment. GST on transport that the customer has to pay to the state (reverse charge) is not worked out. For these bills we tried the reading of the lorry receipt only with saved answers of Patram. One installation serves one company.

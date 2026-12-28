@@ -51,14 +51,14 @@ if "role" not in {r["name"] for r in db.execute("PRAGMA table_info(phones)")}:  
 if "parts" not in {r["name"] for r in db.execute("PRAGMA table_info(people)")}:  # since there is more than one kind of account; whoever was there before is root
     db.executescript("ALTER TABLE people ADD COLUMN parts TEXT NOT NULL DEFAULT '*'; ALTER TABLE people ADD COLUMN pays INTEGER NOT NULL DEFAULT 1; ALTER TABLE people ADD COLUMN code BLOB; ALTER TABLE people ADD COLUMN until REAL;"
                      "ALTER TABLE sessions ADD COLUMN parts TEXT NOT NULL DEFAULT '*';")
-ROLES = {"transport": "Transport: driver, truck owner, manager", "staff": "Company: gate guard, purchase desk", "shop": "Shop: business owner"}
 if "job" not in {r["name"] for r in db.execute("PRAGMA table_info(people)")}:  # since there are roles
     db.execute("ALTER TABLE people ADD COLUMN job TEXT NOT NULL DEFAULT ''")
     db.commit()
 GATE_WORK = {"trucks", "truck", "transactions", "inbox", "camera", "passes", "start", "waiting", "arrive", "arrivals", "arrivals.csv"}
+GATE_INBOX = re.compile(r"/api/inbox/v1/(items|manual|phone|rule|sources)(/|$)")  # not the search in the mailbox, and not the papers that others uploaded
 # role -> its name, what it does, the parts it sees, whether it releases payments; opens: only these addresses; pages: only these pages of the menu; reads: changes nothing
 JOBS = {
-    "gate": {"name": "Gate guard", "does": "Papers and trucks at the gate, nothing about money", "parts": ["goods"], "pays": False, "opens": GATE_WORK, "pages": ["inbox", "gate", "passes", "arrivals", "camera"]},
+    "gate": {"name": "Gate guard", "does": "Papers and trucks at the gate, no books and no payments", "parts": ["goods"], "pays": False, "opens": GATE_WORK, "pages": ["inbox", "gate", "passes", "arrivals", "camera"]},
     "store": {"name": "Warehouse supervisor", "does": "The gate, and which orders are still open", "parts": ["goods"], "pays": False, "opens": GATE_WORK | {"orders", "po", "library"}, "pages": ["po", "inbox", "gate", "passes", "arrivals", "camera", "archive", "library"]},
     "purchase": {"name": "Purchase desk", "does": "Orders, vendors, invoices; prepares payments", "parts": ["goods"], "pays": False},
     "accounts": {"name": "Accountant", "does": "Books and running costs; prepares payments", "parts": ["goods", "office"], "pays": False},
@@ -137,7 +137,7 @@ def who(key: str | None) -> dict | None:
     with lock:
         r = db.execute("SELECT s.email, s.name, COALESCE(p.parts, s.parts) AS parts, COALESCE(p.pays, s.parts='*' OR s.email='visitor') AS pays, COALESCE(p.job,'') AS job, p.email IS NOT NULL AS known FROM sessions s LEFT JOIN people p ON p.email=s.email WHERE s.key=? AND s.until>?",
                        (hashlib.sha256(key.encode()).hexdigest(), time.time())).fetchone()  # what a person may do is looked up each time, so a change counts at once
-    if r and not r["known"] and r["email"] not in (DEMO, VISITOR):  # root removed this account, perhaps while it was logging in
+    if r and not r["known"] and not (r["email"] in (DEMO, VISITOR) and demo()):  # root removed this account, perhaps while it was logging in, or the demo is over
         return None
     return {"email": r["email"], "name": r["name"], "root": r["parts"] == "*", "parts": list(PARTS) if r["parts"] == "*" else r["parts"].split(","), "pays": bool(r["pays"]),
             **({"job": r["job"], "job_name": JOBS[r["job"]]["name"], "pages": JOBS[r["job"]].get("pages")} if r["job"] in JOBS and r["parts"] != "*" else {}),
@@ -317,7 +317,9 @@ def may(who: dict, method: str, path: str) -> str:
     job = JOBS.get(who.get("job") or "", {})
     if job.get("opens") and first not in job["opens"]:
         return f"This does not belong to the role {job['name']}"
-    if job.get("reads") and method not in ("GET", "HEAD") and not path.startswith("/api/transactions/"):  # the page writes there how far a purchase is, whoever looks at it
+    if job.get("opens") and (first == "inbox" and not GATE_INBOX.match(path) or method not in ("GET", "HEAD") and first not in GATE_WORK):
+        return f"This does not belong to the role {job['name']}"
+    if job.get("reads") and method not in ("GET", "HEAD") and path != "/api/transactions/v1/status":  # the page writes there how far a purchase is, whoever looks at it
         return "This role looks at everything and changes nothing"
     if first in EACH_PART:
         return ""

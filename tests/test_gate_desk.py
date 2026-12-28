@@ -1,4 +1,5 @@
 """Papers handed in at the gate, pictures from a web address, the roles below root, and the words in Hindi. No network and no key."""
+import asyncio
 import http.server
 import importlib
 import io
@@ -25,6 +26,7 @@ PAPERS = [("INVOICE", "gate_paper_invoice.png"), ("EWAY", "gate_paper_eway.png")
 def inbox(tmp_path, monkeypatch):
     monkeypatch.setenv("SUITE_DATA", str(tmp_path))
     monkeypatch.setenv("SUITE_MODE", "hosted")
+    monkeypatch.setenv("SUITE_TODAY", "2026-12-18")
     monkeypatch.delenv("SUITE_TOKEN", raising=False)
     sys.modules.pop("suite.modules.inbox", None)
     m = importlib.import_module("suite.modules.inbox")
@@ -52,7 +54,7 @@ def test_the_papers_of_a_driver_stand_among_the_letters(inbox):
     assert r.status_code == 201, r.text
     x = sorted_(m, r.json()["id"])
     assert (x["state"], x["module"], x["order"], x["pages"]) == ("ready", "trucks", [2, 4, 1], 4)  # the order of the gate, whatever order the person chose; the slip stays outside
-    assert x["channel"] == "manual" and x["known"] and x["name"] == "Lata Vasava" and x["subject"] == "Truck MH19DA2278" and x["received"].startswith("2026-12-11")
+    assert x["channel"] == "manual" and x["known"] and x["name"] == "Lata Vasava" and x["subject"] == "Truck MH19DA2278, handed in 7 days later" and x["received"].startswith("2026-12-11")
     assert web.get("/v1/items").json()[0]["id"] == x["id"]
     assert web.post(f"/v1/items/{x['id']}/claim", json={}).json()["order"] == [2, 4, 1]
 
@@ -178,3 +180,97 @@ def test_every_name_in_the_menu_has_a_hindi_word():
     names = [x.replace("&amp;", "&").strip() for x in re.findall(r">([A-Z][^<>]+?) ?<(?:/a|b class=.num)", menu.split('<nav')[1].split("</nav>")[0])]
     assert len(names) > 35 and not [n for n in names if f'"{n}": "' not in words]
     assert re.search("[\u0900-\u097f]", words)
+
+
+# ---------------------------------------------------------------- what a review found on 28 December 2026
+def test_the_order_is_kept_and_a_paper_that_is_missing_cannot_be_started(inbox):
+    m, web = inbox
+    i = hand_in(web, [PAPERS[2], PAPERS[0], PAPERS[1]]).json()["id"]
+    m._generate = lambda *_: "INVOICE"
+    assert sorted_(m, i)["state"] == "unclear"
+    assert web.post(f"/v1/items/{i}/claim", json={"module": "trucks"}).json()["order"] == [2, 3, 1]
+    i = hand_in(web, [PAPERS[0], PAPERS[1], ("SLIP", "gate_1.jpg")]).json()["id"]
+    sorted_(m, i)
+    r = web.post(f"/v1/items/{i}/claim", json={"module": "trucks"})
+    assert r.status_code == 422 and "Lorry receipt" in r.json()["detail"]
+
+
+def test_a_second_lorry_receipt_called_another_paper_is_seen(inbox):
+    m, web = inbox
+    i = hand_in(web, [*PAPERS, ("MORE", PAPERS[2][1])]).json()["id"]
+    m._generate = lambda path, *_: ("INVOICE", "EWAY", "LORRY", "LORRY")[int(path.stem[-1]) - 1]
+    x = sorted_(m, i)
+    assert x["state"] == "unclear" and "Page 4 was given as Another paper, Patram takes it for Lorry receipt" in x["why"]
+
+
+def test_the_day_of_arrival_cannot_go_far_back(inbox):
+    _, web = inbox
+    assert hand_in(web, PAPERS, day="2026-12-10").status_code == 422 and hand_in(web, PAPERS, day="2026-12-19").status_code == 422
+    assert hand_in(web, PAPERS, day="2026-12-16").json()["subject"].endswith("handed in 2 days later")
+
+
+def test_one_missing_picture_does_not_hold_up_the_others(tmp_path, monkeypatch, disk):
+    folder, at = disk
+    monkeypatch.setenv("SUITE_DATA", str(tmp_path))
+    monkeypatch.delenv("SUITE_TOKEN", raising=False)
+    sys.modules.pop("suite.modules.camera", None)
+    m = importlib.import_module("suite.modules.camera")
+    web, count = TestClient(m.app), lambda: len(m.rows("SELECT * FROM sightings"))
+    Image.new("RGB", (400, 300)).save(folder / "b.jpg")
+    (folder / "l.json").write_text(json.dumps(["gone.jpg", "b.jpg"]))
+    i = web.post("/v1/links", json={"address": at + "l.json"}).json()["id"]
+    for _ in range(4):
+        m.look_at(m.one("links", i))
+    assert count() == 1 and len(m.rows("SELECT * FROM seen")) == 2
+    web.post(f"/v1/links/{i}/remove")
+    (folder / "l.json").unlink(), (folder / "b.jpg").unlink()
+    for n in range(70, 100):
+        Image.new("RGB", (40, 30)).save(folder / f"img_{n}.jpg")
+    i = web.post("/v1/links", json={"address": at}).json()["id"]
+    m.look_at(m.one("links", i))
+    assert count() == 21  # the newest twenty
+    Image.new("RGB", (40, 30)).save(folder / "img_100.jpg")
+    m.look_at(m.one("links", i))
+    assert count() == 22
+    m.db.close()
+    sys.modules.pop("suite.modules.camera", None)
+
+
+@pytest.mark.parametrize("job, method, path", [
+    ("gate", "GET", "/api/inbox/v1/search/1"), ("gate", "GET", "/api/inbox/v1/search/1/file"), ("gate", "GET", "/api/inbox/v1/anything"), ("store", "GET", "/api/inbox/v1/anything"),
+    ("audit", "POST", "/api/transactions/v1/transactions"), ("audit", "POST", "/api/transactions/v1/transactions/TX-000001/links"),
+    ("store", "POST", "/api/orders/v1/orders/1/close"), ("store", "POST", "/api/library/v1/documents/1/remove")])
+def test_holes_that_are_closed(job, method, path):
+    assert accounts.may(person(job), method, path)
+
+
+def test_a_demo_login_ends_with_the_demo(monkeypatch):
+    monkeypatch.setattr(accounts, "ON", True)
+    monkeypatch.setenv("SUITE_MODE", "demo")
+    key = accounts.enter_demo()
+    assert accounts.who(key)["root"]
+    monkeypatch.setenv("SUITE_MODE", "hosted")
+    assert accounts.who(key) is None
+
+
+def test_the_go_of_another_truck_pays_nothing(monkeypatch):
+    from suite.modules import ui
+
+    class R:
+        def __init__(self, x):
+            self.x = x
+
+        def json(self):
+            return self.x
+
+    async def ask(module, method, path, **_):
+        return R([{"invoice": "OTHER-999", "seller": None}] if "gate" in path else {"arrived": "2026-12-18"})
+
+    async def fine(*_):
+        return True
+    monkeypatch.setattr(ui, "ask", ask)
+    monkeypatch.setattr(ui, "passed", fine)
+    pay = lambda number: asyncio.run(ui.steps_passed({"steps": {"trucks": "ok"}, "invoice_number": number}, {"trucks": 2}))  # noqa: E731
+    with pytest.raises(HTTPException, match="another invoice"):
+        pay("SYN/1")
+    pay("other 999")
