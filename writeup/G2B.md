@@ -17,7 +17,7 @@ Goods move on paper. A truck arrives with a tax invoice, an e-way bill and a lor
 
 When the papers of a truck enter our application, the purchase gets one ID, for example `TX-000001`. Every later step writes to the same ID, so each payment can be traced back to its papers.
 
-| Step, under the same ID | Question | What happens |
+| Same ID | Question | What happens |
 |---|---|---|
 | **Track 1: the entry** | May this truck leave? | The three papers must agree. The answer is GO, HOLD with the reason, or PERSON |
 | **Track 2: the archive** | What was agreed? | Contracts, price memos and circulars answer in English and Hindi and show the page. The papers of the truck are kept here too |
@@ -33,7 +33,7 @@ One PDF of a truck goes in; every step is a block. **Patram copies**, it never d
 
 ## Results: Patram alone, and with our orchestration
 
-Tested on synthetic papers, on real public documents, and on phone photos. The trucks ran in the [BharatGen Playground](https://playground.bharatgen.com/) and in our web application [g2b.muwahid.org](https://g2b.muwahid.org). The expected answers of the synthetic tests were written down before anything was read.
+Tested on synthetic papers, on real public documents, and on phone photos. The trucks ran in the [BharatGen Playground](https://playground.bharatgen.com/) and in our web application [g2b.muwahid.org](https://g2b.muwahid.org). Expected answers were fixed before the synthetic tests.
 
 | Track and test, synthetic papers | Patram alone | Patram + orchestration |
 |---|---|---|
