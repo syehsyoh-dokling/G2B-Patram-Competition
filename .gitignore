@@ -44,7 +44,7 @@ mobile/build/
 *.p12
 track2/transport/pdf/
 track2/transport/pages/
-track2/transport/cache.jsonl
+track2/transport/cache*.jsonl
 suite/rulings/pdf/
 track2/benchmark/*/pages_worn/
 track2/own/
