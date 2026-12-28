@@ -104,3 +104,9 @@ def test_the_questions_about_a_truck_are_understood_in_both_languages():
     want = ["valid_until", "vehicle_number", "grand_total"]
     for k in (1, 2):
         assert [words.one_value(x[k].format(n="SYN/26-27/7267")) for x in library.OF_A_TRUCK] == [("SYN/26-27/7267", w) for w in want]
+
+
+def test_a_long_question_is_shown_in_full(lib):
+    q = "What does Sagar Goods Carriers charge for one tonne from Madhya Pradesh to Gujarat?"
+    db = sys.modules["suite.modules.library"].db
+    assert len(q) > 80 and db.one(db.add(q, []))["name"] == q

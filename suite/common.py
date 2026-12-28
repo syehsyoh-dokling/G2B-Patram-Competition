@@ -196,7 +196,7 @@ class Records:
 
     def add(self, name: str, pages: list[bytes], arrived: str | None = None, more: list[bytes] = ()) -> int:
         with self.lock:
-            i = self.run("INSERT INTO records (created, name, pages, arrived, state) VALUES (?,?,?,?,'new')", (now(), name[:80], len(pages), arrived)).lastrowid
+            i = self.run("INSERT INTO records (created, name, pages, arrived, state) VALUES (?,?,?,?,'new')", (now(), name[:80] if pages else name, len(pages), arrived)).lastrowid
             for k, data in enumerate(pages, 1):
                 self.page(i, k).write_bytes(data)
             for k, data in enumerate(more, len(pages) + 1):
