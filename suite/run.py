@@ -67,6 +67,7 @@ def main() -> None:
     ap.add_argument("--port", type=int, default=8100, help="the first of sixteen ports, e.g. 8200 if another program uses 8100 to 8115")
     ap.add_argument("--public", metavar="ADDRESS", help="for a server: the https address that people open, such as https://g2b.example.org. A web server in front of G2B, on the same computer, "
                     "passes that address on to this port. Other addresses are refused; the first account and the demo need the start code that is printed here")
+    ap.add_argument("--api", metavar="ADDRESS", help="with --public: a second https address, such as https://api-g2b.example.org, that answers other programs with a key and nothing else")
     ap.add_argument("--phone", action="store_true", help="also answer phones with the G2B app in the same network. The page then asks everybody for the login; the other modules stay closed to the network")
     ap.add_argument("--phone-open", action="store_true", help="only for a test at home, together with --phone: a phone in the same network joins without a code. Anybody in that network can then send pictures and see the newest trucks")
     a = ap.parse_args()
@@ -85,6 +86,9 @@ def main() -> None:
         if a.no_login or a.phone_open or a.phone:
             sys.exit("--public does not go together with --no-login, --phone or --phone-open")
         phone = [f"https://{at.netloc}"]
+    api = urlparse((a.api or "").rstrip("/"))
+    if a.api and (not a.public or api.scheme != "https" or not api.hostname or api.path or api.hostname == at.hostname):
+        sys.exit("--api needs --public, and an https address of its own")
     names = a.only or list(MODULES)
     data = Path(a.data).resolve() if a.data else ROOT / "suite" / "data" / (a.mode or "demo")
     placement.moved(data)
@@ -96,7 +100,7 @@ def main() -> None:
         placement.save(data, now)
     env = {**os.environ, "PYTHONPATH": str(ROOT), "PYTHONUTF8": "1", "SUITE_DATA": str(data), **placement.environment(now, a.day), "SUITE_DAY": a.day or "",
            "SUITE_LOGIN": "off" if a.no_login else os.environ.get("SUITE_LOGIN", "on"), **({"SUITE_SAMPLES": "1"} if a.samples else {}), "SUITE_SCENARIOS": "1" if a.scenarios else "", "SUITE_CAN_CHANGE": "" if a.only else "1", "SUITE_TOKEN": "" if a.only else secrets.token_hex(24),
-           "SUITE_PHONE": ",".join(phone), "SUITE_PHONE_OPEN": "1" if a.phone_open else "", "SUITE_PUBLIC": phone[0] if a.public else "", "SUITE_START_CODE": code, "SUITE_HOSTS": at.hostname if a.public else ",".join([os.environ.get("SUITE_HOSTS") or "127.0.0.1,localhost", *(x.split("//")[1].split(":")[0] for x in phone)]),
+           "SUITE_PHONE": ",".join(phone), "SUITE_PHONE_OPEN": "1" if a.phone_open else "", "SUITE_PUBLIC": phone[0] if a.public else "", "SUITE_START_CODE": code, "SUITE_API_HOST": api.hostname or "", "SUITE_HOSTS": ",".join(x for x in (at.hostname, api.hostname) if x) if a.public else ",".join([os.environ.get("SUITE_HOSTS") or "127.0.0.1,localhost", *(x.split("//")[1].split(":")[0] for x in phone)]),
            "SUITE_BANK": a.bank, "BANK_URL": f"http://127.0.0.1:{MODULES['bank']}", "PATRAM_BASE_URL": f"http://127.0.0.1:{MODULES['patram']}/v1",
            "SUITE_MODULES": json.dumps({n: f"http://127.0.0.1:{p}" for n, p in MODULES.items() if n != "ui"})}
     busy = [n for n in names if n != "ui" and up(MODULES[n])]

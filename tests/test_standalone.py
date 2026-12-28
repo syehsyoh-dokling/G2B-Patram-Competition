@@ -92,6 +92,29 @@ def test_a_stranger_cannot_make_the_first_account_of_a_server(server):
         assert c.get("/api/front").json()["who"] and c.post("/api/demo", json={"start": "right-code"}).status_code == 403
 
 
+def test_the_address_for_programs_answers_nothing_else(server, monkeypatch):
+    monkeypatch.setenv("SUITE_API_HOST", "api.example.org")
+    with server("own") as c:
+        c.app  # the hosts are read at the start
+        sys.modules["suite.modules.ui"].HOSTS.add("api.example.org")
+        h = {"host": "api.example.org"}
+        assert [c.get(p, headers=h).status_code for p in ("/", "/api/front", "/api/people", "/static/app.js")] == [404] * 4
+        assert c.post("/api/setup", json={}, headers=h).status_code == 404 and c.get("/api/purchase-orders/1", headers=h).status_code == 401
+
+
+def test_the_other_program_hands_the_key_on_and_keeps_nothing(monkeypatch):
+    import httpx
+    from suite import external_app
+
+    seen = []
+    monkeypatch.setattr(external_app.httpx, "request", lambda way, url, **k: seen.append((way, url, k["headers"])) or httpx.Response(401, json={"detail": "This key is not known"}))
+    with TestClient(external_app.make("https://api.example.org", {"testserver"})) as c:
+        assert c.get("/").status_code == 200 and c.get("/", headers={"host": "x.example"}).status_code == 403
+        assert c.post("/send", data={"kind": "po"}, headers={"x-key": "g2b_wrong"}).status_code == 401 and c.get("/state/3", headers={"x-key": "g2b_wrong"}).status_code == 401
+        assert c.post("/send", data={"kind": "other"}, headers={"x-key": "k"}).status_code == 422
+    assert [s[:2] for s in seen] == [("POST", "https://api.example.org/api/purchase-orders"), ("GET", "https://api.example.org/api/purchase-orders/3")] and seen[0][2] == {"Authorization": "Bearer g2b_wrong"}
+
+
 def test_the_demo_on_a_server_asks_for_the_code(server):
     with server("demo") as c:
         assert c.post("/api/demo").status_code == 403 and c.post("/api/demo", json={"part": "goods", "start": "x"}).status_code == 403

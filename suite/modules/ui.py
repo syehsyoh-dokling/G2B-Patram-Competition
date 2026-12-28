@@ -57,6 +57,7 @@ PHONE = [x for x in os.environ.get("SUITE_PHONE", "").split(",") if x]  # addres
 OPEN = {"/", "/api/front", "/api/login", "/api/setup", "/api/demo", "/api/join"}  # without an account
 SHOWN = ("/api/simulations/", "/api/evidence/")  # the papers of the test results: drawn, and only those of the two lists. GET only
 COOKIE = "g2b_session"
+API_HOST = os.environ.get("SUITE_API_HOST", "")  # an address of its own for other programs
 ONLINE, START = os.environ.get("SUITE_PUBLIC", ""), os.environ.get("SUITE_START_CODE", "")  # on a server: the https address, and the code for the first account or the demo
 MAX_BODY = 45_000_000
 client = httpx.AsyncClient(timeout=300)
@@ -80,6 +81,8 @@ async def only_this_page(request: Request, call_next):
     # Another web page open in the same browser must not be able to read or change anything here.
     if request.url.hostname not in HOSTS:
         return JSONResponse({"detail": "wrong host"}, 403)
+    if API_HOST and request.url.hostname == API_HOST and not re.fullmatch(r"/api/(documents|purchase-orders)(/.*)?", path):
+        return JSONResponse({"detail": "This address is for other programs: /api/purchase-orders and /api/documents, each with a key"}, 404)
     if path == "/hooks/google":  # the way back from Google carries no cookie; its state proves that it was started here
         return await call_next(request)
     mark = "x-bills" if path.startswith("/books/") else "x-suite"

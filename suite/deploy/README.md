@@ -21,6 +21,16 @@ Keys: `suite/data/keys/`, one file for each, or environment variables of the sam
 
 What `--public` does: only your domain is answered, the login cookie travels over https only, and nobody can make the first account or enter the demo without the start code. The sixteen parts listen on this computer only; Caddy is the one door.
 
+## Addresses
+
+| Address | What answers | |
+|---|---|---|
+| `g2b.example.org` | the application | needed |
+| `api-g2b.example.org` | only `/api/purchase-orders` and `/api/documents`, each with a program key | optional: add `--api https://api-g2b.example.org` to the command in `g2b.service` |
+| `external-g2b.example.org` | [`suite/external_app.py`](../external_app.py), a small program of somebody else, to test a key: it hands over a purchase order and asks what became of it | optional |
+
+With Cloudflare Tunnel the server needs no open port and no Caddy: [`cloudflared.yml`](cloudflared.yml).
+
 With Docker instead: `SUITE_TOKEN=... G2B_DOMAIN=g2b.example.org SUITE_MODE=hosted SUITE_TODAY= SUITE_START_CODE=... PATRAM_API_KEY=... docker compose -f suite/compose.yml --profile online up -d`. We checked this file with `docker compose config` only and have not built the image.
 
 Moving the data: copy the folder. G2B sees at its start that it stands in another place and changes its own paths.

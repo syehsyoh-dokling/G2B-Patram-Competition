@@ -1,0 +1,11 @@
+# With Cloudflare Tunnel instead of Caddy: the server opens no port at all.
+#   cloudflared tunnel --config suite/deploy/cloudflared.yml --credentials-file suite/data/keys/cloudflare_tunnel_g2b.json run g2b
+tunnel: g2b
+ingress:
+  - hostname: g2b.example.org            # the application
+    service: http://127.0.0.1:8100
+  - hostname: api-g2b.example.org        # the same program; under this name only the calls with a program key are answered
+    service: http://127.0.0.1:8100
+  - hostname: external-g2b.example.org   # suite/external_app.py: another program, to test a key
+    service: http://127.0.0.1:8190
+  - service: http_status:404
