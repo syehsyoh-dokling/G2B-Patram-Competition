@@ -1,0 +1,8 @@
+case_id,decision,why
+pack_01,Marked for human review,All 12 digits of the e-way bill number were read on the lorry receipt
+pack_02,Passes every check,
+pack_03,Passes every check,
+pack_04,Passes every check,
+pack_05,Passes every check,
+pack_06,Does not pass,Same vehicle on e-way bill and lorry receipt
+pack_07,Does not pass,Dispatched on or before the last valid day

@@ -35,7 +35,7 @@ Every row compares the same papers. **Passed** means the answer that was written
 ¹ Patram alone got the same pages and all rules through the hosted API: G2B itself never lets Patram decide.
 ² Most of these were seen while we built G2B, so the row shows equal treatment, not fresh accuracy.
 
-In the Playground, Patram alone had all three pages and all rules in one Extract block ([`patram_alone.json`](track1/dispatch/patram_alone.json)); our workflow is [`workflow6.json`](track1/dispatch/workflow6.json). **Tracks 2, 3 and 4 were not tested in the Playground,** neither alone nor with orchestration: they are programs, and their results stand in the steps below.
+In the Playground, Patram alone had all three pages and all rules in one Extract block ([`patram_alone.json`](track1/dispatch/patram_alone.json)); ours was [`workflow6.json`](track1/dispatch/workflow6.json). We submit [`workflow7.json`](track1/dispatch/workflow7.json): the same twelve looks and rules, and a look at the pages behind the three papers. On 16 more trucks with a fourth page it stopped all 6 with a foreign paper and 3 of 10 good ones; the Playground's daily limit kept us from running the 75 again. **Tracks 2, 3 and 4 were not tested in the Playground,** neither alone nor with orchestration: they are programs, and their results stand in the steps below.
 
 ## The process, step by step, with its results
 
@@ -71,14 +71,14 @@ Patram reads invoice, e-way bill and lorry receipt; rules compare them: GO, HOLD
 
 | | Patram alone, best of three ways of asking | Patram + orchestration |
 |---|---|---|
-| **60 trucks, papers in other layouts**, `workflow6.json`, the one we submit, through the API | 36 right, 1 of 36 problem trucks let go, 17 of 24 clean ones stopped | **53 right, 0 of 36 let go, 5 of 24 stopped** |
+| **60 trucks, papers in other layouts**, `workflow6.json`, through the API | 36 right, 1 of 36 problem trucks let go, 17 of 24 clean ones stopped | **53 right, 0 of 36 let go, 5 of 24 stopped** |
 | The same 60 in the BharatGen Playground itself | 30 right, **22 of 36 let go**, 4 of 24 stopped (one way of asking) | **51 right, 0 of 36 let go, 6 of 24 stopped** |
 | The [pack of 15 trucks](track1/dispatch/pack/README.md) in the Playground | 7 right, 8 of 10 let go, 0 of 5 stopped | **14 right, 0 of 10 let go, 1 of 5 stopped** |
 | 75 trucks in the Playground, `workflow4.json`, one layout | not run there | 74 right, 0 of 52 let go, 1 of 23 stopped |
 | 504 trucks at the gate of the application, one layout, read once before by an older version | not run | 497 right, 0 of 312 let go, 3 of 192 stopped |
 | [48 trucks drawn to be hard](track1/dispatch/HISTORY.md#96-trucks-drawn-to-be-hard-28-december-2026) | not run | 40 right, **1 of 24 let go**, 6 of 24 stopped |
 
-**Progress:** `workflow4.json` was right on every truck of one layout, but on only 15 of 30 in other layouts. `workflow5.json` had 28 of 30 through the API and 24 of 30 in the Playground. `workflow6.json` is the one we submit. All 60 trucks and the pack of 15 have now run with it in the Playground.
+**Progress:** `workflow4.json` was right on every truck of one layout, but on only 15 of 30 in other layouts. `workflow5.json` had 28 of 30 through the API and 24 of 30 in the Playground. With `workflow6.json` all 60 trucks and the pack of 15 ran in the Playground. `workflow7.json`, the one we submit, also sees a foreign paper behind page 3.
 With 0 of 36, the true share let go is below about 10%, not zero.
 
 ### 4. The truck at the gate (Track 1)
@@ -228,8 +228,8 @@ The demo replays answers that Patram gave for the sample papers; everything afte
 
 | Track | Asked for | In this repository |
 |---|---|---|
-| 1 | the workflow file | [`track1/dispatch/workflow6.json`](track1/dispatch/workflow6.json) |
-| all | write-up of at most two pages | [Track 1](writeup/TRACK1.pdf), [Track 2](writeup/TRACK2.pdf), [Track 3](writeup/TRACK3.pdf), [Track 4](writeup/TRACK4.pdf) |
+| 1 | the workflow file | [`track1/dispatch/workflow7.json`](track1/dispatch/workflow7.json) |
+| all | write-up of at most two pages | [All four tracks together](writeup/G2B.pdf), [Track 1](writeup/TRACK1.pdf), [Track 2](writeup/TRACK2.pdf), [Track 3](writeup/TRACK3.pdf), [Track 4](writeup/TRACK4.pdf) |
 | 1 | at least 15 test cases, with the expected outcome written before the run | [15 trucks as PDF](track1/dispatch/pack/README.md) with [`expected.csv`](track1/dispatch/pack/expected.csv) |
 | 1 | a results table | [in the Playground itself](track1/dispatch/README.md#in-the-playground-itself), with the version of the workflow beside every run |
 | 2 | a system that answers with page citations, a public benchmark, another way of reading | [`track2/README.md`](track2/README.md), [public benchmark](track2/README.md#a-public-benchmark), plain OCR as the other way |
@@ -245,7 +245,7 @@ The official form is clearly harder than ours: in the first run 3 of its 26 valu
 
 | | |
 |---|---|
-| In the Playground | 60 credits: 12 looks at 5 credits; the rules are free |
+| In the Playground | 65 credits: 13 looks at 5 credits; the rules are free |
 | Hosted API, 11 looks one after another (`workflow4.json`, one look less) | 15 to 39 seconds (median of three sets, waiting for the network and the server included; `python track1/dispatch/timing.py`) |
 | Your own GPU (Tesla T4, 4-bit) | **not measured for this workflow.** Our estimate is about 2 minutes and 1 INR: 12 looks x 11.5 seconds, the average time of a question in [Track 4](track4/DETAILS.md#speed-and-cost-on-a-stated-gpu), at 30 INR an hour |
 | By hand | about 2 to 4 minutes a paper, so 6 to 12 minutes for the three papers of a truck. This is the rough figure of one person of our team, not of a dispatch clerk. We found no published number |
@@ -265,7 +265,7 @@ These are published cases. We have not interviewed clerks, and we do not know ho
 
 - **Mostly synthetic papers.** We have not tested printed papers photographed with a phone, or a full set of real truck papers with handwriting and stamps.
 - **A number with the same digit several times in a row** is Patram's weak spot: 1118 is easily read as 118 or 11118. One receipt with a digit too many passed as right. A second problem truck passed the same day through a mistake of ours, which is corrected.
-- **A fourth page.** The Playground workflow reads pages 1 to 3 only. In a test with saved answers it let 8 of 8 trucks go that carried a paper of another truck on page 4. The application reads up to three pages more and sends such a truck to a person.
+- **Pages behind the papers.** `workflow7.json` looks at pages 4 to 8 and calls a person if a paper of another truck lies there. It sometimes takes a harmless weighment slip for a lorry receipt: 2 of 10 good trucks.
 - **The app on a phone** is built and can be installed, but we have not tried it on a real phone at a real gate.
 - **No users yet.** We do not know how many minutes a clerk needs for a truck today. In the runs from truck to payment the person was played by a program.
 - **Not run yet:** the CORD-v2 benchmark of Track 3.

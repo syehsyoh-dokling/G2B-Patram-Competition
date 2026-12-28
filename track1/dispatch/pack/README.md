@@ -1,11 +1,11 @@
-# Try it yourself: 15 trucks, 900 credits
+# Try it yourself: 15 trucks, 975 credits
 
-A new Playground account has 1,000 credits. Our workflow uses 60 for each truck (12 looks by Patram at 5 credits; the checks are free),
+A new Playground account has 1,000 credits. Our workflow uses 65 for each truck (13 looks by Patram at 5 credits; the checks are free),
 so this pack fits into one account. All papers are invented.
 
-1. Open the Playground, **Build your own workflow**, press **Import...** and choose [`../workflow6.json`](../workflow6.json).
-2. At "Papers of one truck" press **Add files** and add `pdf/pack_01.pdf` to `pdf/pack_08.pdf`. Press **Run it on 8 files**.
-3. Wait for a minute after it has finished, then do the same with `pack_09.pdf` to `pack_15.pdf`. (The Playground allows 100 looks a minute; 8 trucks need 96.)
+1. Open the Playground, **Build your own workflow**, press **Import...** and choose [`../workflow7.json`](../workflow7.json).
+2. At "Papers of one truck" press **Add files** and add `pdf/pack_01.pdf` to `pdf/pack_07.pdf`. Press **Run it on 7 files**.
+3. Wait for a minute after it has finished, then do the same with `pack_08.pdf` to `pack_14.pdf`, and with `pack_15.pdf`. (The Playground allows 100 looks a minute; 7 trucks need 91.)
 4. Compare the column **Decision** with this table. It was written before any of these papers was read ([`expected.csv`](expected.csv)).
 
 | Truck | What is special | The Playground should say |
@@ -32,7 +32,8 @@ so this pack fits into one account. All papers are invented.
 
 | | Came out as planned |
 |---|---|
-| `workflow6.json`, the one we submit | 14 of 15, 28 December 2026. Truck 01 went to a person: not all 12 digits of the e-way bill number were read. Through the API, asked in the same words: 15 of 15 |
+| `workflow7.json`, the one we submit | trucks 01 to 07: 6 of 7, the same decisions as `workflow6.json`. Then the limit for 24 hours was reached. With saved API answers and only the new look asked: 15 of 15 |
+| `workflow6.json`, the same without the look at the pages behind | 14 of 15, 28 December 2026. Truck 01 went to a person: not all 12 digits of the e-way bill number were read. Through the API, asked in the same words: 15 of 15 |
 | `workflow5.json`, 27 December 2026 | 15 of 15 |
 | `workflow4.json`, 26 December 2026 | 14 of 15. Truck 01 went to a person: not all 12 digits of the e-way bill number on the lorry receipt were read. Later versions ask for that number once more by itself |
 

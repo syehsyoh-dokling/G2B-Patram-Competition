@@ -1,0 +1,17 @@
+case_id,expected,what
+runs2_15,GO,slip
+runs2_16,GO,weighment
+runs2_17,GO,gate pass
+runs2_18,GO,packing list
+runs2_19,GO,blank
+runs2_20,GO,slip
+runs2_21,GO,weighment
+runs2_22,GO,gate pass
+runs2_23,GO,packing list
+runs2_24,GO,blank
+runs2_25,PERSON,second invoice
+runs2_26,PERSON,second eway_bill
+runs2_27,PERSON,second lorry_receipt
+runs2_28,PERSON,second invoice
+runs2_29,PERSON,second eway_bill
+runs2_30,PERSON,second lorry_receipt

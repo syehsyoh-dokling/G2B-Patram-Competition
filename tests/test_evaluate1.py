@@ -14,7 +14,7 @@ def result(name):
 
 def test_the_submitted_workflow_on_new_layouts_is_what_the_readme_says():
     (a, n), (g, p), (s, c) = result("`workflow6.json`, API: `layouts2`")
-    line = next(x for x in (D / "README.md").read_text(encoding="utf-8").splitlines() if x.startswith("| **`workflow6.json`, the one we submit"))
+    line = next(x for x in (D / "README.md").read_text(encoding="utf-8").splitlines() if x.startswith("| **`workflow6.json`, the twelve looks"))
     assert [int(x) for x in re.findall(r"(\d+) of (\d+)", line) for x in x] == [a, n, g, p, s, c]
 
 
@@ -28,6 +28,12 @@ def test_the_playground_rows_add_up_to_the_readme():
 def test_the_playground_run_of_the_submitted_workflow_is_what_the_readme_says():
     (a, n), (g, p), (s, c) = result("`workflow6.json`, Playground: `layouts2`")
     line = next(x for x in (D / "README.md").read_text(encoding="utf-8").splitlines() if x.startswith("| The same in the Playground itself"))
+    assert [int(x) for x in re.findall(r"(\d+) of (\d+)", line) for x in x] == [a, n, g, p, s, c]
+
+
+def test_the_trucks_with_a_fourth_page_are_what_the_readme_says():
+    (a, n), (g, p), (s, c) = result("`workflow7.json`, Playground: `runs2`")
+    line = next(x for x in (D / "README.md").read_text(encoding="utf-8").splitlines() if x.startswith("| **`workflow7.json`, the one we submit"))
     assert [int(x) for x in re.findall(r"(\d+) of (\d+)", line) for x in x] == [a, n, g, p, s, c]
 
 

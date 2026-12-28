@@ -4,11 +4,14 @@
 
 | | Right decision | Problem trucks let go | Clean trucks stopped |
 |---|---|---|---|
-| **`workflow6.json`, the one we submit:** 60 new trucks, papers in other layouts, through the API | **53 of 60** | **0 of 36** | 5 of 24 |
+| **`workflow6.json`, the twelve looks of the one we submit:** 60 new trucks, papers in other layouts, through the API | **53 of 60** | **0 of 36** | 5 of 24 |
 | The same in the Playground itself, all 60 | 51 of 60 | 0 of 36 | 6 of 24 |
 | Patram alone in the Playground itself, the same 60 | 30 of 60 | 22 of 36 | 4 of 24 |
 | Patram alone on the same 60 trucks, the best of three ways of asking | 36 of 60 | 1 of 36 | 17 of 24 |
 | `workflow4.json`, an older version: 75 new trucks in the Playground itself, one layout | 74 of 75 | 0 of 52 | 1 of 23 |
+| **`workflow7.json`, the one we submit:** 16 other trucks with a fourth page, in the Playground | 12 of 16 | **0 of 6** | 3 of 10 |
+
+`workflow7.json` asks the same twelve questions and has the same rules, and one look more at the pages behind the three papers. The Playground's limit for 24 hours ended this run after 23 trucks, so the 60 trucks have not run with it there.
 
 All papers are drawn by us; none is a real printed paper.
 
@@ -34,9 +37,9 @@ Three papers travel with a truck in India: the seller's tax invoice, the e-way b
 
 ## Try it in the Playground
 
-1. Build your own workflow, Import: `workflow6.json`.
-2. **Add files**: one PDF per truck, page 1 invoice, page 2 e-way bill, page 3 lorry receipt. At most 8 at once, because 100 calls a minute is the limit. After about 83 trucks in 24 hours it answered "That is the limit for 24 hours".
-3. A truck costs 60 credits. The [pack of 15 trucks](pack/README.md) costs 900 of the 1,000 credits of a new account and lists the expected answers.
+1. Build your own workflow, Import: `workflow7.json`.
+2. **Add files**: one PDF per truck, page 1 invoice, page 2 e-way bill, page 3 lorry receipt; other pages may follow. At most 7 at once, because 100 calls a minute is the limit. After about 83 trucks in 24 hours it answered "That is the limit for 24 hours".
+3. A truck costs 65 credits. The [pack of 15 trucks](pack/README.md) costs 975 of the 1,000 credits of a new account and lists the expected answers.
 
 Three examples with pictures: [`WALKTHROUGH.md`](WALKTHROUGH.md).
 
@@ -44,9 +47,10 @@ Three examples with pictures: [`WALKTHROUGH.md`](WALKTHROUGH.md).
 
 | Block | What it does |
 |---|---|
-| Papers of one truck | one PDF with three pages |
+| Papers of one truck | one PDF: three papers, and up to five pages more |
 | 9 x Extract | Patram copies the values of each page three times, with differently worded questions, and says if a value is struck out or covered |
 | 3 x Extract "codes only" | the codes and numbers of each paper once more, without the rest of the page |
+| Extract "Pages behind the three papers" | what lies on pages 4 to 8. An invoice, e-way bill or lorry receipt of another truck calls a person; a slip or an empty sheet does not |
 | Check "Which reading counts" | the value that two looks share. For GSTINs, bill numbers and vehicle numbers another paper of the truck can settle a doubt |
 | Check "Can the reading be trusted?" | looks agree, codes have their full length, nothing altered, right kind of paper. If one look finds no answer, two others that agree still count |
 | Check "Do the papers agree?" | 16 rules: same vehicle, invoice number, bill number, GSTINs, value, date and packages; GSTIN check digit; validity against distance; truck leaves within the validity; 180 days |
@@ -95,6 +99,8 @@ First run of every truck, 25 to 28 December 2026:
 |---|---|---|---|
 | **`workflow6.json`**, `layouts2`: the 60 trucks above | **51 of 60** | **0 of 36** | **6 of 24** |
 | **`workflow6.json`**, `pack`: the 15 trucks to try yourself | **14 of 15** | **0 of 10** | **1 of 5** |
+| **`workflow7.json`**, `runs2`: 16 trucks with a fourth page | 12 of 16 | **0 of 6** | 3 of 10 |
+| `workflow7.json`, `pack`: trucks 1 to 7, then the limit for 24 hours was reached | 6 of 7 | 0 of 2 | 1 of 5 |
 | Patram alone ([`patram_alone.json`](patram_alone.json)), `layouts2` | 30 of 60 | 22 of 36 | 4 of 24 |
 | Patram alone, `pack` | 7 of 15 | 8 of 10 | 0 of 5 |
 | `workflow5.json`, `layouts`: three other layouts | 24 of 30 | 0 of 18 | 5 of 12 |
@@ -149,7 +155,7 @@ python track1/dispatch/run_cases.py --set layouts2 --flow workflow6.json --out m
 - **We drew all layouts ourselves.** A form that is new to the workflow often sends a clean truck to a person, see above. A form we did not draw is not tested, except for [three official e-way bills](HISTORY.md#three-e-way-bills-from-the-governments-own-manual): 17 of 26 values right, 2 wrong, 7 to a person, with a step that only the application has.
 - **No printed papers yet.** Photos taken casually with a phone camera are read well too: 18 photos of our sheets on a laptop screen gave the right decision for 5 of 5 trucks.
 - 100% on a set does not mean never wrong. `workflow4.json` had all 126 trucks of one layout right and then only 15 of 30 in other layouts.
-- **Pages behind the third are not read by the workflow.** On the 48 hard trucks of 28 December, scored with the saved answers, `workflow6.json` had 31 right and let 8 of 20 problem trucks go: all 8 carried a paper of another truck on page 4 (`results/results_gate_runs.json`). The application reads up to three more pages and sent all 8 to a person. In the Playground, upload the three papers only.
+- **Pages behind the third** were not read by `workflow6.json`: on the 48 hard trucks of 28 December, scored with the saved answers, it let 8 of 20 problem trucks go, and all 8 carried a paper of another truck on page 4 (`results/results_gate_runs.json`). `workflow7.json` lets none of them go (`page4_test.py`: only the new look was asked). In the Playground it stopped all 6 of 6 on other trucks. The price: a weighment slip of a weighbridge without the word "slip" was taken for a lorry receipt twice, so 2 good trucks went to a person. Pages behind the eighth are not read.
 - If a page is missing the Playground reads page 1 again, so the title of every paper is checked.
 - The rules are summarised for a demonstration; check them against the current law.
 

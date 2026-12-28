@@ -19,6 +19,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 API, PLAY = "run_cases.py", "score_playground.py"
 JOBS = [  # name in the table, script, arguments
+    ("`workflow7.json`, Playground: `runs2`, trucks with a fourth page, first run", PLAY, "--set runs2 --version 7"),
+    ("`workflow7.json`, new look through the API, the rest saved", "page4_test.py", ""),
     ("`workflow6.json`, Playground: `layouts2`, new trucks, first run", PLAY, "--set layouts2 --version 6"),
     ("`workflow6.json`, Playground: `pack`, first run", PLAY, "--set pack --version 6"),
     ("Patram alone, Playground: `layouts2`, first run", PLAY, "--set layouts2 --alone"),

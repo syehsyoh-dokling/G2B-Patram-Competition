@@ -33,6 +33,20 @@ Hard cases that must pass: exactly 200 or 400 km, last valid day, spaces in the 
 
 ## Results
 
+### From `workflow6.json` to `workflow7.json`, 28 December 2026
+
+`workflow6.json` reads pages 1 to 3, so a paper of another truck on page 4 went unseen. `workflow7.json` adds one Extract block for pages 4 to 8 and one rule. Nothing else changed (`tests/test_workflow7.py`). A PDF with three pages has no page 4; the Playground then reads page 1 again, and the truck's own invoice is known by its number.
+
+| | `workflow6.json` | `workflow7.json` |
+|---|---|---|
+| `runs`, 48 hard trucks, saved answers and the new look through the API: right | 31 | **39** |
+| the same: problem trucks let go | 8 of 20 | **0 of 20** |
+| the same: clean trucks stopped | 4 of 28 | 4 of 28 |
+| `layouts2`, 60 trucks, the same way: right, let go | 53, 0 of 36 | 53, 0 of 36 |
+| `pack`, 15 trucks, the same way: right, let go | 15, 0 of 10 | 15, 0 of 10 |
+
+**In the Playground**, frozen before (`FROZEN_page4.txt`), 16 trucks of `runs2` with a fourth page: 12 right, **0 of 6 foreign papers let go**, 3 of 10 good trucks stopped. Two of these had a weighment slip headed only with the name of the weighbridge, which Patram called a lorry receipt; on the third, not all 12 digits of a number were read. One of the six was held for such a number and named the foreign paper as well. Two trucks were run again because the Playground had answered "busy". After seven trucks of the pack it answered "That is the limit for 24 hours". So all 60 trucks of `layouts2` have run there with `workflow6.json` only.
+
 ### From `workflow5.json` to `workflow6.json`, 27 December 2026
 
 `workflow5.json` ran in the Playground for the first time on the 30 trucks of `layouts`: **24 right, 0 of 18 let go, 5 of 12 clean trucks stopped.** The API had said 28 right. The six wrong trucks got the same six decisions in a second run. Why:

@@ -2,7 +2,7 @@
 
 **G2B, Verify Prior to Pay. Three papers of a goods truck in, one answer out: GO, HOLD or PERSON.**
 
-Code: https://github.com/syehsyoh-dokling/G2B-Patram-Competition (`track1/dispatch/workflow6.json`). Demo: https://g2b.muwahid.org, button "Demo only". Video, 3 minutes: https://youtu.be/6277zZ02pHo. Live test results: https://g2b.muwahid.org/#/results
+Code: https://github.com/syehsyoh-dokling/G2B-Patram-Competition (`track1/dispatch/workflow7.json`). Demo: https://g2b.muwahid.org, button "Demo only". Video, 3 minutes: https://youtu.be/6277zZ02pHo. Live test results: https://g2b.muwahid.org/#/results
 
 ## One application for all four tracks
 
@@ -20,12 +20,12 @@ The check is for companies that buy or send goods. It is not one of the 18 templ
 
 ## The workflow
 
-One PDF with three pages goes in. Every step is a block of the Playground.
+One PDF of a truck goes in. Every step is a block of the Playground.
 
-1. **Patram copies.** Nine Extract blocks read each paper three times, with the questions worded differently. Patram also says if a value is struck out or covered. Three more blocks read only the long codes. That makes 12 looks at a truck.
+1. **Patram copies.** Nine Extract blocks read each paper three times, with the questions worded differently. Patram also says if a value is struck out or covered. Three more blocks read only the long codes. A thirteenth look asks what lies on the pages behind the three papers.
 2. **A value counts only if two looks agree.** For GSTINs, bill numbers and vehicle numbers, another paper of the same truck can settle a doubt.
 3. **Sixteen rules compare the papers:** vehicle, invoice number, bill number, GSTINs and their check digits, value, dates, packages, and validity against distance.
-4. **The answer.** GO: the papers agree. HOLD: two papers contradict each other, and the rule is named. PERSON: a value is covered, altered, missing or not certain.
+4. **The answer.** GO: the papers agree. HOLD: two papers contradict each other, and the rule is named. PERSON: a value is covered, altered, missing or not certain, or a paper of another truck lies behind the three.
 
 Patram never decides and never calculates.
 
@@ -43,11 +43,12 @@ The expected answer of every truck was written down before anything was read. **
 | The same 60 in the Playground: Patram alone, all rules given | 30 of 60 | 22 of 36 | 4 of 24 |
 | **In the Playground, the pack of 15 trucks: `workflow6.json`** | **14 of 15** | **0 of 10** | **1 of 5** |
 | The same 15 in the Playground: Patram alone | 7 of 15 | 8 of 10 | 0 of 5 |
+| In the Playground, 16 trucks with a fourth page: `workflow7.json` | 12 of 16 | 0 of 6 | 3 of 10 |
 | Through the API, the same 60: `workflow6.json` | 53 of 60 | 0 of 36 | 5 of 24 |
 | Through the API, the same 60: Patram alone, best of three ways | 36 of 60 | 1 of 36 | 17 of 24 |
 | In our web application G2B, the same 60 | 59 of 60 | 0 of 36 | 0 of 24 |
 
-In the Playground no miss let a truck go: eight went to a person, one good truck was held because a digit was misread. G2B asks again about a doubtful value, so it stops fewer good trucks. A truck costs 60 credits. The repository holds 15 trucks as PDF files with their expected answers, for a new account.
+In the Playground no miss let a truck go: eight went to a person, one good truck was held because a digit was misread. G2B asks again about a doubtful value, so it stops fewer good trucks. `workflow7.json`, the one we submit, is `workflow6.json` with the thirteenth look; the daily limit of the Playground kept us from running the 75 trucks again. A truck costs 65 credits. The repository holds 15 trucks as PDF files with their expected answers, for a new account.
 
 **Three trucks that nobody should guess.** A vehicle number is struck out and another one is written beside it; a dark bar covers the last valid day; a weighbridge slip lies in the place of the lorry receipt. Patram alone said GO to the first and the third. The workflow sent all three to a person and named the reason.
 
@@ -59,11 +60,11 @@ The same rules run in the application G2B. It takes the papers by email, phone o
 
 - **All papers are drawn by us.** No full set of real truck papers with stamps and handwriting was tested.
 - **The same digit several times in a row is Patram's weak spot.** On 48 new trucks drawn to be hard, the application let 1 of 24 problem trucks go: the lorry receipt had one digit too many.
-- **The workflow reads pages 1 to 3.** A paper of another truck on page 4 goes unseen in the Playground: 8 of 8 such trucks passed. The application sends them to a person.
+- **The look behind page 3 is careful.** It took a harmless weighment slip for a lorry receipt on 2 of 10 good trucks.
 - **No clerk has used it yet.** We do not know how often papers are wrong or how much time it saves.
 
 ## Conclusion
 
 Patram alone reads the papers well and decides badly: in the Playground it let 22 of 36 problem trucks go. With three looks and rules around it, the same model on the same papers let none go, and 51 of 60 decisions were right. The price is 6 of 24 good trucks that a person looks at. With 0 of 36 the true share is below about 8%, not zero.
 
-**Next:** count the pages in the workflow, so that a foreign paper on page 4 is seen; then real papers from a real gate.
+**Next:** run all trucks again with the newest workflow, then real papers from a real gate.

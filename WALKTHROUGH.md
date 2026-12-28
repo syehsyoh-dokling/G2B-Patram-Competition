@@ -11,7 +11,7 @@
 | **Source code** | https://github.com/syehsyoh-dokling/G2B-Patram-Competition |
 | **Write-ups**, two pages each | [Track 1](writeup/TRACK1.pdf), [Track 2](writeup/TRACK2.pdf), [Track 3](writeup/TRACK3.pdf), [Track 4](writeup/TRACK4.pdf) |
 | **Test results** | **https://g2b.muwahid.org/#/results**, without an account; or the button **Test results (demo only): see here** on the first page, or System Settings → Accuracy Results |
-| **Track 1 in the Playground** | import [`workflow6.json`](track1/dispatch/workflow6.json) and follow [this page](track1/dispatch/WALKTHROUGH.md) |
+| **Track 1 in the Playground** | import [`workflow7.json`](track1/dispatch/workflow7.json) and follow [this page](track1/dispatch/WALKTHROUGH.md) |
 
 **G2B in one minute.** A wholesaler in India receives goods by truck and pays for them later. G2B follows one purchase under one number: the order or contract, the papers of the truck, the invoice, the books and the payment. Patram 1.5 reads the papers, the program
 checks and calculates, and Patram words the result. What does not fit is stopped with its reason. What is not certain goes to a person.

@@ -4,11 +4,11 @@ Three trucks of the pack, step by step. All companies, papers and trucks are inv
 
 ## Start
 
-1. Open the [Playground](https://playground.bharatgen.com/), **Build your own workflow**, press **Import...** and choose [`workflow6.json`](workflow6.json).
-2. At "Papers of one truck" press **Add files** and add `pack_01.pdf` to `pack_08.pdf` from [`pack/pdf`](pack/pdf). Press **Run it on 8 files**.
-3. Wait for a minute after it has finished, then do the same with `pack_09.pdf` to `pack_15.pdf`. The limit is 100 looks a minute, and 8 trucks need 96.
+1. Open the [Playground](https://playground.bharatgen.com/), **Build your own workflow**, press **Import...** and choose [`workflow7.json`](workflow7.json).
+2. At "Papers of one truck" press **Add files** and add `pack_01.pdf` to `pack_07.pdf` from [`pack/pdf`](pack/pdf). Press **Run it on 7 files**.
+3. Wait for a minute after it has finished, then do the same with `pack_08.pdf` to `pack_14.pdf`, and with `pack_15.pdf`. The limit is 100 looks a minute, and 7 trucks need 91. If it says "busy", wait a minute and run that truck again.
 
-A truck costs 60 credits, the whole pack 900. A new account has 1,000.
+A truck costs 65 credits, the whole pack 975. A new account has 1,000.
 
 The Playground words the three answers in its own way:
 

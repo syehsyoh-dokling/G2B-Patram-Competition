@@ -29,7 +29,7 @@ def score(expected: list[dict], got: dict) -> dict:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--set", default="test", choices=["dev", "test", "final", "three", "four", "five", "seven", "gaps", "pack", "layouts", "layouts2"])
+    ap.add_argument("--set", default="test", choices=["dev", "test", "final", "three", "four", "five", "seven", "gaps", "pack", "layouts", "layouts2", "runs2"], help="runs2: its 16 trucks with a fourth page")
     ap.add_argument("--again", action="store_true", help="the second run, playground_<set>_2.csv")
     ap.add_argument("--version", type=int, help="a set that ran with several versions of the workflow: playground_<set>_v5.csv")
     ap.add_argument("--alone", action="store_true", help="Patram decides by itself, patram_alone.json: playground_<set>_alone.csv")

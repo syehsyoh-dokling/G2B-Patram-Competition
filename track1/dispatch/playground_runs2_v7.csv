@@ -1,0 +1,17 @@
+case_id,decision,why
+runs2_15,Passes every check,
+runs2_16,Marked for human review,No paper of another truck behind page 3
+runs2_17,Does not pass,E-way bill number has 12 digits
+runs2_18,Passes every check,
+runs2_19,Passes every check,
+runs2_20,Passes every check,
+runs2_21,Marked for human review,No paper of another truck behind page 3
+runs2_22,Passes every check,
+runs2_23,Passes every check,
+runs2_24,Passes every check,
+runs2_25,Marked for human review,No paper of another truck behind page 3
+runs2_26,Marked for human review,No paper of another truck behind page 3
+runs2_27,Does not pass,No paper of another truck behind page 3 · E-way bill number has 12 digits
+runs2_28,Marked for human review,No paper of another truck behind page 3
+runs2_29,Marked for human review,No paper of another truck behind page 3
+runs2_30,Marked for human review,No paper of another truck behind page 3
