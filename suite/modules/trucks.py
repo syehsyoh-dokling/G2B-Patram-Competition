@@ -16,7 +16,7 @@ import tempfile
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime
 from pathlib import Path
-from typing import Annotated
+from typing import Annotated, Literal
 
 from fastapi import Form, HTTPException, UploadFile
 from pydantic import BaseModel, Field
@@ -194,14 +194,18 @@ def gate_list(limit: int = 300):
 class Facts(BaseModel):
     facts: list[str] = Field(min_length=1, max_length=14)
     must: list[str] = Field([], max_length=8)
+    about: Literal["arrivals", "truck"] = "arrivals"
+
+
+TASKS = {"arrivals": "Write a short report for the manager of the warehouse, in full sentences: how many trucks came, how many were in order, and each truck that was not, with its number and the reason.",
+         "truck": "Somebody asks how things stand with this one truck. Answer in two or three full sentences, from these facts only. Do not guess where the truck is."}
 
 
 @app.post("/v1/report")
 def report(f: Facts):
     """The log is counted by the program; Patram puts it into words, and every number is checked."""
     try:
-        said = say(patram_text(), "Write a short report for the manager of the warehouse, in full sentences: how many trucks came, how many were in order, and each truck that was not, with its number and the reason.",
-                   f.facts, f.must, most_words=130)
+        said = say(patram_text(), TASKS[f.about], f.facts, f.must, most_words=130)
         return {"text": said.text, "by": said.by}
     except Exception as exc:  # the demo, or Patram did not answer: the facts of the program stand for themselves
         if not isinstance(exc, NotInDemo):

@@ -275,7 +275,7 @@ def join(x: Invited) -> str:
 # ---------------------------------------------------------------- what an account may open
 EVERYBODY = {"front", "logout", "password", "health", "samples", "simulations", "evidence"}
 EACH_PART = {"ledger", "billing"}  # these modules get the parts of the person and show nothing else
-BUYING = {"trucks", "invoices", "library", "transactions", "inbox", "camera", "passes", "payments", "freight", "start", "waiting", "arrive", "arrivals", "arrivals.csv", "freight-pay", "orders", "po", "outside", "report", "report.csv"}
+BUYING = {"trucks", "truck", "invoices", "library", "transactions", "inbox", "camera", "passes", "payments", "freight", "start", "waiting", "arrive", "arrivals", "arrivals.csv", "freight-pay", "orders", "po", "outside", "report", "report.csv"}
 BANK_KEYS = re.compile(r"/api/payments/v1/bank(/|$)")  # not even to look at
 SETTING = re.compile(r"/api/(orders/v1/must|inbox/v1/(sources(?!/\d+/check$)|rule|google)|payments/v1/auto|passes/v1/(people|account)|camera/v1/(cameras|folders)|library/v1/places)(/|$)")
 RELEASE = re.compile(r"/api/(payments/v1/(records/\d+/(approve|pay|paid|account)|vendors/\d+/account)|orders/v1/deliveries/TX-\d+/accept)$")

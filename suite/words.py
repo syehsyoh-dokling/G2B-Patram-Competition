@@ -6,6 +6,7 @@ to it with their meaning, and the companies of the archive with their right spel
 from __future__ import annotations
 
 import re
+import unicodedata
 
 LETTERS = re.compile("[\u0980-\u0dff]")
 # meaning -> the beginnings of the words in Gujarati, Bengali, Tamil, Telugu, Kannada
@@ -66,6 +67,11 @@ OF = r"(?:of|on|for|in) (?:the )?(?:tax )?(?:invoice|bill) N"
 ENGLISH = {"grand_total": rf"what (?:is|was) the (?:grand )?total(?: amount)?(?: with tax)? {OF}", "packages": rf"how many packages (?:are|were)(?: there)? {OF}",
            "vehicle_number": rf"(?:which|what) (?:vehicle|truck|lorry) (?:brought|carried) the goods {OF}", "valid_until": rf"until when (?:is|was) the e-?way bill {OF} valid"}
 
+BILL = r"(?:बिल|चालान|इनवॉइस) N"
+HINDI = {"grand_total": rf"{BILL} (?:की|का) कुल (?:राशि|रकम) (?:कितनी|कितना|क्या) है", "packages": rf"{BILL} में कितने (?:पैकेज|नग) हैं",
+         "vehicle_number": rf"{BILL} का माल (?:किस|कौन सी) (?:गाड़ी|ट्रक|वाहन) (?:से|में) आया", "valid_until": rf"{BILL} का ई-वे बिल (?:किस तारीख तक|कब तक) (?:मान्य|वैध) है"}
+same = lambda s: unicodedata.normalize("NFC", s)  # noqa: E731  (some Hindi letters can be typed in two ways)
+
 
 def one_value(question: str) -> tuple[str, str] | None:
     """(number of the bill, name of the value) if the question asks for one checked value of one bill and for nothing else; None sends it to the search."""
@@ -77,4 +83,4 @@ def one_value(question: str) -> tuple[str, str] | None:
         asked = set(meanings(question).values()) - {"bill", "goods", "e-way bill"}
         return (code, VALUE[next(iter(asked))]) if len(asked) == 1 and asked <= set(VALUE) else None
     plain = " ".join(question.replace(code, " N ").split()).rstrip(" ?").lower().replace(" n", " N")
-    return next(((code, k) for k, form in ENGLISH.items() if re.fullmatch(form, plain)), None)
+    return next(((code, k) for forms in (ENGLISH, HINDI) for k, form in forms.items() if re.fullmatch(same(form), same(plain.rstrip(" ।")))), None)

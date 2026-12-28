@@ -28,9 +28,7 @@ function hit(h) {
 }
 
 async function askArchive(q) {
-  const r = await call("library/v1/records", {question: q, folder: ARCHIVE.at});
-  await once(async () => join(null, "library", r.id, q));
-  return ARCHIVE.answer = r;
+  return ARCHIVE.answer = await askPatram(q, null, ARCHIVE.at);
 }
 
 function searchBox(at, places) {
@@ -53,10 +51,11 @@ function searchBox(at, places) {
   if (ARCHIVE.q) look();
   return el("section", {class: "card"}, el("form", {class: "row", onsubmit: guarded(async () => {
     if (q.value.trim().length < 3) return;
-    toast("Patram looks through the pages");
+    clearTimeout(wait); last++;  // the list of papers must not come in over the answer
+    out.replaceChildren(asking(q.value));
     ARCHIVE.q = q.value;
     let r = null;
-    try { r = await askArchive(q.value); } catch (e) { if (!places.length) throw e; toast(e.message); }
+    try { r = await askArchive(q.value); } catch (e) { out.replaceChildren(refused(q.value, e)); }
     if (r) out.replaceChildren(answerCard(r));
     if (places.length && !(r && r.result.answer)) lookOutside(places, q.value);  // no page of the archive answers it: is there one elsewhere?
   })}, q, el("button", {}, "Ask Patram")), el("p", {class: "muted"}, `The search shows papers while you type. For a question in words, English or Hindi, press “Ask Patram”.${at ? " Both look only in this folder and the folders in it." : ""}`), out, elsewhere);

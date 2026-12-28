@@ -35,11 +35,14 @@ function rail(legs, open, pick) {
 
 function askCard(txn, title, asked, of, examples) {
   const q = el("input", {type: "text", maxlength: "500", placeholder: examples[0] ? "For example: " + examples[0] : "A question in English or Hindi", "aria-label": "Question to the archive", list: "examples"});
+  const now = el("div");
   return el("section", {class: "card"}, el("h2", {}, title), el("p", {class: "muted"}, "Asked to your ", el("a", {href: "#/archive"}, "archive"), ". The answer names its page; if no page holds it, it says so."),
-    ...asked.map(l => of(l) && of(l).result ? answerCard(of(l)) : el("p", {}, "The library is not running.")),
+    ...asked.map(l => of(l) && of(l).result ? answerCard(of(l)) : el("p", {}, "The library is not running.")), now,
     el("form", {class: "row", onsubmit: guarded(async () => {
-      await once(async () => join(txn, "library", (await call("library/v1/records", {question: q.value})).id, "question"));
-      draw();
+      const text = q.value;
+      if (!text.trim() || now.firstChild && now.firstChild.getAttribute("role") === "status") return;
+      now.replaceChildren(asking(text));
+      try { await askPatram(text, txn); q.value = ""; if (now.isConnected) draw(); } catch (e) { now.replaceChildren(refused(text, e)); }
     })}, q, el("datalist", {id: "examples"}, examples.map(x => el("option", {value: x}))), el("button", {class: "quiet"}, "Ask")));
 }
 

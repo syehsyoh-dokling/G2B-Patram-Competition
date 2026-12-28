@@ -80,4 +80,27 @@ def test_the_examples_for_the_menu(lib):
     for m in menus:
         assert re.search(re.escape(m["menu"]) + r"\s*<", page), m["menu"]
         assert [bool(re.search("[\u0900-\u097f]", x["q"])) for x in m["ask"]] == [False, True]
-    assert lib.get("/v1/examples/menus").json() == []  # the sample archive is not here
+    assert [x["menu"] for x in lib.get("/v1/examples/menus").json()] == [m["menu"] for m in menus]  # the demo offers them before the sample archive is there
+
+
+def test_an_example_of_the_menu_brings_the_sample_archive_along(tmp_path_factory):
+    """In an empty demo, typed without the question mark and with other capital letters."""
+    with pytest.MonkeyPatch.context() as m:
+        m.setenv("SUITE_MODE", "demo")
+        m.setenv("SUITE_TOKEN", "")
+        m.setenv("SUITE_DATA", str(tmp_path_factory.mktemp("empty")))
+        sys.modules.pop("suite.modules.library", None)
+        with TestClient(importlib.import_module("suite.modules.library").app) as c:
+            x = ask(c, " within how many days after the goods were accepted does the buyer pay")
+            assert x.status_code == 201 and "30" in x.json()["result"]["answer"] and x.json()["result"]["sources"][0]["file"].endswith("KS-TW-2026-04.pdf")
+            assert "18:15" in ask(c, "गेट 2 पर ट्रकों से माल कितने बजे तक उतारा जाता है").json()["result"]["answer"]
+        sys.modules.pop("suite.modules.library", None)
+
+
+def test_the_questions_about_a_truck_are_understood_in_both_languages():
+    from suite import words
+    from suite.modules import library
+
+    want = ["valid_until", "vehicle_number", "grand_total"]
+    for k in (1, 2):
+        assert [words.one_value(x[k].format(n="SYN/26-27/7267")) for x in library.OF_A_TRUCK] == [("SYN/26-27/7267", w) for w in want]

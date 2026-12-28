@@ -51,7 +51,7 @@ function finder() {  // a word goes to the report, a question to the archive
     ev.preventDefault();
     const text = q.value.trim();
     if (!text) return;
-    if (/[?\u0900-\u097F]/.test(text) || text.split(/\s+/).length > 5) { ARCHIVE.q = text; ARCHIVE.at = ""; location.hash = "#/archive"; }
+    if (PLATE.test(text) || /[?\u0900-\u097F]/.test(text) || text.split(/\s+/).length > 5) { ARCHIVE.ask = text; location.hash = "#/library"; }
     else { Object.keys(ASKED).forEach(k => { ASKED[k] = ""; }); ASKED.q = text; location.hash = "#/report"; }
   }}, q, el("button", {class: "quiet"}, "Find"));
 }

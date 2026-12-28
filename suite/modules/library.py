@@ -354,9 +354,30 @@ def checked(question: str, folder: str) -> dict | None:
     return {"outcome": "ANSWER", "why": [], "answer": text, "evidence": "Not searched: Patram read this value from the papers at the gate, and the papers of this truck agree.", "calculated": True, "sources": [{"page_id": page_id, "page": 1, "number": want[0], "title": paper, "date": None} | place(page_id)]}
 
 
+MENUS = json.loads((SAMPLES / "menus.json").read_text(encoding="utf-8"))
+OF_A_TRUCK = [("Gate Clearance", "Until when is the e-way bill of invoice {n} valid?", "बिल {n} का ई-वे बिल किस तारीख तक मान्य है?"),
+              ("Arrival Log", "Which vehicle brought the goods of invoice {n}?", "बिल {n} का माल किस गाड़ी से आया?"),
+              ("Invoice Verification", "What is the total of invoice {n}?", "बिल {n} की कुल राशि कितनी है?")]
+
+
+def spelled(question: str) -> str:
+    """The demo knows its questions by their exact words: a missing question mark, another space or a small letter must not matter."""
+    flat = lambda s: re.sub(r"[\s?।.]+", " ", s).strip().lower()  # noqa: E731
+    known = [x["q"] for m in MENUS for x in m["ask"]] + json.loads((SAMPLES / "questions.json").read_text(encoding="utf-8")) + examples()
+    return next((k for k in known if flat(k) == flat(question)), question)
+
+
 @app.post("/v1/records", status_code=201)
 def ask(q: Question):
     said, folder = q.question.strip(), archive.inside(q.folder)
+    if not LIVE:
+        said = spelled(said)
+        if any(x["q"] == said for m in MENUS for x in m["ask"]) and not sampled():  # the example needs the sample archive
+            add_samples()
+            for _ in range(150):
+                time.sleep(0.2)
+                if not store.rows("SELECT 1 FROM documents WHERE origin='sample' AND state IN ('waiting','reading') LIMIT 1"):
+                    break
     out = checked(said, folder)
     if out:
         i = db.add(said, [])
@@ -423,10 +444,24 @@ def examples():
 
 @app.get("/v1/examples/menus")
 def menus():
-    """For each page of the menu that the sample archive can help: one question in English, one in Hindi. Nothing, when the sample archive is not here."""
-    if not store.rows("SELECT 1 FROM documents WHERE state='ready' AND origin='sample' LIMIT 1"):
-        return []
-    return [{"menu": m["menu"], "ask": [x["q"] for x in m["ask"]]} for m in json.loads((SAMPLES / "menus.json").read_text(encoding="utf-8"))]
+    """For pages of the menu, one question in English and one in Hindi: about the sample archive (the demo adds it with the first question),
+    else about the papers of the newest truck that the gate let go."""
+    if not LIVE or sampled():
+        return [{"menu": m["menu"], "ask": [x["q"] for x in m["ask"]]} for m in MENUS]
+    seen: dict[str, int] = {}
+    good = [n["values"] for ns in list(_state.get("notes", {}).values()) for n in ns if n["module"] == "trucks" and n["outcome"] == "GO"]
+    for v in good:
+        k = str((v.get("Tax invoice") or {}).get("invoice_number"))
+        seen[k] = seen.get(k, 0) + 1
+    for v in reversed(good):
+        n = str((v.get("Tax invoice") or {}).get("invoice_number"))
+        if seen[n] == 1 and words.CODE.fullmatch(n) and all((v.get(paper) or {}).get(k) is not None for k, (paper, _) in WHERE.items()):
+            return [{"menu": menu, "ask": [en.format(n=n), hi.format(n=n)]} for menu, en, hi in OF_A_TRUCK]
+    return []
+
+
+def sampled() -> bool:
+    return bool(store.rows("SELECT 1 FROM documents WHERE state='ready' AND origin='sample' LIMIT 1"))
 
 
 # ---------------------------------------------------------------- documents

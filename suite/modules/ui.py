@@ -45,7 +45,7 @@ from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, Response
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from suite import accounts, pairing, payable, placement, report
+from suite import accounts, pairing, payable, placement, report, truck_status
 from suite.common import AHEAD, ROOT, masked, today
 
 HERE = ROOT / "suite"
@@ -970,6 +970,34 @@ async def arrivals_report(since: str = "", until: str = ""):
     for r in bad[:5]:
         facts.append(f"Truck {r['plate'] if r['sure'] else 'with a number that was not read'}, {say_day(r['at'][:10])} at {r['at'][11:16]}: {r['result']}" + (f", because this check did not pass: {r['why'][0]}." if r["why"] else "."))
     return (await ask("trucks", "POST", "v1/report", json={"facts": facts, "must": [str(len(rows)), *(r["plate"] for r in bad[:5] if r["sure"])]})).json()
+
+
+class About(BaseModel):
+    question: str = Field(min_length=1, max_length=500)
+
+
+@app.post("/api/truck")
+async def truck(x: About):
+    """A question about the state of one truck. {} if it is no such question: then the archive is asked."""
+    number = truck_status.asked(x.question)
+    if not number:
+        return {}
+    all_, _, _ = await purchases_report("", "", "", "", "")
+    try:
+        gate = (await log("0000", "9999"))["rows"]
+    except HTTPException:  # no camera module
+        gate = []
+    try:
+        w = (await ask("library", "GET", "v1/news")).json()
+        reports = [{**n, "title": r.get("title") or r["url"], "site": r["site"], "date": r.get("date"), "url": r["url"]} for r in w["reports"] for n in r.get("numbers", [])]
+    except HTTPException:
+        w, reports = {"rulings": []}, []
+    out = truck_status.look(number, all_, gate, w["rulings"], reports)
+    try:
+        said = (await ask("trucks", "POST", "v1/report", json={"facts": out["facts"], "about": "truck", "must": [number, *([] if out["known"] else ["no history"])]})).json()
+    except HTTPException:
+        said = {"text": " ".join(out["facts"]), "by": "engine"}
+    return {**out, "text": said["text"], "by": said["by"]}
 
 
 # ---------------------------------------------------------------- phones

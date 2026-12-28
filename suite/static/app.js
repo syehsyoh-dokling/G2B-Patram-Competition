@@ -59,6 +59,31 @@ const guarded = f => async ev => {
   try { await f(ev); } catch (e) { toast(e.message); } finally { if (b) b.disabled = false; }
 };
 
+// ---------- a question to Patram ----------
+// Reading can take a minute. Nothing else may wait for it: only the line in the common table is written under the lock.
+async function askPatram(question, txn, folder) {
+  const r = await call("library/v1/records", {question, ...(folder ? {folder} : {})});
+  await once(() => join(txn || null, "library", r.id, txn ? "question" : question)).catch(e => { if (e.status !== 409) throw e; });  // 409: the page beside this one has joined it already
+  return r;
+}
+function asking(question) {  // what stands on the page until the answer is there
+  const s = el("span", {}, "0"), begin = Date.now(), box = el("article", {class: "step", role: "status"}, el("h3", {}, question), el("div", {}, el("p", {class: "answer"}, "Patram reads the pages…"), el("p", {class: "muted"}, s, " seconds. It can take up to a minute; you may go on with other work.")));
+  const t = setInterval(() => { if (!box.isConnected) return clearInterval(t); s.textContent = Math.round((Date.now() - begin) / 1000); }, 1000);
+  return box;
+}
+const PLATE = /\b[A-Z]{2}[ -]?\d{1,2}[ -]?[A-Z]{1,3}[ -]?\d{4}\b/i;  // only a first look; the server decides whether the question is about a truck
+function truckCard(question, x) {
+  const out = (href, text) => el("a", {href, target: "_blank", rel: "noreferrer"}, text);
+  return el("article", {class: "step"}, el("h3", {}, question), el("div", {}, el("p", {class: "answer"}, x.text), by(x.by),
+    x.purchases.length ? el("ul", {class: "plain"}, x.purchases.map(p => el("li", {}, el("a", {href: "#/tx/" + p.txn}, p.txn), ` ${[p.vendor || p.gstin, p.invoice, p.stand].filter(Boolean).join(", ")}`))) : "",
+    x.gate.length ? el("p", {}, "At the gate: ", x.gate.map(g => `${g.at.replace("T", " ")} (${g.result})`).join("; ")) : "",
+    x.public.map(p => el("p", {}, out(p.url, p.title), ` ${[p.site, p.date && date(p.date)].filter(Boolean).join(", ")}. ${p.text}`)),
+    el("details", {open: !x.known}, el("summary", {}, "Look outside G2B"), el("p", {class: "muted"}, "G2B does not follow trucks on the road. These public sites open in a new tab with this number; some ask for a sign-in or a picture puzzle."),
+      el("ul", {}, x.links.map(l => el("li", {}, out(l.url, l.what)))),
+      el("p", {}, "Found a report? Give its link in the ", el("a", {href: "#/archive"}, "Document Library"), " under “News about a truck”: Patram reads it, and every truck with this number gets a note."))));
+}
+const refused = (question, e) => el("article", {class: "step", role: "alert"}, el("h3", {}, question), el("div", {}, el("p", {class: "answer"}, "No answer"), el("p", {}, e.message)));
+
 // ---------- modules and the table that joins them ----------
 // A record exists a moment before its link. One lock for all tabs of this browser keeps sync() from taking it for a lost one.
 const once = f => navigator.locks ? navigator.locks.request("patram-papers", f) : f();
@@ -222,16 +247,28 @@ async function pageLibrary(turn) {
   if (turn !== showing) return;
   const home = Object.fromEntries(list.flatMap(t => t.links.filter(l => l.module === "library").map(l => [l.record_id, t])));
   const q = el("input", {type: "text", maxlength: "500", placeholder: "A question in English or Hindi", "aria-label": "Question"});
-  const ask = guarded(async () => {
-    await once(async () => join(null, "library", (await call("library/v1/records", {question: q.value})).id, q.value));
-    draw();
-  });
-  const tryIt = x => el("button", {type: "button", lang: /[\u0900-\u097f]/.test(x) ? "hi" : null, onclick: ev => { q.value = x; ask(ev); }}, x);
+  const now = el("section", {class: "said2"});
+  const put = async text => {
+    if (!text.trim() || now.dataset.busy) return;
+    now.dataset.busy = "1"; now.replaceChildren(asking(text)); window.scrollTo(0, 0);
+    try {
+      const truck = PLATE.test(text) ? await call("truck", {question: text}) : {};
+      if (truck.number) { now.replaceChildren(truckCard(text, truck)); return; }
+      await askPatram(text); q.value = ""; if (turn === showing) draw();
+    }
+    catch (e) { now.replaceChildren(refused(text, e)); }
+    finally { delete now.dataset.busy; }
+  };
+  const ask = ev => { ev.preventDefault(); put(q.value); };
+  const others = examples.filter(x => !menus.some(m => m.ask.includes(x)));
+  const tryIt = x => el("button", {type: "button", lang: /[\u0900-\u097f]/.test(x) ? "hi" : null, onclick: () => { q.value = x; put(x); }}, x);
   main.replaceChildren(el("h1", {}, "Ask Patram"), el("p", {class: "lead"}, "Every answer names its page; if your ", el("a", {href: "#/archive"}, "archive"), " does not hold it, it says so."),
-    el("div", {class: "talk"}, el("div", {}, el("form", {onsubmit: ask}, q, el("button", {}, "Ask")),
+    el("div", {class: "talk"}, el("div", {}, el("form", {onsubmit: ask}, q, el("button", {}, "Ask")), now,
         old.map(r => el("section", {class: "said2"}, answerCard(r), home[r.id] && where(home[r.id].links) ? el("p", {class: "muted"}, "Asked for the purchase ", el("a", {href: "#/tx/" + home[r.id].txn_id}, home[r.id].txn_id)) : ""))),
       el("aside", {class: "tries"}, el("h2", {}, "Try one of these"),
-        menus.length ? menus.map(m => { const a = [...document.querySelectorAll("#nav a")].find(x => x.textContent.trim().startsWith(m.menu)); return el("section", {}, el("h3", {}, a ? el("a", {href: a.getAttribute("href")}, m.menu) : m.menu), m.ask.map(tryIt)); }) : examples.map(tryIt))));
+        menus.length ? menus.map(m => { const a = [...document.querySelectorAll("#nav a")].find(x => x.textContent.trim().startsWith(m.menu)); return el("section", {}, el("h3", {}, a ? el("a", {href: a.getAttribute("href")}, m.menu) : m.menu), m.ask.map(tryIt)); }) : "",
+        others.length ? el("section", {}, menus.length ? el("h3", {}, "Other papers") : "", others.map(tryIt)) : "")));
+  if (ARCHIVE.ask) { const text = ARCHIVE.ask; ARCHIVE.ask = ""; q.value = text; put(text); }  // it was typed on the dashboard
 }
 
 function pageBooks(id) {  // register, export and questions about it; the module's own page

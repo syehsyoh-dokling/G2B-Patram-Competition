@@ -272,6 +272,8 @@ Each source is a link to its page.
 
 When the sample archive is there (4.7, step 1), the page shows other examples: for each of eleven pages of the menu one question in English and one in Hindi, such as "Within how many days after the goods were accepted does the buyer pay?" under **Supplier Payments**. One of them, the price of a pallet of cement, is not in the archive, and Patram says so.
 
+**Ask about a truck.** Type its number, or "What is the status of truck MH19DA2278?", here or in the search of the dashboard. The answer comes from the records of G2B: its purchases, what the gate said, and when the camera saw it. A truck without a record gets "no history", the public texts in G2B that name the number, and links to VAHAN, the e-way bill site, news and court rulings. G2B does not follow a truck on the road and does not search the web by itself: you open the links.
+
 ### 4.7 The archive: find a paper, and find what does not fit
 
 1. Open **Live Archive → Document Library** and press **Add the sample archive**, if part 2 did not add it: an invented supplier with a contract, two price memos, a gate rule and a freight notice in Hindi.
