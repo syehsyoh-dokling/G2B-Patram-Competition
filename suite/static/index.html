@@ -22,6 +22,7 @@
   <header>
     <div class="menubox"><div>
     <a class="brand" href="#/"><strong>G2B</strong> <span>Verify Prior to Pay</span></a>
+    <div id="tongue"></div>
     <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Main">
       <a href="#/" data-for="goods"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Dashboard</a>
@@ -30,7 +31,7 @@
         <button type="button" aria-expanded="false" aria-controls="s_truck"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h12v10H2zM14 9h4l4 4v3h-8"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Truck Tracking <b class="num"></b></button>
         <div class="subs" id="s_truck">
           <a href="#/inbox" data-for="goods">Document Inbox <b class="num" id="count"></b></a>
-          <a href="#/gate" data-for="goods">Gate Clearance <b class="num" id="n_gate"></b></a>
+          <a href="#/gate" data-for="goods">Manual Gate Clearance <b class="num" id="n_gate"></b></a>
           <a href="#/passes" data-for="goods">Dispatch Approval</a>
           <a href="#/arrivals" data-for="goods">Arrival Log</a>
           <a href="#/camera" data-for="goods">Gate Camera</a>
@@ -108,6 +109,7 @@
 </div>
 <div id="toast" role="status" aria-live="polite"></div>
 <script src="/static/app.js"></script>
+<script src="/static/lang.js"></script>
 <script src="/static/steps.js"></script>
 <script src="/static/trip.js"></script>
 <script src="/static/paylist.js"></script>
@@ -119,6 +121,7 @@
 <script src="/static/evidence.js"></script>
 <script src="/static/menu.js"></script>
 <script src="/static/pages.js"></script>
+<script src="/static/manual.js"></script>
 <script src="/static/camera.js"></script>
 <script src="/static/arrivals.js"></script>
 <script src="/static/documents.js"></script>

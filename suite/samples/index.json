@@ -124,5 +124,23 @@
   "module": "anything",
   "file": "any_company.jpg",
   "title": "GST certificate of your own company"
+ },
+ {
+  "module": "manual",
+  "file": "gate_paper_invoice.png",
+  "title": "Sample invoice",
+  "arrived": "2026-12-11"
+ },
+ {
+  "module": "manual",
+  "file": "gate_paper_eway.png",
+  "title": "Sample eway",
+  "arrived": "2026-12-11"
+ },
+ {
+  "module": "manual",
+  "file": "gate_paper_lorry.png",
+  "title": "Sample lorry",
+  "arrived": "2026-12-11"
  }
 ]

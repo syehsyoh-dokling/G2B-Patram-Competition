@@ -9,7 +9,7 @@ function truckPicture() {  // the drawing of the first page, standing still, wit
 }
 
 const WORK = {  // one box on the dashboard and one page each
-  trucks: {page: "gate", title: "Gate Clearance", text: "Do the truck, its invoice, its e-way bill and its lorry receipt belong together? Goods are received only if they do.", empty: "No truck yet.", unit: ["truck", "trucks"],
+  trucks: {page: "gate", title: "Manual Gate Clearance", text: "For a truck whose tax invoice, e-way bill or lorry receipt never came by email, folder or phone. Choose the documents that the driver really carries, add a file for each, and submit. They join the other papers in the Document Inbox, and the same check follows: do the truck and its papers belong together?", empty: "No truck yet.", unit: ["truck", "trucks"],
     picture: truckPicture},
   invoices: {page: "check", title: "Invoice Verification", text: "Every value gets its own answer: accepted, to check, or not read. A wrong number is stopped, not guessed.", empty: "No invoice yet.", unit: ["invoice", "invoices"],
     picture: () => el("div", {class: "pic sums"}, [["Taxable value", "2,65,091.20", "ok"], ["IGST 18%", "47,716.42", "ok"], ["Invoice total", "3,12,807.62", "ok"]].map(([a, b, s]) => el("p", {}, el("span", {}, a), el("b", {}, b), el("i", {class: s}, "✓"))))},
@@ -59,7 +59,7 @@ async function pageInbox(turn) {
   const [items, src, rule, wait] = await Promise.all([call("inbox/v1/items"), call("inbox/v1/sources"), call("inbox/v1/rule"), call("waiting").catch(() => NOROOM)]);
   if (turn !== showing) return;
   counted(items);
-  const names = {email: "Email", folder: "Folder", phone: "Phone"}, inside = ["folder", "phone"];
+  const names = {email: "Email", folder: "Folder", phone: "Phone", manual: "Handed in at the gate by"}, inside = ["folder", "phone", "manual"];
   const card = x => {
     const open = ["ready", "unclear"].includes(x.state), day = el("input", {type: "date", value: x.received.slice(0, 10) > TODAY ? TODAY : x.received.slice(0, 10), max: TODAY, "aria-label": "Day of arrival"});
     const begin = module => guarded(async () => { const r = await call("start/" + x.id, {module, arrived: day.value || null}); location.hash = r.order ? "#/po/" + r.order : "#/tx/" + r.txn_id; });
@@ -68,19 +68,19 @@ async function pageInbox(turn) {
     const fits = [x.pages === 3 || x.pages === 4 ? "trucks" : null, ...(x.pages === 1 ? ["invoices", "books"] : []), "orders"].filter(Boolean);
     return el("li", {class: "letter" + (open ? "" : " old")},
       el("div", {class: "thumbs"}, Array.from({length: x.pages}, (_, k) => el("a", {href: `/api/inbox/v1/items/${x.id}/files/${k + 1}`, target: "_blank"}, el("img", {src: `/api/inbox/v1/items/${x.id}/files/${k + 1}`, alt: `Page ${k + 1}`, loading: "lazy"}), el("small", {}, x.kinds[k] || "")))),
-      el("div", {}, el("h2", {}, x.subject || ({folder: "Papers in the folder", phone: "Papers from the phone"}[x.channel] || "No subject")), el("p", {class: "muted"}, (inside.includes(x.channel) ? `${names[x.channel]} ${x.name}, ` : `${names[x.channel]} from ${x.name ? x.name + ", " : ""}${x.sender}, `) + `${date(x.received)} ${x.received.slice(11, 16)}`),
+      el("div", {}, el("h2", {}, x.subject || ({folder: "Papers in the folder", phone: "Papers from the phone", manual: "Papers from the driver"}[x.channel] || "No subject")), el("p", {class: "muted"}, (inside.includes(x.channel) ? `${names[x.channel]} ${x.name}, ` : `${names[x.channel]} from ${x.name ? x.name + ", " : ""}${x.sender}, `) + `${date(x.received)} ${x.received.slice(11, 16)}`),
         x.known ? "" : el("p", {class: "muted"}, "This sender is not on your list."),
         el("p", {}, badge(...(p ? PAPERS_WAIT[p.state] : STATE[x.state])), " ", x.module && open ? `For: ${GOES[x.module]}` : x.why || ""),
         p ? el("p", {class: "muted"}, paperLine(p)) : "", p && p.near.length ? el("p", {class: "muted"}, "A truck with almost the same number is at the gate. Look at both.") : ""),
       el("div", {class: "do"}, x.txn ? el("a", {class: "button quiet", href: x.txn.startsWith("PO-") ? "#/po/" + x.txn.slice(3) : "#/tx/" + x.txn}, x.txn.startsWith("PO-") ? "Open the order" : "Open " + x.txn) : "",
         here.map(t => el("button", {onclick: meet(x.id, t.id)}, `Compare with the truck of ${date(t.at)} ${t.at.slice(11, 16)}`)),
-        open && x.module === "trucks" && x.pages === 3 ? el("button", {class: here.length ? "quiet" : "", onclick: ahead}, "Check before the drive") : "",
+        open && x.module === "trucks" && x.order.length === 3 ? el("button", {class: here.length ? "quiet" : "", onclick: ahead}, "Check before the drive") : "",
         open && x.module === "trucks" ? el("label", {}, "Day of arrival ", day) : "",
         open ? x.module ? el("button", {class: p ? "quiet" : "", onclick: begin(x.module)}, x.module === "orders" ? "Read this order" : p ? "Start without its picture" : "Start the check") : fits.map(m => el("button", {class: "quiet", onclick: begin(m)}, "Use for: " + GOES[m])) : "",
         open ? el("button", {class: "quiet", onclick: guarded(async () => { await call(`inbox/v1/items/${x.id}/aside`, {}); draw(); })}, "Set aside") : ""));
   };
   const said = s => el("li", {}, el("strong", {}, {email: s.address, folder: "Folder " + (s.name || ""), sample: "Sample mailbox"}[s.kind]), ` ${s.checked ? `${s.said || ""}, looked at ${s.checked.slice(11, 16)}` : "not looked at yet"}${s.minutes ? `, every ${s.minutes} minutes` : ""}`);
-  main.replaceChildren(el("div", {class: "head"}, el("div", {}, el("h1", {}, "Document Inbox"), el("p", {class: "muted"}, "Papers come by email, from a folder, or from the G2B app on a phone. Patram says what each page is; the program sorts them.")),
+  main.replaceChildren(el("div", {class: "head"}, el("div", {}, el("h1", {}, "Document Inbox"), el("p", {class: "muted"}, "Papers come by email, from a folder, from the G2B app on a phone, or by hand at the gate. Patram says what each page is; the program sorts them.")),
       el("div", {class: "row"}, el("button", {onclick: guarded(checkAll)}, "Check now"), tryTrip(), el("a", {class: "button quiet", href: "#/settings/sources"}, "Sources"))),
     src.sources.length ? el("ul", {class: "sources"}, src.sources.map(said)) : el("p", {class: "card"}, "No mailbox is connected. ", el("a", {href: "#/settings/mails"}, "Connect a mailbox")),
     rule.start ? el("p", {class: "muted"}, "Papers of senders on your list are started by themselves" + (rule.ahead ? "; papers of a truck are checked before it drives." : rule.wait ? "; papers for the gate as soon as their truck is there." : ".")) : "",
@@ -96,7 +96,7 @@ async function pageWork(turn, m) {
   const mine = list.flatMap(t => t.links.filter(l => l.module === m).map(l => ({...l, title: t.title}))).sort((a, b) => b.record_id - a.record_id);
   const own = !mine.length ? null : m === "trucks" ? await gateLanes(mine) : m === "invoices" ? await invoiceStrips(mine) : null;
   if (turn !== showing) return;
-  main.replaceChildren(el("h1", {}, w.title), el("p", {class: "lead"}, w.text), el("div", {class: "startwork"}, starter(m, LINE.indexOf(m)), m === "invoices" ? specimen() : w.picture()),
+  main.replaceChildren(el("h1", {}, w.title), el("p", {class: "lead"}, w.text), el("div", {class: "startwork"}, m === "trucks" ? manualForm() : starter(m, LINE.indexOf(m)), m === "invoices" ? specimen() : w.picture()), m === "trucks" ? starter(m, 0, true) : "",
     ...(own ? [own] : [el("h2", {}, mine.length ? plural(mine.length, w.unit) : ""), mine.length ? el("ul", {class: "jobs"}, mine.map(l => el("li", {}, el("a", {class: "job two", href: "#/tx/" + l.txn_id}, el("span", {class: "who"}, el("strong", {}, l.txn_id), el("small", {}, l.title || "")), el("span", {}, badge(l.status, l.summary || WORD[l.status])))))) : el("p", {class: "muted"}, w.empty)]));
   if (mine.some(l => l.status === "running")) again();
 }

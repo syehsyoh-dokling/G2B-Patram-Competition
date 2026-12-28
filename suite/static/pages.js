@@ -3,7 +3,7 @@
 // The pages themselves (home.js, camera.js, arrivals.js, archive.js, app.js) read the data and hold the actions; here stands only how they are laid out.
 
 const LOOK = {letter: 0, shot: 0};  // the letter and the picture that are open; kept while the page redraws
-const SIGNS = {email: "M3 6h18v12H3zM3 7l9 7 9-7", folder: "M3 6h6l2 2h10v11H3z", phone: "M8 3h8v18H8zM11 18h2", owner: "M4 20V9l8-5 8 5v11M9 20v-6h6v6", driver: "M12 4a8 8 0 100 16 8 8 0 000-16zM12 10v10M4.500 11h15", guard: "M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z", purchase: "M5 4h14v16H5zM9 9h6M9 13h6", other: "M4 12h16"};
+const SIGNS = {manual: "M4 4h11v16H4zM7 8h5M7 12h5M18 8v8M15.500 13.500l2.500 2.500 2.500-2.500", email: "M3 6h18v12H3zM3 7l9 7 9-7", folder: "M3 6h6l2 2h10v11H3z", phone: "M8 3h8v18H8zM11 18h2", owner: "M4 20V9l8-5 8 5v11M9 20v-6h6v6", driver: "M12 4a8 8 0 100 16 8 8 0 000-16zM12 10v10M4.500 11h15", guard: "M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z", purchase: "M5 4h14v16H5zM9 9h6M9 13h6", other: "M4 12h16"};
 const signOf = k => drawing(`<svg viewBox="0 0 24 24" class="sig" aria-hidden="true"><path d="${SIGNS[k] || SIGNS.other}"/></svg>`);
 
 // ---------- the mail room: the letters at the left, the open one at the right ----------

@@ -404,3 +404,30 @@ input[type=url] { font: inherit; padding: 8px 10px; border: 1px solid var(--edge
 .papersin .went { margin: 10px 0; padding-left: 18px; font-weight: 600; } .papersin .why { font-weight: 600; } .papersin .read { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 8px 18px; margin: 10px 0; } .papersin .read dt { color: var(--muted); font-size: 14px; } .papersin .read dd { margin: 0; overflow-wrap: anywhere; }
 .papersin .values { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 0 18px; } .papersin [hidden] { display: none; }
 @media (max-width: 760px) { .papersin > li { grid-template-columns: 1fr; } }
+
+/* Manual Gate Clearance: one row for each document of the driver */
+.brought { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 8px; }
+.brought li { display: grid; grid-template-columns: minmax(170px, 230px) auto minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--page); }
+.brought li.full { background: var(--ok-bg); border-color: var(--ok); }
+.brought .off { opacity: .5; cursor: default; }
+.brought .button { position: relative; }
+.brought .filename { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 15px; color: var(--muted); }
+.manual .grid2 label input { display: block; width: 100%; margin-top: 4px; }
+.manual [role=status] { min-height: 21px; }
+@media (max-width: 760px) { .brought li { grid-template-columns: minmax(0, 1fr) auto; } .brought .filename { grid-column: 1; } }
+/* Gate Camera: where the pictures come from, right now */
+.links { list-style: none; margin: 0 0 18px; padding: 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); }
+.links li { display: grid; grid-template-columns: 12px minmax(0, 1fr); gap: 4px 12px; align-items: baseline; padding: 12px 14px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; }
+.links i { width: 12px; height: 12px; border-radius: 50%; background: var(--ok); }
+.links .bad i { background: var(--stop); }
+.links span { overflow-wrap: anywhere; }
+.links small { display: block; color: var(--muted); font-size: 14px; }
+/* the language, and the role of a new user */
+.tongue { display: flex; gap: 6px; margin-top: 8px; }
+.tongue button { padding: 3px 10px; font-size: 14px; }
+.top .tongue { margin: 0 0 0 auto; }
+#tongue .tongue { margin: 2px 0 8px 10px; }
+#tongue button { background: transparent; color: #cfe3d8; border: 1px solid #4b7a65; }
+#tongue button[aria-pressed=true] { background: #cfe3d8; color: var(--deep); }
+.atshot .badge.none { color: var(--ink); background: #dbe6e0; }
+@media (max-width: 1000px) { #tongue .tongue { margin: 0; } }

@@ -40,7 +40,7 @@ def almost(a: str, b: str) -> bool:
 def room(items: list[dict], seen: list[dict], now: datetime, minutes: int = 30, days: int = 7) -> dict:
     """items: of the inbox; seen: pictures of the gate camera. Who is here, who waits, who is late, and where a person has to choose."""
     when = datetime.fromisoformat
-    papers = [x for x in items if x["state"] == "ready" and x["module"] == "trucks" and x["pages"] == 3]
+    papers = [x for x in items if x["state"] == "ready" and x["module"] == "trucks" and len(x.get("order") or range(x["pages"])) == 3]
     trucks = [s for s in seen if s["state"] == "truck"]
     sure = lambda s: s["plate"] and s["plate"]["state"] == "sure"  # noqa: E731
 

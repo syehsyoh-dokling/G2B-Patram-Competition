@@ -92,6 +92,8 @@ The gate camera takes a picture. Patram reads the number plate twice, and the ru
 | Films without a truck where one was reported (12) | not tested | **0** |
 | Number plates in the whole-way test (40) | not tested | **36 right**, 4 under mud went to a person |
 
+The pictures come from a folder, a recording, a live camera, or a web address where the camera's cloud puts them; the online demo reads an example cloud, <https://camera-g2b.muwahid.org>, every few seconds. If the papers of a truck were never sent, the person at the gate hands them in on **Manual Gate Clearance**, one file for each document that the driver carries; they join the other papers in the inbox.
+
 **Progress:** two real camera recordings, of a car and a bus, were tried as well. Not tried at a real gate.
 
 ### 5. The archive answers and compares (Track 2)
@@ -200,7 +202,7 @@ All 18 steps, and which of them are new: [details](DETAILS.md#one-delivery-from-
 ## Try it
 
 - **Video, 3 minutes:** https://youtu.be/6277zZ02pHo
-- **Online, nothing to install:** https://g2b.muwahid.org, button **Demo only**.
+- **Online, nothing to install:** https://g2b.muwahid.org, button **Demo only**. In English or Hindi (menu, forms and the most used words).
 - **All test results, case by case, without an account:** https://g2b.muwahid.org/#/results
 - **How to use it,** from the address and the login to a paid purchase: [`WALKTHROUGH.md`](WALKTHROUGH.md).
 - **The workflow in the Playground,** three trucks with pictures: [`track1/dispatch/WALKTHROUGH.md`](track1/dispatch/WALKTHROUGH.md). The [pack of 15 trucks](track1/dispatch/pack/README.md) costs 900 of the 1,000 credits of a new account; its expected answers were written before any paper was read.

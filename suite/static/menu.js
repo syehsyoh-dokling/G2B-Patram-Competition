@@ -51,8 +51,8 @@ function openMenu() {
 }
 
 const menuName = x => [...x.childNodes].filter(n => n.nodeType === 3).map(n => n.textContent).join("").trim();  // without the sign and the number
-function menuFor(may) {  // the menu that somebody else will see, as a list
-  const mine = box => [...box.querySelectorAll(":scope > a[data-for]")].filter(a => may(a.dataset.for)).map(menuName);
+function menuFor(may, pages) {  // the menu that somebody else will see, as a list
+  const mine = box => [...box.querySelectorAll(":scope > a[data-for]")].filter(a => may(a.dataset.for) && onPages(a.getAttribute("href"), pages)).map(menuName);
   return [...mine(document.getElementById("nav")).map(name => el("li", {}, name)),
     ...[...document.querySelectorAll("#nav .group")].map(g => [menuName(g.querySelector("button")), mine(g.querySelector(".subs"))]).filter(([, subs]) => subs.length).map(([name, subs]) => el("li", {}, name, el("small", {}, subs.join(", "))))];
 }

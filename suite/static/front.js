@@ -116,7 +116,7 @@ function landing(front) {
   return el("div", {class: "first"},
     el("div", {class: "top"},
       el("main", {class: "about"},
-        el("p", {class: "product"}, el("span", {}, el("strong", {}, "G2B"), " Verify Prior to Pay"), el("a", {href: "#/results"}, "Test results (demo only): see here")),
+        el("p", {class: "product"}, el("span", {}, el("strong", {}, "G2B"), " Verify Prior to Pay"), el("a", {href: "#/results"}, "Test results (demo only): see here"), tongue()),
         el("h1", {}, el("span", {}, "Every purchase verified."), " ", el("span", {}, "Every payment justified.")), scene.box),
       el("aside", {class: "entry"}, form)),
     el("section", {class: "checks"},
@@ -127,6 +127,8 @@ function landing(front) {
       el("span", {}, "Patram 1.5 reads the papers. A program checks every number.")));
 }
 
+const onPages = (href, pages) => !pages || pages.includes(href.split("/")[1] || "");  // a role may work on some pages only
+
 async function open() {  // shows the desk if somebody is logged in, else the first page
   const front = await call("front"), box = document.getElementById("front");
   FRONT = front;
@@ -135,9 +137,10 @@ async function open() {  // shows the desk if somebody is logged in, else the fi
   stopGate();
   JOINING = false;
   box.replaceChildren();
-  document.querySelectorAll("#nav [data-for]").forEach(a => { a.hidden = !sees(a.dataset.for); });
-  document.getElementById("who").replaceChildren(el("strong", {}, front.company ? front.company.name : ""), el("span", {}, front.who.name), front.login ? el("small", {}, front.who.root ? "Root" : front.who.parts.map(p => ({transport: "Truck company", goods: "Distributor", office: "Operations"})[p]).join(", ")) : "",
+  document.querySelectorAll("#nav [data-for]").forEach(a => { a.hidden = !sees(a.dataset.for) || !onPages(a.getAttribute("href"), front.who.pages); });
+  document.getElementById("who").replaceChildren(el("strong", {}, front.company ? front.company.name : ""), el("span", {}, front.who.name), front.login ? el("small", {}, front.who.root ? "Root" : front.who.job_name || front.who.parts.map(p => ({transport: "Truck company", goods: "Distributor", office: "Operations"})[p]).join(", ")) : "",
     front.login ? el("button", {class: "quiet", onclick: guarded(async () => { await call("logout", {}); history.replaceState(null, "", "#/"); await open(); })}, "Log out") : "");
+  document.getElementById("tongue").replaceChildren(tongue());
   samples = await call("samples").catch(() => []);
   await mode();
   await draw();

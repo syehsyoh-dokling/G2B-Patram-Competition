@@ -1,12 +1,13 @@
 """Module "camera": the camera at the gate. A vehicle drives in -> the engine takes a picture by itself -> Patram says whether it is a truck and reads its plate.
 
-Three ways in: pictures that somebody took when the gate opened (a folder that a phone or a cloud drive fills), a recording (for example exported from
+Four ways in: pictures that somebody took when the gate opened (a folder that a phone or a cloud drive fills), a web address where a camera or its cloud puts pictures, a recording (for example exported from
 the app of the camera), and a live camera (rtsp). Every picture is kept with its time. Only a truck
 goes on: the page puts its picture beside the papers, and the module "trucks" compares them. This module decides nothing about goods or money.
 """
 from __future__ import annotations
 
 import json
+import os
 import re
 import sqlite3
 import tempfile
@@ -24,7 +25,7 @@ from fastapi import FastAPI, Form, HTTPException, UploadFile
 from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
-from suite import cctv, folders
+from suite import cctv, folders, weblist
 from suite import plate as gate
 from suite.common import MAX_BYTES, ROOT, NotInDemo, data_folder, guard, masked, most, now, patram, to_images, today
 
@@ -41,6 +42,7 @@ CREATE TABLE IF NOT EXISTS cameras (id INTEGER PRIMARY KEY, name TEXT, address T
 CREATE TABLE IF NOT EXISTS films (id INTEGER PRIMARY KEY, name TEXT, ending TEXT, began TEXT, state TEXT, said TEXT);
 CREATE TABLE IF NOT EXISTS sightings (id INTEGER PRIMARY KEY, camera INTEGER, film INTEGER, source TEXT, at TEXT, second REAL, why TEXT, state TEXT, plate TEXT, txn TEXT);
 CREATE TABLE IF NOT EXISTS folders (id INTEGER PRIMARY KEY, path TEXT, said TEXT, since TEXT);
+CREATE TABLE IF NOT EXISTS links (id INTEGER PRIMARY KEY, name TEXT, address TEXT, said TEXT, since TEXT, looked TEXT);
 CREATE TABLE IF NOT EXISTS seen (folder INTEGER, key TEXT, PRIMARY KEY (folder, key));
 UPDATE films SET state='queued' WHERE state='running';
 UPDATE sightings SET state='asking' WHERE state='reading';
@@ -53,6 +55,11 @@ _generate = None
 
 class Folder(BaseModel):
     path: str = Field(min_length=2, max_length=300)
+
+
+class Link(BaseModel):
+    name: str = Field("Gate pictures", min_length=1, max_length=60)
+    address: str = Field(min_length=8, max_length=300, description="https://camera.example.org/pictures.json, or a folder of a web server that lists its pictures")
 
 
 class Camera(BaseModel):
@@ -150,6 +157,8 @@ def view(r: dict) -> None:
 def photo(name: str, data: bytes, changed: float, source: str) -> int:
     """One picture of the gate. The whole picture is shown to Patram; only a film needs the engine to find the moment."""
     at, clock = folders.taken_at(name, data, changed)
+    if at.date() > today():  # the demo has a day of its own
+        at = datetime.combine(today(), at.time())
     frame = cv2.cvtColor(np.asarray(to_images([(name, data)])[0]), cv2.COLOR_RGB2BGR)
     return keep(cctv.Shot(0.0, frame, (0, 0, frame.shape[1], frame.shape[0]), "photo"), source, at, clock=clock)
 
@@ -177,11 +186,42 @@ def look_into(f: dict) -> None:
             except (HTTPException, ValueError):
                 bad += 1
             run("INSERT OR IGNORE INTO seen VALUES (?,?)", (f["id"], key))
-        said = f"{new} new" + (f", {bad} could not be read" if bad else "") if new or bad else ""
+        said = f"{new} new" + (f", {bad} could not be read" if bad else "") if new or bad else "" if f["said"] and "new" in f["said"] else "Connected, no picture yet"
     except (folders.FolderError, OSError) as exc:
         said = str(exc) if isinstance(exc, folders.FolderError) else "The folder cannot be read"
     if said and said != f["said"]:
         run("UPDATE folders SET said=?, since=? WHERE id=?", (said, now(), f["id"]))
+
+
+def look_at(f: dict, first: bool = False) -> None:
+    """New pictures of a web address. The address is only read."""
+    new = bad = 0
+    try:
+        found = weblist.pictures(f["address"])
+        for p in found[-20:]:
+            key = f"link:{p.key}"
+            if rows("SELECT 1 FROM seen WHERE folder=? AND key=?", (-f["id"], key)):
+                continue
+            try:
+                at = datetime.fromisoformat(p.at).timestamp() if p.at else time.time()
+                photo(p.name, weblist.fetch(p.address, MAX_BYTES), at, f["name"])
+                new += 1
+            except (HTTPException, ValueError, OSError):
+                bad += 1
+            run("INSERT OR IGNORE INTO seen VALUES (?,?)", (-f["id"], key))
+        said = f"{new} new" + (f", {bad} could not be read" if bad else "") if new or bad else f["said"] if f["said"] and "new" in f["said"] else "Connected"
+    except weblist.WebError as exc:
+        said = str(exc)
+    run("UPDATE links SET said=?, since=CASE WHEN said IS ? AND ?=0 THEN since ELSE ? END, looked=? WHERE id=?", (said, said, new, now(), now(), f["id"]))
+
+
+def links_loop() -> None:  # its own thread: a slow address must not hold up the pictures of the others
+    while not stop.wait(4):
+        for f in rows("SELECT * FROM links"):
+            try:
+                look_at(f)
+            except Exception as exc:
+                print("address of pictures:", type(exc).__name__, flush=True)
 
 
 def loop() -> None:
@@ -216,9 +256,20 @@ def watch(c: dict) -> None:
     threading.Thread(target=go, daemon=True).start()
 
 
+def first_folder() -> None:
+    """From the first start one folder is connected, even if it is empty. A person may remove it."""
+    if os.environ.get("SUITE_GATE_FOLDER") and not rows("SELECT 1 FROM seen WHERE folder=0 AND key='first'"):
+        path = Path(os.environ["SUITE_GATE_FOLDER"])
+        path.mkdir(parents=True, exist_ok=True)
+        run("INSERT INTO folders (path, said, since) VALUES (?,'Connected, no picture yet',?)", (str(path), now()))
+        run("INSERT INTO seen VALUES (0,'first')")
+
+
 @asynccontextmanager
 async def life(_):
+    first_folder()
     threading.Thread(target=loop, daemon=True).start()
+    threading.Thread(target=links_loop, daemon=True).start()
     for c in rows("SELECT * FROM cameras"):
         watch(c)
     yield
@@ -304,6 +355,33 @@ def remove_folder(i: int):
     one("folders", i)
     run("DELETE FROM folders WHERE id=?", (i,))
     run("DELETE FROM seen WHERE folder=?", (i,))
+    return {"ok": True}
+
+
+@app.get("/v1/links")
+def link_list():
+    return rows("SELECT id, name, address, said, since, looked FROM links ORDER BY id")
+
+
+@app.post("/v1/links", status_code=201)
+def add_link(x: Link):
+    """A web address where the camera, or its cloud, puts its pictures. It is looked at every four seconds."""
+    try:
+        weblist.pictures(x.address.strip())  # an address that does not answer is not kept
+    except weblist.WebError as exc:
+        raise HTTPException(422, str(exc)) from exc
+    if rows("SELECT 1 FROM links WHERE address=?", (x.address.strip(),)):
+        raise HTTPException(409, "this address is connected already")
+    i = run("INSERT INTO links (name, address, said, since) VALUES (?,?,'Connected',?)", (x.name.strip(), x.address.strip(), now())).lastrowid
+    return one("links", i)
+
+
+@app.post("/v1/links/{i}/remove")
+def remove_link(i: int):
+    """The pictures that were read stay."""
+    one("links", i)
+    run("DELETE FROM links WHERE id=?", (i,))
+    run("DELETE FROM seen WHERE folder=?", (-i,))
     return {"ok": True}
 
 

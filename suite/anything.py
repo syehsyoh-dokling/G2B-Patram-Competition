@@ -144,7 +144,7 @@ def plan(kind: str, v: dict, doubt: list[str], us: dict, vendors: list[dict], ve
     if kind not in KINDS and kind not in OWN:
         return {"ask": "Patram is not sure what this is. Choose it"}
     if kind == "EWAY":
-        return {"steps": [], "said": "An e-way bill belongs to one truck. Send it with the invoice and the lorry receipt on the page Gate Clearance"}
+        return {"steps": [], "said": "An e-way bill belongs to one truck. Send it with the invoice and the lorry receipt on the page Manual Gate Clearance"}
     if kind in ("RULE", "OTHER"):
         return {"steps": [["archive", "General"]]}
     if kind == "BANK":

@@ -20,7 +20,7 @@ AT = os.environ.get("SUITE_DEMO_AT", "").rstrip("/")  # such as http://127.0.0.1
 COOKIE = "g2b_demo"
 OWN = {"/api/demo", "/api/login", "/api/join", "/api/setup"}  # these always belong to the real G2B: a person can log in while a demo is open
 ONE, EACH, ALL = 4_000_000, 40_000_000, 200_000_000  # bytes: one request, one visitor in an hour, all of them in an hour, so that nobody fills the disk
-CLOSED = re.compile(r"/api/(library/v1/(documents/trucks|news|places)|inbox/v1/(sources|google|rule)|camera/v1/(cameras|folders|films)|phones|programs|people|model|password|company)(/|$)")
+CLOSED = re.compile(r"/api/(library/v1/(documents/trucks|news|places)|inbox/v1/(sources|google|rule)|camera/v1/(cameras|folders|links|films)|phones|programs|people|model|password|company)(/|$)")
 sent = {"bytes": 0}
 client = httpx.AsyncClient(timeout=120)
 

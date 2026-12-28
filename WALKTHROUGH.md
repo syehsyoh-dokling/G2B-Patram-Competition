@@ -22,7 +22,7 @@ checks and calculates, and Patram words the result. What does not fit is stopped
 
 | | Open | Do | You should see |
 |---|---|---|---|
-| 1 | Truck Tracking → Gate Clearance | choose "Vehicle numbers differ", **Use sample** | the truck is held, and the two numbers stand side by side |
+| 1 | Truck Tracking → Manual Gate Clearance | choose "Vehicle numbers differ", **Use sample** | the truck is held, and the two numbers stand side by side |
 | 2 | Invoices & Payments → Invoice Verification | choose "Round-off too large", **Use sample** | the invoice is not accepted, with the amount that is wrong |
 | 3 | System Settings → Upload Any Document | choose "All papers of a new vendor in one PDF", **Use sample** | one PDF becomes a vendor, a bank paper that waits for a person, and a price list in the archive |
 | 4 | Live Archive → Ask Patram | press one of the prepared questions | an answer with the page it comes from |
@@ -74,12 +74,12 @@ With your own papers, start with `--mode hosted` (your key) or `--mode own` (Pat
 
 ### 1.2 The menu
 
-The menu at the left has seven groups; a click on a group opens its pages. Below, **Truck Tracking → Gate Clearance** means: open the group Truck Tracking, then the page Gate Clearance.
+**English** and **हिन्दी** above the menu change the language of the menu, the forms and the most used words; longer explanations and the text of documents stay as they are. The menu at the left has seven groups; a click on a group opens its pages. Below, **Truck Tracking → Manual Gate Clearance** means: open the group Truck Tracking, then the page Manual Gate Clearance.
 
 | Group | Pages |
 |---|---|
 | *(on top)* | Dashboard, POs & Contracts |
-| **Truck Tracking** (Track 1) | Document Inbox, Gate Clearance, Dispatch Approval, Arrival Log, Gate Camera |
+| **Truck Tracking** (Track 1) | Document Inbox, Manual Gate Clearance, Dispatch Approval, Arrival Log, Gate Camera |
 | **Live Archive** (Track 2) | Document Library, Ask Patram |
 | **Invoices & Payments** (Track 3 and the payments) | Invoice Verification, Vendor Directory, Supplier Payments, Freight & Rates |
 | **Books & Ledger** (Track 4) | Purchase Register, Customer Billing, General Ledger, Financial Statements, Bank & Loan Reports, Journal Entry |
@@ -118,14 +118,14 @@ The menu at the left has seven groups; a click on a group opens its pages. Below
 ### 1.4 Then the people
 
 1. **User Management → Users & Roles**, press **Create user**. Enter name and email.
-2. Choose what this person sees: **Everything (root)**, or **Parts of the company**: truck company, distributor, operations. The right side shows the menu this person will get.
-3. **May release payments** decides if this person may pay. Without it the person only prepares payments.
+2. Choose what this person sees: **Everything (root)**, or **A role below root**: gate guard, warehouse supervisor, purchase desk, accountant, finance manager, transport manager, auditor. The right side shows the menu this person will get. With **Own choice of parts** you tick the parts of the company yourself.
+3. Only root and the finance manager may release payments. A gate guard sees nothing about money; an auditor sees all parts and changes nothing. The server refuses the rest, not only the menu.
 4. G2B shows a code, once. Give it to the person yourself; G2B sends no mail. It works once, for 24 hours.
 5. The person opens the first page, presses **I have a code**, enters email and code, and chooses a password of at least 10 characters. That is the page **Your first login**.
 
 | Page under **User Management** | What you set | What happens with it |
 |---|---|---|
-| **Users & Roles** | Accounts below root: truck company, distributor, operations | Each sees only its own part. A person sets the own password with a code that works once |
+| **Users & Roles** | Accounts below root, each with a role | Each sees only what the role needs. Another program can do the same with `POST /api/people`, as root. A person sets the own password with a code that works once |
 | **Mobile Devices** | Join a phone with the G2B app | The code decides what this phone may do |
 
 ---
@@ -280,7 +280,7 @@ The purchase now says "Goods paid, transport open". All open payments, with thei
 
 ![Purchase Report: one purchase finished, one on hold, one that needs a person](docs/walkthrough/use_19_report_all.png)
 
-One row for each purchase, from its papers to its payment. A purchase is **Finished** only when goods and transport are both paid. To see the other states as in the picture, start two samples under **Truck Tracking → Gate Clearance**: "Vehicle numbers differ" and "A value is covered".
+One row for each purchase, from its papers to its payment. A purchase is **Finished** only when goods and transport are both paid. To see the other states as in the picture, start two samples under **Truck Tracking → Manual Gate Clearance**: "Vehicle numbers differ" and "A value is covered".
 
 - **Filter** by day, state, vendor, or any word: truck, invoice, ID, reference of the bank.
 - **Table for Excel** gives the rows that you see. **Print** prints them.
@@ -320,7 +320,7 @@ Then the payment is put on **hold**, also with Payment Automation on: the bill a
 
 ### 5.3 What stops a truck
 
-Open **Truck Tracking → Gate Clearance** and use these samples:
+Open **Truck Tracking → Manual Gate Clearance**. Under **Try the gate with sample papers** use these samples:
 
 | Sample | Answer |
 |---|---|
@@ -342,6 +342,14 @@ When a person has to look, **Correct the values** opens. The rules then run agai
 **A truck before its papers.** Under **Truck Tracking → Gate Camera** the truck waits instead. **Add its papers** takes photos of what the driver carries; in the demo **Use the sample papers** does the same.
 
 ![A truck on hold](docs/walkthrough/app_hold.png)
+
+**A truck whose papers never came.** The same page is a form for the person at the gate:
+
+1. Choose the first document that the driver really carries, and press **Browse file**. **Add another document** gives the next row. In the demo, **Fill in sample documents** fills three rows.
+2. **Submit to the Document Inbox** opens as soon as every row has its file. The papers then stand among the letters from email, folders and phones, and go the same way from there.
+3. If one of the three papers was not brought, G2B says which one, and the truck waits for a person. If Patram takes a page for another paper than the one you chose, a person looks as well.
+
+**A camera that puts its pictures in a cloud.** Under **Truck Tracking → Gate Camera** you see where the pictures come from: from the first start a folder is connected, even if it is empty. The [online demo](https://g2b.muwahid.org) is also connected to an example cloud, <https://camera-g2b.muwahid.org>. Press **A truck comes to the gate** there: a few seconds later the truck stands in G2B with its number, and if its papers were checked before the drive, they are joined by themselves. The trucks are drawings. Your own address goes in under **System Settings → Camera Setup**: a list of pictures as JSON, or the folder page of a web server.
 
 ### 5.4 What stops an invoice
 

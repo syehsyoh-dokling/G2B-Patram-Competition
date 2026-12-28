@@ -792,3 +792,21 @@
 {"key": "6dfebde526910332bf0f6ba100d8676a", "text": "{\"prices\": [{\"article\": \"Item A, standard size\", \"hsn\": \"8205\", \"unit\": null, \"price\": 120.0, \"old_price\": null, \"change_percent\": null}, {\"article\": \"Item B, large\", \"hsn\": \"8205\", \"unit\": null, \"price\": 245.5, \"old_price\": null, \"change_percent\": null}, {\"article\": \"Item C, packing of 10\", \"hsn\": \"3926\", \"unit\": null, \"price\": 78.0, \"old_price\": null, \"change_percent\": null}, {\"article\": \"Item D, export quality\", \"hsn\": \"7318\", \"unit\": null, \"price\": 415.0, \"old_price\": null, \"change_percent\": null}], \"applies_until\": null, \"applies_from\": \"2027-01-01\", \"document_date\": null, \"supplier_gstin\": \"27ZZZCL3232H4ZX\", \"supplier\": \"Godavari Pump Works\", \"kind\": \"price list\"}"}
 {"key": "764527055cdb24955455cf2853ab2622", "text": "{\"document_number\": \"24ZZZFJ9904E4ZQ\", \"date\": \"01/07/2017\", \"title\": \"Registration Certificate\", \"replaces_document_number\": null, \"corrects_document_number\": null}"}
 {"key": "36ad181fbf2f84cec15bf23cddac9691", "text": "```markdown\nSYNTHETIC SAMPLE - NOT A REAL DOCUMENT\n\nGOVERNMENT OF INDIA (SPECIMEN)\nForm GST REG-06\n# Registration Certificate\n\n**Registration Number : 24ZZZFJ9904E4ZQ**\n\n1. Legal Name **TAPTI WHOLESALE**\n2. Trade Name, if any **TAPTI WHOLESALE**\n3. Constitution of Business **Partnership**\n4. Address of Principal Place\n**Ring Road**\n**Surat, Gujarat**\n5. Date of Liability **01/07/2017**\n6. Period of Validity **From 01/07/2017 To Not Applicable**\n7. Type of Registration **Regular**\n8. Nature of Business **Wholesale of tools**\n\nThis is a specimen for testing. The certificate has to be shown at the place of business.\n```"}
+{"key": "b726419d20b5a5f116bcd3601d382263", "text": "TRUCK"}
+{"key": "3df5025747a0f7ba343b26fc1f4fd5f9", "text": "{\"upper_line\": \"WB 07 FK\", \"lower_line\": \"4311\"}"}
+{"key": "e21b2d8a0fb9269614506415836c596f", "text": "WB 07 FK 4311"}
+{"key": "1f201a643787ebc134988900155208dd", "text": "TRUCK"}
+{"key": "951d0820ad54347ffb5f8bff01d6cc36", "text": "{\"upper_line\": \"GJ 19 AB\", \"lower_line\": \"4826\"}"}
+{"key": "5015bb9569b9ea64acbff6857899444b", "text": "G J 1 9 A B 4 8 2 6"}
+{"key": "725009b730d8ffe9b13d4fe7c205ca49", "text": "TRUCK"}
+{"key": "a80c130946bc1ec637b56d95c881d6bf", "text": "{\"upper_line\": \"KL 08 HR\", \"lower_line\": \"8396\"}"}
+{"key": "42fe8422d243eee579c8264c4b16cff5", "text": "K L 0 8 H R 8 3 9 6"}
+{"key": "ad7e90377e45262884bc3a21c3bafbd2", "text": "TRUCK"}
+{"key": "a2193fa80b571704a7a8a8ae5eb7d6fb", "text": "{\"upper_line\": \"MH 43 CE 7105\", \"lower_line\": null}"}
+{"key": "028e8f8aa02c037f8c02ec4ac96bc6af", "text": "MH 43 CE 7105"}
+{"key": "c1cc9859c49548f66c089fd1a411b838", "text": "TRUCK"}
+{"key": "e887cd2e0a14b38fce26ee96e7b93411", "text": "{\"upper_line\": \"KA 12 FP\", \"lower_line\": \"8399\"}"}
+{"key": "3a40c61c6968ccf629ae903defaa2622", "text": "KA 12 FP 8399"}
+{"key": "5e77b8f35ebde4edd1bc6b8147fcdc1d", "text": "TRUCK"}
+{"key": "753a86158363c27624f4ca86c666f38e", "text": "{\"upper_line\": \"WB 47 HP\", \"lower_line\": \"1660\"}"}
+{"key": "d8e9f32d4ffe55af4c0c028eab91906e", "text": "WB 47 HP 1660"}

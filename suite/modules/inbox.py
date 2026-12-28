@@ -19,10 +19,10 @@ from contextlib import asynccontextmanager
 from datetime import datetime
 from pathlib import Path
 from typing import Annotated, Literal
-from urllib.parse import quote, urlsplit
+from urllib.parse import quote, unquote, urlsplit
 
 import httpx
-from fastapi import FastAPI, Form, HTTPException, Query, UploadFile
+from fastapi import FastAPI, Form, Header, HTTPException, Query, UploadFile
 from fastapi import Path as PathParam
 from fastapi.responses import FileResponse, Response
 from pydantic import BaseModel, Field
@@ -32,7 +32,7 @@ from suite.common import MAX_BYTES, MAX_PAGES, NotInDemo, data_folder, guard, ma
 
 FOLDER = data_folder("inbox")
 RULE = {"start": False, "known": [], "bills": "invoices", "wait": True, "ahead": False, "minutes": 30, "days": 7}
-INSIDE = ("folder", "phone")  # these come from our own people, not from an address that can be faked
+INSIDE = ("folder", "phone", "manual")  # these come from our own people, not from an address that can be faked
 lock, wake, stop = threading.RLock(), threading.Event(), threading.Event()
 busy: set[int] = set()
 disk, held, asking = outside.Disk(FOLDER / "disk.db"), outside.Shelf(), {}  # asking: sign-ins to Google that are open now
@@ -47,7 +47,7 @@ CREATE TABLE IF NOT EXISTS items (id INTEGER PRIMARY KEY, source INTEGER, channe
 CREATE TABLE IF NOT EXISTS settings (name TEXT PRIMARY KEY, value TEXT);
 DROP TABLE IF EXISTS media;
 DELETE FROM sources WHERE kind NOT IN ('email','folder','sample','disk','drive');
-UPDATE items SET channel='email' WHERE channel NOT IN ('email','folder','phone');
+UPDATE items SET channel='email' WHERE channel NOT IN ('email','folder','phone','manual');
 UPDATE items SET state='collecting' WHERE state='sorting';
 UPDATE items SET state='ready' WHERE state='starting';
 """)
@@ -84,6 +84,9 @@ class Rule(BaseModel):
     bills: Literal["invoices", "books"] = Field("invoices", description="where a single tax invoice or bill goes: to the invoice check first, or, for a small shop, straight into the purchase books")
     minutes: int = Field(30, ge=1, le=1440, description="a truck may stand at the gate without papers for so long")
     days: int = Field(7, ge=1, le=30, description="papers may wait for their truck for so long, if the e-way bill names no last day")
+
+
+BROUGHT = {"INVOICE": "Tax invoice", "EWAY": "E-way bill", "LORRY": "Lorry receipt", "TRUCK": "Picture of the truck", "SLIP": "Weighment slip", "PACKING": "Packing list", "MORE": "Another paper"}  # what a driver may hand over at the gate
 
 
 class Txn(BaseModel):
@@ -134,7 +137,7 @@ def known(sender: str, names: list[str]) -> bool:
 def shown(r: dict, u: dict) -> dict:
     kinds = json.loads(r["kinds"] or "[]")
     return {k: r[k] for k in ("id", "channel", "sender", "name", "subject", "received", "state", "pages", "module", "why", "txn")} | {
-        "kinds": [(mail_in.KINDS | {k: n for k, (_, n) in mail_in.ORDERS.items()}).get(k, "Not clear") for k in kinds], "mailed": json.loads(r["mailed"] or "[]"), "order": json.loads(r["page_order"] or "[]"), "known": r["channel"] in INSIDE or known(r["sender"], u["known"]),
+        "kinds": [(BROUGHT | mail_in.KINDS | {k: n for k, (_, n) in mail_in.ORDERS.items()}).get(k, "Not clear") for k in kinds], "mailed": json.loads(r["mailed"] or "[]"), "order": json.loads(r["page_order"] or "[]"), "known": r["channel"] in INSIDE or known(r["sender"], u["known"]),
         "vehicles": json.loads(r["vehicles"]) if r["vehicles"] else None, "sure": bool(r["sure"]), "until": r["until"]}
 
 
@@ -143,8 +146,8 @@ def file(i: int, k: int):
 
 
 # ---------------------------------------------------------------- what came in
-def put(src: dict, channel: str, x: mail_in.Letter) -> int:
-    """Keep the pages of a letter. -> 1 if something new stands in the list"""
+def put(src: dict, channel: str, x: mail_in.Letter, kinds: list[str] | None = None) -> int:
+    """Keep the pages of a letter. kinds: what a person said each page is. -> 1 if something new stands in the list"""
     new = 0
     with lock:
         if rows("SELECT 1 FROM seen WHERE source=? AND key=?", (src["id"], x.key)):
@@ -160,6 +163,7 @@ def put(src: dict, channel: str, x: mail_in.Letter) -> int:
                     (src["id"], channel, x.sender, x.name, x.subject, x.received, why, json.dumps([a for a in x.to if a not in (x.sender, str(src.get("config", {}).get("address", "")).lower())]))).lastrowid
             for k, img in enumerate(images, 1):
                 img.save(file(i, k))  # without loss: the module sees the same pixels as from an upload
+            run("UPDATE items SET kinds=? WHERE id=?", (json.dumps(kinds) if kinds else None, i))
             run("UPDATE items SET pages=?, state=?, due=? WHERE id=?", (len(images), "collecting" if images else "unclear", time.time(), i))
         run("INSERT OR IGNORE INTO seen VALUES (?,?)", (src["id"], x.key))
     wake.set()
@@ -243,6 +247,26 @@ def sort(r: dict) -> None:
         run("UPDATE items SET state=?, module=?, page_order=?, kinds=?, pages=?, why=? WHERE id=?", ("ready" if module else "unclear", module, json.dumps(order), json.dumps(kinds), len(kinds), why, i))
 
 
+def sort_brought(r: dict) -> None:
+    """Papers from the form at the gate: a person said what each page is. Patram looks as well; if it sees another paper, a person looks again."""
+    global _generate
+    i, kinds, other = r["id"], json.loads(r["kinds"]), []
+    order = [kinds.index(k) + 1 for k in ("INVOICE", "EWAY", "LORRY", "TRUCK") if k in kinds]
+    missing = [BROUGHT[k] for k in ("INVOICE", "EWAY", "LORRY") if k not in kinds]
+    try:
+        _generate = _generate or patram()
+        for k in order:
+            seen = mail_in.kind_of(_generate(file(i, k), mail_in.QUESTION, 12))
+            if seen in ("INVOICE", "EWAY", "LORRY", "TRUCK") and seen != kinds[k - 1]:
+                other.append(f"Page {k} was given as {BROUGHT[kinds[k - 1]]}, Patram takes it for {BROUGHT[seen]}")
+    except NotInDemo:
+        pass  # what the person said counts; the gate reads the papers in any case
+    except Exception as exc:
+        print("manual papers not looked at:", type(exc).__name__, flush=True)
+    why = "Missing: " + ", ".join(missing) + ". The truck waits until a person has decided" if missing else "; ".join(other)
+    run("UPDATE items SET state=?, module=?, page_order=?, why=? WHERE id=?", ("unclear" if why else "ready", None if why else "trucks", json.dumps(order), why, i))
+
+
 def number(r: dict) -> None:
     """Which truck are these papers for? Read once, so that they can wait for it."""
     global _generate
@@ -270,8 +294,8 @@ def loop() -> None:
                 check(s["id"])
             for r in rows("SELECT * FROM items WHERE state='collecting' AND due<=? ORDER BY id", (time.time(),)):
                 if run("UPDATE items SET state='sorting' WHERE id=? AND state='collecting' AND pages=?", (r["id"], r["pages"])).rowcount:
-                    sort(r)
-            for r in rows("SELECT * FROM items WHERE state='ready' AND module='trucks' AND pages=3 AND vehicles IS NULL ORDER BY id"):
+                    (sort_brought if r["channel"] == "manual" else sort)(r)
+            for r in rows("SELECT * FROM items WHERE state='ready' AND module='trucks' AND (pages=3 OR channel='manual') AND vehicles IS NULL ORDER BY id"):
                 number(r)
             _generate = _generate or patram()
             while anything_waits(_generate):
@@ -611,6 +635,33 @@ def phone(files: list[UploadFile], who: Annotated[str, Form(max_length=80)] = ""
     return {"ok": True, "pages": len(got)}
 
 
+# ---------------------------------------------------------------- the form at the gate
+@app.post("/v1/manual", status_code=201)
+def manual(files: list[UploadFile], kinds: Annotated[list[str], Form()], vehicle: Annotated[str, Form(max_length=20)] = "", day: Annotated[str, Form(pattern=r"^(\d{4}-\d\d-\d\d)?$")] = "",
+           x_by: Annotated[str, Header(max_length=300)] = ""):
+    """A truck came and its papers were never sent: a person at the gate hands in what the driver really brought. files and kinds go together, one page each.
+    They join the papers from email, folders and phones, and go the same way from there."""
+    if len(kinds) != len(files) or not 1 <= len(files) <= MAX_PAGES or set(kinds) - set(BROUGHT):
+        raise HTTPException(422, "Choose for each file which paper it is")
+    for k in ("INVOICE", "EWAY", "LORRY", "TRUCK"):
+        if kinds.count(k) > 1:
+            raise HTTPException(422, f"{BROUGHT[k]} is there twice. One truck brings one of it for each purchase")
+    got = [((f.filename or "paper.jpg"), f.file.read(MAX_BYTES + 1)) for f in files]
+    if any(len(d) > MAX_BYTES for _, d in got):
+        raise HTTPException(413, "a file is larger than 20 MB")
+    for k, one in zip(kinds, got):
+        if len(to_images([one])) != 1:
+            raise HTTPException(422, f"{BROUGHT[k]}: this file has more than one page. Hand in one page for each paper")
+    number_ = re.sub(r"[^A-Z0-9]", "", vehicle.upper())
+    at = now()
+    if day and day <= at[:10]:
+        at = day + at[10:]
+    key = secrets.token_hex(8)
+    put({"id": 0, "kind": "manual"}, "manual", mail_in.Letter(key, "gate", unquote(x_by) or "Gate desk", f"Truck {number_}" if number_ else "Papers handed in at the gate", at, got), kinds)
+    i = rows("SELECT MAX(id) AS i FROM items WHERE channel='manual'")[0]["i"]
+    return item(i)
+
+
 # ---------------------------------------------------------------- items
 @app.get("/v1/items")
 def items(limit: int = 100):
@@ -636,7 +687,7 @@ def due():
     ready = [shown(r, u) for r in rows("SELECT * FROM items WHERE state='ready' ORDER BY id")]
     if not u["start"]:  # an order starts nothing: it is read, and then a person confirms it
         return [x["id"] for x in ready if x["known"] and x["module"] == "orders"]
-    return [x["id"] for x in ready if x["known"] and not (u["wait"] and not u["ahead"] and x["module"] == "trucks" and x["pages"] == 3)]
+    return [x["id"] for x in ready if x["known"] and not (u["wait"] and not u["ahead"] and x["module"] == "trucks" and len(x["order"]) == 3)]
 
 
 @app.get("/v1/items/{i}/files/{k}")
@@ -653,7 +704,7 @@ def claim(i: int, k: Kind):
     module = k.module or x["module"]
     if not module:
         raise HTTPException(422, "say what these papers are")
-    if not (3 <= x["pages"] <= 4 if module == "trucks" else module == "orders" or x["pages"] == 1):
+    if not (3 <= (len(x["order"]) if module == x["module"] else x["pages"]) <= 4 if module == "trucks" else module == "orders" or x["pages"] == 1):
         raise HTTPException(422, "The gate needs three papers, and a picture of the truck if there is one" if module == "trucks" else "This step takes one page")
     if not run("UPDATE items SET state='starting' WHERE id=? AND state IN ('ready','unclear')", (i,)).rowcount:
         raise HTTPException(409, "these papers were taken already")

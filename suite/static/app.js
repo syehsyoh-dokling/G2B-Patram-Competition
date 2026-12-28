@@ -226,12 +226,12 @@ function picker(module, text, quiet, use) {
   return el("label", {class: "button" + (quiet ? " quiet" : "")}, text, file);
 }
 
-function starter(module, i) {
+function starter(module, i, only) {  // only: just the samples, where another form takes the real papers
   const m = MODULES[module], mine = samples.filter(s => s.module === module);
   const pick = el("select", {"aria-label": "Sample for " + m.name}, mine.map((s, k) => el("option", {value: k}, s.title)));
   const day = module === "trucks" && el("input", {type: "date", value: TODAY, max: TODAY, "aria-label": "Day of arrival"});
-  return el("section", {class: "card"}, el("h2", {}, m.start), el("p", {class: "muted"}, `Starts at step ${i + 1}, ${m.name}. ${m.hint}`),
-    day ? el("label", {class: "row"}, "Day of arrival", day) : null, el("div", {class: "row"}, picker(module, "Choose files", false, files => begin(module, files, day && day.value))),
+  return el("section", {class: "card"}, el("h2", {}, only ? "Try the gate with sample papers" : m.start), el("p", {class: "muted"}, only ? "The papers of one truck are compared at once, without the inbox." : `Starts at step ${i + 1}, ${m.name}. ${m.hint}`),
+    only ? null : [day ? el("label", {class: "row"}, "Day of arrival", day) : null, el("div", {class: "row"}, picker(module, "Choose files", false, files => begin(module, files, day && day.value)))],
     mine.length ? el("div", {class: "row"}, pick, el("button", {class: "quiet", onclick: guarded(async () => {
       const s = mine[pick.value], r = await fetch("/api/samples/" + s.file);
       if (!r.ok) throw new Error("The sample is missing");
@@ -299,6 +299,8 @@ async function draw() {
   clearTimeout(timer);
   const turn = ++showing, [, page = "", id] = location.hash.split("/");
   document.body.classList.toggle("wide", page === "books");
+  const only = FRONT.who && FRONT.who.pages;  // a role that works on some pages only
+  if (only && page !== "tx" && !only.includes(page)) { location.hash = "#/" + only[0]; return; }
   openMenu();
   if (!sees("goods") && ["", "settings"].includes(page)) { location.hash = sees("sells") ? "#/billing" : "#/accounts"; return; }  // the first page of an account without purchases
   if (sees("goods") && !["", "inbox"].includes(page)) call("inbox/v1/items").then(counted, () => {});

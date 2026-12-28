@@ -16,6 +16,7 @@ import json
 import os
 import random
 import re
+import secrets
 import shutil
 import subprocess
 import sys
@@ -25,6 +26,8 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 from pathlib import Path
+
+import httpx
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT), str(ROOT / "suite"), str(ROOT / "suite" / "scenarios"), str(ROOT / "track1" / "dispatch"), str(ROOT / "track1"), str(ROOT / "track4")]
@@ -206,6 +209,11 @@ def buy(app, c: dict) -> dict:
     return {**out, "end": r["state"]}
 
 
+STAFF = [  # invented people below the superadmin
+    ("gate1", "Ramesh Solanki", "gate"), ("gate2", "Lata Vasava", "gate"), ("godown", "Imran Shaikh", "store"), ("purchase1", "Meena Desai", "purchase"),
+    ("accounts1", "Kiran Joshi", "accounts"), ("finance1", "Anil Mehta", "finance"), ("fleet", "Harpreet Gill", "fleet"), ("audit", "Sunita Rao", "audit")]
+
+
 def basics(app) -> None:
     """What a company sets up once: its name, the sample archive, who gets mails, the agreed prices of transport, and three months of its books."""
     app.post("/api/company", json={"name": "Tapti Wholesale", "gstin": OWN, "city": "Surat"})
@@ -216,8 +224,14 @@ def basics(app) -> None:
         for n, s in enumerate(states):
             app.http.post("/api/freight/v1/rates", json={"transporter": f"{who} (SYNTHETIC)" if n or who[0] != "S" else who, "from_place": s, "to_place": "Gujarat", "per": "tonne", "price": f"{1850 + 640 * n + 90 * len(who)}.00", "valid_from": "2026-04-01", "valid_until": "2027-03-31"})
     app.http.post("/api/ledger/v1/samples", json={})  # the demo only
-    for who, name, parts, pays in (("ledger", "Accounts clerk", ["goods", "office"], False), ("payments", "Payments clerk", ["goods"], True), ("fleet", "Transport manager", ["transport"], False)):
-        app.http.post("/api/people", json={"email": f"{who}@tapti-wholesale.example", "name": name, "parts": parts, "pays": pays})
+    for who, name, job in STAFF:  # by the same address as another program would use; the page Users & Roles does the same
+        made = app.http.post("/api/people", json={"email": f"{who}@tapti-wholesale.example", "name": name, "job": job}).raise_for_status().json()
+        if who != "audit" and made.get("code"):  # each of them logs in once, with a password that nobody keeps; the auditor has not come yet
+            httpx.post(str(app.http.base_url).rstrip("/") + "/api/join", json={"email": f"{who}@tapti-wholesale.example", "code": made["code"], "password": secrets.token_urlsafe(24)}, headers={"x-suite": "1"}, timeout=30).raise_for_status()
+    app.http.post("/api/people", json={"email": "director@tapti-wholesale.example", "name": "Farida Contractor", "root": True}).raise_for_status()
+    if os.environ.get("G2B_CAMERA_CLOUD"):  # the example of a cloud where a gate camera puts its pictures (suite/camera_cloud.py)
+        r = app.http.post("/api/camera/v1/links", json={"name": "Camera cloud, Gate 1", "address": os.environ["G2B_CAMERA_CLOUD"]})
+        print("camera cloud:", r.status_code, flush=True)
     # the sample figures are those of a small shop; a company that buys for this much began with more money
     app.post("/api/ledger/v1/entries", json={"kind": "capital", "date": "2026-10-01", "amount": 4500000, "way": "bank", "unit": "goods", "note": "Simulation: money of the owner", "once": "simulation-capital"})
     for s in app.get("/api/inbox/v1/sources")["sources"]:

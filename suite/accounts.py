@@ -52,6 +52,20 @@ if "parts" not in {r["name"] for r in db.execute("PRAGMA table_info(people)")}: 
     db.executescript("ALTER TABLE people ADD COLUMN parts TEXT NOT NULL DEFAULT '*'; ALTER TABLE people ADD COLUMN pays INTEGER NOT NULL DEFAULT 1; ALTER TABLE people ADD COLUMN code BLOB; ALTER TABLE people ADD COLUMN until REAL;"
                      "ALTER TABLE sessions ADD COLUMN parts TEXT NOT NULL DEFAULT '*';")
 ROLES = {"transport": "Transport: driver, truck owner, manager", "staff": "Company: gate guard, purchase desk", "shop": "Shop: business owner"}
+if "job" not in {r["name"] for r in db.execute("PRAGMA table_info(people)")}:  # since there are roles
+    db.execute("ALTER TABLE people ADD COLUMN job TEXT NOT NULL DEFAULT ''")
+    db.commit()
+GATE_WORK = {"trucks", "truck", "transactions", "inbox", "camera", "passes", "start", "waiting", "arrive", "arrivals", "arrivals.csv"}
+# role -> its name, what it does, the parts it sees, whether it releases payments; opens: only these addresses; pages: only these pages of the menu; reads: changes nothing
+JOBS = {
+    "gate": {"name": "Gate guard", "does": "Papers and trucks at the gate, nothing about money", "parts": ["goods"], "pays": False, "opens": GATE_WORK, "pages": ["inbox", "gate", "passes", "arrivals", "camera"]},
+    "store": {"name": "Warehouse supervisor", "does": "The gate, and which orders are still open", "parts": ["goods"], "pays": False, "opens": GATE_WORK | {"orders", "po", "library"}, "pages": ["po", "inbox", "gate", "passes", "arrivals", "camera", "archive", "library"]},
+    "purchase": {"name": "Purchase desk", "does": "Orders, vendors, invoices; prepares payments", "parts": ["goods"], "pays": False},
+    "accounts": {"name": "Accountant", "does": "Books and running costs; prepares payments", "parts": ["goods", "office"], "pays": False},
+    "finance": {"name": "Finance manager", "does": "The same, and releases payments", "parts": ["goods", "office"], "pays": True},
+    "fleet": {"name": "Transport manager", "does": "The truck company: trips, bills to customers, costs", "parts": ["transport"], "pays": False},
+    "audit": {"name": "Auditor", "does": "Sees all parts and changes nothing", "parts": list(PARTS), "pays": False, "reads": True},
+}
 missed: dict[str, list[float]] = {}
 
 
@@ -121,11 +135,12 @@ def who(key: str | None) -> dict | None:
     if not key:
         return None
     with lock:
-        r = db.execute("SELECT s.email, s.name, COALESCE(p.parts, s.parts) AS parts, COALESCE(p.pays, s.parts='*' OR s.email='visitor') AS pays, p.email IS NOT NULL AS known FROM sessions s LEFT JOIN people p ON p.email=s.email WHERE s.key=? AND s.until>?",
+        r = db.execute("SELECT s.email, s.name, COALESCE(p.parts, s.parts) AS parts, COALESCE(p.pays, s.parts='*' OR s.email='visitor') AS pays, COALESCE(p.job,'') AS job, p.email IS NOT NULL AS known FROM sessions s LEFT JOIN people p ON p.email=s.email WHERE s.key=? AND s.until>?",
                        (hashlib.sha256(key.encode()).hexdigest(), time.time())).fetchone()  # what a person may do is looked up each time, so a change counts at once
     if r and not r["known"] and r["email"] not in (DEMO, VISITOR):  # root removed this account, perhaps while it was logging in
         return None
     return {"email": r["email"], "name": r["name"], "root": r["parts"] == "*", "parts": list(PARTS) if r["parts"] == "*" else r["parts"].split(","), "pays": bool(r["pays"]),
+            **({"job": r["job"], "job_name": JOBS[r["job"]]["name"], "pages": JOBS[r["job"]].get("pages")} if r["job"] in JOBS and r["parts"] != "*" else {}),
             "looks": r["email"] == VISITOR and demo()} if r else None  # looks: may open every page of the open demo, and changes no setting
 
 
@@ -199,6 +214,7 @@ class Person(BaseModel):
     root: bool = False
     parts: list[Literal["transport", "goods", "office"]] = []
     pays: bool = False
+    job: Literal["", "gate", "store", "purchase", "accounts", "finance", "fleet", "audit"] = Field("", description="a role: it decides the parts and the payments")
 
 
 class Invited(BaseModel):
@@ -209,8 +225,8 @@ class Invited(BaseModel):
 
 def people() -> list[dict]:
     with lock:
-        rows = db.execute("SELECT email, name, parts, pays, created, hash IS NOT NULL AS opened, until FROM people ORDER BY parts<>'*', created").fetchall()
-    return [{"email": r["email"], "name": r["name"], "root": r["parts"] == "*", "parts": list(PARTS) if r["parts"] == "*" else r["parts"].split(","), "pays": bool(r["pays"]), "created": r["created"],
+        rows = db.execute("SELECT email, name, parts, pays, job, created, hash IS NOT NULL AS opened, until FROM people ORDER BY parts<>'*', created").fetchall()
+    return [{"email": r["email"], "name": r["name"], "root": r["parts"] == "*", "parts": list(PARTS) if r["parts"] == "*" else r["parts"].split(","), "pays": bool(r["pays"]), "job": r["job"], "created": r["created"],
              "state": "open" if r["opened"] else "invited" if (r["until"] or 0) > time.time() else "code ended"} for r in rows]
 
 
@@ -220,6 +236,9 @@ def roots(but: str) -> int:
 
 def save_person(x: Person) -> dict:
     """A new person, or other rights for one who is there. -> {"code"} for a new one"""
+    if x.job and not x.root:
+        x = x.model_copy(update={"parts": JOBS[x.job]["parts"], "pays": JOBS[x.job]["pays"]})
+    job = "" if x.root else x.job
     email, parts = x.email.strip().lower(), "*" if x.root else ",".join(p for p in PARTS if p in x.parts)
     if not parts:
         raise HTTPException(422, "Choose at least one part of the company")
@@ -229,9 +248,9 @@ def save_person(x: Person) -> dict:
             raise HTTPException(409, "This is the only root account. Make another one first")
         with db:
             if old:
-                db.execute("UPDATE people SET name=?, parts=?, pays=? WHERE email=?", (x.name.strip(), parts, x.root or x.pays, email))
+                db.execute("UPDATE people SET name=?, parts=?, pays=?, job=? WHERE email=?", (x.name.strip(), parts, x.root or x.pays, job, email))
                 return {}
-            db.execute("INSERT INTO people (email, name, created, parts, pays) VALUES (?,?,?,?,?)", (email, x.name.strip(), now(), parts, x.root or x.pays))
+            db.execute("INSERT INTO people (email, name, created, parts, pays, job) VALUES (?,?,?,?,?,?)", (email, x.name.strip(), now(), parts, x.root or x.pays, job))
     return invite(email)
 
 
@@ -284,7 +303,7 @@ EACH_PART = {"ledger", "billing"}  # these modules get the parts of the person a
 BUYING = {"trucks", "truck", "invoices", "library", "transactions", "inbox", "camera", "passes", "payments", "freight", "start", "waiting", "arrive", "arrivals", "arrivals.csv", "freight-pay", "orders", "po", "outside", "report", "report.csv"}
 LOOKED_AT = {"people", "phones", "programs", "model"}  # the settings that a visitor of the open demo sees; it has no key, no mailbox and no folder of anybody
 BANK_KEYS = re.compile(r"/api/payments/v1/bank(/|$)")  # not even to look at
-SETTING = re.compile(r"/api/(orders/v1/must|inbox/v1/(anything|sources(?!/\d+/check$)|rule|google)|payments/v1/auto|passes/v1/(people|account)|camera/v1/(cameras|folders)|library/v1/places)(/|$)")
+SETTING = re.compile(r"/api/(orders/v1/must|inbox/v1/(anything|sources(?!/\d+/check$)|rule|google)|payments/v1/auto|passes/v1/(people|account)|camera/v1/(cameras|folders|links)|library/v1/places)(/|$)")
 RELEASE = re.compile(r"/api/(payments/v1/(records/\d+/(approve|pay|paid|account|reject)|vendors/\d+/account)|orders/v1/deliveries/TX-\d+/accept|library/v1/matches/accept)$")
 
 
@@ -293,7 +312,14 @@ def may(who: dict, method: str, path: str) -> str:
     if who["root"]:
         return ""
     first = path.split("/")[2] if path.startswith("/api/") else ""
-    if path == "/" or path.startswith("/static/") or first in EVERYBODY or first in EACH_PART:
+    if path == "/" or path.startswith("/static/") or first in EVERYBODY:
+        return ""
+    job = JOBS.get(who.get("job") or "", {})
+    if job.get("opens") and first not in job["opens"]:
+        return f"This does not belong to the role {job['name']}"
+    if job.get("reads") and method not in ("GET", "HEAD") and not path.startswith("/api/transactions/"):  # the page writes there how far a purchase is, whoever looks at it
+        return "This role looks at everything and changes nothing"
+    if first in EACH_PART:
         return ""
     if who.get("looks") and method == "GET" and (first in LOOKED_AT or BANK_KEYS.match(path)):
         return ""

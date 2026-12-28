@@ -86,7 +86,7 @@ class Sent(BaseModel):
 
 class Came(BaseModel):
     """Who or what brought this order."""
-    way: Literal["email", "folder", "phone", "api"] = "email"
+    way: Literal["email", "folder", "phone", "manual", "api"] = "email"
     sender: str = Field(max_length=200)
     to: list[str] = Field([], max_length=10, description="whom else the mail was written to; empty: it was written to G2B only")
     at: str = Field(max_length=30)

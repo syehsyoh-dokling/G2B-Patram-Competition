@@ -101,7 +101,7 @@ def main() -> None:
     now = placement.Placement(**{**(chosen.model_dump() if chosen else {}), **given})
     if given and not a.only:
         placement.save(data, now)
-    env = {**os.environ, "PYTHONPATH": str(ROOT), "PYTHONUTF8": "1", "SUITE_DATA": str(data), **placement.environment(now, a.day), "SUITE_DAY": a.day or "",
+    env = {**os.environ, "PYTHONPATH": str(ROOT), "PYTHONUTF8": "1", "SUITE_DATA": str(data), **placement.environment(now, a.day), "SUITE_DAY": a.day or "", "SUITE_GATE_FOLDER": str(Path(data) / "gate_camera"),
            "SUITE_LOGIN": "off" if a.no_login else os.environ.get("SUITE_LOGIN", "on"), **({"SUITE_SAMPLES": "1"} if a.samples else {}), "SUITE_SCENARIOS": "1" if a.scenarios else "", "SUITE_CAN_CHANGE": "" if a.only else "1", "SUITE_TOKEN": "" if a.only else secrets.token_hex(24),
            "SUITE_PHONE": ",".join(phone), "SUITE_PHONE_OPEN": "1" if a.phone_open else "", "SUITE_PUBLIC": phone[0] if a.public else "", "SUITE_START_CODE": code, "SUITE_API_HOST": api.hostname or "", "SUITE_HOSTS": ",".join(x for x in (at.hostname, api.hostname) if x) if a.public else ",".join([os.environ.get("SUITE_HOSTS") or "127.0.0.1,localhost", *(x.split("//")[1].split(":")[0] for x in phone)]),
            "SUITE_DEMO_AT": a.demo_at or "", "SUITE_BANK": a.bank, "BANK_URL": f"http://127.0.0.1:{MODULES['bank']}", "PATRAM_BASE_URL": f"http://127.0.0.1:{MODULES['patram']}/v1",

@@ -55,7 +55,7 @@ python suite/run.py --mode hosted    # hosted Patram: pictures leave this comput
 How to use it, from the first login to a paid truck: [`WALKTHROUGH.md`](../WALKTHROUGH.md).
 
 Open http://127.0.0.1:8100 (if another program uses these ports, add `--port 8200`) and press "Enter the demo". "Check the mail now" brings in four sample emails; start them under "Document Inbox".
-Or open "Gate Clearance", choose "Papers agree" and press "Use sample". When the goods may be received, "Check its invoice" hands page 1
+Or open "Manual Gate Clearance", choose "Papers agree" and press "Use sample". When the goods may be received, "Check its invoice" hands page 1
 to the invoice module, and "Add to the books" hands the approved invoice to the register. Then "Prepare the payment"
 and approve it. All four steps share one ID.
 "Vehicle numbers differ" shows a truck on hold with its possible repairs, "E-way bill ended on the way" the papers of the first sample one day later,
@@ -181,7 +181,7 @@ recording or live camera -> something large drives in and stands still -> the sh
 
 - **The engine** (OpenCV) compares each moment with the empty yard. A person is too small, a lamp that is switched changes everything at once: neither takes a picture. It does not know what a truck is.
 - **Patram** sees one picture for each visit, not the film. Only a truck goes on. The same number at the same live camera within ten minutes counts as one visit.
-- **Two ways in:** a recording under "Gate Camera" (mp4, webm, avi, mkv, mov, ts, dav; for example exported from the app of an Imou camera), or a live camera with an RTSP address under Settings.
+- **Ways in:** a recording under "Gate Camera" (mp4, webm, avi, mkv, mov, ts, dav; for example exported from the app of an Imou camera), a live camera with an RTSP address, a folder (`gate_camera` in the data folder is connected from the first start), or a web address where the camera's cloud puts pictures (`suite/weblist.py`, looked at every four seconds, only read). `python suite/camera_cloud.py` is an example of such a cloud.
 
 28 drawn films, day, night (infrared) and rain, two of them with two trucks. `python suite/measure_cctv.py` counts the saved results again, `python suite/make_cctv.py --test FILMS` draws the films:
 

@@ -135,6 +135,8 @@ async def forward(module: str, path: str, request: Request) -> Response:
         h.update({"x-parts": "*" if request.state.who["root"] or request.state.who.get("looks") and request.method == "GET" else ",".join(request.state.who["parts"]), "x-by": quote(request.state.who["name"])})
     if module == "payments":  # who confirms an account, and who releases the money
         h["x-by"] = quote(request.state.who["email"])
+    if module == "inbox":  # who handed in papers at the gate
+        h["x-by"] = quote(request.state.who["name"])
     if module not in ADDRESS:
         return JSONResponse({"detail": f"the module {module} is not running"}, 503)
     try:
@@ -196,7 +198,7 @@ def join(x: accounts.Invited):
 
 @app.get("/api/people")
 def people():
-    return {"people": accounts.people(), "parts": accounts.PARTS}
+    return {"people": accounts.people(), "parts": accounts.PARTS, "jobs": {k: {x: v[x] for x in ("name", "does", "parts", "pays")} | {"pages": v.get("pages")} for k, v in accounts.JOBS.items()}}
 
 
 @app.post("/api/people")
@@ -373,8 +375,8 @@ async def begin(i: int, b: Begin) -> str:
     except HTTPException:
         await ask("inbox", "POST", f"v1/items/{i}/release")
         raise
-    way = {"email": "by email", "folder": "from a folder", "phone": "from a phone"}[x["channel"]]
-    title = f"{x['name'] or x['sender']}{', ' + x['subject'] if x['channel'] in ('folder', 'phone') and x['subject'] else ''}, {way}"
+    way = {"email": "by email", "folder": "from a folder", "phone": "from a phone", "manual": "by hand at the gate"}[x["channel"]]
+    title = f"{x['name'] or x['sender']}{', ' + x['subject'] if x['channel'] in ('folder', 'phone', 'manual') and x['subject'] else ''}, {way}"
     txn = await id_for(x["module"], rec, title)
     await ask("inbox", "POST", f"v1/items/{i}/started", json={"txn": txn})
     await happened(txn, "papers", f"{len(files)} page{'s' if len(files) > 1 else ''} came in {way}", x["received"][:19], f"inbox:{i}")
