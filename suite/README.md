@@ -155,6 +155,7 @@ In India the invoice and the e-way bill exist before the truck leaves, and the d
 The **day of arrival is the day of the camera**, not of the letter. Being joined decides nothing: the gate still compares everything.
 
 - **By itself** only if the sender is on your list, "Start by itself" is on, every look gave the same number, and there is exactly one truck and one set of papers with it. Otherwise a person presses "Compare".
+- **The same papers a second time** go to a person: one e-way bill, or one invoice of a supplier, lets one truck through. Papers that were held before may come again, corrected.
 - **A person chooses** if two sets of papers name the same truck, or the same number came twice. One truck can bring the goods of several purchases. If one sign differs, the page says so and joins nothing.
 - **No papers by mail?** "Add its papers" at the picture of the truck takes photos of what the driver carries. "Needs no papers" is for a truck that came for something else.
 - **No gate camera?** Switch the waiting off under System Settings, "Email Integration". Then the day of the letter counts as the day of arrival, or a person sets it.
@@ -405,6 +406,8 @@ Patram reads the bank details on the bill twice. Rules in `payable.py` then deci
 
 - **HOLD** if the bill asks for another account than the one saved for this supplier, if the same invoice was already approved, or if an earlier step did not pass.
 - **PERSON** for the first payment to a supplier, a doubtful reading, a missing GSTIN, or a purchase that skipped a step.
+  Without a GSTIN only the name can be compared: the same name with the same invoice number, or with the same day and amount, is shown as a possible copy.
+- **Two people for a new account** is a switch under Payment Automation, off at the start. With it, whoever confirmed a new account cannot release the first payment to it.
 - **READY** otherwise. A person approves. "Approve and pay" sends the order to a **sandbox bank** and shows its way until it arrives or comes back.
   "Approve only" gives a CSV with the payment details instead, to pay at your own bank and write its reference here.
 - **Last day to pay:** 15 days after the goods arrived, or the days agreed in writing, at most 45, for a micro or small supplier (MSMED Act 2006, sections 2(b),

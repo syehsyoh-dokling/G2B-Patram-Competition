@@ -75,6 +75,13 @@ def wait(url, path, states=("ready", "failed")):
     raise AssertionError(r)
 
 
+def not_used(url):
+    """The sample trucks 1, 4 and 5 carry the same three papers. A person holds the earlier ones, so that the next test may send them again; test_used_twice.py tests what happens otherwise."""
+    for r in ui(url, "GET", "/api/trucks/v1/records?limit=0").json():
+        if r["state"] == "ready" and (r["decision"] or r["outcome"]) == "GO":
+            assert ui(url, "POST", f"/api/trucks/v1/records/{r['id']}/decision", json={"decision": "HOLD", "note": "sent again by a test"}).status_code == 200
+
+
 def test_modules_need_the_token(app):
     url, _ = app
     for n, path in (("trucks", "/v1/records"), ("invoices", "/v1/records"), ("payments", "/v1/records"), ("transactions", "/v1/transactions"), ("books", "/api/state"), ("patram", "/v1/models")):
@@ -129,10 +136,11 @@ def test_samples_from_truck_to_books(app):
     url, _ = app
     sample = lambda f: (ROOT / "suite" / "samples" / f).read_bytes()  # noqa: E731
     got = {}
-    for f, day in (("truck_1.pdf", "2026-12-11"), ("truck_2.pdf", "2026-10-10"), ("truck_3.pdf", "2026-10-14"), ("truck_4.pdf", "2026-12-11"), ("truck_5.pdf", "2026-12-11")):
+    for f, day in (("truck_4.pdf", "2026-12-11"), ("truck_1.pdf", "2026-12-11"), ("truck_2.pdf", "2026-10-10"), ("truck_3.pdf", "2026-10-14"), ("truck_5.pdf", "2026-12-11")):
+        not_used(url) if f == "truck_1.pdf" else None
         i = ui(url, "POST", "/api/trucks/v1/records", files=[("files", (f, sample(f), "application/pdf"))], data={"arrived": day}).json()["id"]
         got[f] = wait(url, f"/api/trucks/v1/records/{i}")
-    assert [g["outcome"] for g in got.values()] == ["GO", "HOLD", "PERSON", "GO", "HOLD"]
+    assert [g["outcome"] for g in got.values()] == ["GO", "GO", "HOLD", "PERSON", "HOLD"]
     assert got["truck_1.pdf"]["result"]["plate"] is None and got["truck_4.pdf"]["result"]["plate"]["state"] == "sure" and "another truck" in got["truck_5.pdf"]["result"]["note"]["text"]
     page = ui(url, "GET", f"/api/trucks/v1/records/{got['truck_1.pdf']['id']}/pages/1").content
     i = ui(url, "POST", "/api/invoices/v1/records", files=[("files", ("p.jpg", page, "image/jpeg"))]).json()["id"]
@@ -178,6 +186,7 @@ def test_a_truck_gets_a_note_with_the_repair(app):
     got = []
     for s in [s for s in json.loads((ROOT / "suite" / "samples" / "index.json").read_text(encoding="utf-8")) if s["module"] == "trucks"]:
         f = ROOT / "suite" / "samples" / s["file"]
+        not_used(url)
         r = ui(url, "POST", "/api/trucks/v1/records", files={"files": (f.name, f.read_bytes())}, data={"arrived": s["arrived"]})
         r = wait(url, f"/api/trucks/v1/records/{r.json()['id']}")
         got.append((r["outcome"], r["result"]["note"]))
@@ -190,6 +199,7 @@ def test_the_day_of_arrival_counts(app):
     """The same papers: in order on the last valid day, on hold a day later. Corrected papers keep their day."""
     url, _ = app
     pdf = (ROOT / "suite" / "samples" / "truck_1.pdf").read_bytes()
+    not_used(url)
     send = lambda day: ui(url, "POST", "/api/trucks/v1/records", files={"files": ("t.pdf", pdf)}, data={"arrived": day})  # noqa: E731
     got = {}
     for day in ("2026-12-11", "2026-12-12", "2026-12-14", "2026-12-09"):
@@ -282,6 +292,7 @@ def test_the_books_answer_a_question(app):
 def test_a_letter_becomes_a_purchase(app):
     """The sample mailbox: Patram names the pages, the rules sort, the UI server starts what a known sender sent."""
     url, _ = app
+    not_used(url)
     s = ui(url, "GET", "/api/inbox/v1/sources").json()["sources"]
     assert [x["kind"] for x in s] == ["sample"] and ui(url, "POST", f"/api/inbox/v1/sources/{s[0]['id']}/check").json()["new"] == 4
     ui(url, "POST", "/api/inbox/v1/rule", json={"start": True, "known": ["@konkan-supplies.example"]})

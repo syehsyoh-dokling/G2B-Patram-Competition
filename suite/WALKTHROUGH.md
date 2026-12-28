@@ -54,7 +54,7 @@ With your own data, start with `--mode hosted` or `--mode own`. The first page t
 | **Folders & Drives** | A folder of this computer, a folder in the network (`\\server\share`), Google Drive | New papers are taken from there, or the place is only searched |
 | **Camera Setup** | A folder with pictures or recordings of the gate, or a live camera (RTSP) | The film stays on the computer; only the picture of a vehicle goes to Patram |
 | **Document Upload** | Upload contracts, price memos, gate rules, circulars | Patram reads every page. Prices in them are later compared with invoices |
-| **Payment Automation** | Off. Limits for one bill and one day | Only for a vendor account that was paid before |
+| **Payment Automation** | Off. Limits for one bill and one day, and a switch for two people | Only for a vendor account that was paid before. With two people, whoever confirmed a new account cannot release the first payment to it |
 | **System Health** | Nothing to set | Shows if every module is running |
 | **Accuracy Results** | Nothing to set | The numbers of our tests, one part for each track: the result with its limits and its command, every single case with its paper, and Patram alone beside G2B. The same pages open without an account: **Test results (demo only): see here** on the first page |
 
@@ -276,6 +276,8 @@ The demo also shows, for each of eleven pages of the menu, one question in Engli
 
 **All scenes of the video, without a key:** `python suite/record_scenes.py` starts the demo with four trucks, one invoice, a gate picture and the sample archive, and prints what to type on both pages of Live Archive. `--check` plays all thirteen scenes and compares them.
 
+**A company in full work, without a key:** `python suite/simulate.py` sends 111 purchases through the API and leaves them at every stage, from a truck on the road to a payment that the bank returned. It takes about five minutes; then open http://127.0.0.1:8400.
+
 ### 4.7 The archive: find a paper, and find what does not fit
 
 1. Open **Live Archive → Document Library** and press **Add the sample archive**, if part 2 did not add it: an invented supplier with a contract, two price memos, a gate rule and a freight notice in Hindi.
@@ -335,7 +337,7 @@ Start with an empty data folder: from the first confirmed order on, G2B expects 
 3. Under **Good Corporate Governance check**, tick **Packing list** as well. Choose **One time use only**, leave **No auto approve**, and press **Yes, this is right**.
 4. G2B asks if the order goes to the vendor now. Choose a vendor from the list: the rules compare its GSTIN and name with the order, and another vendor gets nothing. Or press **Manually sent**. In the demo no mail leaves the computer.
 5. Add the truck **Papers agree** and press **Check its invoice**. The invoice keeps to the order, but the purchase is **On hold**: "Still missing: Packing list". Add the paper on this page. Patram says which kind of paper it is; if it is another one, a person has to accept it with a reason.
-6. Add the same truck once more. It is stopped: the order is for one delivery only, and TX-000001 was that delivery.
+6. Add the same truck once more. The gate asks a person, because these papers let a truck through before. Write a reason and press **Receive the goods**, then **Check its invoice**. Now the order stops it: it is for one delivery only, and TX-000001 was that delivery.
 7. **Create a new PO** opens a form with the fields that purchase orders in India carry. Press **Use sample** under "Your own format": Patram reads the layout, and the form and the print take over its labels, columns and terms.
 
 The first lines of the page show the address to put in the copy (CC) of your mail; it comes from **System Settings → Email Integration**.

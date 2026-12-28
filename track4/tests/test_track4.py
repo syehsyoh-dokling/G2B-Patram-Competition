@@ -178,6 +178,10 @@ def test_duplicates():
     assert books.duplicate_of({**v, "invoice_number": "B9"}, "y", other) == (7, "maybe")
     assert books.duplicate_of({**v, "invoice_number": "B9", "grand_total": 5.0}, "y", other) == (None, None)
     assert books.duplicate_of({**v, "supplier_gstin": BUY}, "x", other) == (7, "duplicate")
+    shop = {**v, "supplier_gstin": None, "supplier_name": "Ram Kirana Store"}  # no GSTIN: the name with the number, or with the day and the total, is a hint
+    mine = [{"id": 8, "digest": "x", "values": {**shop, "supplier_name": "RAM KIRANA STORE", "invoice_number": "a 12"}}]
+    assert books.duplicate_of(shop, "y", mine) == books.duplicate_of({**shop, "invoice_number": "B9"}, "y", mine) == books.duplicate_of({**shop, "supplier_gstin": BUY}, "y", mine) == (8, "maybe")
+    assert books.duplicate_of({**shop, "supplier_name": "Another shop"}, "y", mine) == books.duplicate_of({**shop, "supplier_name": None}, "y", mine) == books.duplicate_of({**shop, "invoice_number": "B9", "grand_total": 5.0}, "y", mine) == (None, None)
 
 
 def test_register_and_csv():

@@ -57,7 +57,7 @@ FIRST = {"dev": 1, "final": 4, "second": 4, "third": 4, "dev3": 1}  # the first 
 # ---------------------------------------------------------------- the papers and the trucks
 def make(name: str) -> None:
     import make_cases as m
-    from PIL import Image, ImageDraw
+    from PIL import ImageDraw
 
     from suite import truck_photo
 

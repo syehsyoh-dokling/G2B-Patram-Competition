@@ -14,9 +14,9 @@ import sqlite3
 import threading
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-from typing import Literal
+from typing import Annotated, Literal
 
-from fastapi import HTTPException, UploadFile
+from fastapi import Header, HTTPException, UploadFile
 from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
@@ -160,10 +160,10 @@ def routes(app, db: sqlite3.Connection, lock: threading.RLock, folder: Path, sup
             raise HTTPException(404, "no passbook or cheque was added")
         return FileResponse(photo(i), media_type="image/jpeg")
 
-    def account(i: int, a):
+    def account(i: int, a, by: Annotated[str, Header(alias="x-by")] = ""):
         """A person has compared the account and saves it. From now on every bill of this vendor is compared with it."""
         v = one(i)
-        save_account(v["key"], v["name"], a)
+        save_account(v["key"], v["name"], a, by)
         return shown(one(i))
 
     account.__annotations__["a"] = account_model

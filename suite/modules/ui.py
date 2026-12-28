@@ -128,6 +128,8 @@ async def forward(module: str, path: str, request: Request) -> Response:
     h.update({k: request.headers[k] for k in ("content-type", "x-bills", "x-hub-signature-256") if k in request.headers})
     if module in accounts.EACH_PART:  # whose entries this person may see and make
         h.update({"x-parts": "*" if request.state.who["root"] else ",".join(request.state.who["parts"]), "x-by": quote(request.state.who["name"])})
+    if module == "payments":  # who confirms an account, and who releases the money
+        h["x-by"] = quote(request.state.who["email"])
     if module not in ADDRESS:
         return JSONResponse({"detail": f"the module {module} is not running"}, 503)
     try:
@@ -481,7 +483,7 @@ async def two_deliveries() -> None:
     newest = {txn[r["id"]]: r for r in reversed(checked) if r["id"] in txn}
     for b in asked:
         # every earlier bill with this supplier, day and amount, not only the one that the books name
-        same = [o for o in bills.values() if o["id"] < b["id"] and o.get("values") and all(o["values"].get(k) == b["values"].get(k) for k in ("supplier_gstin", "invoice_date", "grand_total"))]
+        same = [o for o in bills.values() if b["values"].get("supplier_gstin") and o["id"] < b["id"] and o.get("values") and all(o["values"].get(k) == b["values"].get(k) for k in ("supplier_gstin", "invoice_date", "grand_total"))]
         ways = [delivered(x, newest.get(of.get(x["id"]))) for x in (b, *same)]
         if same and all(ways) and len(set(ways)) == len(ways):
             await ask("books", "POST", f"api/bills/{b['id']}/duplicate", json={"keep": True})

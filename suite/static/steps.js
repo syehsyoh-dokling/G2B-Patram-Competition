@@ -211,12 +211,15 @@ function accountForm(r, read, s, act) {
 
 function autoCard(rule) {  // a standing approval of a person: only for accounts that were paid before
   const num = (label, v) => el("input", {type: "number", min: "1", step: "1", value: v, "aria-label": label}), one = num("Limit for one bill", rule.limit), day = num("Limit for one day", rule.day_limit), way = wayPicker(rule.banks, rule.bank);
-  const save = on => guarded(async () => { await call("payments/v1/auto", {on, bank: way.value, limit: Number(one.value), day_limit: Number(day.value)}); toast(on ? "Automatic payment is on" : "Automatic payment is off"); draw(); });
+  const send = more => call("payments/v1/auto", {on: rule.on, bank: way.value, limit: Number(one.value), day_limit: Number(day.value), ...more});
+  const two = el("input", {type: "checkbox", checked: rule.two, onchange: guarded(async () => { await send({two: two.checked}); toast(two.checked ? "A new account now needs two people" : "One person is enough again"); })});
+  const save = on => guarded(async () => { await send({on}); toast(on ? "Automatic payment is on" : "Automatic payment is off"); draw(); });
   return el("section", {class: "card " + (rule.on ? "on2" : "off")}, el("h2", {}, "Automatic payment ", badge(rule.on ? "ok" : "none", rule.on ? "On" : "Off")),
     el("p", {}, "A bill is paid without asking you only if all five hold. Everything else waits for you."), el("ol", {class: "chain"}, ["Every step before passed", "The bill shows the saved account", "An earlier payment to this account arrived", "The invoice was not paid before", "Both limits are kept"].map(x => el("li", {}, x))),
     el("div", {class: "limits"}, el("meter", {min: "0", max: String(rule.day_limit), value: String(rule.spent_today), "aria-label": "Paid automatically today"}), el("p", {class: "muted"}, `${money(rule.spent_today)} of ${money(rule.day_limit)} used today. Payments go to a sandbox: a test, no real money. While it is on, this page also takes a purchase that passed a step to the next one.`)),
     el("div", {class: "row"}, el("label", {}, "At most for one bill (₹) ", one), el("label", {}, "At most for one day (₹) ", day), el("label", {}, "Through ", way)),
-    el("div", {class: "row"}, rule.on ? [el("button", {onclick: save(true)}, "Save the limits"), el("button", {class: "quiet", onclick: save(false)}, "Switch off")] : el("button", {onclick: save(true)}, "Switch on")));
+    el("div", {class: "row"}, rule.on ? [el("button", {onclick: save(true)}, "Save the limits"), el("button", {class: "quiet", onclick: save(false)}, "Switch off")] : el("button", {onclick: save(true)}, "Switch on")),
+    el("label", {class: "tick"}, two, el("span", {}, "Two people for a new account", el("small", {}, " Whoever confirmed a new account cannot release the first payment to it. Needs a second user who may release payments."))));
 }
 
 // ---------- a bill for the books: the same calls as the page of the books module ----------

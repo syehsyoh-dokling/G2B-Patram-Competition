@@ -120,8 +120,16 @@ def year(bill: dict) -> int:
     return d.year - (d.month < 4)
 
 
-def decide(bill: dict, read: dict, supplier: dict | None, paid: list[dict], today: date, proof: dict | None = None) -> dict:
-    """READY, HOLD or PERSON with the reasons. paid: earlier approved or paid bills of the same supplier. need: what a person has to do first."""
+def copy_of(bill: dict, p: dict) -> str:
+    """What two bills share when only the name of the supplier can be compared."""
+    if number(bill["invoice_number"]) and number(bill["invoice_number"]) == number(p["invoice_number"]) and year(p) == year(bill):
+        return "number"
+    return "day and amount" if bill["invoice_date"] and bill["grand_total"] and (bill["invoice_date"], bill["grand_total"]) == (p["invoice_date"], p["grand_total"]) else ""
+
+
+def decide(bill: dict, read: dict, supplier: dict | None, paid: list[dict], today: date, proof: dict | None = None, like: list = ()) -> dict:
+    """READY, HOLD or PERSON with the reasons. paid: earlier approved or paid bills of the same supplier. need: what a person has to do first.
+    like: earlier payments with the same name of the supplier where a GSTIN is missing; they can only raise a question."""
     hold, look, need, skipped = [], [], [], [STEP[m] for m in NEEDS[bill.get("kind") or "goods"] if not bill["steps"].get(m)]
     amount, end = bill["grand_total"], "ending "
     for m, name in STEP.items():
@@ -141,6 +149,8 @@ def decide(bill: dict, read: dict, supplier: dict | None, paid: list[dict], toda
         hold.append("The amount to pay is not known.")
     if not bill["supplier_gstin"] and not freight(bill):
         look.append("The bill has no supplier GSTIN, so the supplier cannot be compared with earlier bills.")
+    if twin2 := next((p for p in like if copy_of(bill, p)), None):
+        look.append(f"This may be a bill that is here already: payment {twin2['payment']} has the same supplier name and the same {copy_of(bill, twin2)}. Compare the two pictures first.")
     use = supplier
     if supplier:
         s_end = supplier["account"][-4:]

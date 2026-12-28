@@ -26,7 +26,7 @@ from suite.common import ROOT, data_folder, guard
 MODE = os.environ.get("SUITE_MODE", "demo")
 UPSTREAM = placement.HOSTED if MODE == "hosted" else os.environ.get("PATRAM_UPSTREAM", "http://localhost:8000/v1").rstrip("/")
 GAP = 60 / float(os.environ.get("PATRAM_PER_MINUTE", "60")) if MODE == "hosted" else 0.0
-DEMO, SCENARIOS = ROOT / "suite" / "demo_answers.jsonl", ROOT / "suite" / "scenarios" / "answers.jsonl"
+DEMO, SCENARIOS, COMPANY = ROOT / "suite" / "demo_answers.jsonl", ROOT / "suite" / "scenarios" / "answers.jsonl", ROOT / "suite" / "company" / "answers.jsonl"
 
 lock, count = threading.Lock(), Counter()
 _next, _name, _headers = 0.0, None, None
@@ -39,7 +39,7 @@ def load(path: Path) -> dict:
 
 
 OWN = data_folder("patram") / "answers.jsonl"
-saved = {**load(DEMO), **load(SCENARIOS), **load(OWN)}
+saved = {**load(DEMO), **load(SCENARIOS), **load(COMPANY), **load(OWN)}
 
 
 def key_of(body: dict) -> str:

@@ -113,7 +113,10 @@ def main() -> int:
         shutil.rmtree(data, ignore_errors=True)
     p = subprocess.Popen([sys.executable, "suite/run.py", "--mode", "demo", *([] if a.visitors else ["--no-login"]), "--data", str(data), "--port", str(a.port)], cwd=ROOT, env={**os.environ, "PYTHONUTF8": "1", **({"G2B_KEYS": str(data / "no_keys")} if a.visitors else {})}, stdout=subprocess.DEVNULL)
     try:
-        app = App(f"http://127.0.0.1:{a.port}")
+        if a.visitors:  # they see a company in full work: more than 100 purchases (suite/simulate.py)
+            import simulate
+
+        app = simulate.company_app(f"http://127.0.0.1:{a.port}") if a.visitors else App(f"http://127.0.0.1:{a.port}")
         for _ in range(90):
             try:
                 if a.visitors:
@@ -123,7 +126,10 @@ def main() -> int:
             except httpx.HTTPError:
                 pass
             time.sleep(1)
-        fill(app)
+        if a.visitors:
+            simulate.tell(app, simulate.fill(app))
+        else:
+            fill(app)
         if a.check:
             return int(bool(check(app)))
         for what, shows in scenes():

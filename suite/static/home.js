@@ -34,7 +34,6 @@ const TRUCK_WAITS = {here: ["ok", "Its papers are here"], waiting: ["none", "Wai
 const NOROOM = {papers: [], trucks: [], start: false, wait: false};
 const lasting = m => m < 90 ? plural(m, ["minute", "minutes"]) : m < 2880 ? plural(Math.round(m / 60), ["hour", "hours"]) : plural(Math.round(m / 1440), ["day", "days"]);
 const paperLine = p => p.state === "reading" ? "" : [p.vehicles.length ? "Vehicle " + p.vehicles.join(" or ") : "The vehicle number was not read", p.until ? "e-way bill valid until " + date(p.until) : ""].filter(Boolean).join(", ");
-const truckLine = t => `${t.plate || "Number not read with certainty"}, at the gate since ${date(t.at)} ${t.at.slice(11, 16)}` + (t.state === "here" ? "" : ` (${lasting(t.minutes)})`);
 const meet = (paper, truck) => guarded(async () => { location.hash = "#/tx/" + (await call("start/" + paper, {module: "trucks", sighting: truck})).txn_id; });
 
 const later = () => { clearTimeout(timer); timer = setTimeout(() => typing() ? later() : draw(), 15000); };  // new mail shows up without a click

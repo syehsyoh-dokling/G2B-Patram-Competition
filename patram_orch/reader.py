@@ -12,9 +12,7 @@ baseline ("Patram alone").
 from __future__ import annotations
 
 import base64
-import io
 import json
-import os
 import random
 import re
 from pathlib import Path
@@ -124,9 +122,6 @@ class PatramHF:
     def answer_direct(self, image_path: str, question: str) -> str:
         return self._generate(image_path, f"{question}\nAnswer with the final value and its unit only.")
 
-    def transcribe(self, image_path: str) -> str:
-        return self._generate(image_path, "Transcribe this page to Markdown. Keep tables as Markdown tables.")
-
 
 def api_key() -> str:
     """Key for a hosted server, see patram_orch/keys.py. Never printed or logged."""
@@ -183,9 +178,6 @@ class PatramOpenAI:
     def answer_direct(self, image_path: str, question: str) -> str:
         return self._chat(image_path, f"{question}\nAnswer with the final value and its unit only.", schema=False)
 
-    def transcribe(self, image_path: str) -> str:
-        return self._chat(image_path, "Transcribe this page to Markdown. Keep tables as Markdown tables.", schema=False)
-
 
 class MockReader:
     """Replays the gold read of each item, with seeded misreads. For pipeline tests only."""
@@ -212,9 +204,6 @@ class MockReader:
 
     def answer_direct(self, image_path: str, question: str) -> str:
         raise NotImplementedError("the baseline needs the real model")
-
-    def transcribe(self, image_path: str) -> str:
-        raise NotImplementedError("transcription needs the real model")
 
 
 def _corrupt_one_number(data: dict, rng: random.Random) -> None:

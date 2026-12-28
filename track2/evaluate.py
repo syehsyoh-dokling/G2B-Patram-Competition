@@ -55,7 +55,8 @@ def main() -> None:
     (HERE / "results" / "ALL.md").write_text(text.lstrip(), encoding="utf-8", newline="\n")
     print(text if not a.short else "".join(f"\n# {t}  ({s:.0f} s)\n" + "\n".join(b.splitlines()[:9]) + "\n" for t, b, s in got))
     bad = [t for t, b, _ in got if b.startswith("FAILED")]
-    print(f"\n{len(got) - len(bad)} of {len(got)} parts done; everything is in track2/results/ALL.md" + (f"; failed: {', '.join(bad)}" if bad else ""))
+    left = [t for t, b, _ in got if b.startswith("(skipped")]
+    print(f"\n{len(got) - len(bad) - len(left)} of {len(got)} parts done; everything is in track2/results/ALL.md" + (f"; skipped, files not here: {', '.join(left)}" if left else "") + (f"; failed: {', '.join(bad)}" if bad else ""))
     sys.exit(bool(bad))
 
 

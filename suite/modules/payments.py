@@ -26,7 +26,7 @@ from datetime import date
 from typing import Annotated, Literal
 
 import httpx
-from fastapi import FastAPI, Form, HTTPException, UploadFile
+from fastapi import FastAPI, Form, Header, HTTPException, UploadFile
 from fastapi.responses import FileResponse, Response
 from pydantic import BaseModel, Field, ValidationError
 
@@ -35,7 +35,7 @@ from suite.common import MAX_BYTES, NotInDemo, data_folder, guard, masked, most,
 
 FOLDER = data_folder("payments")
 DONE = ("approved", "paying", "paid")
-AUTO = {"on": False, "bank": bank_client.WHICH, "limit": 500_000.0, "day_limit": 1_000_000.0, "since": None}
+AUTO = {"on": False, "bank": bank_client.WHICH, "limit": 500_000.0, "day_limit": 1_000_000.0, "two": False, "since": None}
 lock = threading.RLock()
 db = sqlite3.connect(FOLDER / "payments.db", check_same_thread=False)
 db.row_factory = sqlite3.Row
@@ -48,7 +48,7 @@ CREATE TABLE IF NOT EXISTS bank_log (id INTEGER PRIMARY KEY, payment INTEGER, at
 CREATE TABLE IF NOT EXISTS settings (name TEXT PRIMARY KEY, value TEXT);
 UPDATE payments SET state='queued' WHERE state='running';
 """)
-for table, column in (("payments", "transfer TEXT"), ("payments", "auto INTEGER DEFAULT 0"), ("payments", "proof TEXT"), ("payments", "proof_at TEXT"), ("suppliers", "first_paid TEXT")):
+for table, column in (("payments", "transfer TEXT"), ("payments", "auto INTEGER DEFAULT 0"), ("payments", "proof TEXT"), ("payments", "proof_at TEXT"), ("suppliers", "first_paid TEXT"), ("changes", "who TEXT")):
     if column.split()[0] not in {r["name"] for r in db.execute(f"PRAGMA table_info({table})")}:
         db.execute(f"ALTER TABLE {table} ADD COLUMN {column}")
 db.execute("INSERT OR IGNORE INTO settings VALUES ('install', ?)", (secrets.token_hex(4),))  # part of every order number, so two installations never share one
@@ -62,6 +62,7 @@ wake, stop, go, new_keys = threading.Event(), threading.Event(), threading.Event
 
 
 Way = Literal["local", "airwallex"]
+Who = Annotated[str, Header(alias="x-by")]  # the account of the person, set by the UI server
 
 
 class Bill(BaseModel):
@@ -103,6 +104,7 @@ class Auto(BaseModel):
     bank: Way = bank_client.WHICH
     limit: float = Field(gt=0, le=1e9)
     day_limit: float = Field(gt=0, le=1e9)
+    two: bool | None = Field(None, description="a new account: whoever confirmed it may not release the first payment to it; empty = as it was")
 
 
 def run(sql: str, args=()) -> sqlite3.Cursor:
@@ -143,7 +145,20 @@ def decide(r: dict) -> dict:
     k = key(r["bill"]) or f"payment {r['id']}"
     with lock:
         earlier = [shown(x) for x in db.execute("SELECT * FROM payments WHERE gstin=? AND id<>? AND state IN ('approved','paying','paid')", (k, r["id"]))]
-    return payable.decide(r["bill"], r["bank"], supplier(k), [{**e["bill"], "approved": e["approved"]} for e in earlier], today(), r["proof"])
+        like = [] if payable.freight(r["bill"]) or not (name := payable.plain(r["bill"]["supplier_name"])) else \
+            [{**b, "payment": x["id"]} for x in db.execute("SELECT id, bill FROM payments WHERE id<? AND state<>'rejected' ORDER BY id", (r["id"],))
+             if not payable.freight(b := json.loads(x["bill"])) and not (b["supplier_gstin"] and r["bill"]["supplier_gstin"]) and payable.plain(b["supplier_name"]) == name]
+    return payable.decide(r["bill"], r["bank"], supplier(k), [{**e["bill"], "approved": e["approved"]} for e in earlier], today(), r["proof"], like)
+
+
+def second(r: dict, by: str) -> None:
+    """With the rule for two people: the first payment to an account is released by somebody else than the person who confirmed that account."""
+    s = supplier(r["gstin"]) if auto()["two"] else None
+    if s and not s["first_paid"]:
+        with lock:
+            c = db.execute("SELECT who FROM changes WHERE gstin=? ORDER BY id DESC LIMIT 1", (r["gstin"],)).fetchone()
+        if c and (c["who"] or "") == by:
+            raise HTTPException(409, "You confirmed this new account yourself. Another person has to release the first payment to it")
 
 
 def work(r: dict) -> None:
@@ -470,25 +485,25 @@ def auto_rule():
 def set_auto(a: Auto):
     """A person's standing approval, with a limit for one bill and one day. It counts for bills that come after it."""
     usable(a.bank)
-    run("INSERT OR REPLACE INTO settings VALUES ('auto', ?)", (json.dumps({**a.model_dump(), "since": now()}),))
+    run("INSERT OR REPLACE INTO settings VALUES ('auto', ?)", (json.dumps({**a.model_dump(), "two": auto()["two"] if a.two is None else a.two, "since": now()}),))
     return auto_rule()
 
 
 @app.post("/v1/records/{i}/account")
-def confirm(i: int, a: Account):
+def confirm(i: int, a: Account, by: Who = ""):
     """A person has checked the account of the supplier. It is saved for the next bills, and this bill is judged again."""
     with lock:
         r = one(i)
         if r["state"] not in ("ready", "returned"):
             raise HTTPException(409, "this payment is not open")
-        account, ifsc = save_account(r["gstin"], r["bill"]["supplier_name"], a)
+        account, ifsc = save_account(r["gstin"], r["bill"]["supplier_name"], a, by)
         bank = {**r["bank"], "state": "sure", "account": account, "ifsc": ifsc, "holder": a.holder.strip()}  # the person's word replaces the reading
         run("UPDATE payments SET state='queued', bank=? WHERE id=?", (json.dumps({**bank, "read": r["bank"].get("read") or r["bank"], "by": "person"}), i))
     wake.set()
     return one(i)
 
 
-def save_account(gstin: str, name: str, a: Account) -> tuple[str, str]:
+def save_account(gstin: str, name: str, a: Account, by: str = "") -> tuple[str, str]:
     """The one place where the account of a vendor is written. Every change is kept, with the old account and the words of the person."""
     account, ifsc = a.account.replace(" ", ""), a.ifsc.replace(" ", "").upper()
     if not payable.ACCOUNT.fullmatch(account):
@@ -502,7 +517,7 @@ def save_account(gstin: str, name: str, a: Account) -> tuple[str, str]:
         new = (gstin, name, a.holder.strip(), account, ifsc, a.size, a.agreed_days, a.how.strip(), now(),
                old["first_paid"] if old and (old["account"], old["ifsc"]) == (account, ifsc) else None)  # another account is a new account
         run("INSERT OR REPLACE INTO suppliers VALUES (?,?,?,?,?,?,?,?,?,?)", new)
-        run("INSERT INTO changes (at, gstin, old, new, how) VALUES (?,?,?,?,?)", (now(), gstin, json.dumps(old), json.dumps(new), a.how.strip()))
+        run("INSERT INTO changes (at, gstin, old, new, how, who) VALUES (?,?,?,?,?,?)", (now(), gstin, json.dumps(old), json.dumps(new), a.how.strip(), by))
     return account, ifsc
 
 
@@ -510,12 +525,13 @@ vendors.routes(app, db, lock, FOLDER, supplier, save_account, Account)
 
 
 @app.post("/v1/records/{i}/approve")
-def approve(i: int, w: Words):
+def approve(i: int, w: Words, by: Who = ""):
     """Judged again at this moment: another bill may have been approved, or the saved account changed, since the page was opened."""
     with lock:
         r = one(i)
         if r["state"] != "ready":
             raise HTTPException(409, "this payment is not open")
+        second(r, by)
         d = decide(r)
         if d["blocked"]:
             raise HTTPException(409, d["why"][0])
@@ -531,12 +547,13 @@ def approve(i: int, w: Words):
 
 
 @app.post("/v1/records/{i}/pay")
-def pay(i: int, s: Send | None = None):
+def pay(i: int, s: Send | None = None, by: Who = ""):
     """Send an approved payment to the sandbox bank, or try again one that the bank returned."""
     with lock:
         r = one(i)
         if r["state"] not in ("approved", "returned"):
             raise HTTPException(409, "not approved, or on its way already")
+        second(r, by)
         d = decide(r)
         if d["blocked"] or d["need"] or not d["account"]:
             raise HTTPException(409, (d["why"] or ["confirm the account of the supplier first"])[0])
@@ -560,10 +577,11 @@ def instruction(i: int):
 
 
 @app.post("/v1/records/{i}/paid")
-def paid(i: int, w: Words):
+def paid(i: int, w: Words, by: Who = ""):
     """A person has paid at the bank. note: the reference of the bank (UTR)."""
     if len(w.note.strip()) < 3:
         raise HTTPException(422, "write the reference of the bank")
+    second(one(i), by)
     if not run("UPDATE payments SET state='paid', paid=?, reference=? WHERE id=? AND state='approved'", (now(), w.note.strip(), i)).rowcount:
         one(i)
         raise HTTPException(409, "not approved yet")

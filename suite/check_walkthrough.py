@@ -15,6 +15,7 @@ import json
 import os
 import re
 import shutil
+import socket
 import subprocess
 import sys
 import tempfile
@@ -26,7 +27,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 CHROME = next((c for c in (os.environ.get("CHROME"), "C:/Program Files/Google/Chrome/Application/chrome.exe", shutil.which("google-chrome"), shutil.which("chromium"),
                            "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome") if c and Path(c).exists()), None)
-PORTS = {"main": 8400, "more": 8430, "memo": 8460, "order": 8490, "short": 8700}  # each tour needs 16 ports, and one more for Chrome
+PORTS = {"main": 8740, "more": 8430, "memo": 8460, "order": 8830, "short": 8700}  # each tour needs 16 ports, and one more for Chrome
 
 HELP = r"""
 window.W = ms => new Promise(r => setTimeout(r, ms));
@@ -147,15 +148,15 @@ ORDER = [
     ("4.10 one time, and a packing list is asked for", "for (const t of ['Packing list']) [...M().querySelectorAll('label.tick')].find(l => l.innerText.trim() === t).click(); [...M().querySelectorAll('label.choice')].find(l => /^One time use only/.test(l.innerText)).click(); await press(/^Yes, this is right/); await until(() => document.querySelector('dialog.sendbox'))"),
     ("4.10 another vendor gets nothing", "document.querySelector('dialog.sendbox').close(); await fetch('/api/payments/v1/vendors', {method: 'POST', headers: {'x-suite': '1', 'content-type': 'application/json'}, body: JSON.stringify({kind: 'goods', name: 'Narmada Traders', gstin: '29ZZZFA7772D2ZN', emails: ['sales@narmada.example'], contact: '', phone: '', note: ''})}); await press(/^Send to the vendor/); const d = await until(() => document.querySelector('dialog.sendbox')), s = d.querySelector('select'); put_(s, [...s.options].find(o => /Narmada/.test(o.text)).value); await press(/^Yes, send it by mail/, d); await until(() => /It was not sent/.test(d.innerText)); await press(/^Manually sent/, d); await has(/Marked as sent by hand/)"),
     ("4.10 the packing list is missing", "await menu('Truck Tracking', 'Gate Clearance'); await sample('Papers agree'); await press(/^Check its invoice/); await has(/Still missing: Packing list/, 30000); await has(/On hold/)"),
-    ("4.10 the second truck of a one-time order", "await menu('Truck Tracking', 'Gate Clearance'); await sample('Papers agree'); await press(/^Check its invoice/); await has(/for one delivery only, and TX-000001/, 30000)"),
+    ("4.10 the second truck of a one-time order", "await menu('Truck Tracking', 'Gate Clearance'); await sample('Papers agree'); await has(/These papers were used before/); put_([...M().querySelectorAll('input')].find(i => i.offsetParent && /^Reason, kept/.test(i.placeholder)), 'The second half of the delivery'); await press(/^Receive the goods/); await press(/^Check its invoice/); await has(/for one delivery only, and TX-000001/, 30000)"),
     ("4.10 a new order from a sample format", "await menu('', 'POs & Contracts'); await press(/^Create a new PO/); await has(/Your own format/); await press(/^Use sample/); await until(() => /Material Description/i.test(text()), 30000); await has(/Purchase Order Number/)"),
 ]
 SHORT = [
     ("Part 2: the papers come in", "await press(/^Check the mail now/); await W(5000); await menu('Truck Tracking', 'Document Inbox'); await has(/MH19DA2278/)"),
-    ("Part 2: GO", "await menu('Truck Tracking', 'Gate Clearance'); await sample('With a picture of the truck'); for (const x of [/Patram read/i, /The program/i, /Answer/i]) await has(x)"),
+    ("Part 2: GO", "await menu('Truck Tracking', 'Gate Clearance'); await sample('With a picture of the truck'); for (const x of [/Patram read/i, /The program/i, /Answer/i]) await has(x); window.GO = location.hash"),
     ("Part 2: HOLD", "await menu('Truck Tracking', 'Gate Clearance'); await sample('Another truck at the gate'); await has(/MH19DA2271/); await has(/MH19DA2278/)"),
     ("Part 2: PERSON", "await menu('Truck Tracking', 'Gate Clearance'); await sample('A value is covered'); await has(/none can be changed/)"),
-    ("Part 2: GO goes on to the sandbox", "await menu('Truck Tracking', 'Gate Clearance'); await sample('With a picture of the truck'); await press(/^Check its invoice/); await press(/^Add to the books/); await until(() => btn(/^Prepare the payment|^Put in the books/), 30000)"),
+    ("Part 2: GO goes on to the sandbox", "location.hash = window.GO; await W(1500); await press(/^Check its invoice/); await press(/^Add to the books/); await until(() => btn(/^Prepare the payment|^Put in the books/), 30000)"),
     ("1 Every page of the menu opens", "for (const [g, pages] of MENU_IN_TEXT) for (const p of pages) { await menu(g, p);  hasNot(/This part is not available|Invalid Date|undefined|NaN/); if (!text().trim()) throw new Error(p + ' is empty'); }"),
 ]
 TOURS = {"main": MAIN, "more": MORE, "memo": MEMO, "order": ORDER, "short": SHORT}
@@ -192,6 +193,10 @@ async def tour(which: str, shots: Path | None) -> list[tuple[str, str]]:
     import websockets
 
     port, bad = PORTS[which], []
+    for p in (port, port + 20):  # never click in an application that somebody else is using
+        with socket.socket() as s:
+            if s.connect_ex(("127.0.0.1", p)) == 0:
+                raise SystemExit(f"port {p} is in use; close the program on it first")
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
         quiet = {"stdout": subprocess.DEVNULL, "stderr": subprocess.DEVNULL}
         server = subprocess.Popen([sys.executable, str(ROOT / "suite" / "run.py"), "--mode", "demo", "--data", tmp + "/data", "--port", str(port)], cwd=ROOT, env={**os.environ, "PYTHONUTF8": "1"}, start_new_session=True, **quiet)
@@ -254,7 +259,7 @@ async def main() -> None:
         raise SystemExit("Google Chrome was not found; give its path in CHROME")
     if shots:
         shots.mkdir(exist_ok=True, parents=True)
-    got = await asyncio.gather(*(tour(n, shots) for n in names))
+    got = [await tour(n, shots) for n in names]  # one after another: each starts an application of its own
     steps, bad = sum(len(TOURS[n]) + 1 for n in names), sum(map(len, got))
     print(f"\n{steps - bad} of {steps} steps as written")
     sys.exit(bool(bad))

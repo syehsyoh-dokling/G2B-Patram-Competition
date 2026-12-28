@@ -11,6 +11,7 @@ When the gate has seen the truck, POST /v1/records/{i}/arrival judges the same v
 from __future__ import annotations
 
 import json
+import re
 import sys
 import tempfile
 from concurrent.futures import ThreadPoolExecutor
@@ -21,7 +22,7 @@ from typing import Annotated, Literal
 from fastapi import Form, HTTPException, UploadFile
 from pydantic import BaseModel, Field
 
-from suite import arrival, rulings, truck_status
+from suite import arrival, payable, rulings, truck_status
 from suite import plate as gate
 from suite.common import AHEAD, MAX_BYTES, ROOT, NotInDemo, most, paper_module, patram, patram_text, to_pages
 
@@ -130,7 +131,31 @@ def about(r: dict) -> dict:
             "more": {"outcome": r["decision"] or r["outcome"] or "NOT READ", "why": x.get("why", []), "note": (x.get("note") or {}).get("text", ""), "arrived": r["arrived"], "decided": r["note"]}}
 
 
-app = paper_module("trucks", "Truck papers at the receiving gate", work, {"GO": "goods may be received", "HOLD": "truck must wait"}, pages_needed=3, workers=3, pages_most=4, arrival=True, revise=revise, about=about)
+def used(i: int, got: dict) -> dict:
+    """One e-way bill is for one trip. If these papers let a truck through before, a person has to look: the rules on the papers alone cannot see it."""
+    flat = lambda x: re.sub(r"[^A-Z0-9]", "", str(x or "").upper())  # noqa: E731
+
+    def numbers(result: dict) -> tuple[str, str, str]:
+        v = explain.trusted(kept(result))
+        return flat(v["e2.bill_number"]), flat(v["e1.invoice_number"]), flat(v.get("e1.seller_gstin"))
+
+    bill, invoice, seller = numbers(got)
+    for r in db.rows("SELECT id, created, decided, result FROM records WHERE id<>? AND state='ready' AND COALESCE(decision, outcome)='GO' ORDER BY id", (i,)) if bill or invoice and seller else []:
+        if "read" not in r["result"]:
+            continue
+        b, n, s = numbers(r["result"])
+        if bill and b == bill or invoice and seller and (n, s) == (invoice, seller):
+            what = f"e-way bill {bill}" if bill and b == bill else f"invoice {got['read']['e1.invoice_number']} of this supplier"
+            text = f"These papers were used before: {what} let a truck through already (check {r['id']}, {payable.day(date.fromisoformat((r['decided'] or r['created'])[:10]))})."
+            if text in got["why"]:
+                return got
+            old = got["note"]
+            note = {"text": text + " Ask why they came again, before the truck goes on.", "by": "engine", "facts": [text], "repairs": 0} if got["outcome"] == "GO" else {**old, "text": f"{old['text']} {text}", "facts": [*old["facts"], text]}
+            return {**got, "outcome": "PERSON" if got["outcome"] == "GO" else got["outcome"], "why": [*got["why"], text], "flagged": [*got["flagged"], text], "note": note}
+    return got
+
+
+app = paper_module("trucks", "Truck papers at the receiving gate", work, {"GO": "goods may be received", "HOLD": "truck must wait"}, pages_needed=3, workers=3, pages_most=4, arrival=True, revise=revise, about=about, beside=used)
 db = app.state.records
 
 
@@ -150,7 +175,7 @@ def arrive(i: int, picture: UploadFile, plate: Annotated[str, Form()], at: Annot
         raise HTTPException(422, "the time or the number plate is not right") from exc
     page = to_pages([("the truck", picture.file.read(MAX_BYTES + 1))])
     old = r["result"]
-    got = judge(kept(old), number, when.date(), [f["key"] for f in old["fields"] if f["again"]], old["by"], old.get("more") or ())
+    got = used(i, judge(kept(old), number, when.date(), [f["key"] for f in old["fields"] if f["again"]], old["by"], old.get("more") or ()))
     new = [x for x in got["why"] if x not in old["why"]]
     stays = r["decision"] and not new
     got |= {"seconds": old.get("seconds"), "edits": old.get("edits"), "at": when.isoformat(timespec="seconds"),

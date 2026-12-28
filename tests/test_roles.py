@@ -59,7 +59,7 @@ def test_the_rules_of_the_tree(ui):
     for path in ("/api/inbox/v1/sources", "/api/inbox/v1/sources/2/remove", "/api/inbox/v1/rule", "/api/payments/v1/auto", "/api/passes/v1/account", "/api/library/v1/places"):
         assert accounts.may(goods, "POST", path) and not accounts.may(goods, "GET", path), path
     assert not accounts.may(goods, "POST", "/api/inbox/v1/sources/2/check")
-    for what in ("approve", "pay", "paid", "account"):
+    for what in ("approve", "pay", "paid", "account", "reject"):
         assert accounts.may(goods, "POST", f"/api/payments/v1/records/3/{what}") and not accounts.may(person("goods", pays=True), "POST", f"/api/payments/v1/records/3/{what}")
     assert accounts.may(person("transport", pays=True), "POST", "/api/payments/v1/records/3/pay")
 

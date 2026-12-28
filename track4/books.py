@@ -8,7 +8,6 @@ from datetime import date
 from xml.sax.saxutils import escape
 
 import bills as B
-import engine as E
 
 STATES = {
     "01": "Jammu & Kashmir", "02": "Himachal Pradesh", "03": "Punjab", "04": "Chandigarh", "05": "Uttarakhand", "06": "Haryana",
@@ -69,7 +68,12 @@ def duplicate_of(v: dict, digest: str, others: list[dict]) -> tuple[int | None, 
         w = o["values"]
         if o["digest"] == digest:
             return o["id"], "duplicate"
-        if not v.get("supplier_gstin") or v["supplier_gstin"] != w.get("supplier_gstin"):
+        if not v.get("supplier_gstin") or not w.get("supplier_gstin"):  # a seller without a GSTIN has only its name: that is a hint, never a proof
+            who, no = B._name(v.get("supplier_name")), _number(v.get("invoice_number"))
+            if who and who == B._name(w.get("supplier_name")) and (no and no == _number(w.get("invoice_number")) or v.get("grand_total") and (v["grand_total"], v.get("invoice_date")) == (w.get("grand_total"), w.get("invoice_date"))):
+                maybe = maybe or o["id"]
+            continue
+        if v["supplier_gstin"] != w["supplier_gstin"]:
             continue
         if _number(v.get("invoice_number")) and _number(v.get("invoice_number")) == _number(w.get("invoice_number")):
             return o["id"], "duplicate"

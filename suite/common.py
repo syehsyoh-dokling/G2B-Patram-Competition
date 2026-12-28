@@ -262,11 +262,13 @@ class Corrected(BaseModel):
 PAGES_MORE = 3  # so many further pages may lie behind the papers of a truck that has not come yet, such as a weighbridge slip
 
 
-def paper_module(name: str, title: str, work, outcomes: dict[str, str], pages_needed: int, workers: int = 1, arrival: bool = False, pages_most: int = 0, revise=None, about=None) -> FastAPI:
+def paper_module(name: str, title: str, work, outcomes: dict[str, str], pages_needed: int, workers: int = 1, arrival: bool = False, pages_most: int = 0, revise=None, about=None, beside=None) -> FastAPI:
     """A module that reads papers. work(page paths) -> {"outcome", "why": [...], ...}; outcomes: what a person may decide -> its meaning.
     arrival: the papers come with the day on which the truck arrived; work gets it as its second argument, and as its third the pages behind the papers.
     revise(result, {field: value}, arrived) -> (new result, what changed): a person compared the values with the papers and corrected them; the same rules judge again.
-    about(record) -> what the archive writes down about these papers (suite/archive.py)."""
+    about(record) -> what the archive writes down about these papers (suite/archive.py).
+    beside(id, result) -> the result once the other records are looked at as well: papers that were used before. Nothing else is written in between."""
+    beside = beside or (lambda i, got: got)
     db = Records(data_folder(name))
     wake, stop = threading.Event(), threading.Event()
 
@@ -282,7 +284,9 @@ def paper_module(name: str, title: str, work, outcomes: dict[str, str], pages_ne
                 paths = [db.page(r["id"], k) for k in range(1, r["pages"] + 1)]
                 got = work(paths, came(r), db.more(r["id"])) if arrival else work(paths)
                 got["seconds"] = round(time.time() - t, 1)
-                db.run("UPDATE records SET state='ready', outcome=?, result=? WHERE id=?", (got["outcome"], json.dumps(got, ensure_ascii=False, default=str), r["id"]))
+                with db.lock:
+                    got = beside(r["id"], got)
+                    db.run("UPDATE records SET state='ready', outcome=?, result=? WHERE id=?", (got["outcome"], json.dumps(got, ensure_ascii=False, default=str), r["id"]))
             except Exception as exc:  # the text of an error may hold an address, so only its type is kept
                 print(name, "failed:", type(exc).__name__, flush=True)
                 db.run("UPDATE records SET state='failed', error=? WHERE id=?", ("not in the demo" if isinstance(exc, NotInDemo) else "Patram did not answer", r["id"]))
@@ -358,10 +362,17 @@ def paper_module(name: str, title: str, work, outcomes: dict[str, str], pages_ne
         """A person decides. The result of the module itself stays as it was."""
         if d.decision not in outcomes:
             raise HTTPException(422, f"choose one of {sorted(outcomes)}")
-        if db.one(i)["state"] != "ready":
+        r = db.one(i)
+        if r["state"] != "ready":
             raise HTTPException(409, "there is no result yet")
         if len(d.note.strip()) < 3:
             raise HTTPException(422, "write a short reason first")
+        if d.decision == next(iter(outcomes)) and not r["decision"]:  # other papers may have been let through since this page was opened
+            with db.lock:
+                got = beside(i, r["result"])
+                if new := [x for x in got["why"] if x not in r["result"]["why"]]:
+                    db.run("UPDATE records SET outcome=?, result=? WHERE id=? AND decision IS NULL", (got["outcome"], json.dumps(got, ensure_ascii=False, default=str), i))
+                    raise HTTPException(409, f"{new[0]} Look at it, then decide again")
         if not db.run("UPDATE records SET decision=?, note=?, decided=? WHERE id=? AND decision IS NULL", (d.decision, d.note.strip(), now(), i)).rowcount:
             raise HTTPException(409, "a person decided this already. A decision is not changed; use corrected papers")
         return db.one(i)
@@ -384,8 +395,11 @@ def paper_module(name: str, title: str, work, outcomes: dict[str, str], pages_ne
                 raise HTTPException(409, f"{fixed[0].split('.')[-1].replace('_', ' ')}: Patram read this value for certain, so it stays as it is printed. If the paper is wrong, use corrected papers")
             got["edits"] = [*(r["result"].get("edits") or []), {"at": now(), "note": c.note.strip(), "changed": changed}]
             got["seconds"] = r["result"].get("seconds")
-            if not db.run("UPDATE records SET outcome=?, result=? WHERE id=? AND decision IS NULL AND result=?",
-                          (got["outcome"], json.dumps(got, ensure_ascii=False, default=str), i, json.dumps(r["result"], ensure_ascii=False, default=str))).rowcount:
+            with db.lock:
+                got = beside(i, got)
+                done = db.run("UPDATE records SET outcome=?, result=? WHERE id=? AND decision IS NULL AND result=?",
+                          (got["outcome"], json.dumps(got, ensure_ascii=False, default=str), i, json.dumps(r["result"], ensure_ascii=False, default=str))).rowcount
+            if not done:
                 raise HTTPException(409, "somebody else changed this record; open it again")
             return db.one(i)
 

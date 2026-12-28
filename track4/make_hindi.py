@@ -26,7 +26,6 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageFilter
 
-import engine as E
 
 import make_stress as ms  # noqa: E402  (track3/, found through engine.py)
 
