@@ -1,0 +1,12 @@
+# App and evaluation (tested on 23 Dec 2026, Python 3.13). The GPU benchmark also needs ../requirements.txt and bitsandbytes.
+fastapi==0.168.4
+uvicorn==0.58.0
+python-multipart==0.0.37
+pillow==13.0.0
+pydantic==2.13.5
+openai==3.74.1        # only for --mode hosted or own
+httpx==0.29.0          # tests
+pytest==9.2.0          # tests
+# beancount==3.2.3     # GPL-2.0; only for track4/crosscheck.py, not used by the application
+duckdb==2.0.1
+openai

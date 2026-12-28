@@ -1,0 +1,8 @@
+Frozen 2026-12-25 12:55:03 before fresh5, rates and public3 were read by Track 4
+b15babc556d760e2cc1221acdf6662fd7ae4394747a0b785c3175a8f73edada8 *track4/bills.py
+74939d02745f7e89b1f91ecde0bffabb48cd103a2337a5a3dc3b8201c2afa624 *track4/engine.py
+4598dbdd1a2b99bc3b25604d73d74c33f8f0e844d26e2674caa8ec71d92ae5ce *track4/readers.py
+0c98e7f903ac45efa0b332d243eed0203a3e855173478c8c66e9a083a41fb61e *track4/run_track4.py
+8cfcfd661f2b811ea7b6db9470ecd1cafaa381c1697fd2f4503c420268dfe40e *track3/fresh5/cases.jsonl
+c1b83cb58badf0cebdcc7f18426811aafc117785fbc7474379e4b8ef159471cc *track3/rates/cases.jsonl
+47f2f0b4a97e94426f0388d6601677f95aaba6d2a853b363d6d8af3e434eba7e *track3/public3/cases.jsonl

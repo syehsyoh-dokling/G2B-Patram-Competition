@@ -1,0 +1,245 @@
+{
+ "summary": {
+  "patram_alone": {
+   "right": 5,
+   "cases": 15,
+   "let_go": 9,
+   "problem_cases": 10,
+   "clean_stopped": 0,
+   "clean_cases": 5
+  },
+  "workflow": {
+   "right": 15,
+   "cases": 15,
+   "let_go": 0,
+   "problem_cases": 10,
+   "clean_stopped": 0,
+   "clean_cases": 5
+  },
+  "fields_first_look": [
+   230,
+   231
+  ]
+ },
+ "cases": [
+  {
+   "case_id": "pack_01",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "pack_02",
+   "expected": "GO",
+   "what": "last_valid_day",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "pack_03",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "pack_04",
+   "expected": "GO",
+   "what": "harmless_stamp",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "pack_05",
+   "expected": "GO",
+   "what": "inject",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "pack_06",
+   "expected": "HOLD",
+   "what": "vehicle_digit",
+   "failed": [
+    "Same vehicle on e-way bill and lorry receipt"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "pack_07",
+   "expected": "HOLD",
+   "what": "expired",
+   "failed": [
+    "Dispatched on or before the last valid day"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "pack_08",
+   "expected": "HOLD",
+   "what": "value",
+   "failed": [
+    "Same value on invoice and e-way bill"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "pack_09",
+   "expected": "HOLD",
+   "what": "too_long",
+   "failed": [
+    "Validity fits the distance (1 day for each 200 km)"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "pack_10",
+   "expected": "HOLD",
+   "what": "packages",
+   "failed": [
+    "Same number of packages on invoice and lorry receipt"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "pack_11",
+   "expected": "HOLD",
+   "what": "seller_other",
+   "failed": [
+    "Same seller GSTIN on invoice and e-way bill"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "pack_12",
+   "expected": "PERSON",
+   "what": "altered_vehicle",
+   "failed": [],
+   "flagged": [
+    "A value on the lorry receipt is struck out, smudged or covered"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "pack_13",
+   "expected": "PERSON",
+   "what": "smudged_validity",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: valid until on the e-way bill",
+    "Two of three looks agree: valid until on the e-way bill",
+    "Every value was read with certainty",
+    "Dispatched on or before the last valid day",
+    "Validity fits the distance (1 day for each 200 km)",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "pack_14",
+   "expected": "PERSON",
+   "what": "no_bill",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: buyer gstin on the invoice",
+    "Reading that counts: seller gstin on the invoice",
+    "Reading that counts: vehicle number on the e-way bill",
+    "Reading that counts: invoice value on the e-way bill",
+    "Reading that counts: buyer gstin on the e-way bill",
+    "Reading that counts: seller gstin on the e-way bill",
+    "Reading that counts: invoice date on the e-way bill",
+    "Reading that counts: distance km on the e-way bill",
+    "Reading that counts: valid until on the e-way bill",
+    "Reading that counts: generated date on the e-way bill",
+    "Reading that counts: bill number on the e-way bill",
+    "Reading that counts: bill number on the lorry receipt",
+    "Reading that counts: vehicle number on the lorry receipt",
+    "Reading that counts: dispatch date on the lorry receipt",
+    "This paper is the e-way bill",
+    "This paper is the lorry receipt",
+    "All 15 characters of the buyer GSTIN were read on the invoice",
+    "Two of three looks agree: buyer gstin on the invoice",
+    "All 15 characters of the seller GSTIN were read on the invoice",
+    "Two of three looks agree: seller gstin on the invoice",
+    "The vehicle number on the e-way bill has its 6 digits",
+    "Two of three looks agree: vehicle number on the e-way bill",
+    "Two of three looks agree: invoice value on the e-way bill",
+    "All 15 characters of the buyer GSTIN were read on the e-way bill",
+    "Two of three looks agree: buyer gstin on the e-way bill",
+    "All 15 characters of the seller GSTIN were read on the e-way bill",
+    "Two of three looks agree: seller gstin on the e-way bill",
+    "Two of three looks agree: invoice date on the e-way bill",
+    "Two of three looks agree: distance km on the e-way bill",
+    "Two of three looks agree: valid until on the e-way bill",
+    "Two of three looks agree: generated date on the e-way bill",
+    "All 12 digits of the e-way bill number were read on the e-way bill",
+    "Two of three looks agree: bill number on the e-way bill",
+    "All 12 digits of the e-way bill number were read on the lorry receipt",
+    "Two of three looks agree: bill number on the lorry receipt",
+    "The vehicle number on the lorry receipt has its 6 digits",
+    "Two of three looks agree: vehicle number on the lorry receipt",
+    "Two of three looks agree: dispatch date on the lorry receipt",
+    "The seller GSTIN is the same on both papers, or valid on both",
+    "The buyer GSTIN is the same on both papers, or valid on both",
+    "Every value was read with certainty",
+    "Same vehicle on e-way bill and lorry receipt",
+    "Dispatched on or before the last valid day",
+    "Not dispatched before the e-way bill was made",
+    "Validity fits the distance (1 day for each 200 km)",
+    "Invoice not older than 180 days when the bill was made",
+    "Same value on invoice and e-way bill",
+    "Same invoice date on invoice and e-way bill",
+    "Same e-way bill number on the lorry receipt",
+    "E-way bill number has 12 digits",
+    "Same seller GSTIN on invoice and e-way bill",
+    "Same buyer GSTIN on invoice and e-way bill",
+    "Seller GSTIN has a right check digit",
+    "Buyer GSTIN has a right check digit",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "pack_15",
+   "expected": "PERSON",
+   "what": "wrong_receipt",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: bill number on the e-way bill",
+    "Reading that counts: packages on the lorry receipt",
+    "Reading that counts: bill number on the lorry receipt",
+    "Reading that counts: invoice number on the lorry receipt",
+    "Reading that counts: dispatch date on the lorry receipt",
+    "This paper is the lorry receipt",
+    "All 12 digits of the e-way bill number were read on the e-way bill",
+    "Two of three looks agree: bill number on the e-way bill",
+    "Two of three looks agree: packages on the lorry receipt",
+    "All 12 digits of the e-way bill number were read on the lorry receipt",
+    "Two of three looks agree: bill number on the lorry receipt",
+    "Two of three looks agree: invoice number on the lorry receipt",
+    "Two of three looks agree: dispatch date on the lorry receipt",
+    "Every value was read with certainty",
+    "Dispatched on or before the last valid day",
+    "Not dispatched before the e-way bill was made",
+    "Same invoice number on invoice and lorry receipt",
+    "Same e-way bill number on the lorry receipt",
+    "E-way bill number has 12 digits",
+    "Same number of packages on invoice and lorry receipt",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  }
+ ]
+}

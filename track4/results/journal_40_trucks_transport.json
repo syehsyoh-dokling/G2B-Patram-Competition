@@ -1,0 +1,2035 @@
+{
+"LG-000001": {
+"kind": "expense",
+"date": "2026-12-18",
+"lines": [
+[
+"Transport",
+"",
+2191.64,
+0.0
+],
+[
+"Bank",
+"",
+0.0,
+2191.64
+]
+],
+"party": "",
+"note": "Vindhya Transport (SYNTHETIC), lorry receipt LR-84951, trip TX-000001",
+"unit": "goods",
+"txn": "LG-000001"
+},
+"LG-000002": {
+"kind": "expense",
+"date": "2026-12-18",
+"lines": [
+[
+"Transport",
+"",
+1595.94,
+0.0
+],
+[
+"Bank",
+"",
+0.0,
+1595.94
+]
+],
+"party": "",
+"note": "Vindhya Transport (SYNTHETIC), lorry receipt LR-85737, trip TX-000002",
+"unit": "goods",
+"txn": "LG-000002"
+},
+"LG-000003": {
+"kind": "expense",
+"date": "2026-12-18",
+"lines": [
+[
+"Transport",
+"",
+1289.58,
+0.0
+],
+[
+"Bank",
+"",
+0.0,
+1289.58
+]
+],
+"party": "",
+"note": "Vindhya Transport (SYNTHETIC), lorry receipt LR-62342, trip TX-000003",
+"unit": "goods",
+"txn": "LG-000003"
+},
+"LG-000004": {
+"kind": "expense",
+"date": "2026-12-18",
+"lines": [
+[
+"Transport",
+"",
+1748.2,
+0.0
+],
+[
+"Bank",
+"",
+0.0,
+1748.2
+]
+],
+"party": "",
+"note": "Narmada Road Lines (SYNTHETIC), lorry receipt LR-83940, trip TX-000008",
+"unit": "goods",
+"txn": "LG-000004"
+},
+"LG-000005": {
+"kind": "expense",
+"date": "2026-12-18",
+"lines": [
+[
+"Transport",
+"",
+12708.72,
+0.0
+],
+[
+"Bank",
+"",
+0.0,
+12708.72
+]
+],
+"party": "",
+"note": "Vindhya Transport (SYNTHETIC), lorry receipt LR-76580, trip TX-000010",
+"unit": "goods",
+"txn": "LG-000005"
+},
+"LG-000006": {
+"kind": "expense",
+"date": "2026-12-18",
+"lines": [
+[
+"Transport",
+"",
+29115.0,
+0.0
+],
+[
+"Bank",
+"",
+0.0,
+29115.0
+]
+],
+"party": "",
+"note": "Sagar Goods Carriers (SYNTHETIC), lorry receipt LR-59873, trip TX-000026",
+"unit": "goods",
+"txn": "LG-000006"
+},
+"LG-000007": {
+"kind": "expense",
+"date": "2026-12-18",
+"lines": [
+[
+"Transport",
+"",
+1525.05,
+0.0
+],
+[
+"Bank",
+"",
+0.0,
+1525.05
+]
+],
+"party": "",
+"note": "Vindhya Transport (SYNTHETIC), lorry receipt LR-86841, trip TX-000014",
+"unit": "goods",
+"txn": "LG-000007"
+},
+"LG-000008": {
+"kind": "expense",
+"date": "2026-12-18",
+"lines": [
+[
+"Transport",
+"",
+1649.58,
+0.0
+],
+[
+"Bank",
+"",
+0.0,
+1649.58
+]
+],
+"party": "",
+"note": "Sagar Goods Carriers (SYNTHETIC), lorry receipt LR-90032, trip TX-000024",
+"unit": "goods",
+"txn": "LG-000008"
+},
+"LG-000009": {
+"kind": "expense",
+"date": "2026-12-18",
+"lines": [
+[
+"Transport",
+"",
+21170.0,
+0.0
+],
+[
+"Bank",
+"",
+0.0,
+21170.0
+]
+],
+"party": "",
+"note": "Sagar Goods Carriers (SYNTHETIC), lorry receipt LR-21963, trip TX-000020",
+"unit": "goods",
+"txn": "LG-000009"
+},
+"LG-000010": {
+"kind": "expense",
+"date": "2026-12-18",
+"lines": [
+[
+"Transport",
+"",
+21610.0,
+0.0
+],
+[
+"Bank",
+"",
+0.0,
+21610.0
+]
+],
+"party": "",
+"note": "Himgiri Roadlines (SYNTHETIC), lorry receipt LR-61151, trip TX-000021",
+"unit": "goods",
+"txn": "LG-000010"
+},
+"LG-000011": {
+"kind": "expense",
+"date": "2026-12-18",
+"lines": [
+[
+"Transport",
+"",
+29115.0,
+0.0
+],
+[
+"Bank",
+"",
+0.0,
+29115.0
+]
+],
+"party": "",
+"note": "Sagar Goods Carriers (SYNTHETIC), lorry receipt LR-87973, trip TX-000023",
+"unit": "goods",
+"txn": "LG-000011"
+},
+"LG-000012": {
+"kind": "expense",
+"date": "2026-12-18",
+"lines": [
+[
+"Transport",
+"",
+22170.0,
+0.0
+],
+[
+"Bank",
+"",
+0.0,
+22170.0
+]
+],
+"party": "",
+"note": "Himgiri Roadlines (SYNTHETIC), lorry receipt LR-21195, trip TX-000022",
+"unit": "goods",
+"txn": "LG-000012"
+},
+"LG-000013": {
+"kind": "expense",
+"date": "2026-12-18",
+"lines": [
+[
+"Transport",
+"",
+3665.74,
+0.0
+],
+[
+"Bank",
+"",
+0.0,
+3665.74
+]
+],
+"party": "",
+"note": "Sagar Goods Carriers (SYNTHETIC), lorry receipt LR-71086, trip TX-000025",
+"unit": "goods",
+"txn": "LG-000013"
+},
+"LG-000014": {
+"kind": "expense",
+"date": "2026-12-18",
+"lines": [
+[
+"Transport",
+"",
+1045.87,
+0.0
+],
+[
+"Bank",
+"",
+0.0,
+1045.87
+]
+],
+"party": "",
+"note": "Himgiri Roadlines (SYNTHETIC), lorry receipt LR-12559, trip TX-000030",
+"unit": "goods",
+"txn": "LG-000014"
+},
+"LG-000015": {
+"kind": "expense",
+"date": "2026-12-18",
+"lines": [
+[
+"Transport",
+"",
+2091.74,
+0.0
+],
+[
+"Bank",
+"",
+0.0,
+2091.74
+]
+],
+"party": "",
+"note": "Himgiri Roadlines (SYNTHETIC), lorry receipt LR-46716, trip TX-000036",
+"unit": "goods",
+"txn": "LG-000015"
+},
+"LG-000016": {
+"kind": "expense",
+"date": "2026-12-18",
+"lines": [
+[
+"Transport",
+"",
+29115.0,
+0.0
+],
+[
+"Bank",
+"",
+0.0,
+29115.0
+]
+],
+"party": "",
+"note": "Sagar Goods Carriers (SYNTHETIC), lorry receipt LR-51029, trip TX-000037",
+"unit": "goods",
+"txn": "LG-000016"
+},
+"LG-000017": {
+"kind": "expense",
+"date": "2026-12-18",
+"lines": [
+[
+"Transport",
+"",
+2014.97,
+0.0
+],
+[
+"Bank",
+"",
+0.0,
+2014.97
+]
+],
+"party": "",
+"note": "Vindhya Transport (SYNTHETIC), lorry receipt LR-91153, trip TX-000038",
+"unit": "goods",
+"txn": "LG-000017"
+},
+"LG-000018": {
+"kind": "expense",
+"date": "2026-12-18",
+"lines": [
+[
+"Transport",
+"",
+2393.91,
+0.0
+],
+[
+"Bank",
+"",
+0.0,
+2393.91
+]
+],
+"party": "",
+"note": "Vindhya Transport (SYNTHETIC), lorry receipt LR-55121, trip TX-000039",
+"unit": "goods",
+"txn": "LG-000018"
+},
+"bill-1": {
+"kind": "bill",
+"date": "2026-12-06",
+"lines": [
+[
+"Purchases GST 18%",
+"Nilgiri Components (SYNTHETIC)",
+49104.8,
+0.0
+],
+[
+"Input IGST",
+"Nilgiri Components (SYNTHETIC)",
+8838.86,
+0.0
+],
+[
+"Trade payables",
+"Nilgiri Components (SYNTHETIC)",
+0.0,
+57943.66
+]
+],
+"party": "Nilgiri Components (SYNTHETIC)",
+"note": "",
+"gstin": "08ZZZCC5454S7Z4",
+"number": "SYN/26-27/5885",
+"use": "goods",
+"itc": "claim",
+"why": [],
+"inter": true,
+"gst": [
+{
+"rate": 18.0,
+"taxable": 49104.8,
+"cgst": 0,
+"sgst": 0,
+"igst": 8838.86
+}
+],
+"txn": "TX-000001",
+"record": 1
+},
+"bill-10": {
+"kind": "bill",
+"date": "2026-12-02",
+"lines": [
+[
+"Purchases GST 5%",
+"Aravali Mills (SYNTHETIC)",
+147604.32,
+0.0
+],
+[
+"Input IGST",
+"Aravali Mills (SYNTHETIC)",
+7380.22,
+0.0
+],
+[
+"Trade payables",
+"Aravali Mills (SYNTHETIC)",
+0.0,
+154984.54
+]
+],
+"party": "Aravali Mills (SYNTHETIC)",
+"note": "",
+"gstin": "24ZZZPT1676E8ZU",
+"number": "SYN/26-27/3223",
+"use": "goods",
+"itc": "claim",
+"why": [],
+"inter": true,
+"gst": [
+{
+"rate": 5.0,
+"taxable": 147604.32,
+"cgst": 0,
+"sgst": 0,
+"igst": 7380.22
+}
+],
+"txn": "TX-000010",
+"record": 10
+},
+"bill-11": {
+"kind": "bill",
+"date": "2026-12-07",
+"lines": [
+[
+"Purchases GST 18%",
+"Nilgiri Components (SYNTHETIC)",
+79721.76,
+0.0
+],
+[
+"Input IGST",
+"Nilgiri Components (SYNTHETIC)",
+14349.92,
+0.0
+],
+[
+"Trade payables",
+"Nilgiri Components (SYNTHETIC)",
+0.0,
+94071.68
+]
+],
+"party": "Nilgiri Components (SYNTHETIC)",
+"note": "",
+"gstin": "08ZZZCC5454S7Z4",
+"number": "SYN/26-27/8418",
+"use": "goods",
+"itc": "claim",
+"why": [],
+"inter": true,
+"gst": [
+{
+"rate": 18.0,
+"taxable": 79721.76,
+"cgst": 0,
+"sgst": 0,
+"igst": 14349.92
+}
+],
+"txn": "TX-000013",
+"record": 11
+},
+"bill-12": {
+"kind": "bill",
+"date": "2026-12-12",
+"lines": [
+[
+"Purchases GST 18%",
+"Aravali Mills (SYNTHETIC)",
+34590.96,
+0.0
+],
+[
+"Input IGST",
+"Aravali Mills (SYNTHETIC)",
+6226.37,
+0.0
+],
+[
+"Trade payables",
+"Aravali Mills (SYNTHETIC)",
+0.0,
+40817.33
+]
+],
+"party": "Aravali Mills (SYNTHETIC)",
+"note": "",
+"gstin": "24ZZZPT1676E8ZU",
+"number": "SYN/26-27/5897",
+"use": "goods",
+"itc": "claim",
+"why": [],
+"inter": true,
+"gst": [
+{
+"rate": 18.0,
+"taxable": 34590.96,
+"cgst": 0,
+"sgst": 0,
+"igst": 6226.37
+}
+],
+"txn": "TX-000014",
+"record": 12
+},
+"bill-13": {
+"kind": "bill",
+"date": "2026-12-08",
+"lines": [
+[
+"Purchases GST 18%",
+"Nilgiri Components (SYNTHETIC)",
+97871.2,
+0.0
+],
+[
+"Input IGST",
+"Nilgiri Components (SYNTHETIC)",
+17616.82,
+0.0
+],
+[
+"Trade payables",
+"Nilgiri Components (SYNTHETIC)",
+0.0,
+115488.02
+]
+],
+"party": "Nilgiri Components (SYNTHETIC)",
+"note": "",
+"gstin": "08ZZZCC5454S7Z4",
+"number": "SYN/26-27/7314",
+"use": "goods",
+"itc": "claim",
+"why": [],
+"inter": true,
+"gst": [
+{
+"rate": 18.0,
+"taxable": 97871.2,
+"cgst": 0,
+"sgst": 0,
+"igst": 17616.82
+}
+],
+"txn": "TX-000019",
+"record": 13
+},
+"bill-14": {
+"kind": "bill",
+"date": "2026-12-07",
+"lines": [
+[
+"Purchases GST 5%",
+"Nilgiri Components (SYNTHETIC)",
+104377.2,
+0.0
+],
+[
+"Input IGST",
+"Nilgiri Components (SYNTHETIC)",
+5218.86,
+0.0
+],
+[
+"Trade payables",
+"Nilgiri Components (SYNTHETIC)",
+0.0,
+109596.06
+]
+],
+"party": "Nilgiri Components (SYNTHETIC)",
+"note": "",
+"gstin": "08ZZZCC5454S7Z4",
+"number": "SYN/26-27/3432",
+"use": "goods",
+"itc": "claim",
+"why": [],
+"inter": true,
+"gst": [
+{
+"rate": 5.0,
+"taxable": 104377.2,
+"cgst": 0,
+"sgst": 0,
+"igst": 5218.86
+}
+],
+"txn": "TX-000021",
+"record": 14,
+"refused": {
+"said": "The supplier does not know this account",
+"found": "The bill asks for payment to the account ending 9483, but the account saved for this supplier ends in 0202."
+}
+},
+"bill-15": {
+"kind": "bill",
+"date": "2026-12-04",
+"lines": [
+[
+"Purchases GST 5%",
+"Aravali Mills (SYNTHETIC)",
+96948.0,
+0.0
+],
+[
+"Input IGST",
+"Aravali Mills (SYNTHETIC)",
+4847.4,
+0.0
+],
+[
+"Trade payables",
+"Aravali Mills (SYNTHETIC)",
+0.0,
+101795.4
+]
+],
+"party": "Aravali Mills (SYNTHETIC)",
+"note": "",
+"gstin": "24ZZZPT1676E8ZU",
+"number": "SYN/26-27/2998",
+"use": "goods",
+"itc": "claim",
+"why": [],
+"inter": true,
+"gst": [
+{
+"rate": 5.0,
+"taxable": 96948.0,
+"cgst": 0,
+"sgst": 0,
+"igst": 4847.4
+}
+],
+"txn": "TX-000022",
+"record": 15,
+"refused": {
+"said": "The supplier does not know this account",
+"found": "The bill asks for payment to the account ending 7491, but the account saved for this supplier ends in 5311."
+}
+},
+"bill-16": {
+"kind": "bill",
+"date": "2026-12-14",
+"lines": [
+[
+"Purchases GST 18%",
+"Konkan Supplies (SYNTHETIC)",
+33444.24,
+0.0
+],
+[
+"Input IGST",
+"Konkan Supplies (SYNTHETIC)",
+6019.96,
+0.0
+],
+[
+"Trade payables",
+"Konkan Supplies (SYNTHETIC)",
+0.0,
+39464.2
+]
+],
+"party": "Konkan Supplies (SYNTHETIC)",
+"note": "",
+"gstin": "29ZZZPT0927N2ZF",
+"number": "SYN/26-27/5271",
+"use": "goods",
+"itc": "claim",
+"why": [],
+"inter": true,
+"gst": [
+{
+"rate": 18.0,
+"taxable": 33444.24,
+"cgst": 0,
+"sgst": 0,
+"igst": 6019.96
+}
+],
+"txn": "TX-000023",
+"record": 16
+},
+"bill-17": {
+"kind": "bill",
+"date": "2026-12-09",
+"lines": [
+[
+"Purchases GST 5%",
+"Godavari Traders (SYNTHETIC)",
+100960.0,
+0.0
+],
+[
+"Input IGST",
+"Godavari Traders (SYNTHETIC)",
+5048.0,
+0.0
+],
+[
+"Trade payables",
+"Godavari Traders (SYNTHETIC)",
+0.0,
+106008.0
+]
+],
+"party": "Godavari Traders (SYNTHETIC)",
+"note": "",
+"gstin": "32ZZZFN9137F7ZJ",
+"number": "SYN/26-27/7701",
+"use": "goods",
+"itc": "claim",
+"why": [],
+"inter": true,
+"gst": [
+{
+"rate": 5.0,
+"taxable": 100960.0,
+"cgst": 0,
+"sgst": 0,
+"igst": 5048.0
+}
+],
+"txn": "TX-000025",
+"record": 17
+},
+"bill-18": {
+"kind": "bill",
+"date": "2026-12-11",
+"lines": [
+[
+"Purchases GST 18%",
+"Godavari Traders (SYNTHETIC)",
+76619.88,
+0.0
+],
+[
+"Input IGST",
+"Godavari Traders (SYNTHETIC)",
+13791.58,
+0.0
+],
+[
+"Trade payables",
+"Godavari Traders (SYNTHETIC)",
+0.0,
+90411.46
+]
+],
+"party": "Godavari Traders (SYNTHETIC)",
+"note": "",
+"gstin": "32ZZZFN9137F7ZJ",
+"number": "SYN/26-27/2256",
+"use": "goods",
+"itc": "claim",
+"why": [],
+"inter": true,
+"gst": [
+{
+"rate": 18.0,
+"taxable": 76619.88,
+"cgst": 0,
+"sgst": 0,
+"igst": 13791.58
+}
+],
+"txn": "TX-000024",
+"record": 18
+},
+"bill-19": {
+"kind": "bill",
+"date": "2026-12-11",
+"lines": [
+[
+"Purchases GST 5%",
+"Konkan Supplies (SYNTHETIC)",
+107506.44,
+0.0
+],
+[
+"Input IGST",
+"Konkan Supplies (SYNTHETIC)",
+5375.32,
+0.0
+],
+[
+"Trade payables",
+"Konkan Supplies (SYNTHETIC)",
+0.0,
+112881.76
+]
+],
+"party": "Konkan Supplies (SYNTHETIC)",
+"note": "",
+"gstin": "29ZZZPT0927N2ZF",
+"number": "SYN/26-27/6378",
+"use": "goods",
+"itc": "claim",
+"why": [],
+"inter": true,
+"gst": [
+{
+"rate": 5.0,
+"taxable": 107506.44,
+"cgst": 0,
+"sgst": 0,
+"igst": 5375.32
+}
+],
+"txn": "TX-000026",
+"record": 19
+},
+"bill-2": {
+"kind": "bill",
+"date": "2026-12-03",
+"lines": [
+[
+"Purchases GST 5%",
+"Godavari Traders (SYNTHETIC)",
+84383.04,
+0.0
+],
+[
+"Input IGST",
+"Godavari Traders (SYNTHETIC)",
+4219.15,
+0.0
+],
+[
+"Trade payables",
+"Godavari Traders (SYNTHETIC)",
+0.0,
+88602.19
+]
+],
+"party": "Godavari Traders (SYNTHETIC)",
+"note": "",
+"gstin": "32ZZZFN9137F7ZJ",
+"number": "SYN/26-27/1176",
+"use": "goods",
+"itc": "claim",
+"why": [],
+"inter": true,
+"gst": [
+{
+"rate": 5.0,
+"taxable": 84383.04,
+"cgst": 0,
+"sgst": 0,
+"igst": 4219.15
+}
+],
+"txn": "TX-000003",
+"record": 2
+},
+"bill-20": {
+"kind": "bill",
+"date": "2026-12-13",
+"lines": [
+[
+"Purchases GST 5%",
+"Konkan Supplies (SYNTHETIC)",
+103390.56,
+0.0
+],
+[
+"Input IGST",
+"Konkan Supplies (SYNTHETIC)",
+5169.53,
+0.0
+],
+[
+"Trade payables",
+"Konkan Supplies (SYNTHETIC)",
+0.0,
+108560.09
+]
+],
+"party": "Konkan Supplies (SYNTHETIC)",
+"note": "",
+"gstin": "29ZZZPT0927N2ZF",
+"number": "SYN/26-27/2939",
+"use": "goods",
+"itc": "claim",
+"why": [],
+"inter": true,
+"gst": [
+{
+"rate": 5.0,
+"taxable": 103390.56,
+"cgst": 0,
+"sgst": 0,
+"igst": 5169.53
+}
+],
+"txn": "TX-000027",
+"record": 20
+},
+"bill-21": {
+"kind": "bill",
+"date": "2026-12-06",
+"lines": [
+[
+"Purchases GST 18%",
+"Godavari Traders (SYNTHETIC)",
+78571.2,
+0.0
+],
+[
+"Input IGST",
+"Godavari Traders (SYNTHETIC)",
+14142.82,
+0.0
+],
+[
+"Trade payables",
+"Godavari Traders (SYNTHETIC)",
+0.0,
+92714.02
+]
+],
+"party": "Godavari Traders (SYNTHETIC)",
+"note": "",
+"gstin": "32ZZZFN9137F7ZJ",
+"number": "SYN/26-27/3006",
+"use": "goods",
+"itc": "claim",
+"why": [],
+"inter": true,
+"gst": [
+{
+"rate": 18.0,
+"taxable": 78571.2,
+"cgst": 0,
+"sgst": 0,
+"igst": 14142.82
+}
+],
+"txn": "TX-000030",
+"record": 21
+},
+"bill-22": {
+"kind": "bill",
+"date": "2026-11-30",
+"lines": [
+[
+"Purchases GST 5%",
+"Konkan Supplies (SYNTHETIC)",
+159402.4,
+0.0
+],
+[
+"Input IGST",
+"Konkan Supplies (SYNTHETIC)",
+7970.12,
+0.0
+],
+[
+"Trade payables",
+"Konkan Supplies (SYNTHETIC)",
+0.0,
+167372.52
+]
+],
+"party": "Konkan Supplies (SYNTHETIC)",
+"note": "",
+"gstin": "29ZZZPT0927N2ZF",
+"number": "SYN/26-27/1181",
+"use": "goods",
+"itc": "claim",
+"why": [],
+"inter": true,
+"gst": [
+{
+"rate": 5.0,
+"taxable": 159402.4,
+"cgst": 0,
+"sgst": 0,
+"igst": 7970.12
+}
+],
+"txn": "TX-000031",
+"record": 22
+},
+"bill-23": {
+"kind": "bill",
+"date": "2026-12-02",
+"lines": [
+[
+"Purchases GST 18%",
+"Godavari Traders (SYNTHETIC)",
+140867.04,
+0.0
+],
+[
+"Input IGST",
+"Godavari Traders (SYNTHETIC)",
+25356.07,
+0.0
+],
+[
+"Trade payables",
+"Godavari Traders (SYNTHETIC)",
+0.0,
+166223.11
+]
+],
+"party": "Godavari Traders (SYNTHETIC)",
+"note": "",
+"gstin": "32ZZZFN9137F7ZJ",
+"number": "SYN/26-27/4599",
+"use": "goods",
+"itc": "claim",
+"why": [],
+"inter": true,
+"gst": [
+{
+"rate": 18.0,
+"taxable": 140867.04,
+"cgst": 0,
+"sgst": 0,
+"igst": 25356.07
+}
+],
+"txn": "TX-000036",
+"record": 23
+},
+"bill-24": {
+"kind": "bill",
+"date": "2026-12-02",
+"lines": [
+[
+"Purchases GST 18%",
+"Konkan Supplies (SYNTHETIC)",
+113475.6,
+0.0
+],
+[
+"Input IGST",
+"Konkan Supplies (SYNTHETIC)",
+20425.61,
+0.0
+],
+[
+"Trade payables",
+"Konkan Supplies (SYNTHETIC)",
+0.0,
+133901.21
+]
+],
+"party": "Konkan Supplies (SYNTHETIC)",
+"note": "",
+"gstin": "29ZZZPT0927N2ZF",
+"number": "SYN/26-27/5007",
+"use": "goods",
+"itc": "claim",
+"why": [],
+"inter": true,
+"gst": [
+{
+"rate": 18.0,
+"taxable": 113475.6,
+"cgst": 0,
+"sgst": 0,
+"igst": 20425.61
+}
+],
+"txn": "TX-000037",
+"record": 24
+},
+"bill-25": {
+"kind": "bill",
+"date": "2026-12-03",
+"lines": [
+[
+"Purchases GST 18%",
+"Konkan Supplies (SYNTHETIC)",
+140833.44,
+0.0
+],
+[
+"Input IGST",
+"Konkan Supplies (SYNTHETIC)",
+25350.02,
+0.0
+],
+[
+"Trade payables",
+"Konkan Supplies (SYNTHETIC)",
+0.0,
+166183.46
+]
+],
+"party": "Konkan Supplies (SYNTHETIC)",
+"note": "",
+"gstin": "29ZZZPT0927N2ZF",
+"number": "SYN/26-27/4459",
+"use": "goods",
+"itc": "claim",
+"why": [],
+"inter": true,
+"gst": [
+{
+"rate": 18.0,
+"taxable": 140833.44,
+"cgst": 0,
+"sgst": 0,
+"igst": 25350.02
+}
+],
+"txn": "TX-000039",
+"record": 25,
+"refused": {
+"said": "The supplier does not know this account",
+"found": "The bill asks for payment to the account ending 1932, but the account saved for this supplier ends in 1165."
+}
+},
+"bill-3": {
+"kind": "bill",
+"date": "2026-12-04",
+"lines": [
+[
+"Purchases GST 18%",
+"Konkan Supplies (SYNTHETIC)",
+79713.12,
+0.0
+],
+[
+"Input IGST",
+"Konkan Supplies (SYNTHETIC)",
+14348.36,
+0.0
+],
+[
+"Trade payables",
+"Konkan Supplies (SYNTHETIC)",
+0.0,
+94061.48
+]
+],
+"party": "Konkan Supplies (SYNTHETIC)",
+"note": "",
+"gstin": "29ZZZPT0927N2ZF",
+"number": "SYN/26-27/6704",
+"use": "goods",
+"itc": "claim",
+"why": [],
+"inter": true,
+"gst": [
+{
+"rate": 18.0,
+"taxable": 79713.12,
+"cgst": 0,
+"sgst": 0,
+"igst": 14348.36
+}
+],
+"txn": "TX-000002",
+"record": 3
+},
+"bill-4": {
+"kind": "bill",
+"date": "2026-12-10",
+"lines": [
+[
+"Purchases GST 18%",
+"Aravali Mills (SYNTHETIC)",
+142140.4,
+0.0
+],
+[
+"Input IGST",
+"Aravali Mills (SYNTHETIC)",
+25585.27,
+0.0
+],
+[
+"Trade payables",
+"Aravali Mills (SYNTHETIC)",
+0.0,
+167725.67
+]
+],
+"party": "Aravali Mills (SYNTHETIC)",
+"note": "",
+"gstin": "24ZZZPT1676E8ZU",
+"number": "SYN/26-27/2193",
+"use": "goods",
+"itc": "claim",
+"why": [],
+"inter": true,
+"gst": [
+{
+"rate": 18.0,
+"taxable": 142140.4,
+"cgst": 0,
+"sgst": 0,
+"igst": 25585.27
+}
+],
+"txn": "TX-000004",
+"record": 4
+},
+"bill-5": {
+"kind": "bill",
+"date": "2026-12-10",
+"lines": [
+[
+"Purchases GST 18%",
+"Aravali Mills (SYNTHETIC)",
+144889.6,
+0.0
+],
+[
+"Input IGST",
+"Aravali Mills (SYNTHETIC)",
+26080.13,
+0.0
+],
+[
+"Trade payables",
+"Aravali Mills (SYNTHETIC)",
+0.0,
+170969.73
+]
+],
+"party": "Aravali Mills (SYNTHETIC)",
+"note": "",
+"gstin": "24ZZZPT1676E8ZU",
+"number": "SYN/26-27/8716",
+"use": "goods",
+"itc": "claim",
+"why": [],
+"inter": true,
+"gst": [
+{
+"rate": 18.0,
+"taxable": 144889.6,
+"cgst": 0,
+"sgst": 0,
+"igst": 26080.13
+}
+],
+"txn": "TX-000005",
+"record": 5
+},
+"bill-6": {
+"kind": "bill",
+"date": "2026-12-09",
+"lines": [
+[
+"Purchases GST 5%",
+"Nilgiri Components (SYNTHETIC)",
+29538.24,
+0.0
+],
+[
+"Input IGST",
+"Nilgiri Components (SYNTHETIC)",
+1476.91,
+0.0
+],
+[
+"Trade payables",
+"Nilgiri Components (SYNTHETIC)",
+0.0,
+31015.15
+]
+],
+"party": "Nilgiri Components (SYNTHETIC)",
+"note": "",
+"gstin": "08ZZZCC5454S7Z4",
+"number": "SYN/26-27/7849",
+"use": "goods",
+"itc": "claim",
+"why": [],
+"inter": true,
+"gst": [
+{
+"rate": 5.0,
+"taxable": 29538.24,
+"cgst": 0,
+"sgst": 0,
+"igst": 1476.91
+}
+],
+"txn": "TX-000006",
+"record": 6
+},
+"bill-7": {
+"kind": "bill",
+"date": "2026-12-09",
+"lines": [
+[
+"Purchases GST 18%",
+"Nilgiri Components (SYNTHETIC)",
+146549.76,
+0.0
+],
+[
+"Input IGST",
+"Nilgiri Components (SYNTHETIC)",
+26378.96,
+0.0
+],
+[
+"Trade payables",
+"Nilgiri Components (SYNTHETIC)",
+0.0,
+172928.72
+]
+],
+"party": "Nilgiri Components (SYNTHETIC)",
+"note": "",
+"gstin": "08ZZZCC5454S7Z4",
+"number": "SYN/26-27/4376",
+"use": "goods",
+"itc": "claim",
+"why": [],
+"inter": true,
+"gst": [
+{
+"rate": 18.0,
+"taxable": 146549.76,
+"cgst": 0,
+"sgst": 0,
+"igst": 26378.96
+}
+],
+"txn": "TX-000007",
+"record": 7
+},
+"bill-8": {
+"kind": "bill",
+"date": "2026-12-08",
+"lines": [
+[
+"Purchases GST 18%",
+"Nilgiri Components (SYNTHETIC)",
+86572.08,
+0.0
+],
+[
+"Input IGST",
+"Nilgiri Components (SYNTHETIC)",
+15582.97,
+0.0
+],
+[
+"Trade payables",
+"Nilgiri Components (SYNTHETIC)",
+0.0,
+102155.05
+]
+],
+"party": "Nilgiri Components (SYNTHETIC)",
+"note": "",
+"gstin": "08ZZZCC5454S7Z4",
+"number": "SYN/26-27/8784",
+"use": "goods",
+"itc": "claim",
+"why": [],
+"inter": true,
+"gst": [
+{
+"rate": 18.0,
+"taxable": 86572.08,
+"cgst": 0,
+"sgst": 0,
+"igst": 15582.97
+}
+],
+"txn": "TX-000008",
+"record": 8
+},
+"bill-9": {
+"kind": "bill",
+"date": "2026-12-08",
+"lines": [
+[
+"Purchases GST 18%",
+"Aravali Mills (SYNTHETIC)",
+77254.2,
+0.0
+],
+[
+"Input IGST",
+"Aravali Mills (SYNTHETIC)",
+13905.76,
+0.0
+],
+[
+"Trade payables",
+"Aravali Mills (SYNTHETIC)",
+0.0,
+91159.96
+]
+],
+"party": "Aravali Mills (SYNTHETIC)",
+"note": "",
+"gstin": "24ZZZPT1676E8ZU",
+"number": "SYN/26-27/3941",
+"use": "goods",
+"itc": "claim",
+"why": [],
+"inter": true,
+"gst": [
+{
+"rate": 18.0,
+"taxable": 77254.2,
+"cgst": 0,
+"sgst": 0,
+"igst": 13905.76
+}
+],
+"txn": "TX-000009",
+"record": 9
+},
+"payment-1": {
+"kind": "payment",
+"date": "2026-12-18",
+"lines": [
+[
+"Trade payables",
+"Nilgiri Components (SYNTHETIC)",
+57943.66,
+0.0
+],
+[
+"Bank",
+"Nilgiri Components (SYNTHETIC)",
+0.0,
+57943.66
+]
+],
+"party": "Nilgiri Components (SYNTHETIC)",
+"note": "test payment in the sandbox",
+"gstin": "08ZZZCC5454S7Z4",
+"number": "SANDBOX000000001",
+"pays": "bill-1",
+"txn": "TX-000001",
+"record": 1
+},
+"payment-10": {
+"kind": "payment",
+"date": "2026-12-18",
+"lines": [
+[
+"Trade payables",
+"Nilgiri Components (SYNTHETIC)",
+94071.68,
+0.0
+],
+[
+"Bank",
+"Nilgiri Components (SYNTHETIC)",
+0.0,
+94071.68
+]
+],
+"party": "Nilgiri Components (SYNTHETIC)",
+"note": "test payment in the sandbox",
+"gstin": "08ZZZCC5454S7Z4",
+"number": "SANDBOX000000010",
+"pays": "bill-11",
+"txn": "TX-000013",
+"record": 10
+},
+"payment-11": {
+"kind": "payment",
+"date": "2026-12-18",
+"lines": [
+[
+"Trade payables",
+"Aravali Mills (SYNTHETIC)",
+154984.54,
+0.0
+],
+[
+"Bank",
+"Aravali Mills (SYNTHETIC)",
+0.0,
+154984.54
+]
+],
+"party": "Aravali Mills (SYNTHETIC)",
+"note": "test payment in the sandbox",
+"gstin": "24ZZZPT1676E8ZU",
+"number": "SANDBOX000000011",
+"pays": "bill-10",
+"txn": "TX-000010",
+"record": 11
+},
+"payment-12": {
+"kind": "payment",
+"date": "2026-12-18",
+"lines": [
+[
+"Trade payables",
+"Aravali Mills (SYNTHETIC)",
+40817.33,
+0.0
+],
+[
+"Bank",
+"Aravali Mills (SYNTHETIC)",
+0.0,
+40817.33
+]
+],
+"party": "Aravali Mills (SYNTHETIC)",
+"note": "test payment in the sandbox",
+"gstin": "24ZZZPT1676E8ZU",
+"number": "SANDBOX000000012",
+"pays": "bill-12",
+"txn": "TX-000014",
+"record": 12
+},
+"payment-13": {
+"kind": "payment",
+"date": "2026-12-18",
+"lines": [
+[
+"Trade payables",
+"Nilgiri Components (SYNTHETIC)",
+115488.02,
+0.0
+],
+[
+"Bank",
+"Nilgiri Components (SYNTHETIC)",
+0.0,
+115488.02
+]
+],
+"party": "Nilgiri Components (SYNTHETIC)",
+"note": "test payment in the sandbox",
+"gstin": "08ZZZCC5454S7Z4",
+"number": "SANDBOX000000013",
+"pays": "bill-13",
+"txn": "TX-000019",
+"record": 13
+},
+"payment-16": {
+"kind": "payment",
+"date": "2026-12-18",
+"lines": [
+[
+"Trade payables",
+"Konkan Supplies (SYNTHETIC)",
+39464.2,
+0.0
+],
+[
+"Bank",
+"Konkan Supplies (SYNTHETIC)",
+0.0,
+39464.2
+]
+],
+"party": "Konkan Supplies (SYNTHETIC)",
+"note": "test payment in the sandbox",
+"gstin": "29ZZZPT0927N2ZF",
+"number": "P261227-5UP9IDY",
+"pays": "bill-16",
+"txn": "TX-000023",
+"record": 16
+},
+"payment-17": {
+"kind": "payment",
+"date": "2026-12-18",
+"lines": [
+[
+"Trade payables",
+"Godavari Traders (SYNTHETIC)",
+90411.46,
+0.0
+],
+[
+"Bank",
+"Godavari Traders (SYNTHETIC)",
+0.0,
+90411.46
+]
+],
+"party": "Godavari Traders (SYNTHETIC)",
+"note": "test payment in the sandbox",
+"gstin": "32ZZZFN9137F7ZJ",
+"number": "P261227-MC0MU88",
+"pays": "bill-18",
+"txn": "TX-000024",
+"record": 17
+},
+"payment-18": {
+"kind": "payment",
+"date": "2026-12-18",
+"lines": [
+[
+"Trade payables",
+"Godavari Traders (SYNTHETIC)",
+106008.0,
+0.0
+],
+[
+"Bank",
+"Godavari Traders (SYNTHETIC)",
+0.0,
+106008.0
+]
+],
+"party": "Godavari Traders (SYNTHETIC)",
+"note": "test payment in the sandbox",
+"gstin": "32ZZZFN9137F7ZJ",
+"number": "P261227-863RO97",
+"pays": "bill-17",
+"txn": "TX-000025",
+"record": 18
+},
+"payment-19": {
+"kind": "payment",
+"date": "2026-12-18",
+"lines": [
+[
+"Trade payables",
+"Konkan Supplies (SYNTHETIC)",
+112881.76,
+0.0
+],
+[
+"Bank",
+"Konkan Supplies (SYNTHETIC)",
+0.0,
+112881.76
+]
+],
+"party": "Konkan Supplies (SYNTHETIC)",
+"note": "test payment in the sandbox",
+"gstin": "29ZZZPT0927N2ZF",
+"number": "P261227-SJ1T25G",
+"pays": "bill-19",
+"txn": "TX-000026",
+"record": 19
+},
+"payment-2": {
+"kind": "payment",
+"date": "2026-12-18",
+"lines": [
+[
+"Trade payables",
+"Godavari Traders (SYNTHETIC)",
+88602.19,
+0.0
+],
+[
+"Bank",
+"Godavari Traders (SYNTHETIC)",
+0.0,
+88602.19
+]
+],
+"party": "Godavari Traders (SYNTHETIC)",
+"note": "test payment in the sandbox",
+"gstin": "32ZZZFN9137F7ZJ",
+"number": "SANDBOX000000002",
+"pays": "bill-2",
+"txn": "TX-000003",
+"record": 2
+},
+"payment-20": {
+"kind": "payment",
+"date": "2026-12-18",
+"lines": [
+[
+"Trade payables",
+"Konkan Supplies (SYNTHETIC)",
+108560.09,
+0.0
+],
+[
+"Bank",
+"Konkan Supplies (SYNTHETIC)",
+0.0,
+108560.09
+]
+],
+"party": "Konkan Supplies (SYNTHETIC)",
+"note": "test payment in the sandbox",
+"gstin": "29ZZZPT0927N2ZF",
+"number": "P261227-7OA2FN2",
+"pays": "bill-20",
+"txn": "TX-000027",
+"record": 20
+},
+"payment-21": {
+"kind": "payment",
+"date": "2026-12-18",
+"lines": [
+[
+"Trade payables",
+"Konkan Supplies (SYNTHETIC)",
+167372.52,
+0.0
+],
+[
+"Bank",
+"Konkan Supplies (SYNTHETIC)",
+0.0,
+167372.52
+]
+],
+"party": "Konkan Supplies (SYNTHETIC)",
+"note": "test payment in the sandbox",
+"gstin": "29ZZZPT0927N2ZF",
+"number": "P261227-PERU86N",
+"pays": "bill-22",
+"txn": "TX-000031",
+"record": 21
+},
+"payment-22": {
+"kind": "payment",
+"date": "2026-12-18",
+"lines": [
+[
+"Trade payables",
+"Godavari Traders (SYNTHETIC)",
+92714.02,
+0.0
+],
+[
+"Bank",
+"Godavari Traders (SYNTHETIC)",
+0.0,
+92714.02
+]
+],
+"party": "Godavari Traders (SYNTHETIC)",
+"note": "test payment in the sandbox",
+"gstin": "32ZZZFN9137F7ZJ",
+"number": "P261227-4NXTLZY",
+"pays": "bill-21",
+"txn": "TX-000030",
+"record": 22
+},
+"payment-23": {
+"kind": "payment",
+"date": "2026-12-18",
+"lines": [
+[
+"Trade payables",
+"Konkan Supplies (SYNTHETIC)",
+133901.21,
+0.0
+],
+[
+"Bank",
+"Konkan Supplies (SYNTHETIC)",
+0.0,
+133901.21
+]
+],
+"party": "Konkan Supplies (SYNTHETIC)",
+"note": "test payment in the sandbox",
+"gstin": "29ZZZPT0927N2ZF",
+"number": "P261227-2QISLC3",
+"pays": "bill-24",
+"txn": "TX-000037",
+"record": 23
+},
+"payment-24": {
+"kind": "payment",
+"date": "2026-12-18",
+"lines": [
+[
+"Trade payables",
+"Godavari Traders (SYNTHETIC)",
+166223.11,
+0.0
+],
+[
+"Bank",
+"Godavari Traders (SYNTHETIC)",
+0.0,
+166223.11
+]
+],
+"party": "Godavari Traders (SYNTHETIC)",
+"note": "test payment in the sandbox",
+"gstin": "32ZZZFN9137F7ZJ",
+"number": "P261227-6JLM3Y3",
+"pays": "bill-23",
+"txn": "TX-000036",
+"record": 24
+},
+"payment-3": {
+"kind": "payment",
+"date": "2026-12-18",
+"lines": [
+[
+"Trade payables",
+"Konkan Supplies (SYNTHETIC)",
+94061.48,
+0.0
+],
+[
+"Bank",
+"Konkan Supplies (SYNTHETIC)",
+0.0,
+94061.48
+]
+],
+"party": "Konkan Supplies (SYNTHETIC)",
+"note": "test payment in the sandbox",
+"gstin": "29ZZZPT0927N2ZF",
+"number": "SANDBOX000000003",
+"pays": "bill-3",
+"txn": "TX-000002",
+"record": 3
+},
+"payment-4": {
+"kind": "payment",
+"date": "2026-12-18",
+"lines": [
+[
+"Trade payables",
+"Aravali Mills (SYNTHETIC)",
+167725.67,
+0.0
+],
+[
+"Bank",
+"Aravali Mills (SYNTHETIC)",
+0.0,
+167725.67
+]
+],
+"party": "Aravali Mills (SYNTHETIC)",
+"note": "test payment in the sandbox",
+"gstin": "24ZZZPT1676E8ZU",
+"number": "SANDBOX000000004",
+"pays": "bill-4",
+"txn": "TX-000004",
+"record": 4
+},
+"payment-5": {
+"kind": "payment",
+"date": "2026-12-18",
+"lines": [
+[
+"Trade payables",
+"Aravali Mills (SYNTHETIC)",
+170969.73,
+0.0
+],
+[
+"Bank",
+"Aravali Mills (SYNTHETIC)",
+0.0,
+170969.73
+]
+],
+"party": "Aravali Mills (SYNTHETIC)",
+"note": "test payment in the sandbox",
+"gstin": "24ZZZPT1676E8ZU",
+"number": "SANDBOX000000005",
+"pays": "bill-5",
+"txn": "TX-000005",
+"record": 5
+},
+"payment-6": {
+"kind": "payment",
+"date": "2026-12-18",
+"lines": [
+[
+"Trade payables",
+"Nilgiri Components (SYNTHETIC)",
+31015.15,
+0.0
+],
+[
+"Bank",
+"Nilgiri Components (SYNTHETIC)",
+0.0,
+31015.15
+]
+],
+"party": "Nilgiri Components (SYNTHETIC)",
+"note": "test payment in the sandbox",
+"gstin": "08ZZZCC5454S7Z4",
+"number": "SANDBOX000000006",
+"pays": "bill-6",
+"txn": "TX-000006",
+"record": 6
+},
+"payment-7": {
+"kind": "payment",
+"date": "2026-12-18",
+"lines": [
+[
+"Trade payables",
+"Nilgiri Components (SYNTHETIC)",
+172928.72,
+0.0
+],
+[
+"Bank",
+"Nilgiri Components (SYNTHETIC)",
+0.0,
+172928.72
+]
+],
+"party": "Nilgiri Components (SYNTHETIC)",
+"note": "test payment in the sandbox",
+"gstin": "08ZZZCC5454S7Z4",
+"number": "SANDBOX000000007",
+"pays": "bill-7",
+"txn": "TX-000007",
+"record": 7
+},
+"payment-8": {
+"kind": "payment",
+"date": "2026-12-18",
+"lines": [
+[
+"Trade payables",
+"Nilgiri Components (SYNTHETIC)",
+102155.05,
+0.0
+],
+[
+"Bank",
+"Nilgiri Components (SYNTHETIC)",
+0.0,
+102155.05
+]
+],
+"party": "Nilgiri Components (SYNTHETIC)",
+"note": "test payment in the sandbox",
+"gstin": "08ZZZCC5454S7Z4",
+"number": "SANDBOX000000008",
+"pays": "bill-8",
+"txn": "TX-000008",
+"record": 8
+},
+"payment-9": {
+"kind": "payment",
+"date": "2026-12-18",
+"lines": [
+[
+"Trade payables",
+"Aravali Mills (SYNTHETIC)",
+91159.96,
+0.0
+],
+[
+"Bank",
+"Aravali Mills (SYNTHETIC)",
+0.0,
+91159.96
+]
+],
+"party": "Aravali Mills (SYNTHETIC)",
+"note": "test payment in the sandbox",
+"gstin": "24ZZZPT1676E8ZU",
+"number": "SANDBOX000000009",
+"pays": "bill-9",
+"txn": "TX-000009",
+"record": 9
+}
+}

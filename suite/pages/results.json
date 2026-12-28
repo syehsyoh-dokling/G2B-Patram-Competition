@@ -1,0 +1,707 @@
+{
+ "tried": [
+  {
+   "page": "Gate Clearance",
+   "what": "Another invoice number on papers that passed",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "these papers passed every check, so their values stay as they are"
+  },
+  {
+   "page": "Gate Clearance",
+   "what": "A value that was read for certain, on papers that are held",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "invoice number: Patram read this value for certain, so it stays as it is printed. If the paper is wrong, use corrected papers"
+  },
+  {
+   "page": "Gate Clearance",
+   "what": "The step marked as passed although it is held",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "this step has not passed"
+  },
+  {
+   "page": "Gate Clearance",
+   "what": "A decision without a reason",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 422,
+   "why": "write a short reason first"
+  },
+  {
+   "page": "Gate Clearance",
+   "what": "A decision with a reason",
+   "must": "saved",
+   "got": "saved",
+   "ok": true,
+   "status": 200,
+   "why": ""
+  },
+  {
+   "page": "Gate Clearance",
+   "what": "The decision changed afterwards",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "a person decided this already. A decision is not changed; use corrected papers"
+  },
+  {
+   "page": "Invoice Verification",
+   "what": "Another invoice number on papers that passed",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "these papers passed every check, so their values stay as they are"
+  },
+  {
+   "page": "Invoice Verification",
+   "what": "A value that was read for certain, on papers that are held",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "invoice number: Patram read this value for certain, so it stays as it is printed. If the paper is wrong, use corrected papers"
+  },
+  {
+   "page": "Invoice Verification",
+   "what": "The step marked as passed although it is held",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "this step has not passed"
+  },
+  {
+   "page": "Invoice Verification",
+   "what": "A decision without a reason",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 422,
+   "why": "write a short reason first"
+  },
+  {
+   "page": "Invoice Verification",
+   "what": "A decision with a reason",
+   "must": "saved",
+   "got": "saved",
+   "ok": true,
+   "status": 200,
+   "why": ""
+  },
+  {
+   "page": "Invoice Verification",
+   "what": "The decision changed afterwards",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "a person decided this already. A decision is not changed; use corrected papers"
+  },
+  {
+   "page": "Purchase Register",
+   "what": "grand total of a bill in the books",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "locked"
+  },
+  {
+   "page": "Purchase Register",
+   "what": "invoice number of a bill in the books",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "locked"
+  },
+  {
+   "page": "Purchase Register",
+   "what": "supplier gstin of a bill in the books",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "locked"
+  },
+  {
+   "page": "Purchase Register",
+   "what": "invoice date of a bill in the books",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "locked"
+  },
+  {
+   "page": "Purchase Register",
+   "what": "GST lines of a bill in the books",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "locked"
+  },
+  {
+   "page": "Purchase Register",
+   "what": "A printed total that was read for certain, before booking",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "locked"
+  },
+  {
+   "page": "Purchase Register",
+   "what": "A value in doubt, completed by a person",
+   "must": "saved",
+   "got": "saved",
+   "ok": true,
+   "status": 200,
+   "why": ""
+  },
+  {
+   "page": "Purchase Register",
+   "what": "A bill removed after its payment",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "this bill has a payment (paid), so it stays as it is"
+  },
+  {
+   "page": "Supplier Payments",
+   "what": "A payment with another amount",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "the values of a payment are those of the bill in the books and cannot be changed"
+  },
+  {
+   "page": "Supplier Payments",
+   "what": "A payment for another GSTIN",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "the values of a payment are those of the bill in the books and cannot be changed"
+  },
+  {
+   "page": "Supplier Payments",
+   "what": "A payment for another invoice",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "the values of a payment are those of the bill in the books and cannot be changed"
+  },
+  {
+   "page": "Supplier Payments",
+   "what": "A payment that names a step which did not pass",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "the step Check has not passed for this purchase"
+  },
+  {
+   "page": "Supplier Payments",
+   "what": "Another account on a paid bill",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "this payment is not open"
+  },
+  {
+   "page": "Supplier Payments",
+   "what": "A paid bill approved again",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "this payment is not open"
+  },
+  {
+   "page": "Supplier Payments",
+   "what": "A paid bill refused",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "this payment is closed"
+  },
+  {
+   "page": "Payment Automation",
+   "what": "The limits",
+   "must": "saved",
+   "got": "saved",
+   "ok": true,
+   "status": 200,
+   "why": ""
+  },
+  {
+   "page": "Payment Automation",
+   "what": "A limit of zero",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 422,
+   "why": "[{'type': 'greater_than', 'loc': ['body', 'limit'], 'msg': 'Input should be greater than 0', 'input': 0, 'ctx': {'gt': 0"
+  },
+  {
+   "page": "Freight & Rates",
+   "what": "Another weight than on the lorry receipt",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "weight kg: Patram read this value for certain, so it stays as it is printed"
+  },
+  {
+   "page": "Freight & Rates",
+   "what": "The transport marked as paid by hand",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 403,
+   "why": "only G2B itself writes this"
+  },
+  {
+   "page": "Freight & Rates",
+   "what": "An agreed price ended, with a reason",
+   "must": "saved",
+   "got": "saved",
+   "ok": true,
+   "status": 200,
+   "why": ""
+  },
+  {
+   "page": "Freight & Rates",
+   "what": "An ended price ended again",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "this price has ended already"
+  },
+  {
+   "page": "Vendor Directory",
+   "what": "Contact and telephone",
+   "must": "saved",
+   "got": "saved",
+   "ok": true,
+   "status": 200,
+   "why": ""
+  },
+  {
+   "page": "Vendor Directory",
+   "what": "Another GSTIN for the same vendor",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "the GSTIN of a supplier and the name of a transport company cannot be changed. Add a new vendor"
+  },
+  {
+   "page": "Vendor Directory",
+   "what": "The first contact again",
+   "must": "saved",
+   "got": "saved",
+   "ok": true,
+   "status": 200,
+   "why": ""
+  },
+  {
+   "page": "Customer Billing",
+   "what": "The amount of a bill that was sent",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 405,
+   "why": "Method Not Allowed"
+  },
+  {
+   "page": "Customer Billing",
+   "what": "A paid bill cancelled",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "Money came in for this bill. Withdraw that entry first"
+  },
+  {
+   "page": "Customer Billing",
+   "what": "A bill with another total than the program worked out",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "The amount is now 8637.60: a price changed. Look at it again"
+  },
+  {
+   "page": "Journal Entry",
+   "what": "The amount of an entry",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 404,
+   "why": "Not Found"
+  },
+  {
+   "page": "Journal Entry",
+   "what": "An entry taken back, with a reason",
+   "must": "saved",
+   "got": "saved",
+   "ok": true,
+   "status": 200,
+   "why": ""
+  },
+  {
+   "page": "Journal Entry",
+   "what": "The same entry taken back again",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "only an entry that a person made can be withdrawn here, and only once"
+  },
+  {
+   "page": "Journal Entry",
+   "what": "An entry that came from a paid bill, taken back",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 409,
+   "why": "only an entry that a person made can be withdrawn here, and only once"
+  },
+  {
+   "page": "Records of G2B itself",
+   "what": "An event written into the diary of a purchase",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 403,
+   "why": "only G2B itself writes this"
+  },
+  {
+   "page": "Records of G2B itself",
+   "what": "A go-ahead made without papers",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 403,
+   "why": "only G2B itself writes this"
+  },
+  {
+   "page": "Records of G2B itself",
+   "what": "An inbox item marked as started",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 403,
+   "why": "only G2B itself writes this"
+  },
+  {
+   "page": "Company Profile",
+   "what": "Name, place and contact",
+   "must": "saved",
+   "got": "saved",
+   "ok": true,
+   "status": 200,
+   "why": ""
+  },
+  {
+   "page": "Company Profile",
+   "what": "A GSTIN that is too short",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 422,
+   "why": "[{'type': 'string_pattern_mismatch', 'loc': ['body', 'gstin'], 'msg': \"String should match pattern '^([0-9A-Z]{15})?$'\","
+  },
+  {
+   "page": "Email Integration",
+   "what": "Known senders and waiting room",
+   "must": "saved",
+   "got": "saved",
+   "ok": true,
+   "status": 200,
+   "why": ""
+  },
+  {
+   "page": "Email Integration",
+   "what": "A sender that is no address",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 422,
+   "why": "nobody is not an email address, a domain such as @supplier.in, or a phone number"
+  },
+  {
+   "page": "Email Integration",
+   "what": "Name of a person who gets the go-ahead",
+   "must": "saved",
+   "got": "saved",
+   "ok": true,
+   "status": 200,
+   "why": ""
+  },
+  {
+   "page": "Email Integration",
+   "what": "The first name again",
+   "must": "saved",
+   "got": "saved",
+   "ok": true,
+   "status": 200,
+   "why": ""
+  },
+  {
+   "page": "Users & Roles",
+   "what": "Name and rights of an account",
+   "must": "saved",
+   "got": "saved",
+   "ok": true,
+   "status": 200,
+   "why": ""
+  },
+  {
+   "page": "Users & Roles",
+   "what": "An account without any part of the company",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 422,
+   "why": "Choose at least one part of the company"
+  },
+  {
+   "page": "Folders & Drives",
+   "what": "How often a source is read",
+   "must": "saved",
+   "got": "saved",
+   "ok": true,
+   "status": 200,
+   "why": ""
+  },
+  {
+   "page": "Connections & Keys",
+   "what": "Keys that the sandbox bank does not know",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 422,
+   "why": "The sandbox did not accept these keys. Nothing was changed"
+  },
+  {
+   "page": "Connections & Keys",
+   "what": "The address for real money",
+   "must": "refused",
+   "got": "refused",
+   "ok": true,
+   "status": 422,
+   "why": "[{'type': 'literal_error', 'loc': ['body', 'address'], 'msg': \"Input should be 'https://api.sandbox.airwallex.com' or 'h"
+  }
+ ],
+ "entries": [
+  [
+   "Purchases",
+   91
+  ],
+  [
+   "Document Inbox",
+   16
+  ],
+  [
+   "Gate Clearance",
+   43
+  ],
+  [
+   "Dispatch Approval",
+   9
+  ],
+  [
+   "Arrival Log",
+   5
+  ],
+  [
+   "Gate Camera",
+   11
+  ],
+  [
+   "Document Library",
+   112
+  ],
+  [
+   "Ask Patram",
+   15
+  ],
+  [
+   "Invoice Verification",
+   31
+  ],
+  [
+   "Vendor Directory",
+   11
+  ],
+  [
+   "Supplier Payments",
+   14
+  ],
+  [
+   "Freight & Rates: trips",
+   32
+  ],
+  [
+   "Freight & Rates: agreed prices",
+   10
+  ],
+  [
+   "Purchase Register",
+   20
+  ],
+  [
+   "Customer Billing: prices",
+   11
+  ],
+  [
+   "Customer Billing: bills",
+   11
+  ],
+  [
+   "Customer Billing: money received",
+   11
+  ],
+  [
+   "General Ledger, Journal Entry: own entries",
+   27
+  ],
+  [
+   "Purchase Report",
+   76
+  ],
+  [
+   "Users & Roles: Root",
+   6
+  ],
+  [
+   "Users & Roles: Truck company",
+   6
+  ],
+  [
+   "Users & Roles: Warehouse",
+   6
+  ],
+  [
+   "Users & Roles: Warehouse, may release payments",
+   6
+  ],
+  [
+   "Users & Roles: Operations",
+   6
+  ],
+  [
+   "Mobile Devices: transport",
+   5
+  ],
+  [
+   "Mobile Devices: staff",
+   5
+  ],
+  [
+   "Mobile Devices: shop",
+   5
+  ],
+  [
+   "Email Integration: people who get the go-ahead",
+   6
+  ],
+  [
+   "Email Integration: known senders",
+   8
+  ],
+  [
+   "Folders & Drives",
+   8
+  ],
+  [
+   "Camera Setup: folders",
+   6
+  ],
+  [
+   "Document Upload: programs with a key",
+   6
+  ],
+  [
+   "Report: All entries",
+   216
+  ],
+  [
+   "Report: Trial balance",
+   31
+  ],
+  [
+   "Report: Profit and loss",
+   18
+  ],
+  [
+   "Report: Balance sheet",
+   18
+  ],
+  [
+   "Report: Bills to pay",
+   19
+  ],
+  [
+   "Report: Customers who owe",
+   13
+  ],
+  [
+   "Report: Money of the company",
+   8
+  ],
+  [
+   "Report: Loan form: past performance",
+   10
+  ],
+  [
+   "Report: Working capital (CMA)",
+   24
+  ],
+  [
+   "Report: Stock statement",
+   11
+  ],
+  [
+   "Report: GST history",
+   43
+  ],
+  [
+   "Report: GSTR-3B, monthly",
+   16
+  ],
+  [
+   "Report: GSTR-1, monthly sales",
+   22
+  ],
+  [
+   "Report: GSTR-9, annual",
+   12
+  ],
+  [
+   "Report: Income tax, ITR-4",
+   22
+  ]
+ ]
+}

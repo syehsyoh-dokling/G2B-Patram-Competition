@@ -1,0 +1,122 @@
+{
+ "summary": {
+  "workflow6": {
+   "right": 487,
+   "cases": 504,
+   "let_go": 0,
+   "problem_cases": 312,
+   "clean_stopped": 14,
+   "clean_cases": 192
+  },
+  "gate": {
+   "right": 497,
+   "cases": 504,
+   "let_go": 0,
+   "problem_cases": 312,
+   "clean_stopped": 3,
+   "clean_cases": 192
+  }
+ },
+ "asked_alone": 603,
+ "wrong": [
+  {
+   "case_id": "big_004",
+   "what": "spaces",
+   "scans": [
+    "clean",
+    "blur",
+    "clean"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "The buyer GSTIN is the same on both papers, or valid on both"
+   ]
+  },
+  {
+   "case_id": "big_029",
+   "what": "bill_no_short",
+   "scans": [
+    "clean",
+    "clean",
+    "clean"
+   ],
+   "expected": "HOLD",
+   "got": "PERSON",
+   "why": [
+    "All 12 digits of the e-way bill number were read on the e-way bill"
+   ]
+  },
+  {
+   "case_id": "big_087",
+   "what": "last_valid_day",
+   "scans": [
+    "clean",
+    "clean",
+    "clean"
+   ],
+   "expected": "GO",
+   "got": "HOLD",
+   "why": [
+    "Same e-way bill number on the lorry receipt"
+   ]
+  },
+  {
+   "case_id": "big_108",
+   "what": "value",
+   "scans": [
+    "clean",
+    "clean",
+    "clean"
+   ],
+   "expected": "HOLD",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: grand total on the invoice"
+   ]
+  },
+  {
+   "case_id": "big_319",
+   "what": "value",
+   "scans": [
+    "skew",
+    "photo",
+    "clean"
+   ],
+   "expected": "HOLD",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: grand total on the invoice"
+   ]
+  },
+  {
+   "case_id": "big_444",
+   "what": "value",
+   "scans": [
+    "clean",
+    "clean",
+    "clean"
+   ],
+   "expected": "HOLD",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: grand total on the invoice"
+   ]
+  },
+  {
+   "case_id": "big_467",
+   "what": "exact_200",
+   "scans": [
+    "photocopy",
+    "clean",
+    "skew"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: seller gstin on the e-way bill",
+    "The seller GSTIN is the same on both papers, or valid on both"
+   ]
+  }
+ ]
+}

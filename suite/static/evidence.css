@@ -1,0 +1,30 @@
+/* Test results, one part for each track: inside the application and, without a login, on the first page. The charts are in pages.css. */
+.evidence { min-height: 100vh; background: var(--page); }
+.evtop { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 12px clamp(16px, 4vw, 60px); background: var(--deep); }
+.evtop .brand strong { font-family: var(--sign); font-size: 32px; line-height: 1; color: #fff; } .evtop .brand span { color: #cfe3d8; } .evtop .button { background: var(--plate); border-color: var(--plate); color: var(--ink); }
+.evidence main { max-width: 1440px; padding: 32px clamp(16px, 4vw, 60px) 60px; }
+.evtabs { flex-wrap: wrap; gap: 0 4px; margin: 0 0 18px; border-bottom: 3px solid var(--ink); } .evtabs a { padding: 10px 18px; font-weight: 600; border-radius: 6px 6px 0 0; } .evtabs a:hover { background: var(--run-bg); }
+.evtabs a[aria-current] { background: var(--ink); color: #fff; }
+.evsub { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; } .evsub .button[aria-current] { background: var(--main); color: #fff; }
+.evcards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 16px; margin-bottom: 20px; }
+.evcards a { display: flex; flex-direction: column; padding: 20px 22px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; color: var(--ink); text-decoration: none; } .evcards a:hover { border-color: var(--main); }
+.evcards small { font-size: 15px; font-weight: 600; color: var(--main); } .evcards .ask { color: var(--muted); margin-bottom: 20px; } .evcards .big { margin: auto 0 0; } .evcards .big b { display: block; font: 700 44px/1.05 var(--sign); }
+.evidence .pickers label, #side .pickers label { min-width: 0; max-width: 100%; } .pickers select { width: 100%; }
+.sim.cases, .results > .card:first-child, .board.sim { border-top: 0; padding-top: 0; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; } .filters button { display: flex; align-items: center; gap: 8px; padding: 7px 14px; border-color: var(--edge); color: var(--ink); } .filters button[aria-pressed=true] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.mark { flex: none; width: 14px; height: 14px; border-radius: 3px; background: #1c7a4e; } .mark.person { background: #f7c600; border-radius: 50%; } .mark.other { background: #9ccbb2; } .mark.bad { background: #c92f17; transform: rotate(45deg); }
+.casebook { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 24px; align-items: start; }
+.casebook ol { list-style: none; margin: 0; padding: 0; max-height: 78vh; overflow-y: auto; border: 1px solid var(--line); border-radius: 6px; background: var(--card); }
+.casebook ol button { display: flex; align-items: baseline; gap: 10px; width: 100%; padding: 9px 14px; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: none; color: var(--ink); font-weight: 400; text-align: left; line-height: 1.35; } .casebook ol button span { min-width: 0; overflow-wrap: anywhere; }
+.casebook ol button:hover { background: var(--page); } .casebook ol button[aria-pressed=true] { background: var(--run-bg); font-weight: 600; } .casebook ol button:focus-visible { outline-offset: -3px; box-shadow: none; }
+.casebook article { padding: 20px 24px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; } .casebook h3 { font-size: 27px; }
+.verdict { display: inline-block; padding: 3px 12px; border-radius: 6px; font-weight: 600; background: var(--ok-bg); color: var(--ok); } .verdict.person, .verdict.other { background: var(--person-bg); color: var(--person); } .verdict.bad { background: var(--stop-bg); color: var(--stop); }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 12px 20px; margin: 8px 0 16px; } .facts > div { border-left: 6px solid var(--line); padding: 2px 12px; } .facts .ok { border-color: #1c7a4e; } .facts .person, .facts .other { border-color: #f7c600; } .facts .bad { border-color: #c92f17; }
+.facts dt { font-size: 14px; color: var(--muted); } .facts dd { margin: 0; font-weight: 500; overflow-wrap: anywhere; }
+.values td { overflow-wrap: anywhere; } .values td:last-child { white-space: nowrap; font-weight: 600; } .values .person td:last-child { color: var(--person); } .values .wrong td { background: var(--stop-bg); } .values .ok td:last-child { color: var(--ok); }
+.sheets { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 14px; margin-top: 16px; } .sheets img { display: block; width: 100%; max-height: 620px; object-fit: contain; object-position: top; background: var(--page); }
+@media (max-width: 900px) { .casebook { grid-template-columns: minmax(0, 1fr); } .casebook ol { max-height: 260px; } .casebook article { padding: 16px; } .evtabs a { padding: 8px 12px; } }
+
+/* ---- the one button on the first page ---- */
+.first .product { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 20px; }
+.product a { margin: -6px 0; padding: 7px 16px; border: 1px solid #cfe3d8; border-radius: 6px; color: #fff; font-weight: 600; text-decoration: none; } .product a:hover { background: #fff; color: var(--dark); }

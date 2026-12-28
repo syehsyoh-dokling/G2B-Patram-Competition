@@ -1,0 +1,49 @@
+/* The menu at the left, and the frame of every page. Loaded after paylist.css. */
+#nav { gap: 3px; }
+#nav a, #nav .group > button { display: flex; align-items: center; gap: 8px; padding: 7px 9px; border-radius: 6px; line-height: 1.4; white-space: nowrap; }
+#nav .group > button { width: 100%; border: 0; background: transparent; color: #eaf2ee; font: inherit; font-weight: 400; text-align: left; cursor: pointer; }
+#nav .group > button:hover { background: #1b5540; }
+#nav :is(a, button):focus-visible { outline: 3px solid var(--plate); outline-offset: -3px; }
+#nav [hidden] { display: none; }
+#nav svg { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; opacity: .85; }
+#nav .within > button { font-weight: 600; color: #fff; }
+#nav .group > button::after { content: ""; width: 7px; height: 7px; margin: -3px 3px 0 0; flex: none; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); opacity: .7; }
+#nav .group.on > button::after { margin-top: 4px; transform: rotate(225deg); }
+#nav .subs { display: none; margin: 2px 0 8px 19px; padding-left: 8px; border-left: 1.5px solid #2f6b54; }
+#nav .on > .subs { display: grid; gap: 2px; }
+#nav .subs a { padding: 5px 10px; font-size: 16px; color: #d6e7de; }
+#nav .subs a:hover { color: #fff; }
+#nav a[aria-current] { background: var(--plate); color: var(--ink); font-weight: 600; }
+#nav .subs a[aria-current]:hover { color: var(--ink); background: var(--plate); }
+#nav .num { float: none; margin-left: auto; min-width: 22px; padding: 0 7px; border-radius: 6px; background: var(--plate); color: var(--ink); font-size: 14px; font-weight: 600; line-height: 22px; text-align: center; }
+#nav .num:empty { display: none; }
+#nav .group > button .num + * { margin-left: 0; }
+#nav .group:not(.on) > button .num:empty { display: block; visibility: hidden; padding: 0; min-width: 0; }
+#nav .on > button .num { display: none; }
+#nav .on > button::after { margin-left: auto; }
+#nav a[aria-current] .num { background: var(--ink); color: #fff; }
+#nav .apart { margin-top: 14px; }
+.setbody { max-width: 1000px; }
+
+/* The menu ends where the page ends, and the account stands on that last line, at least two lines below the menu. The footer stands below it. */
+.menubox, .menubox > div { display: contents; }
+@media (min-width: 801px) {
+  #desk { grid-template-columns: 264px minmax(0, 1fr); position: relative; min-height: 0; padding-bottom: 44px; }
+  .wide #desk { padding-bottom: 0; }
+  #desk > header { position: static; height: auto; overflow: visible; padding: 18px 10px; }
+  .menubox { display: block; flex: 1 0 auto; }
+  .menubox > div { display: flex; flex-direction: column; position: sticky; top: 18px; max-height: calc(100vh - 36px); overflow-y: auto; scrollbar-width: thin; scrollbar-color: #2f6b54 transparent; }
+  #who { margin: 0; padding-top: 3em; }
+  #side main { padding-bottom: 0; }
+  #side main > :last-child { margin-bottom: 0; }
+  #side footer { position: absolute; right: 0; bottom: 0; width: auto; padding: 11px 24px; }
+}
+/* Side by side, the list and the cards at the right end on the line of the menu, however long the list is. */
+@media (min-width: 1251px) {
+  :is(.dash, .onpay) #side main { display: flex; flex-direction: column; }
+  :is(.dash, .onpay) .dashgrid { flex: 1; align-items: stretch; }
+  :is(.dash, .onpay) .dashgrid > div { display: flex; flex-direction: column; align-items: stretch; }
+  :is(.dash, .onpay) .dashgrid > div:first-child > :last-child, :is(.dash, .onpay) .beside > :is(:first-child, :last-child) { flex: 1 0 auto; }
+}
+@media print { #desk { padding: 0; } }
+.preview li small { display: block; color: #a9c5b7; font-size: 14px; line-height: 1.35; }

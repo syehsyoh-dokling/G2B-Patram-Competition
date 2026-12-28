@@ -1,0 +1,777 @@
+{
+ "reading": {
+  "ocr": {
+   "words": 0.9847625360689293,
+   "numbers": 0.981338028169014,
+   "chart_numbers": 0.8527777777777777,
+   "seconds": 2.0304225352112675
+  },
+  "md": {
+   "words": 0.9912852637890678,
+   "numbers": 0.9789514866979656,
+   "chart_numbers": 0.8339506172839506,
+   "seconds": 3.2122535211267604
+  },
+  "html": {
+   "words": 0.9447797396539306,
+   "numbers": 0.9250877057215087,
+   "chart_numbers": 0.409025234025234,
+   "seconds": 6.467323943661972
+  },
+  "json": {
+   "words": 0.9895810658088254,
+   "numbers": 0.9971830985915493,
+   "chart_numbers": 0.9777777777777779,
+   "seconds": 5.03169014084507
+  },
+  "md+el": {
+   "words": 0.9991881657449534,
+   "numbers": 1.0,
+   "chart_numbers": 1.0,
+   "seconds": 5.816197183098591
+  }
+ },
+ "retrieval": {
+  "ocr|page|the page alone": {
+   "hit@1": 0.8625,
+   "recall@1": 0.8,
+   "recall@3": 0.96875,
+   "MRR": 0.921875,
+   "ci": [
+    0.9325842696629213,
+    1.0
+   ]
+  },
+  "ocr|page|+ document title": {
+   "hit@1": 0.8625,
+   "recall@1": 0.8,
+   "recall@3": 0.975,
+   "MRR": 0.921875,
+   "ci": [
+    0.9397590361445783,
+    1.0
+   ]
+  },
+  "ocr|piece|the page alone": {
+   "hit@1": 0.7875,
+   "recall@1": 0.73125,
+   "recall@3": 0.96875,
+   "MRR": 0.8802083333333334,
+   "ci": [
+    0.9325842696629213,
+    1.0
+   ]
+  },
+  "ocr|piece|+ document title": {
+   "hit@1": 0.85,
+   "recall@1": 0.7875,
+   "recall@3": 0.975,
+   "MRR": 0.9129166666666666,
+   "ci": [
+    0.9397590361445783,
+    1.0
+   ]
+  },
+  "md|page|the page alone": {
+   "hit@1": 0.85,
+   "recall@1": 0.7875,
+   "recall@3": 0.96875,
+   "MRR": 0.915,
+   "ci": [
+    0.9325842696629213,
+    1.0
+   ]
+  },
+  "md|page|+ document title": {
+   "hit@1": 0.8375,
+   "recall@1": 0.775,
+   "recall@3": 0.975,
+   "MRR": 0.9087500000000001,
+   "ci": [
+    0.9397590361445783,
+    1.0
+   ]
+  },
+  "md|page|+ title + likely questions": {
+   "hit@1": 0.825,
+   "recall@1": 0.7625,
+   "recall@3": 0.9875,
+   "MRR": 0.90625,
+   "ci": [
+    0.961038961038961,
+    1.0
+   ]
+  },
+  "md|piece|the page alone": {
+   "hit@1": 0.85,
+   "recall@1": 0.79375,
+   "recall@3": 0.9875,
+   "MRR": 0.9104166666666667,
+   "ci": [
+    0.961038961038961,
+    1.0
+   ]
+  },
+  "md|piece|+ document title": {
+   "hit@1": 0.8375,
+   "recall@1": 0.775,
+   "recall@3": 0.9625,
+   "MRR": 0.905625,
+   "ci": [
+    0.9078947368421053,
+    1.0
+   ]
+  },
+  "md|piece|+ title + likely questions": {
+   "hit@1": 0.85,
+   "recall@1": 0.7875,
+   "recall@3": 0.975,
+   "MRR": 0.915625,
+   "ci": [
+    0.9397590361445783,
+    1.0
+   ]
+  },
+  "html|page|the page alone": {
+   "hit@1": 0.8625,
+   "recall@1": 0.8,
+   "recall@3": 0.95625,
+   "MRR": 0.915,
+   "ci": [
+    0.9156626506024096,
+    0.989010989010989
+   ]
+  },
+  "html|page|+ document title": {
+   "hit@1": 0.825,
+   "recall@1": 0.7625,
+   "recall@3": 0.9625,
+   "MRR": 0.8978125,
+   "ci": [
+    0.9240506329113924,
+    1.0
+   ]
+  },
+  "html|page|+ title + likely questions": {
+   "hit@1": 0.825,
+   "recall@1": 0.7625,
+   "recall@3": 0.9875,
+   "MRR": 0.90625,
+   "ci": [
+    0.961038961038961,
+    1.0
+   ]
+  },
+  "html|piece|the page alone": {
+   "hit@1": 0.775,
+   "recall@1": 0.725,
+   "recall@3": 0.975,
+   "MRR": 0.8670833333333332,
+   "ci": [
+    0.9411764705882353,
+    1.0
+   ]
+  },
+  "html|piece|+ document title": {
+   "hit@1": 0.775,
+   "recall@1": 0.7125,
+   "recall@3": 0.9375,
+   "MRR": 0.862202380952381,
+   "ci": [
+    0.8795180722891566,
+    0.9871794871794872
+   ]
+  },
+  "html|piece|+ title + likely questions": {
+   "hit@1": 0.85,
+   "recall@1": 0.7875,
+   "recall@3": 0.975,
+   "MRR": 0.915625,
+   "ci": [
+    0.9397590361445783,
+    1.0
+   ]
+  },
+  "json|page|the page alone": {
+   "hit@1": 0.875,
+   "recall@1": 0.8125,
+   "recall@3": 0.96875,
+   "MRR": 0.9239583333333334,
+   "ci": [
+    0.9325842696629213,
+    1.0
+   ]
+  },
+  "json|page|+ document title": {
+   "hit@1": 0.8875,
+   "recall@1": 0.825,
+   "recall@3": 0.975,
+   "MRR": 0.9267857142857142,
+   "ci": [
+    0.9397590361445783,
+    1.0
+   ]
+  },
+  "json|page|+ title + likely questions": {
+   "hit@1": 0.85,
+   "recall@1": 0.7875,
+   "recall@3": 0.9875,
+   "MRR": 0.9166666666666666,
+   "ci": [
+    0.961038961038961,
+    1.0
+   ]
+  },
+  "json|piece|the page alone": {
+   "hit@1": 0.8,
+   "recall@1": 0.74375,
+   "recall@3": 0.95625,
+   "MRR": 0.878125,
+   "ci": [
+    0.9178082191780822,
+    0.9879518072289156
+   ]
+  },
+  "json|piece|+ document title": {
+   "hit@1": 0.8125,
+   "recall@1": 0.75,
+   "recall@3": 0.9625,
+   "MRR": 0.8875,
+   "ci": [
+    0.9213483146067416,
+    1.0
+   ]
+  },
+  "json|piece|+ title + likely questions": {
+   "hit@1": 0.8125,
+   "recall@1": 0.75,
+   "recall@3": 0.975,
+   "MRR": 0.8927083333333334,
+   "ci": [
+    0.9397590361445783,
+    1.0
+   ]
+  },
+  "md+el|page|the page alone": {
+   "hit@1": 0.8625,
+   "recall@1": 0.8,
+   "recall@3": 0.98125,
+   "MRR": 0.9229166666666666,
+   "ci": [
+    0.9513888888888888,
+    1.0
+   ]
+  },
+  "md+el|page|+ document title": {
+   "hit@1": 0.875,
+   "recall@1": 0.8125,
+   "recall@3": 0.96875,
+   "MRR": 0.9275,
+   "ci": [
+    0.9325842696629213,
+    1.0
+   ]
+  },
+  "md+el|page|+ title + likely questions": {
+   "hit@1": 0.85,
+   "recall@1": 0.7875,
+   "recall@3": 0.98125,
+   "MRR": 0.91875,
+   "ci": [
+    0.9513888888888888,
+    1.0
+   ]
+  },
+  "md+el|piece|the page alone": {
+   "hit@1": 0.875,
+   "recall@1": 0.8125,
+   "recall@3": 0.96875,
+   "MRR": 0.9239583333333334,
+   "ci": [
+    0.9325842696629213,
+    1.0
+   ]
+  },
+  "md+el|piece|+ document title": {
+   "hit@1": 0.8125,
+   "recall@1": 0.75,
+   "recall@3": 0.95625,
+   "MRR": 0.8931250000000001,
+   "ci": [
+    0.9,
+    1.0
+   ]
+  },
+  "md+el|piece|+ title + likely questions": {
+   "hit@1": 0.8375,
+   "recall@1": 0.775,
+   "recall@3": 0.975,
+   "MRR": 0.909375,
+   "ci": [
+    0.9397590361445783,
+    1.0
+   ]
+  },
+  "hindi|Hindi question as typed": {
+   "hit@1": 0.0,
+   "recall@1": 0.0,
+   "recall@3": 0.15789473684210525,
+   "MRR": 0.08427318295739349
+  },
+  "hindi|Hindi question as typed, Hindi search words by Patram in the index": {
+   "hit@1": 0.2631578947368421,
+   "recall@1": 0.2631578947368421,
+   "recall@3": 0.3684210526315789,
+   "MRR": 0.3526315789473684
+  },
+  "hindi|question translated to English by Patram": {
+   "hit@1": 0.8421052631578947,
+   "recall@1": 0.8421052631578947,
+   "recall@3": 0.8947368421052632,
+   "MRR": 0.8789473684210526
+  },
+  "best index|version": {
+   "hit@1": 0.35714285714285715,
+   "recall@1": 0.35714285714285715,
+   "recall@3": 0.9285714285714286,
+   "MRR": 0.6571428571428571
+  },
+  "best index|None": {
+   "hit@1": 0.875,
+   "recall@1": 0.8125,
+   "recall@3": 0.96875,
+   "MRR": 0.9275
+  },
+  "best index + current version|version": {
+   "hit@1": 0.9285714285714286,
+   "recall@1": 0.9285714285714286,
+   "recall@3": 1.0,
+   "MRR": 0.9642857142857143
+  },
+  "best index + current version|None": {
+   "hit@1": 0.9375,
+   "recall@1": 0.88125,
+   "recall@3": 0.94375,
+   "MRR": 0.94375
+  }
+ },
+ "answers": {
+  "A. OCR text": {
+   "answer accuracy": 0.5625,
+   "right with right page": 0.55,
+   "citation accuracy": 0.9558823529411765,
+   "wrongly 'not found'": 0.15,
+   "right 'not found'": 0.9,
+   "made-up answers": 0.1,
+   "silent errors": 0.25,
+   "all right": 0.63,
+   "cells": {
+    "answer accuracy": "56 (41-72)",
+    "right with right page": "55 (39-71)",
+    "right 'not found'": "90 (75-100)",
+    "silent errors": "25 (16-34)",
+    "all right": "63 (50-77)"
+   },
+   "seconds_median": 0.45,
+   "by type": {
+    "text": "16/19",
+    "table": "16/25",
+    "chart": "1/12",
+    "multi": "2/10",
+    "version": "10/14",
+    "none": "18/20",
+    "Hindi": "12/22"
+   }
+  },
+  "B. Patram Markdown text": {
+   "answer accuracy": 0.7125,
+   "right with right page": 0.7,
+   "citation accuracy": 0.8947368421052632,
+   "wrongly 'not found'": 0.05,
+   "right 'not found'": 0.85,
+   "made-up answers": 0.15,
+   "silent errors": 0.22,
+   "all right": 0.74,
+   "cells": {
+    "answer accuracy": "71 (59-83)",
+    "right with right page": "70 (57-82)",
+    "right 'not found'": "85 (68-100)",
+    "silent errors": "22 (13-31)",
+    "all right": "74 (64-85)"
+   },
+   "seconds_median": 0.45,
+   "by type": {
+    "text": "17/19",
+    "table": "21/25",
+    "chart": "7/12",
+    "multi": "4/10",
+    "version": "8/14",
+    "none": "17/20",
+    "Hindi": "13/22"
+   }
+  },
+  "C. Patram HTML text": {
+   "answer accuracy": 0.6,
+   "right with right page": 0.6,
+   "citation accuracy": 0.8923076923076924,
+   "wrongly 'not found'": 0.1875,
+   "right 'not found'": 0.9,
+   "made-up answers": 0.1,
+   "silent errors": 0.19,
+   "all right": 0.66,
+   "cells": {
+    "answer accuracy": "60 (43-75)",
+    "right with right page": "60 (43-75)",
+    "right 'not found'": "90 (75-100)",
+    "silent errors": "19 (12-27)",
+    "all right": "66 (53-80)"
+   },
+   "seconds_median": 0.43,
+   "by type": {
+    "text": "17/19",
+    "table": "20/25",
+    "chart": "0/12",
+    "multi": "3/10",
+    "version": "8/14",
+    "none": "18/20",
+    "Hindi": "13/22"
+   }
+  },
+  "D. Patram JSON text": {
+   "answer accuracy": 0.7625,
+   "right with right page": 0.75,
+   "citation accuracy": 0.9459459459459459,
+   "wrongly 'not found'": 0.075,
+   "right 'not found'": 0.9,
+   "made-up answers": 0.1,
+   "silent errors": 0.15,
+   "all right": 0.79,
+   "cells": {
+    "answer accuracy": "76 (67-84)",
+    "right with right page": "75 (65-83)",
+    "right 'not found'": "90 (75-100)",
+    "silent errors": "15 (10-20)",
+    "all right": "79 (72-85)"
+   },
+   "seconds_median": 0.41,
+   "by type": {
+    "text": "18/19",
+    "table": "19/25",
+    "chart": "10/12",
+    "multi": "3/10",
+    "version": "11/14",
+    "none": "18/20",
+    "Hindi": "14/22"
+   }
+  },
+  "E. Patram Markdown + elements text": {
+   "answer accuracy": 0.7625,
+   "right with right page": 0.7375,
+   "citation accuracy": 0.9210526315789473,
+   "wrongly 'not found'": 0.05,
+   "right 'not found'": 0.85,
+   "made-up answers": 0.15,
+   "silent errors": 0.18,
+   "all right": 0.78,
+   "cells": {
+    "answer accuracy": "76 (67-85)",
+    "right with right page": "74 (63-84)",
+    "right 'not found'": "85 (68-100)",
+    "silent errors": "18 (11-25)",
+    "all right": "78 (70-86)"
+   },
+   "seconds_median": 0.43,
+   "by type": {
+    "text": "17/19",
+    "table": "22/25",
+    "chart": "9/12",
+    "multi": "4/10",
+    "version": "9/14",
+    "none": "17/20",
+    "Hindi": "15/22"
+   }
+  },
+  "F. Patram looks at 3 pages at once": {
+   "answer accuracy": 0.65,
+   "right with right page": 0.625,
+   "citation accuracy": 0.8666666666666667,
+   "wrongly 'not found'": 0.0625,
+   "right 'not found'": 0.9,
+   "made-up answers": 0.1,
+   "silent errors": 0.25,
+   "all right": 0.7,
+   "cells": {
+    "answer accuracy": "65 (56-73)",
+    "right with right page": "62 (53-71)",
+    "right 'not found'": "90 (75-100)",
+    "silent errors": "25 (18-32)",
+    "all right": "70 (62-78)"
+   },
+   "seconds_median": 3.73,
+   "by type": {
+    "text": "17/19",
+    "table": "18/25",
+    "chart": "9/12",
+    "multi": "0/10",
+    "version": "8/14",
+    "none": "18/20",
+    "Hindi": "14/22"
+   }
+  },
+  "G. Patram looks at one page after the other": {
+   "answer accuracy": 0.6625,
+   "right with right page": 0.6625,
+   "citation accuracy": 0.88,
+   "wrongly 'not found'": 0.0625,
+   "right 'not found'": 0.95,
+   "made-up answers": 0.05,
+   "silent errors": 0.23,
+   "all right": 0.72,
+   "cells": {
+    "answer accuracy": "66 (57-74)",
+    "right with right page": "66 (57-74)",
+    "right 'not found'": "95 (83-100)",
+    "silent errors": "23 (16-30)",
+    "all right": "72 (64-80)"
+   },
+   "seconds_median": 2.18,
+   "by type": {
+    "text": "18/19",
+    "table": "20/25",
+    "chart": "9/12",
+    "multi": "0/10",
+    "version": "6/14",
+    "none": "19/20",
+    "Hindi": "15/22"
+   }
+  },
+  "H. E + current version": {
+   "answer accuracy": 0.775,
+   "right with right page": 0.775,
+   "citation accuracy": 0.9863013698630136,
+   "wrongly 'not found'": 0.0875,
+   "right 'not found'": 0.85,
+   "made-up answers": 0.15,
+   "silent errors": 0.14,
+   "all right": 0.79,
+   "cells": {
+    "answer accuracy": "78 (65-89)",
+    "right with right page": "78 (65-89)",
+    "right 'not found'": "85 (68-100)",
+    "silent errors": "14 (7-21)",
+    "all right": "79 (69-88)"
+   },
+   "seconds_median": 0.44,
+   "by type": {
+    "text": "17/19",
+    "table": "21/25",
+    "chart": "9/12",
+    "multi": "3/10",
+    "version": "12/14",
+    "none": "17/20",
+    "Hindi": "16/22"
+   }
+  },
+  "I. H + small steps, sums by code": {
+   "answer accuracy": 0.8,
+   "right with right page": 0.8,
+   "citation accuracy": 1.0,
+   "wrongly 'not found'": 0.075,
+   "right 'not found'": 0.85,
+   "made-up answers": 0.15,
+   "silent errors": 0.13,
+   "all right": 0.81,
+   "cells": {
+    "answer accuracy": "80 (68-90)",
+    "right with right page": "80 (68-90)",
+    "right 'not found'": "85 (68-100)",
+    "silent errors": "13 (7-19)",
+    "all right": "81 (71-90)"
+   },
+   "seconds_median": 0.5,
+   "by type": {
+    "text": "16/19",
+    "table": "21/25",
+    "chart": "9/12",
+    "multi": "6/10",
+    "version": "12/14",
+    "none": "17/20",
+    "Hindi": "16/22"
+   }
+  },
+  "J. I + checks in code": {
+   "answer accuracy": 0.7875,
+   "right with right page": 0.7875,
+   "citation accuracy": 1.0,
+   "wrongly 'not found'": 0.1125,
+   "right 'not found'": 0.85,
+   "made-up answers": 0.15,
+   "silent errors": 0.11,
+   "all right": 0.8,
+   "cells": {
+    "answer accuracy": "79 (67-89)",
+    "right with right page": "79 (67-89)",
+    "right 'not found'": "85 (68-100)",
+    "silent errors": "11 (5-17)",
+    "all right": "80 (70-89)"
+   },
+   "seconds_median": 0.5,
+   "by type": {
+    "text": "16/19",
+    "table": "21/25",
+    "chart": "9/12",
+    "multi": "5/10",
+    "version": "12/14",
+    "none": "17/20",
+    "Hindi": "16/22"
+   }
+  },
+  "K. J + Patram looks at the cited page": {
+   "answer accuracy": 0.725,
+   "right with right page": 0.725,
+   "citation accuracy": 1.0,
+   "wrongly 'not found'": 0.2125,
+   "right 'not found'": 0.95,
+   "made-up answers": 0.05,
+   "silent errors": 0.06,
+   "all right": 0.77,
+   "cells": {
+    "answer accuracy": "72 (60-84)",
+    "right with right page": "72 (60-84)",
+    "right 'not found'": "95 (83-100)",
+    "silent errors": "6 (2-11)",
+    "all right": "77 (67-87)"
+   },
+   "seconds_median": 1.12,
+   "by type": {
+    "text": "15/19",
+    "table": "19/25",
+    "chart": "8/12",
+    "multi": "4/10",
+    "version": "12/14",
+    "none": "19/20",
+    "Hindi": "14/22"
+   }
+  },
+  "A->B|all right": [
+   0.10999999999999999,
+   0.0,
+   0.2142857142857142
+  ],
+  "A->B|silent errors": [
+   -0.03,
+   -0.11578947368421053,
+   0.06140350877192985
+  ],
+  "B->C|all right": [
+   -0.07999999999999996,
+   -0.19047619047619047,
+   0.02020202020202022
+  ],
+  "B->C|silent errors": [
+   -0.03,
+   -0.1287128712871287,
+   0.05813953488372092
+  ],
+  "B->D|all right": [
+   0.050000000000000044,
+   -0.0434782608695653,
+   0.15294117647058825
+  ],
+  "B->D|silent errors": [
+   -0.07,
+   -0.16981132075471697,
+   0.015384615384615385
+  ],
+  "B->E|all right": [
+   0.040000000000000036,
+   -0.033333333333333326,
+   0.12727272727272732
+  ],
+  "B->E|silent errors": [
+   -0.04000000000000001,
+   -0.12745098039215685,
+   0.033707865168539325
+  ],
+  "E->F|all right": [
+   -0.08000000000000007,
+   -0.13492063492063489,
+   -0.022727272727272707
+  ],
+  "E->F|silent errors": [
+   0.07,
+   0.011235955056179775,
+   0.11965811965811965
+  ],
+  "E->G|all right": [
+   -0.06000000000000005,
+   -0.1320754716981133,
+   0.022471910112359605
+  ],
+  "E->G|silent errors": [
+   0.05000000000000002,
+   -0.02247191011235955,
+   0.11320754716981132
+  ],
+  "E->H|all right": [
+   0.010000000000000009,
+   -0.05555555555555558,
+   0.07446808510638292
+  ],
+  "E->H|silent errors": [
+   -0.03999999999999998,
+   -0.09473684210526316,
+   0.008928571428571425
+  ],
+  "H->I|all right": [
+   0.020000000000000018,
+   -0.019230769230769162,
+   0.06034482758620685
+  ],
+  "H->I|silent errors": [
+   -0.010000000000000009,
+   -0.043859649122807015,
+   0.022222222222222213
+  ],
+  "I->J|all right": [
+   -0.010000000000000009,
+   -0.03260869565217395,
+   0.0
+  ],
+  "I->J|silent errors": [
+   -0.020000000000000004,
+   -0.05050505050505051,
+   0.0
+  ],
+  "J->K|all right": [
+   -0.030000000000000027,
+   -0.08571428571428563,
+   0.02409638554216864
+  ],
+  "J->K|silent errors": [
+   -0.05,
+   -0.10126582278481011,
+   -0.009433962264150941
+  ],
+  "A->J|all right": [
+   0.17000000000000004,
+   0.05494505494505497,
+   0.288135593220339
+  ],
+  "A->J|silent errors": [
+   -0.14,
+   -0.20370370370370372,
+   -0.06315789473684211
+  ],
+  "A->K|all right": [
+   0.14,
+   0.04807692307692302,
+   0.23584905660377364
+  ],
+  "A->K|silent errors": [
+   -0.19,
+   -0.27358490566037735,
+   -0.102803738317757
+  ]
+ }
+}

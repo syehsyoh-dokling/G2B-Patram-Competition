@@ -1,0 +1,139 @@
+{
+ "summary": {
+  "workflow6": {
+   "right": 55,
+   "cases": 72,
+   "let_go": 0,
+   "problem_cases": 48,
+   "clean_stopped": 16,
+   "clean_cases": 24
+  },
+  "gate": {
+   "right": 64,
+   "cases": 72,
+   "let_go": 0,
+   "problem_cases": 48,
+   "clean_stopped": 7,
+   "clean_cases": 24
+  }
+ },
+ "asked_alone": 112,
+ "wrong": [
+  {
+   "case_id": "layouts4_02",
+   "what": "clean papers",
+   "scans": [
+    "clean",
+    "clean",
+    "clean"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: invoice number on the e-way bill"
+   ]
+  },
+  {
+   "case_id": "layouts4_09",
+   "what": "harmless_stamp",
+   "scans": [
+    "clean",
+    "faded",
+    "clean"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: invoice number on the e-way bill"
+   ]
+  },
+  {
+   "case_id": "layouts4_32",
+   "what": "clean papers",
+   "scans": [
+    "clean",
+    "clean",
+    "clean"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: invoice date on the e-way bill",
+    "Two looks agree: invoice number on the e-way bill"
+   ]
+  },
+  {
+   "case_id": "layouts4_35",
+   "what": "clean papers",
+   "scans": [
+    "photocopy",
+    "clean",
+    "clean"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: invoice date on the e-way bill",
+    "Two looks agree: invoice number on the e-way bill"
+   ]
+  },
+  {
+   "case_id": "layouts4_36",
+   "what": "spaces",
+   "scans": [
+    "clean",
+    "clean",
+    "photo"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: invoice number on the e-way bill"
+   ]
+  },
+  {
+   "case_id": "layouts4_39",
+   "what": "harmless_stamp",
+   "scans": [
+    "clean",
+    "faded",
+    "clean"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: invoice number on the e-way bill"
+   ]
+  },
+  {
+   "case_id": "layouts4_41",
+   "what": "same_day",
+   "scans": [
+    "clean",
+    "clean",
+    "skew"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: invoice number on the e-way bill"
+   ]
+  },
+  {
+   "case_id": "layouts4_48",
+   "what": "value",
+   "scans": [
+    "photocopy",
+    "clean",
+    "clean"
+   ],
+   "expected": "HOLD",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: invoice value on the e-way bill",
+    "Two looks agree: invoice date on the e-way bill",
+    "Two looks agree: invoice number on the e-way bill"
+   ]
+  }
+ ]
+}

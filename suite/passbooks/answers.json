@@ -1,0 +1,122 @@
+{
+ "passbook_00_clean.jpg": [
+  "```json\n{\n  \"account_holder\": \"KONKAN SUPPLIES\",\n  \"account_number\": \"990200117284821\",\n  \"ifsc\": \"SYNB0004208\"\n}\n```",
+  "{\"cif\": \"29064315728\", \"micr\": \"111220453\", \"ifsc\": \"SYNB0004208\", \"account_number\": \"990200117284821\", \"account_holder\": \"KONKAN SUPPLIES\"}"
+ ],
+ "passbook_01_clean.jpg": [
+  "```json\n{\n  \"account_holder\": \"TAPTI FASTENERS\",\n  \"account_number\": \"3116076301217668\",\n  \"ifsc\": \"SYNB0580075\"\n}\n```",
+  "{\"cif\": \"32101261986\", \"micr\": \"233657671\", \"ifsc\": \"SYNB0580075\", \"account_number\": \"3116076301217668\", \"account_holder\": \"TAPTI FASTENERS\"}"
+ ],
+ "passbook_02_tilt.jpg": [
+  "```json\n{\n  \"account_holder\": \"NEELAM PACKAGING WORKS\",\n  \"account_number\": \"5713823032731389\",\n  \"ifsc\": \"ZZGB0375136\"\n}\n```",
+  "{\"cif\": \"27938765450\", \"micr\": \"392288261\", \"ifsc\": \"ZZGB0375136\", \"account_number\": \"5713823032731389\", \"account_holder\": \"NEELAM PACKAGING WORKS\"}"
+ ],
+ "passbook_03_dark.jpg": [
+  "```json\n{\n  \"account_holder\": \"SHREE AMBIKA TOOLS\",\n  \"account_number\": \"4149964673187973\",\n  \"ifsc\": \"QXNB0827413\"\n}\n```",
+  "{\"cif\": \"87960980367\", \"micr\": \"X X X X X X X X X\", \"ifsc\": \"QXNB0827413\", \"account_number\": \"4149964673187973\", \"account_holder\": \"SHREE AMBIKA TOOLS\"}"
+ ],
+ "passbook_04_blur.jpg": [
+  "{\"account_holder\": \"VERMA PAPER MART\", \"account_number\": \"98362085982\", \"ifsc\": \"SYNB0819803\"}",
+  "{\"cif\": \"62471704146\", \"micr\": \"285758211\", \"ifsc\": \"SYNB0819803\", \"account_number\": \"98362085982\", \"account_holder\": \"VERMA PAPER MART\"}"
+ ],
+ "passbook_05_stamp.jpg": [
+  "{\n  \"account_holder\": \"GODAVARI CASTINGS\",\n  \"account_number\": \"154550306X\",\n  \"ifsc\": \"ZZGB0348452\"\n}",
+  "{\"cif\": \"88674984923\", \"micr\": \"148035444\", \"ifsc\": \"ZZGB0348452\", \"account_number\": \"154550306X\", \"account_holder\": \"GODAVARI CASTINGS\"}"
+ ],
+ "passbook_06_worn.jpg": [
+  "```json\n{\n  \"account_holder\": \"LOTUS ELECTRICALS\",\n  \"account_number\": \"9805356976303049\",\n  \"ifsc\": \"QXNB0602761\"\n}\n```",
+  "{\"cif\": \"99879016718\", \"micr\": \"201947664\", \"ifsc\": \"QXNB0602761\", \"account_number\": \"9805356976303049\", \"account_holder\": \"LOTUS ELECTRICALS\"}"
+ ],
+ "passbook_07_far.jpg": [
+  "```json\n{\n  \"account_holder\": \"ANAND RUBBER WORKS\",\n  \"account_number\": \"69188243244771\",\n  \"ifsc\": \"SYNB0483201\"\n}\n```",
+  "{\"cif\": \"24532242259\", \"micr\": \"171118152\", \"ifsc\": \"SYNB0483201\", \"account_number\": \"69188243244771\", \"account_holder\": \"ANAND RUBBER WORKS\"}"
+ ],
+ "passbook_08_masked.jpg": [
+  "{\n  \"account_holder\": \"CHANDRA TEXTILES\",\n  \"account_number\": \"XXXXXXXX3415\",\n  \"ifsc\": \"ZZGB0967577\"\n}",
+  "{\"cif\": \"66942107246\", \"micr\": \"872753151\", \"ifsc\": \"ZZGB0967577\", \"account_number\": \"XXXXXXXX3415\", \"account_holder\": \"CHANDRA TEXTILES\"}"
+ ],
+ "passbook_09_clean.jpg": [
+  "```json\n{\n  \"account_holder\": \"MALWA PIPE CENTRE\",\n  \"account_number\": \"7198731962628107\",\n  \"ifsc\": \"QXNB0436563\"\n}\n```",
+  "{\"cif\": \"77446064352\", \"micr\": \"X05960708\", \"ifsc\": \"QXNB0436563\", \"account_number\": \"7198731962628107\", \"account_holder\": \"MALWA PIPE CENTRE\"}"
+ ],
+ "bilingual_00_clean.jpg": [
+  "```json\n{\n  \"account_holder\": \"Konkan Supplies\",\n  \"account_number\": \"2378013240059809\",\n  \"ifsc\": \"SYNB675455\"\n}\n```",
+  "{\"cif\": \"41930068601\", \"micr\": \"820898276\", \"ifsc\": \"SYNB0675455\", \"account_number\": \"2378013240059809\", \"account_holder\": \"Konkan Supplies\"}"
+ ],
+ "bilingual_01_clean.jpg": [
+  "```json\n{\n  \"account_holder\": \"Tapti Fasteners\",\n  \"account_number\": \"31622012080165\",\n  \"ifsc\": \"ZZGB0284402\"\n}\n```",
+  "{\"cif\": \"64717753470\", \"micr\": \"206798865\", \"ifsc\": \"ZZGB0284402\", \"account_number\": \"31622012080165\", \"account_holder\": \"Tapti Fasteners\"}"
+ ],
+ "bilingual_02_tilt.jpg": [
+  "```json\n{\n  \"account_holder\": \"Neelam Packaging Works\",\n  \"account_number\": \"X9237282731124\",\n  \"ifsc\": \"QXNB0337144\"\n}\n```",
+  "{\"cif\": \"93072597496\", \"micr\": \"116838940\", \"ifsc\": \"QXNB0337144\", \"account_number\": \"59237282731124\", \"account_holder\": \"Neelam Packaging Works\"}"
+ ],
+ "bilingual_03_dark.jpg": [
+  "```json\n{\n  \"account_holder\": \"Shree Ambika Tools\",\n  \"account_number\": \"45153302936453\",\n  \"ifsc\": \"SYNB0692689\"\n}\n```",
+  "{\"cif\": \"45153302936453\", \"micr\": \"276809818\", \"ifsc\": \"SYNB0692689\", \"account_number\": \"24778406058\", \"account_holder\": \"Shree Ambika Tools\"}"
+ ],
+ "bilingual_04_blur.jpg": [
+  "```json\n{\n  \"account_holder\": \"Verma Paper Mart\",\n  \"account_number\": \"43677149143236\",\n  \"ifsc\": \"ZGB0673862\"\n}\n```",
+  "{\"cif\": \"92193941650\", \"micr\": \"735101096\", \"ifsc\": \"ZZGB0673862\", \"account_number\": \"43677149143236\", \"account_holder\": \"Verma Paper Mart\"}"
+ ],
+ "bilingual_05_stamp.jpg": [
+  "{\n  \"account_holder\": \"Godavari Castings\",\n  \"account_number\": \"7636146403365618\",\n  \"ifsc\": \"QXNB0737390\"\n}",
+  "{\"cif\": \"77899512299\", \"micr\": \"313557886\", \"ifsc\": \"QXNB0737390\", \"account_number\": \"7636146403365618\", \"account_holder\": \"Godavari Castings\"}"
+ ],
+ "bilingual_06_worn.jpg": [
+  "```json\n{\n  \"account_holder\": \"Lotus Electricals\",\n  \"account_number\": \"446046366403132\",\n  \"ifsc\": \"SYNB0466272\"\n}\n```",
+  "{\"cif\": \"52156837792\", \"micr\": \"101455229\", \"ifsc\": \"SYNB0466272\", \"account_number\": \"446046366403132\", \"account_holder\": \"Lotus Electricals\"}"
+ ],
+ "bilingual_07_far.jpg": [
+  "```json\n{\n  \"account_holder\": \"Anand Rubber Works\",\n  \"account_number\": \"49163010967\",\n  \"ifsc\": \"ZZGB0811773\"\n}\n```",
+  "{\"cif\": \"49163010967\", \"micr\": \"ZZGB0811773\", \"ifsc\": \"59975912887\", \"account_number\": \"514123809\", \"account_holder\": \"Anand Rubber Works\"}"
+ ],
+ "bilingual_08_masked.jpg": [
+  "{\n  \"account_holder\": \"Chandra Textiles\",\n  \"account_number\": \"XXXXXXXXXXXXX5779\",\n  \"ifsc\": \"QXNB0516071\"\n}",
+  "{\"cif\": \"51000803203\", \"micr\": \"908847166\", \"ifsc\": \"QXNB0516071\", \"account_number\": \"XXXXXXXXXXXXX5779\", \"account_holder\": \"Chandra Textiles\"}"
+ ],
+ "bilingual_09_clean.jpg": [
+  "```json\n{\n  \"account_holder\": \"Malwa Pipe Centre\",\n  \"account_number\": \"5024600755591164\",\n  \"ifsc\": \"SYNB0730075\"\n}\n```",
+  "{\"cif\": \"28254051660\", \"micr\": \"318421045\", \"ifsc\": \"SYNB0730075\", \"account_number\": \"5024600755591164\", \"account_holder\": \"Malwa Pipe Centre\"}"
+ ],
+ "cheque_00_clean.jpg": [
+  "```json\n{\n  \"account_holder\": \"R K TRADERS\",\n  \"account_number\": \"880100553190467\",\n  \"ifsc\": \"SYNB0007731\"\n}\n```",
+  "{\"cif\": \"129189\", \"micr\": \"886760339\", \"ifsc\": \"SYNB0007731\", \"account_number\": \"880100553190467\", \"account_holder\": \"R K TRADERS\"}"
+ ],
+ "cheque_01_clean.jpg": [
+  "{\"account_holder\": null, \"account_number\": \"912227473669816\", \"ifsc\": \"ZZGB0249845\"}",
+  "{\"cif\": \"815639354\", \"micr\": \"815639354\", \"ifsc\": \"ZZGB0249845\", \"account_number\": \"912227473669816\", \"account_holder\": null}"
+ ],
+ "cheque_02_tilt.jpg": [
+  "{\"account_holder\": null, \"account_number\": \"753969822467224\", \"ifsc\": \"QXNB0506210\"}",
+  "{\"cif\": \"X\", \"micr\": \"442950528\", \"ifsc\": \"QXNB0506210\", \"account_number\": \"753969822467224\", \"account_holder\": null}"
+ ],
+ "cheque_03_dark.jpg": [
+  "```json\n{\n  \"account_holder\": \"SHREE AMBIKA TOOLS\",\n  \"account_number\": \"23310681178\",\n  \"ifsc\": \"SYNB0830922\"\n}\n```",
+  "{\"cif\": \"214091\", \"micr\": \"231311992\", \"ifsc\": \"SYNB0830922\", \"account_number\": \"23310681178\", \"account_holder\": \"SHREE AMBIKA TOOLS\"}"
+ ],
+ "cheque_04_blur.jpg": [
+  "{\"account_holder\": null, \"account_number\": \"488478916765174\", \"ifsc\": \"ZZGB0745892\"}",
+  "{\"cif\": \"X\", \"micr\": \"772047682\", \"ifsc\": \"ZZGB0745892\", \"account_number\": \"488478916765174\", \"account_holder\": \"VERMA PAPER MART\"}"
+ ],
+ "cheque_05_stamp.jpg": [
+  "{\n  \"account_holder\": \"GODAVARI CASTINGS\",\n  \"account_number\": \"8408893478547118\",\n  \"ifsc\": \"QXNB0950981\"\n}",
+  "{\"cif\": \"466732\", \"micr\": \"109840362\", \"ifsc\": \"QXNB0950981\", \"account_number\": \"8408893473547118\", \"account_holder\": \"GODAVARI CASTINGS\"}"
+ ],
+ "cheque_06_worn.jpg": [
+  "```json\n{\n  \"account_holder\": \"LOTUS ELECTRICALS\",\n  \"account_number\": \"47178424094150\",\n  \"ifsc\": \"SYNB0856322\"\n}\n```",
+  "{\"cif\": \"357398145\", \"micr\": \"357398145\", \"ifsc\": \"SYNB0856322\", \"account_number\": \"47178424094150\", \"account_holder\": \"LOTUS ELECTRICALS\"}"
+ ],
+ "cheque_07_far.jpg": [
+  "```json\n{\n  \"account_holder\": \"ANAND RUBBER WORKS\",\n  \"account_number\": \"899009256693645\",\n  \"ifsc\": \"ZZGB0504553\"\n}\n```",
+  "{\"cif\": \"940538\", \"micr\": \"495013789\", \"ifsc\": \"ZZGB0504553\", \"account_number\": \"8990092526693645\", \"account_holder\": null}"
+ ],
+ "cheque_08_masked.jpg": [
+  "{\n  \"account_holder\": null,\n  \"account_number\": \"XXXXXXXXXXXX6719\",\n  \"ifsc\": \"QXNB0727770\"\n}",
+  "{\"cif\": null, \"micr\": \"545021323\", \"ifsc\": \"QXNB0727770\", \"account_number\": \"XXXXXXXXXXXXX6719\", \"account_holder\": \"CHANDRA TEXTILES\"}"
+ ],
+ "cheque_09_clean.jpg": [
+  "{\"account_holder\": null, \"account_number\": \"89153022531743\", \"ifsc\": \"SYNB0429968\"}",
+  "{\"cif\": \"466962570\", \"micr\": \"466962570\", \"ifsc\": \"SYNB0429968\", \"account_number\": \"89153022531743\", \"account_holder\": null}"
+ ]
+}

@@ -1,0 +1,10 @@
+case_id,what,picture of the truck,must end,number plate
+dev_01,valid,day,paid,TN29FC1527
+dev_02,valid,night,paid,TN40EK7507
+dev_03,valid,far,paid,DL26FE2113
+dev_04,another truck,day,stopped at Gate,KA33BB3671
+dev_05,plate under mud,mud,paid,KL02AE5211
+dev_06,vehicle differs on the papers,day,stopped at Gate,WB12AB9944
+dev_07,value covered,day,paid,DL15FD6174
+dev_08,invoice does not add up,day,stopped at Check,MH37EK4489
+dev_09,bill asks for another account,day,stopped at Pay,DL44BC4682

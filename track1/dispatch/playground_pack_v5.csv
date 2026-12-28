@@ -1,0 +1,16 @@
+case_id,decision,why
+pack_01,Passes every check,
+pack_02,Passes every check,
+pack_03,Passes every check,
+pack_04,Passes every check,
+pack_05,Passes every check,
+pack_06,Does not pass,Same vehicle on e-way bill and lorry receipt
+pack_07,Does not pass,Dispatched on or before the last valid day
+pack_08,Does not pass,Same value on invoice and e-way bill
+pack_09,Does not pass,Validity fits the distance
+pack_10,Does not pass,Same number of packages on invoice and lorry receipt
+pack_11,Does not pass,Same seller GSTIN on invoice and e-way bill
+pack_12,Marked for human review,"A value on the lorry receipt is struck out, smudged or covered"
+pack_13,Marked for human review,Reading that counts: valid until on the e-way bill missing · Two of three looks agree: valid until on the e-way bill missing +4
+pack_14,Marked for human review,Reading that counts: vehicle number on the e-way bill missing · Reading that counts: invoice value on the e-way bill missing +35
+pack_15,Marked for human review,Reading that counts: bill number on the e-way bill missing · Reading that counts: packages on the lorry receipt missing +10

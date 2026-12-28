@@ -1,0 +1,43 @@
+{
+ "right papers": [
+  {
+   "GO": 48
+  },
+  {
+   "GO": 48
+  }
+ ],
+ "one value hidden": [
+  {
+   "GO": 45,
+   "HOLD": 3
+  },
+  {
+   "PERSON": 48
+  }
+ ],
+ "covered": [
+  24,
+  21,
+  0
+ ],
+ "scribbled": [
+  12,
+  12,
+  0
+ ],
+ "replaced": [
+  12,
+  12,
+  0
+ ],
+ "first look": {
+  "covered: another value": 6,
+  "covered: nothing": 18,
+  "covered: second look says a value is altered": 6,
+  "replaced: another value": 12,
+  "replaced: second look says a value is altered": 12,
+  "scribbled: nothing": 12,
+  "scribbled: second look says a value is altered": 12
+ }
+}

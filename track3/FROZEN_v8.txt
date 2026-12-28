@@ -1,0 +1,7 @@
+Frozen 26 December 2026, 23:06 WIB, before any page of these two sets was read (version 8 of the steps). Seeds 583031 and 583032, the first draw of each.
+00a2c8ec773f61c39238fd899ee39f0ac202ba5a58489439a5d99a947240aece *track1/rules.py
+33594cead7dfd02e7db5a254a2abca0c088fe2dcdb3c9cb4ab68195d33941b16 *track3/review.py
+4cdd5d38f2cb27947ef29c453ff1776d8574ef3c627f33c5e47670202968fb91 *track3/trust.py
+e47c43abeaf8f5cddc43c5d828d3e76ae4610696b7ff9e27e9eb431080040c51 *track3/run_trust.py
+906740734452d5d8012528ec335575d6724a0577a7a3696c373f0e80bfc44054 *track3/shapes2/cases.jsonl
+0b6c03deb9cdff1ceb3da8b780748425f62ccd1af08ff451b106b2e862c7626f *track3/fresh9/cases.jsonl

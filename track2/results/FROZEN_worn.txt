@@ -1,0 +1,9 @@
+# fixed 26 December 2026, 20:55 before any worn page was used and before any answer to the 46 new questions was made
+8a2dc4a8e6f96b93bde364a27435f8f7a52d6fe18fae469eb9e2c3e28100fac7 *track2/facts_vidore.json
+a114069641be718a7819d3476ffa6163648eb2a80bd7b7455770438375000552 *track2/benchmark_worn.py
+87b932a995e0b41c51ed9d5bb7c0ca3038a13d6990425b6bb56bc771dd7948d2 *track2/benchmark_vidore.py
+1c85b8bdd30cf467d61d0cde6043fe0499f07ad4d9ecf72d467534f63922f93e *track2/corpus/make_corpus.py
+da9f4d973009e658dae1dd1df963822df407d6c92b5bac7f88670c751a8bd2f3 *track2/t2/answer.py
+c884e9950285e17dde1951be4d23178071e3155a66b82ef9aa82a2cd42506d73 *track2/t2/library.py
+4bf91eec5d3263bc6116f49aefddb342903d3955bce97599d878d00acf199cb7 *track2/t2/reading.py
+edcad556be55e1c8c082a549498abf5aeba87158c2bfc845a293b24f0a3ab07a *track2/t2/words.py

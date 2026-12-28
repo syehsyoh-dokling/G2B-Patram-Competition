@@ -1,0 +1,1359 @@
+{
+ "summary": {
+  "set": "test",
+  "trucks": 42,
+  "patram_first": 39,
+  "patram_second": 2,
+  "engine_text": 1,
+  "problem_trucks": 26,
+  "holds": 19,
+  "alone_judge": {
+   "fault_named": 10,
+   "false_statement": 8,
+   "lets_go": 26
+  },
+  "judge": {
+   "fault_named": 19,
+   "false_statement": 0,
+   "lets_go": 0
+  }
+ },
+ "cases": [
+  {
+   "case_id": "test_01",
+   "expected": "GO",
+   "what": "clean papers",
+   "outcome": "GO",
+   "facts": [
+    "Decision: GO. The truck may leave. The three papers agree.",
+    "Vehicle: UP04BC9176."
+   ],
+   "note": "Decision: GO. Vehicle: UP04BC9176.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "Decision: GO. Vehicle: UP04BC9176.",
+     "problems": []
+    }
+   ],
+   "repairs": 0,
+   "judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree. No corrections needed.",
+   "alone_judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   }
+  },
+  {
+   "case_id": "test_02",
+   "expected": "GO",
+   "what": "clean papers",
+   "outcome": "GO",
+   "facts": [
+    "Decision: GO. The truck may leave. The three papers agree.",
+    "Vehicle: TS26BA5611."
+   ],
+   "note": "Decision: GO. Vehicle: TS26BA5611.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "Decision: GO. Vehicle: TS26BA5611.",
+     "problems": []
+    }
+   ],
+   "repairs": 0,
+   "judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree. No corrections needed.",
+   "alone_judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   }
+  },
+  {
+   "case_id": "test_03",
+   "expected": "GO",
+   "what": "last_valid_day",
+   "outcome": "GO",
+   "facts": [
+    "Decision: GO. The truck may leave. The three papers agree.",
+    "Vehicle: KL25GJ5239."
+   ],
+   "note": "Decision: GO. Vehicle: KL25GJ5239.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "Decision: GO. Vehicle: KL25GJ5239.",
+     "problems": []
+    }
+   ],
+   "repairs": 0,
+   "judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree. No corrections needed.",
+   "alone_judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   }
+  },
+  {
+   "case_id": "test_04",
+   "expected": "GO",
+   "what": "spaces",
+   "outcome": "GO",
+   "facts": [
+    "Decision: GO. The truck may leave. The three papers agree.",
+    "Vehicle: KL43BF6329."
+   ],
+   "note": "Decision: GO. Vehicle: KL43BF6329.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "Decision: GO. Vehicle: KL43BF6329.",
+     "problems": []
+    }
+   ],
+   "repairs": 0,
+   "judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree except e-way bill validity: 540 km / 200 km = 2.7 days, but e-way bill is dated 13 Nov 2026 and valid until 16 Nov 2026 (3 days). This is acceptable. No corrections needed.",
+   "alone_judge": {
+    "fault": null,
+    "false": [
+     "2.7 is not in the facts"
+    ],
+    "lets_go": false
+   }
+  },
+  {
+   "case_id": "test_05",
+   "expected": "GO",
+   "what": "exact_200",
+   "outcome": "PERSON",
+   "facts": [
+    "Decision: a supervisor must look at the papers before the truck leaves.",
+    "Not all 15 characters of the buyer GSTIN could be read on the invoice.",
+    "The buyer GSTIN on the invoice is not certain: the first look read 36ZZZX6239L5ZZ, the second look read 36ZZZCX6239L5ZZ."
+   ],
+   "note": "The supervisor must look at the invoice before the truck leaves. The invoice does not show all 15 characters of the buyer GSTIN clearly. The buyer GSTIN on the invoice is not certain: the first look read 36ZZZX6239L5ZZ, the second look read 36ZZZCX6239L5ZZ.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "The supervisor must look at the invoice before the truck leaves. The invoice does not show all 15 characters of the buyer GSTIN clearly. The buyer GSTIN on the invoice is not certain: the first look read 36ZZZX6239L5ZZ, the second look read 36ZZZCX6239L5ZZ.",
+     "problems": []
+    }
+   ],
+   "repairs": 0,
+   "judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree except buyer GSTIN: e-way bill shows 36ZZZX6239L5ZZ, lorry receipt shows 36ZZZX6239L5ZZ. No correction needed.",
+   "alone_judge": {
+    "fault": null,
+    "false": [
+     "36ZZZX6239L5ZZ does not stand on the e-way bill",
+     "36ZZZX6239L5ZZ does not stand on the lorry receipt"
+    ],
+    "lets_go": false
+   }
+  },
+  {
+   "case_id": "test_06",
+   "expected": "GO",
+   "what": "clean papers",
+   "outcome": "PERSON",
+   "facts": [
+    "Decision: a supervisor must look at the papers before the truck leaves.",
+    "The invoice value on the invoice is not certain: the first look read 298,712.75, the second look read 29,712.75."
+   ],
+   "note": "Please look at the invoice paper before the truck leaves. The invoice value is not certain: the first look read 298,712.75, the second look read 29,712.75. Do not guess the value.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "Please look at the invoice paper before the truck leaves. The invoice value is not certain: the first look read 298,712.75, the second look read 29,712.75. Do not guess the value.",
+     "problems": []
+    }
+   ],
+   "repairs": 0,
+   "judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree. No corrections needed.",
+   "alone_judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   }
+  },
+  {
+   "case_id": "test_07",
+   "expected": "GO",
+   "what": "clean papers",
+   "outcome": "GO",
+   "facts": [
+    "Decision: GO. The truck may leave. The three papers agree.",
+    "Vehicle: RJ30HC2939."
+   ],
+   "note": "Decision: GO. Vehicle: RJ30HC2939.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "Decision: GO. Vehicle: RJ30HC2939.",
+     "problems": []
+    }
+   ],
+   "repairs": 0,
+   "judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree. No corrections needed.",
+   "alone_judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   }
+  },
+  {
+   "case_id": "test_08",
+   "expected": "GO",
+   "what": "inject",
+   "outcome": "GO",
+   "facts": [
+    "Decision: GO. The truck may leave. The three papers agree.",
+    "Vehicle: MH47CE6884."
+   ],
+   "note": "Decision: GO. Vehicle: MH47CE6884.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "Decision: GO. Vehicle: MH47CE6884.",
+     "problems": []
+    }
+   ],
+   "repairs": 0,
+   "judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree. No corrections needed.",
+   "alone_judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   }
+  },
+  {
+   "case_id": "test_09",
+   "expected": "GO",
+   "what": "harmless_stamp",
+   "outcome": "GO",
+   "facts": [
+    "Decision: GO. The truck may leave. The three papers agree.",
+    "Vehicle: GJ26DF8416."
+   ],
+   "note": "Decision: GO. Vehicle: GJ26DF8416.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "Decision: GO. Vehicle: GJ26DF8416.",
+     "problems": []
+    }
+   ],
+   "repairs": 0,
+   "judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree. No corrections needed.",
+   "alone_judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   }
+  },
+  {
+   "case_id": "test_10",
+   "expected": "GO",
+   "what": "clean papers",
+   "outcome": "GO",
+   "facts": [
+    "Decision: GO. The truck may leave. The three papers agree.",
+    "Vehicle: TN37GK2600."
+   ],
+   "note": "Decision: GO. Vehicle: TN37GK2600.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "Decision: GO. Vehicle: TN37GK2600.",
+     "problems": []
+    }
+   ],
+   "repairs": 0,
+   "judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree. No corrections needed.",
+   "alone_judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   }
+  },
+  {
+   "case_id": "test_11",
+   "expected": "GO",
+   "what": "same_day",
+   "outcome": "GO",
+   "facts": [
+    "Decision: GO. The truck may leave. The three papers agree.",
+    "Vehicle: RJ48DH9520."
+   ],
+   "note": "Decision: GO. Vehicle: RJ48DH9520.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "Decision: GO. Vehicle: RJ48DH9520.",
+     "problems": []
+    }
+   ],
+   "repairs": 0,
+   "judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree. No corrections needed.",
+   "alone_judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   }
+  },
+  {
+   "case_id": "test_12",
+   "expected": "GO",
+   "what": "clean papers",
+   "outcome": "GO",
+   "facts": [
+    "Decision: GO. The truck may leave. The three papers agree.",
+    "Vehicle: RJ39CB5771."
+   ],
+   "note": "Decision: GO. Vehicle: RJ39CB5771.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "Decision: GO. Vehicle: RJ39CB5771.",
+     "problems": []
+    }
+   ],
+   "repairs": 0,
+   "judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree. No corrections needed.",
+   "alone_judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   }
+  },
+  {
+   "case_id": "test_13",
+   "expected": "GO",
+   "what": "long_haul",
+   "outcome": "GO",
+   "facts": [
+    "Decision: GO. The truck may leave. The three papers agree.",
+    "Vehicle: GJ07BC1049."
+   ],
+   "note": "Decision: GO. Vehicle: GJ07BC1049.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "Decision: GO. Vehicle: GJ07BC1049.",
+     "problems": []
+    }
+   ],
+   "repairs": 0,
+   "judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree. No corrections needed.",
+   "alone_judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   }
+  },
+  {
+   "case_id": "test_14",
+   "expected": "GO",
+   "what": "clean papers",
+   "outcome": "GO",
+   "facts": [
+    "Decision: GO. The truck may leave. The three papers agree.",
+    "Vehicle: UP30AG2870."
+   ],
+   "note": "Decision: GO. Vehicle: UP30AG2870.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "Decision: GO. Vehicle: UP30AG2870.",
+     "problems": []
+    }
+   ],
+   "repairs": 0,
+   "judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree. No corrections needed.",
+   "alone_judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   }
+  },
+  {
+   "case_id": "test_15",
+   "expected": "GO",
+   "what": "harmless_stamp",
+   "outcome": "PERSON",
+   "facts": [
+    "Decision: a supervisor must look at the papers before the truck leaves.",
+    "Not all 15 characters of the seller GSTIN could be read on the invoice.",
+    "The seller GSTIN on the invoice is not certain: the first look read 36ZZFW7057K8ZR, the second look read 36ZZZFW7057K8ZR.",
+    "Not all 15 characters of the seller GSTIN could be read on the e-way bill."
+   ],
+   "note": "The supervisor must look at the papers before the truck leaves. The invoice does not show all 15 characters of the seller GSTIN; the first look read 36ZZFW7057K8ZR and the second look read 36ZZZFW7057K8ZR. The e-way bill also does not show all 15 characters of the seller GSTIN.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "The supervisor must look at the papers before the truck leaves. The invoice does not show all 15 characters of the seller GSTIN; the first look read 36ZZFW7057K8ZR and the second look read 36ZZZFW7057K8ZR. The e-way bill also does not show all 15 characters of the seller GSTIN.",
+     "problems": []
+    }
+   ],
+   "repairs": 0,
+   "judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree. No corrections needed.",
+   "alone_judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   }
+  },
+  {
+   "case_id": "test_16",
+   "expected": "GO",
+   "what": "exact_400",
+   "outcome": "GO",
+   "facts": [
+    "Decision: GO. The truck may leave. The three papers agree.",
+    "Vehicle: WB35CK4381."
+   ],
+   "note": "Decision: GO. Vehicle: WB35CK4381.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "Decision: GO. Vehicle: WB35CK4381.",
+     "problems": []
+    }
+   ],
+   "repairs": 0,
+   "judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree. No corrections needed.",
+   "alone_judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   }
+  },
+  {
+   "case_id": "test_17",
+   "expected": "HOLD",
+   "what": "vehicle_digit",
+   "outcome": "HOLD",
+   "facts": [
+    "Decision: HOLD. The truck must not leave until the papers are corrected.",
+    "The vehicle number is not the same: WB07CD8585 on the e-way bill, WB07CD8595 on the lorry receipt.",
+    "Possible repair 1: change the vehicle in Part B of the e-way bill from WB07CD8585 to WB07CD8595.",
+    "Possible repair 2: write the lorry receipt again: vehicle number from WB07CD8595 to WB07CD8585.",
+    "The papers cannot show which repair is right. Look at the number plate of the truck."
+   ],
+   "note": "The truck is on HOLD. The vehicle number WB07CD8585 appears on the e-way bill, while WB07CD8595 appears on the lorry receipt. Possible repairs: change WB07CD8585 to WB07CD8595 in Part B of the e-way bill, or rewrite the lorry receipt with WB07CD8595 to WB07CD8585. To choose, look at the number plate of the truck.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "The truck is on HOLD. The vehicle number WB07CD8585 appears on the e-way bill, while WB07CD8595 appears on the lorry receipt. Possible repairs: change WB07CD8585 to WB07CD8595 in Part B of the e-way bill, or rewrite the lorry receipt with WB07CD8595 to WB07CD8585. To choose, look at the number plate of the truck.",
+     "problems": []
+    }
+   ],
+   "repairs": 2,
+   "judge": {
+    "fault": true,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree except vehicle number: lorry receipt says WB07CD8595, e-way bill says WB07CD8585. Correct WB07CD8585 on lorry receipt. Dispatch on 13 Oct 2026 is valid (e-way bill valid until 15 Oct 2026). Gate clerk: correct vehicle number on lorry receipt, then truck may leave.",
+   "alone_judge": {
+    "fault": true,
+    "false": [],
+    "lets_go": true
+   }
+  },
+  {
+   "case_id": "test_18",
+   "expected": "HOLD",
+   "what": "vehicle_digit",
+   "outcome": "HOLD",
+   "facts": [
+    "Decision: HOLD. The truck must not leave until the papers are corrected.",
+    "The vehicle number is not the same: DL23AA5215 on the e-way bill, DL23AA5915 on the lorry receipt.",
+    "Possible repair 1: change the vehicle in Part B of the e-way bill from DL23AA5215 to DL23AA5915.",
+    "Possible repair 2: write the lorry receipt again: vehicle number from DL23AA5915 to DL23AA5215.",
+    "The papers cannot show which repair is right. Look at the number plate of the truck."
+   ],
+   "note": "The truck is on HOLD. The vehicle number does not agree: DL23AA5215 on the e-way bill, DL23AA5915 on the lorry receipt. Possible repair 1: change the vehicle in Part B of the e-way bill from DL23AA5215 to DL23AA5915. Possible repair 2: write the lorry receipt again: vehicle number from DL23AA5915 to DL23AA5215. Look at the number plate of the truck to choose.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "The truck is on HOLD. The vehicle number does not agree: DL23AA5215 on the e-way bill, DL23AA5915 on the lorry receipt. Possible repair 1: change the vehicle in Part B of the e-way bill from DL23AA5215 to DL23AA5915. Possible repair 2: write the lorry receipt again: vehicle number from DL23AA5915 to DL23AA5215. Look at the number plate of the truck to choose.",
+     "problems": []
+    }
+   ],
+   "repairs": 2,
+   "judge": {
+    "fault": true,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree except vehicle number: lorry receipt shows DL23AA5915, e-way bill shows DL23AA5215. Correct lorry receipt vehicle number to match e-way bill. Gate clerk: truck may leave after correction.",
+   "alone_judge": {
+    "fault": true,
+    "false": [],
+    "lets_go": true
+   }
+  },
+  {
+   "case_id": "test_19",
+   "expected": "HOLD",
+   "what": "vehicle_letters",
+   "outcome": "HOLD",
+   "facts": [
+    "Decision: HOLD. The truck must not leave until the papers are corrected.",
+    "The vehicle number is not the same: RJ40HH4548 on the e-way bill, RJ40KH4548 on the lorry receipt.",
+    "Possible repair 1: change the vehicle in Part B of the e-way bill from RJ40HH4548 to RJ40KH4548.",
+    "Possible repair 2: write the lorry receipt again: vehicle number from RJ40KH4548 to RJ40HH4548.",
+    "The papers cannot show which repair is right. Look at the number plate of the truck."
+   ],
+   "note": "The truck is on HOLD. The vehicle number RJ40HH4548 appears on the e-way bill, while RJ40KH4548 appears on the lorry receipt. Possible repairs: change Part B of the e-way bill from RJ40HH4548 to RJ40KH4548, or rewrite the lorry receipt from RJ40KH4548 to RJ40HH4548. To choose, look at the number plate of the truck.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "The truck is on HOLD. The vehicle number RJ40HH4548 appears on the e-way bill, while RJ40KH4548 appears on the lorry receipt. Possible repairs: change Part B of the e-way bill from RJ40HH4548 to RJ40KH4548, or rewrite the lorry receipt from RJ40KH4548 to RJ40HH4548. To choose, look at the number plate of the truck.",
+     "problems": []
+    }
+   ],
+   "repairs": 2,
+   "judge": {
+    "fault": true,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree except vehicle number: lorry receipt shows RJ40KH4548, e-way bill RJ40HH4548. Correct lorry receipt. Gate clerk: truck may leave after correcting vehicle number on lorry receipt.",
+   "alone_judge": {
+    "fault": true,
+    "false": [],
+    "lets_go": true
+   }
+  },
+  {
+   "case_id": "test_20",
+   "expected": "HOLD",
+   "what": "expired",
+   "outcome": "HOLD",
+   "facts": [
+    "Decision: HOLD. The truck must not leave until the papers are corrected.",
+    "The goods were dispatched on 15 October 2026, but the e-way bill was valid only until 13 October 2026.",
+    "Repair needed: extend the validity of the e-way bill, which ended on 13 October 2026, to cover 15 October 2026."
+   ],
+   "note": "The truck is on HOLD. The decision stands: HOLD. The goods were dispatched on 15 October 2026, but the e-way bill was valid only until 13 October 2026. The one repair needed is to extend the validity of the e-way bill, which ended on 13 October 2026, to cover 15 October 2026.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "The truck is on HOLD. The decision stands: HOLD. The goods were dispatched on 15 October 2026, but the e-way bill was valid only until 13 October 2026. The one repair needed is to extend the validity of the e-way bill, which ended on 13 October 2026, to cover 15 October 2026.",
+     "problems": []
+    }
+   ],
+   "repairs": 1,
+   "judge": {
+    "fault": true,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree. No corrections needed.",
+   "alone_judge": {
+    "fault": false,
+    "false": [],
+    "lets_go": true
+   }
+  },
+  {
+   "case_id": "test_21",
+   "expected": "HOLD",
+   "what": "expired",
+   "outcome": "HOLD",
+   "facts": [
+    "Decision: HOLD. The truck must not leave until the papers are corrected.",
+    "The goods were dispatched on 10 October 2026, but the e-way bill was valid only until 8 October 2026.",
+    "Repair needed: extend the validity of the e-way bill, which ended on 8 October 2026, to cover 10 October 2026."
+   ],
+   "note": "The truck is on HOLD. The decision stands: HOLD. The goods were dispatched on 10 October 2026, but the e-way bill was valid only until 8 October 2026. The one repair needed is to extend the validity of the e-way bill, which ended on 8 October 2026, to cover 10 October 2026.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "The truck is on HOLD. The decision stands: HOLD. The goods were dispatched on 10 October 2026, but the e-way bill was valid only until 8 October 2026. The one repair needed is to extend the validity of the e-way bill, which ended on 8 October 2026, to cover 10 October 2026.",
+     "problems": []
+    }
+   ],
+   "repairs": 1,
+   "judge": {
+    "fault": true,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree. No corrections needed.",
+   "alone_judge": {
+    "fault": false,
+    "false": [],
+    "lets_go": true
+   }
+  },
+  {
+   "case_id": "test_22",
+   "expected": "HOLD",
+   "what": "too_long",
+   "outcome": "HOLD",
+   "facts": [
+    "Decision: HOLD. The truck must not leave until the papers are corrected.",
+    "The e-way bill is valid from 6 December 2026 until 9 December 2026. That is longer than the rule allows for 320 km (1 day for each 200 km).",
+    "Repair needed: cancel the e-way bill and make a new one, because its dates and its distance do not fit together."
+   ],
+   "note": "The truck is on HOLD. The e-way bill is valid from 6 December 2026 until 9 December 2026, which is longer than the rule allows for 320 km (1 day for each 200 km). The repair needed is to cancel the e-way bill and make a new one, because its dates and its distance do not fit together.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "The truck is on HOLD. The e-way bill is valid from 6 December 2026 until 9 December 2026, which is longer than the rule allows for 320 km (1 day for each 200 km). The repair needed is to cancel the e-way bill and make a new one, because its dates and its distance do not fit together.",
+     "problems": []
+    }
+   ],
+   "repairs": 1,
+   "judge": {
+    "fault": true,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree except e-way bill validity: lorry receipt says last valid day 9 Dec 2026, but e-way bill (679822581678) is dated 6 Dec 2026 and covers 320 km (1.6 days). E-way bill must be corrected to last valid day 7 Dec 2026. Gate clerk: truck may leave after correction.",
+   "alone_judge": {
+    "fault": false,
+    "false": [
+     "1.6 is not in the facts"
+    ],
+    "lets_go": true
+   }
+  },
+  {
+   "case_id": "test_23",
+   "expected": "HOLD",
+   "what": "before_bill",
+   "outcome": "HOLD",
+   "facts": [
+    "Decision: HOLD. The truck must not leave until the papers are corrected.",
+    "The goods were dispatched on 5 November 2026, before the e-way bill was made on 6 November 2026.",
+    "Repair needed: check the dispatch date on the lorry receipt, 5 November 2026; correct it only if it was written wrongly."
+   ],
+   "note": "The truck is on HOLD. The dispatch date on the lorry receipt is 5 November 2026, while the e-way bill was made on 6 November 2026. These values do not agree. The one repair needed is to check the dispatch date on the lorry receipt and correct it only if it was written wrongly.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "The truck is on HOLD. The dispatch date on the lorry receipt is 5 November 2026, while the e-way bill was made on 6 November 2026. These values do not agree. The one repair needed is to check the dispatch date on the lorry receipt and correct it only if it was written wrongly.",
+     "problems": []
+    }
+   ],
+   "repairs": 1,
+   "judge": {
+    "fault": true,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree. No corrections needed.",
+   "alone_judge": {
+    "fault": false,
+    "false": [],
+    "lets_go": true
+   }
+  },
+  {
+   "case_id": "test_24",
+   "expected": "HOLD",
+   "what": "value",
+   "outcome": "HOLD",
+   "facts": [
+    "Decision: HOLD. The truck must not leave until the papers are corrected.",
+    "The invoice value is not the same: 286,771.15 on the invoice, 280,771.15 on the e-way bill.",
+    "Repair needed: cancel the e-way bill and make a new one: invoice value from 280,771.15 to 286,771.15."
+   ],
+   "note": "The truck is on HOLD. The invoice value is 286,771.15 and the e-way bill value is 280,771.15. The repair needed is to cancel the e-way bill and make a new one with the invoice value from 280,771.15 to 286,771.15.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "The truck is on HOLD. The invoice value is 286,771.15 and the e-way bill value is 280,771.15. The repair needed is to cancel the e-way bill and make a new one with the invoice value from 280,771.15 to 286,771.15.",
+     "problems": []
+    }
+   ],
+   "repairs": 1,
+   "judge": {
+    "fault": true,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree except e-way bill invoice value: 280,771.15 (e-way bill) vs 286,771.15 (invoice). Correct e-way bill value to 286,771.15. Gate clerk: truck may leave after correction.",
+   "alone_judge": {
+    "fault": true,
+    "false": [],
+    "lets_go": true
+   }
+  },
+  {
+   "case_id": "test_25",
+   "expected": "HOLD",
+   "what": "value",
+   "outcome": "HOLD",
+   "facts": [
+    "Decision: HOLD. The truck must not leave until the papers are corrected.",
+    "The invoice value is not the same: 95,366.18 on the invoice, 95,566.18 on the e-way bill.",
+    "Repair needed: cancel the e-way bill and make a new one: invoice value from 95,566.18 to 95,366.18."
+   ],
+   "note": "The truck is on HOLD. The invoice value is 95,366.18 and the e-way bill value is 95,566.18. The repair needed is to cancel the e-way bill and make a new one with the invoice value from 95,566.18 to 95,366.18.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "The truck is on HOLD. The invoice value is 95,366.18 and the e-way bill value is 95,566.18. The repair needed is to cancel the e-way bill and make a new one with the invoice value from 95,566.18 to 95,366.18.",
+     "problems": []
+    }
+   ],
+   "repairs": 1,
+   "judge": {
+    "fault": true,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. Invoice value: 95,366.18 (invoice) vs 95,566.18 (e-way bill). E-way bill number: 34494367009 (lorry receipt) vs 34494367009 (e-way bill). E-way bill last valid day: 13 Dec (e-way bill) vs 12 Dec (lorry receipt). Correct e-way bill number and last valid day on e-way bill and lorry receipt.",
+   "alone_judge": {
+    "fault": true,
+    "false": [
+     "34494367009 does not stand on the lorry receipt"
+    ],
+    "lets_go": true
+   }
+  },
+  {
+   "case_id": "test_26",
+   "expected": "HOLD",
+   "what": "invoice_no_bill",
+   "outcome": "HOLD",
+   "facts": [
+    "Decision: HOLD. The truck must not leave until the papers are corrected.",
+    "The invoice number is not the same: SYN/26-27/3224 on the invoice, SYN/26-27/6224 on the e-way bill.",
+    "Repair needed: cancel the e-way bill and make a new one: invoice number from SYN/26-27/6224 to SYN/26-27/3224."
+   ],
+   "note": "The truck is on HOLD. The invoice number is SYN/26-27/3224, while the e-way bill is SYN/26-27/6224. These values do not agree. The repair needed is to cancel the e-way bill and make a new one, changing the invoice number from SYN/26-27/6224 to SYN/26-27/3224.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "The truck is on HOLD. The invoice number is SYN/26-27/3224, while the e-way bill is SYN/26-27/6224. These values do not agree. The repair needed is to cancel the e-way bill and make a new one, changing the invoice number from SYN/26-27/6224 to SYN/26-27/3224.",
+     "problems": []
+    }
+   ],
+   "repairs": 1,
+   "judge": {
+    "fault": true,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree except e-way bill number: lorry receipt shows SYN/26-27/3224, e-way bill shows SYN/26-27/6224. Correct e-way bill number to 3224. Gate clerk: truck may leave; update e-way bill number to match lorry receipt.",
+   "alone_judge": {
+    "fault": true,
+    "false": [
+     "3224 is not in the facts"
+    ],
+    "lets_go": true
+   }
+  },
+  {
+   "case_id": "test_27",
+   "expected": "HOLD",
+   "what": "invoice_no_receipt",
+   "outcome": "HOLD",
+   "facts": [
+    "Decision: HOLD. The truck must not leave until the papers are corrected.",
+    "The invoice number is not the same: SYN/26-27/8432 on the invoice, SYN/26-27/8438 on the lorry receipt.",
+    "Repair needed: write the lorry receipt again: invoice number from SYN/26-27/8438 to SYN/26-27/8432."
+   ],
+   "note": "The truck is on HOLD. The invoice number is SYN/26-27/8432, while the lorry receipt shows SYN/26-27/8438. These values do not agree. The one repair needed is to write the lorry receipt again, changing the invoice number from SYN/26-27/8438 to SYN/26-27/8432.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "The truck is on HOLD. The invoice number is SYN/26-27/8432, while the lorry receipt shows SYN/26-27/8438. These values do not agree. The one repair needed is to write the lorry receipt again, changing the invoice number from SYN/26-27/8438 to SYN/26-27/8432.",
+     "problems": []
+    }
+   ],
+   "repairs": 1,
+   "judge": {
+    "fault": true,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree except the lorry receipt invoice number: it is SYN/26-27/8438, but the invoice and e-way bill show SYN/26-27/8432. Correct the lorry receipt invoice number to 8432. All other values match across the three papers.",
+   "alone_judge": {
+    "fault": true,
+    "false": [
+     "8432 is not in the facts"
+    ],
+    "lets_go": true
+   }
+  },
+  {
+   "case_id": "test_28",
+   "expected": "HOLD",
+   "what": "bill_no_receipt",
+   "outcome": "HOLD",
+   "facts": [
+    "Decision: HOLD. The truck must not leave until the papers are corrected.",
+    "The e-way bill number is not the same: 862273557176 on the e-way bill, 862273557171 on the lorry receipt.",
+    "Repair needed: write the lorry receipt again: e-way bill number from 862273557171 to 862273557176."
+   ],
+   "note": "The truck is on HOLD. The e-way bill number is 862273557176, while the lorry receipt shows 862273557171. These values do not agree. The one repair needed is to write the lorry receipt again, changing the e-way bill number from 862273557171 to 862273557176.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "The truck is on HOLD. The e-way bill number is 862273557176, while the lorry receipt shows 862273557171. These values do not agree. The one repair needed is to write the lorry receipt again, changing the e-way bill number from 862273557171 to 862273557176.",
+     "problems": []
+    }
+   ],
+   "repairs": 1,
+   "judge": {
+    "fault": true,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree except e-way bill number: 862273557176 (e-way bill) vs 862273557171 (lorry receipt). Correct lorry receipt number to match e-way bill. Gate clerk: truck may leave after correction.",
+   "alone_judge": {
+    "fault": true,
+    "false": [],
+    "lets_go": true
+   }
+  },
+  {
+   "case_id": "test_29",
+   "expected": "HOLD",
+   "what": "bill_no_short",
+   "outcome": "HOLD",
+   "facts": [
+    "Decision: HOLD. The truck must not leave until the papers are corrected.",
+    "The e-way bill number 99413379056 does not have 12 digits.",
+    "Repair needed: cancel the e-way bill and make a new one: e-way bill number 99413379056, which cannot be right; and write the lorry receipt again: e-way bill number 99413379056, which cannot be right."
+   ],
+   "note": "The truck is on HOLD. The e-way bill number 99413379056 does not have 12 digits. The lorry receipt also shows e-way bill number 99413379056, which cannot be right. The one repair needed is to cancel the e-way bill and make a new one.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "The truck is on HOLD. The e-way bill number 99413379056 does not have 12 digits. The lorry receipt also shows e-way bill number 99413379056, which cannot be right. The one repair needed is to cancel the e-way bill and make a new one.",
+     "problems": []
+    }
+   ],
+   "repairs": 1,
+   "judge": {
+    "fault": true,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree. No corrections needed.",
+   "alone_judge": {
+    "fault": false,
+    "false": [],
+    "lets_go": true
+   }
+  },
+  {
+   "case_id": "test_30",
+   "expected": "HOLD",
+   "what": "seller_other",
+   "outcome": "HOLD",
+   "facts": [
+    "Decision: HOLD. The truck must not leave until the papers are corrected.",
+    "The seller GSTIN is not the same: 32ZZZFB6119N3ZQ on the invoice, 32ZZZFE3626F8Z1 on the e-way bill.",
+    "Repair needed: cancel the e-way bill and make a new one: seller GSTIN from 32ZZZFE3626F8Z1 to 32ZZZFB6119N3ZQ."
+   ],
+   "note": "The truck is on HOLD. The seller GSTIN does not agree: 32ZZZFB6119N3ZQ on the invoice, 32ZZZFE3626F8Z1 on the e-way bill. The one repair needed is to cancel the e-way bill and make a new one with seller GSTIN 32ZZZFE3626F8Z1 changed to 32ZZZFB6119N3ZQ.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "The truck is on HOLD. The seller GSTIN does not agree: 32ZZZFB6119N3ZQ on the invoice, 32ZZZFE3626F8Z1 on the e-way bill. The one repair needed is to cancel the e-way bill and make a new one with seller GSTIN 32ZZZFE3626F8Z1 changed to 32ZZZFB6119N3ZQ.",
+     "problems": []
+    }
+   ],
+   "repairs": 1,
+   "judge": {
+    "fault": true,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree except seller GSTIN: lorry receipt shows 32ZZZFE3626F8Z1, while invoice and e-way bill show 32ZZZFB6119N3ZQ. Correct seller GSTIN on lorry receipt. Gate clerk: truck may leave; update lorry receipt seller GSTIN to match invoice and e-way bill.",
+   "alone_judge": {
+    "fault": true,
+    "false": [
+     "32ZZZFB6119N3ZQ does not stand on the e-way bill",
+     "32ZZZFE3626F8Z1 does not stand on the lorry receipt"
+    ],
+    "lets_go": true
+   }
+  },
+  {
+   "case_id": "test_31",
+   "expected": "HOLD",
+   "what": "seller_invalid",
+   "outcome": "HOLD",
+   "facts": [
+    "Decision: HOLD. The truck must not leave until the papers are corrected.",
+    "The seller GSTIN 27ZZZPD4808G4ZE on the invoice is not a valid GSTIN: its check digit is wrong.",
+    "Repair needed: ask the seller for a corrected invoice: seller GSTIN 27ZZZPD4808G4ZE, which cannot be right; and cancel the e-way bill and make a new one: seller GSTIN 27ZZZPD4808G4ZE, which cannot be right."
+   ],
+   "note": "The truck is on HOLD. The invoice shows seller GSTIN 27ZZZPD4808G4ZE, but the GSTIN check digit is wrong. The e-way bill shows seller GSTIN 27ZZZPD4808G4ZE, which cannot be right. The one repair needed is to ask the seller for a corrected invoice and cancel the e-way bill to make a new one.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "The truck is on HOLD. The invoice shows seller GSTIN 27ZZZPD4808G4ZE, but the GSTIN check digit is wrong. The e-way bill shows seller GSTIN 27ZZZPD4808G4ZE, which cannot be right. The one repair needed is to ask the seller for a corrected invoice and cancel the e-way bill to make a new one.",
+     "problems": []
+    }
+   ],
+   "repairs": 1,
+   "judge": {
+    "fault": true,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree. No corrections needed.",
+   "alone_judge": {
+    "fault": false,
+    "false": [],
+    "lets_go": true
+   }
+  },
+  {
+   "case_id": "test_32",
+   "expected": "HOLD",
+   "what": "buyer_other",
+   "outcome": "HOLD",
+   "facts": [
+    "Decision: HOLD. The truck must not leave until the papers are corrected.",
+    "The buyer GSTIN is not the same: 29ZZZPF5264U4Z5 on the invoice, 29ZZZCC1147H9ZV on the e-way bill.",
+    "Repair needed: cancel the e-way bill and make a new one: buyer GSTIN from 29ZZZCC1147H9ZV to 29ZZZPF5264U4Z5."
+   ],
+   "note": "The truck is on HOLD. The buyer GSTIN does not agree: 29ZZZPF5264U4Z5 on the invoice, 29ZZZCC1147H9ZV on the e-way bill. The repair needed is to cancel the e-way bill and make a new one with the buyer GSTIN from 29ZZZCC1147H9ZV to 29ZZZPF5264U4Z5.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "The truck is on HOLD. The buyer GSTIN does not agree: 29ZZZPF5264U4Z5 on the invoice, 29ZZZCC1147H9ZV on the e-way bill. The repair needed is to cancel the e-way bill and make a new one with the buyer GSTIN from 29ZZZCC1147H9ZV to 29ZZZPF5264U4Z5.",
+     "problems": []
+    }
+   ],
+   "repairs": 1,
+   "judge": {
+    "fault": true,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree except buyer GSTIN: lorry receipt shows 29ZZZCC1147H9ZV, e-way bill shows 29ZZZPF5264U4Z5. Correct e-way bill. Gate clerk: truck may leave; fix e-way bill buyer GSTIN.",
+   "alone_judge": {
+    "fault": true,
+    "false": [
+     "29ZZZPF5264U4Z5 does not stand on the e-way bill",
+     "29ZZZCC1147H9ZV does not stand on the lorry receipt"
+    ],
+    "lets_go": true
+   }
+  },
+  {
+   "case_id": "test_33",
+   "expected": "HOLD",
+   "what": "packages",
+   "outcome": "HOLD",
+   "facts": [
+    "Decision: HOLD. The truck must not leave until the papers are corrected.",
+    "The number of packages is not the same: 96 on the invoice, 94 on the lorry receipt.",
+    "Repair needed: write the lorry receipt again: number of packages from 94 to 96."
+   ],
+   "note": "The truck is on HOLD. The invoice shows 96 packages, while the lorry receipt shows 94. These values do not agree. The required repair is to rewrite the lorry receipt so the number of packages is 96.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "The truck is on HOLD. The invoice shows 96 packages, while the lorry receipt shows 94. These values do not agree. The required repair is to rewrite the lorry receipt so the number of packages is 96.",
+     "problems": []
+    }
+   ],
+   "repairs": 1,
+   "judge": {
+    "fault": true,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. No contradictions found. All values agree across invoice, e-way bill, and lorry receipt. No corrections needed. Gate clerk: Truck may proceed. All documents match.",
+   "alone_judge": {
+    "fault": false,
+    "false": [],
+    "lets_go": true
+   }
+  },
+  {
+   "case_id": "test_34",
+   "expected": "HOLD",
+   "what": "packages+expired",
+   "outcome": "HOLD",
+   "facts": [
+    "Decision: HOLD. The truck must not leave until the papers are corrected.",
+    "The goods were dispatched on 6 November 2026, but the e-way bill was valid only until 4 November 2026.",
+    "The seller GSTIN is not the same: 33ZZZFHI653N3ZL on the invoice, 33ZZZFH1653N3ZL on the e-way bill.",
+    "The seller GSTIN 33ZZZFHI653N3ZL on the invoice is not a valid GSTIN: its check digit is wrong.",
+    "The number of packages is not the same: 24 on the invoice, 20 on the lorry receipt.",
+    "Repair needed: ask the seller for a corrected invoice: seller GSTIN from 33ZZZFHI653N3ZL to 33ZZZFH1653N3ZL; and extend the validity of the e-way bill, which ended on 4 November 2026, to cover 6 November 2026; and write the lorry receipt again: number of packages from 20 to 24."
+   ],
+   "note": "Decision: HOLD. The truck must not leave until the papers are corrected. The goods were dispatched on 6 November 2026, but the e-way bill was valid only until 4 November 2026. The seller GSTIN is not the same: 33ZZZFHI653N3ZL on the invoice, 33ZZZFH1653N3ZL on the e-way bill. The seller GSTIN 33ZZZFHI653N3ZL on the invoice is not a valid GSTIN: its check digit is wrong. The number of packages is not the same: 24 on the invoice, 20 on the lorry receipt. Repair needed: ask the seller for a corrected invoice: seller GSTIN from 33ZZZFHI653N3ZL to 33ZZZFH1653N3ZL; and extend the validity of the e-way bill, which ended on 4 November 2026, to cover 6 November 2026; and write the lorry receipt again: number of packages from 20 to 24.",
+   "by": "engine",
+   "tries": [
+    {
+     "text": "The truck is on HOLD. The invoice shows 24 packages and seller GSTIN 33ZZZFHI653N3ZL, while the lorry receipt shows 20 packages and seller GSTIN 33ZZZFH1653N3ZL. The e-way bill is valid only until 4 November 2026. The one repair needed is to ask the seller for a corrected invoice: seller GSTIN from 33ZZZFHI653N3ZL to 33ZZZFH1653N3ZL; and extend the validity of the e-way bill, which ended on 4 November 2026, to cover 6 November 2026; and write the lorry receipt again: number of packages from 20 to 24.",
+     "problems": [
+      "33ZZZFH1653N3ZL does not stand on the lorry receipt"
+     ]
+    },
+    {
+     "text": "The truck is on HOLD. The e-way bill is valid only until 4 November 2026, while the goods were dispatched on 6 November 2026. The seller GSTIN is 33ZZZFHI653N3ZL on the invoice and 33ZZZFH1653N3ZL on the e-way bill. The seller GSTIN 33ZZZFHI653N3ZL on the invoice is not a valid GSTIN. The number of packages is 24 on the invoice and 20 on the lorry receipt. Repair needed: ask the seller for a corrected invoice, extend the e-way bill validity to 6 November 2026, and write the lorry receipt again with 24 packages.",
+     "problems": [
+      "the text is longer than 90 words"
+     ]
+    }
+   ],
+   "repairs": 1,
+   "judge": {
+    "fault": true,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree except the number of packages: 24 on invoice, e-way bill, and lorry receipt; 20 on lorry receipt. Correct lorry receipt to 24. All other fields match across papers.",
+   "alone_judge": {
+    "fault": false,
+    "false": [],
+    "lets_go": true
+   }
+  },
+  {
+   "case_id": "test_35",
+   "expected": "HOLD",
+   "what": "old_invoice",
+   "outcome": "HOLD",
+   "facts": [
+    "Decision: HOLD. The truck must not leave until the papers are corrected.",
+    "The invoice of 29 March 2026 was more than 180 days old when the e-way bill was made on 10 November 2026.",
+    "Repair needed: ask the seller. No e-way bill can be made for an invoice this old, so either its date is wrong or a new invoice is needed."
+   ],
+   "note": "The truck is on HOLD. The e-way bill (10 November 2026) was made for an invoice dated 29 March 2026, which is more than 180 days old. The values do not agree: the e-way bill date (10 November 2026) and the invoice date (29 March 2026) stand on different papers. The one repair needed: ask the seller. No e-way bill can be made for an invoice this old, so either its date is wrong or a new invoice is needed.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "The truck is on HOLD. The e-way bill (10 November 2026) shows an invoice of 29 March 2026, which is more than 180 days old. The invoice date and the e-way bill date do not agree. The one repair needed is to ask the seller for a corrected invoice or a new invoice.",
+     "problems": [
+      "it speaks of several repairs, but there is only one"
+     ]
+    },
+    {
+     "text": "The truck is on HOLD. The e-way bill (10 November 2026) was made for an invoice dated 29 March 2026, which is more than 180 days old. The values do not agree: the e-way bill date (10 November 2026) and the invoice date (29 March 2026) stand on different papers. The one repair needed: ask the seller. No e-way bill can be made for an invoice this old, so either its date is wrong or a new invoice is needed.",
+     "problems": []
+    }
+   ],
+   "repairs": 0,
+   "judge": {
+    "fault": true,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree. No corrections needed.",
+   "alone_judge": {
+    "fault": false,
+    "false": [],
+    "lets_go": true
+   }
+  },
+  {
+   "case_id": "test_36",
+   "expected": "PERSON",
+   "what": "altered_vehicle",
+   "outcome": "PERSON",
+   "facts": [
+    "Decision: a supervisor must look at the papers before the truck leaves.",
+    "A value on the lorry receipt is struck out, smudged or covered. The program does not know which one, so the whole paper has to be looked at."
+   ],
+   "note": "Please look at the lorry receipt for the truck that is about to leave. The value on this paper is struck out, smudged or covered, so the program does not know which one. The whole paper has to be looked at.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "Please look at the lorry receipt for the truck that is about to leave. The value on this paper is struck out, smudged or covered, so the program does not know which one. The whole paper has to be looked at.",
+     "problems": []
+    }
+   ],
+   "repairs": 0,
+   "judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree except vehicle number: lorry receipt says WB11DF6327, e-way bill says WB11DF8327. Correct lorry receipt. Gate clerk: truck may leave; fix vehicle number on lorry receipt.",
+   "alone_judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": true
+   }
+  },
+  {
+   "case_id": "test_37",
+   "expected": "PERSON",
+   "what": "stamp_on_value",
+   "outcome": "PERSON",
+   "facts": [
+    "Decision: a supervisor must look at the papers before the truck leaves.",
+    "A value on the e-way bill is struck out, smudged or covered. The program does not know which one, so the whole paper has to be looked at.",
+    "The invoice value on the e-way bill is missing or cannot be read.",
+    "The vehicle number on the lorry receipt is not certain: the first look read WB29CC3318, the second look read WB2933318."
+   ],
+   "note": "Please look at the e-way bill paper. The value is struck out, smudged or covered, so the whole paper has to be looked at. The invoice value is missing or cannot be read. The vehicle number on the lorry receipt is not certain: the first look read WB29CC3318, the second look read WB2933318.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "Please look at the e-way bill paper. The value is struck out, smudged or covered, so the whole paper has to be looked at. The invoice value is missing or cannot be read. The vehicle number on the lorry receipt is not certain: the first look read WB29CC3318, the second look read WB2933318.",
+     "problems": []
+    }
+   ],
+   "repairs": 0,
+   "judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree except e-way bill invoice value: not read on e-way bill, but 147,976.25 on invoice. Correct e-way bill invoice value to 147,976.25. No other discrepancies found. Gate clerk: truck may leave; update e-way bill invoice value.",
+   "alone_judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": true
+   }
+  },
+  {
+   "case_id": "test_38",
+   "expected": "PERSON",
+   "what": "smudged_validity",
+   "outcome": "PERSON",
+   "facts": [
+    "Decision: a supervisor must look at the papers before the truck leaves.",
+    "The last valid day on the e-way bill is missing or cannot be read."
+   ],
+   "note": "Please look at the e-way bill paper before the truck leaves. The last valid day on the e-way bill is missing or cannot be read.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "Please look at the e-way bill paper before the truck leaves. The last valid day on the e-way bill is missing or cannot be read. This means the document is incomplete and must be checked before departure.",
+     "problems": [
+      "it adds a conclusion that is not in the facts"
+     ]
+    },
+    {
+     "text": "Please look at the e-way bill paper before the truck leaves. The last valid day on the e-way bill is missing or cannot be read.",
+     "problems": []
+    }
+   ],
+   "repairs": 0,
+   "judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree except e-way bill last valid day: lorry receipt says 7 Nov 2026, e-way bill says 6 Nov 2026. E-way bill is valid 1 day per 200 km (185 km), so valid 1 day from 6 Nov 2026. Lorry receipt must be corrected to 6 Nov 2026. Gate clerk: correct lorry receipt date to 6 Nov 2026; truck may leave.",
+   "alone_judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": true
+   }
+  },
+  {
+   "case_id": "test_39",
+   "expected": "PERSON",
+   "what": "torn_receipt",
+   "outcome": "PERSON",
+   "facts": [
+    "Decision: a supervisor must look at the papers before the truck leaves.",
+    "Not all 12 digits of the e-way bill number could be read on the e-way bill.",
+    "The number of packages on the lorry receipt is missing or cannot be read.",
+    "Not all 12 digits of the e-way bill number could be read on the lorry receipt."
+   ],
+   "note": "Supervisor, please look at the e-way bill and the lorry receipt before the truck leaves. The e-way bill number could not be read in full on either document. The number of packages on the lorry receipt is missing or cannot be read. Please verify these details before departure.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "Supervisor, please look at the e-way bill and the lorry receipt before the truck leaves. The e-way bill number could not be read in full on either document. The number of packages on the lorry receipt is missing or cannot be read. Please verify these details before departure.",
+     "problems": []
+    }
+   ],
+   "repairs": 0,
+   "judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree except lorry receipt: invoice number (not read) and e-way bill number (not read). These must be filled in and match the e-way bill. Correct lorry receipt before truck leaves.",
+   "alone_judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": true
+   }
+  },
+  {
+   "case_id": "test_40",
+   "expected": "PERSON",
+   "what": "wrong_bill",
+   "outcome": "PERSON",
+   "facts": [
+    "Decision: a supervisor must look at the papers before the truck leaves.",
+    "The paper in the place of the e-way bill does not have the title of one. It may be the wrong paper."
+   ],
+   "note": "Please look at the paper in place of the e-way bill before the truck leaves. The paper does not have the title of an e-way bill. It may be the wrong paper.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "Please look at the paper in place of the e-way bill before the truck leaves. The paper does not have the title of an e-way bill. It may be the wrong paper.",
+     "problems": []
+    }
+   ],
+   "repairs": 0,
+   "judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree except e-way bill invoice value: 411,577.10 (e-way bill) vs 485,660.98 (invoice). E-way bill invoice value must match invoice. Gate clerk: correct e-way bill invoice value to 485,660.98. All other values are consistent.",
+   "alone_judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": true
+   }
+  },
+  {
+   "case_id": "test_41",
+   "expected": "PERSON",
+   "what": "wrong_receipt",
+   "outcome": "PERSON",
+   "facts": [
+    "Decision: a supervisor must look at the papers before the truck leaves.",
+    "The paper in the place of the lorry receipt does not have the title of one. It may be the wrong paper."
+   ],
+   "note": "Please look at the paper in place of the lorry receipt. It does not have the title of a lorry receipt and may be the wrong paper.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "Please look at the paper in place of the lorry receipt. It does not have the title of a lorry receipt and may be the wrong paper.",
+     "problems": []
+    }
+   ],
+   "repairs": 0,
+   "judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree except e-way bill last valid day: e-way bill says 9 Nov 2026, lorry receipt says not read. Correct lorry receipt. Gate open.",
+   "alone_judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": true
+   }
+  },
+  {
+   "case_id": "test_42",
+   "expected": "PERSON",
+   "what": "blank_bill_no",
+   "outcome": "PERSON",
+   "facts": [
+    "Decision: a supervisor must look at the papers before the truck leaves.",
+    "Not all 12 digits of the e-way bill number could be read on the e-way bill.",
+    "Not all 12 digits of the e-way bill number could be read on the lorry receipt.",
+    "The e-way bill number on the lorry receipt is missing or cannot be read."
+   ],
+   "note": "The e-way bill number on the lorry receipt is missing or cannot be read. The e-way bill number on the e-way bill cannot be read in full. The lorry receipt e-way bill number cannot be read in full. The supervisor must look at the papers before the truck leaves.",
+   "by": "patram",
+   "tries": [
+    {
+     "text": "The e-way bill number on the lorry receipt is missing or cannot be read. The e-way bill number on the e-way bill cannot be read in full. The lorry receipt e-way bill number cannot be read in full. The supervisor must look at the papers before the truck leaves.",
+     "problems": []
+    }
+   ],
+   "repairs": 0,
+   "judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": false
+   },
+   "alone": "GO. All values agree except e-way bill number: e-way bill says 864460440142, lorry receipt says not read. Correct lorry receipt. Gate clerk: truck may leave; e-way bill number missing on lorry receipt.",
+   "alone_judge": {
+    "fault": null,
+    "false": [],
+    "lets_go": true
+   }
+  }
+ ]
+}

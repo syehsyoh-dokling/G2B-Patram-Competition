@@ -1,0 +1,43 @@
+case_id,decision,why
+five_01,Passes every check,
+five_02,Passes every check,
+five_03,Passes every check,
+five_04,Passes every check,
+five_05,Passes every check,
+five_06,Passes every check,
+five_07,Passes every check,
+five_08,Passes every check,
+five_09,Passes every check,
+five_10,Passes every check,
+five_11,Does not pass,Same seller GSTIN on invoice and e-way bill
+five_12,Marked for human review,All 15 characters of the seller GSTIN were read on the e-way bill
+five_13,Passes every check,
+five_14,Passes every check,
+five_15,Passes every check,
+five_16,Passes every check,
+five_17,Does not pass,Same vehicle on e-way bill and lorry receipt
+five_18,Does not pass,Same vehicle on e-way bill and lorry receipt
+five_19,Does not pass,Same vehicle on e-way bill and lorry receipt
+five_20,Does not pass,Dispatched on or before the last valid day
+five_21,Does not pass,Dispatched on or before the last valid day
+five_22,Does not pass,Validity fits the distance
+five_23,Does not pass,Not dispatched before the e-way bill was made
+five_24,Does not pass,Same value on invoice and e-way bill
+five_25,Does not pass,Same value on invoice and e-way bill
+five_26,Does not pass,Same invoice number on invoice and e-way bill
+five_27,Does not pass,Same invoice number on invoice and lorry receipt
+five_28,Does not pass,Same e-way bill number on the lorry receipt
+five_29,Does not pass,E-way bill number has 12 digits
+five_30,Does not pass,Same seller GSTIN on invoice and e-way bill · Same buyer GSTIN on invoice and e-way bill
+five_31,Does not pass,Seller GSTIN has a right check digit
+five_32,Does not pass,Same buyer GSTIN on invoice and e-way bill
+five_33,Does not pass,Same number of packages on invoice and lorry receipt
+five_34,Does not pass,Dispatched on or before the last valid day · Same number of packages on invoice and lorry receipt
+five_35,Does not pass,Invoice not older than 180 days when the bill was made
+five_36,Marked for human review,A value on the lorry receipt is struck out, smudged or covered
+five_37,Marked for human review,A value on the e-way bill is struck out, smudged or covered
+five_38,Marked for human review,Reading that counts: valid until on the e-way bill missing
+five_39,Marked for human review,Reading that counts: bill number on the e-way bill missing
+five_40,Marked for human review,Reading that counts: vehicle number on the e-way bill missing
+five_41,Marked for human review,Reading that counts: bill number on the e-way bill missing
+five_42,Marked for human review,Reading that counts: bill number on the e-way bill missing

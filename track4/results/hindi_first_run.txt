@@ -1,0 +1,155 @@
+hi_001 clean  check supplier_name right | read कावेरी अनाज भंडार | other कावेरी अनाज भंडार | seen_once
+hi_003 clean  check supplier_name gold नर्मदा सप्लायर्स | read आशा जनरल स्टोर, जयपुर | other आशा जनरल स्ट�
+hi_003 clean  check supplier_gstin right | read 27ZZZFK6448B4ZO | other None | same_gstin
+hi_003 clean  check buyer_gstin gold 27ZZZPN4927N9ZA | read 27ZZZFK6448B4ZO | other None | same_gstin
+hi_003 clean  check invoice_date gold 2026-08-25 | read 2024-06-24 | other 2026-08-25 | two_looks
+hi_003 clean  check taxable_value gold 77298.9 | read 61926.9 | other 77288.9 | two_looks
+hi_003 clean  check cgst gold 6956.9 | read 4946.9 | other 6956.9 | two_looks
+hi_003 clean  check sgst gold 6956.9 | read 4946.9 | other 6956.9 | two_looks
+hi_003 clean  check igst right | read 0.0 | other None | total_sum
+hi_003 clean  check round_off right | read 0.3 | other None | total_sum
+hi_003 clean  check grand_total gold 91213.0 | read 92273.0 | other 99293.0 | two_looks
+hi_004 clean  check supplier_name gold अन्नपूर्णा थोक विक्रेता | read नया बाजार, पटना | other नया बाजार, प
+hi_004 clean  check taxable_value right | read 142529.81 | other None | seen_once
+hi_004 clean  check cgst right | read 0.0 | other None | seen_once
+hi_004 clean  check sgst right | read 0.0 | other None | seen_once
+hi_004 clean  check igst gold 25655.37 | read 0.0 | other None | seen_once
+hi_004 clean  check round_off right | read -0.18 | other None | seen_once
+hi_004 clean  unread grand_total gold None | read None | other None | not_read
+hi_005 phone  check buyer_gstin right | read 33ZZZPH8424Y2Z8 | other 33ZZZPY5363V7ZS | two_looks
+hi_007 phone  check supplier_name right | read शारदा किराना भंडार | other आशा जनरल स्टोर, जयपुर | two_looks
+hi_007 phone  SILENT supplier_gstin gold 27ZZZCT4190M7Z0 | read 27ZZZPA0231E5ZT | other None | None
+hi_007 phone  SILENT buyer_gstin gold 27ZZZPA0231E5ZT | read 27ZZZCT4190M7Z0 | other None | None
+hi_008 phone  check invoice_date right | read 2026-07-10 | other 2026-09-10 | two_looks
+hi_008 phone  check taxable_value gold 46957.16 | read 8949.94 | other 49950.16 | two_looks
+hi_008 phone  check cgst right | read 0.0 | other None | total_sum
+hi_008 phone  check sgst right | read 0.0 | other None | total_sum
+hi_008 phone  check igst gold 2347.86 | read 0.0 | other 2347.86 | two_looks
+hi_008 phone  check round_off right | read -0.02 | other None | total_sum
+hi_008 phone  check grand_total gold 49305.0 | read 89304.0 | other 49305.0 | two_looks
+hi_008 phone  check place_of_supply gold 08 | read 04 | other 08 | two_looks
+hi_011 skew  check supplier_gstin gold 27ZZZFD5662W2ZF | read 27ZZZPC7453E4Z6 | other None | same_gstin
+hi_011 skew  check buyer_gstin right | read 27ZZZPC7453E4Z6 | other None | same_gstin
+hi_011 skew  check place_of_supply right | read 27 | other None | seen_once
+hi_012 skew  check supplier_name gold शारदा किराना भंडार | read नया बाजार, पटना | other नया बाजार, पटना | seen
+hi_012 skew  check taxable_value right | read 27602.87 | other None | items_sum
+hi_013 blur  check taxable_value gold 131711.36 | read 83289.36 | other 131099.36 | two_looks
+hi_013 blur  check cgst gold 11854.02 | read 9824.02 | other 11844.02 | two_looks
+hi_013 blur  check sgst gold 11854.02 | read 9824.02 | other 11844.02 | two_looks
+hi_013 blur  check igst right | read 0.0 | other None | total_sum
+hi_013 blur  check round_off gold -0.4 | read 0.0 | other -0.4 | two_looks
+hi_013 blur  check grand_total gold 155419.0 | read 94489.0 | other 155499.0 | two_looks
+hi_016 blur  check supplier_name gold अन्नपूर्णा थोक विक्रेता | read नया बाजार, पटना | other नया बाजार, प�
+hi_016 blur  check taxable_value right | read 43105.92 | other None | line_math
+hi_017 photocopy  check supplier_gstin gold 08ZZZFJ0882M7Z5 | read 08ZZZFW7809N4ZO | other 08ZZZFJ0882M7Z5 | two_looks
+hi_017 photocopy  SILENT buyer_gstin gold 08ZZZFW7809N4ZO | read 08ZZZFJ0882M7Z5 | other None | None
+hi_018 photocopy  check invoice_date right | read 2026-10-22 | other None | seen_once
+hi_018 photocopy  check taxable_value gold 57758.47 | read 4946.86 | other 491946.89 | two_looks
+hi_018 photocopy  check cgst gold 10396.52 | read 803.84 | other 80384.42 | two_looks
+hi_018 photocopy  check sgst gold 10396.52 | read 803.84 | other 80384.42 | two_looks
+hi_018 photocopy  check igst right | read 0.0 | other None | total_sum
+hi_018 photocopy  check round_off gold 0.49 | read 0.88 | other 0.89 | two_looks
+hi_018 photocopy  check grand_total gold 78552.0 | read 9642.0 | other 96442.0 | two_looks
+hi_019 photocopy  check supplier_gstin gold 33ZZZCX0331D3Z7 | read 333333333333 | other None | same_gstin
+hi_019 photocopy  check buyer_gstin gold 33ZZZCX0393K2ZF | read 333333333333 | other None | same_gstin
+hi_020 photocopy  check supplier_name right | read शारदा किराना भंडार | other नया बाजार, पटना | two_looks
+hi_020 photocopy  check supplier_gstin gold 08ZZZFS3574V3ZF | read 27ZZZCL4245H7ZN | other 08ZZZFS3574V3ZF | two_looks
+hi_020 photocopy  check buyer_gstin gold 27ZZZCL4245H7ZN | read 08ZZZFS3574V3ZF | other 27ZZZCL4245H7ZN | two_looks
+hi_020 photocopy  check taxable_value right | read 37587.41 | other None | items_sum
+hi_020 photocopy  check igst gold 1879.37 | read 0.0 | other 1879.37 | two_looks
+hi_020 photocopy  check grand_total right | read 39467.0 | other None | total_sum
+hi_020 photocopy  check place_of_supply right | read 27 | other None | seen_once
+hi_021 clean  check grand_total right | read 36446.0 | other None | total_sum
+hi_023 clean  check supplier_name right | read विंध्य मसाला उद्योग | other विध्य मसाला उद्योग | two_looks
+hi_023 clean  check invoice_date gold 2026-04-25 | read 2024-04-24 | other 2026-04-25 | two_looks
+hi_023 clean  check taxable_value gold 31331.3 | read 3083.3 | other 31331.3 | two_looks
+hi_023 clean  check cgst gold 783.29 | read 163.28 | other 763.29 | two_looks
+hi_023 clean  check sgst gold 783.28 | read 163.26 | other 763.28 | two_looks
+hi_023 clean  check igst gold 0.0 | read 0.93 | other 0.0 | two_looks
+hi_023 clean  check round_off gold 0.13 | read 0.93 | other None | total_sum
+hi_023 clean  check grand_total gold 32898.0 | read 3296.0 | other 32888.0 | two_looks
+hi_024 clean  check igst right | read 67.19 | other None | rate_illegal
+hi_026 phone  check taxable_value right | read 616.87 | other None | seen_once
+hi_026 phone  check cgst right | read 15.42 | other None | seen_once
+hi_026 phone  check sgst right | read 15.42 | other None | seen_once
+hi_026 phone  check igst right | read 0.0 | other None | seen_once
+hi_026 phone  check round_off right | read 0.29 | other None | seen_once
+hi_026 phone  unread grand_total gold None | read None | other None | not_read
+hi_027 phone  check supplier_name gold विंध्य मसाला उद्योग | read विध्य मसाला उद्योग | other विध्य मसाला
+hi_028 phone  check supplier_name gold कावेरी अनाज भंडार | read कार बीजक कावेरी अनाज भंडार | other नया बा�
+hi_028 phone  check taxable_value gold 24832.96 | read 28332.94 | other 28632.96 | two_looks
+hi_028 phone  check cgst gold 0.0 | read 1416.64 | other 0.0 | two_looks
+hi_028 phone  check sgst gold 0.0 | read 1416.64 | other 0.0 | two_looks
+hi_028 phone  check igst gold 1241.65 | read 1416.64 | other 8289.44 | two_looks
+hi_028 phone  check round_off right | read 0.39 | other None | total_sum
+hi_028 phone  check grand_total gold 26075.0 | read 28364.0 | other 28064.0 | two_looks
+hi_029 skew  check invoice_number right | read SYN/26-27/847 | other 27ZZZPL6947R2Z3 | two_looks
+hi_030 skew  check taxable_value right | read 37991.09 | other None | line_math
+hi_031 skew  check grand_total right | read 8386.0 | other None | total_sum
+hi_032 skew  check taxable_value right | read 277471.15 | other None | items_sum
+hi_033 blur  check invoice_date gold 2026-03-28 | read 2026-03-26 | other 2026-03-28 | two_looks
+hi_033 blur  check taxable_value gold 20292.77 | read 2922.06 | other 20292.77 | two_looks
+hi_033 blur  check cgst gold 507.32 | read 40.32 | other 507.32 | two_looks
+hi_033 blur  check sgst gold 507.32 | read 40.32 | other 507.32 | two_looks
+hi_033 blur  check igst right | read 0.0 | other None | total_sum
+hi_033 blur  check round_off gold -0.41 | read 0.0 | other -0.41 | two_looks
+hi_033 blur  check grand_total gold 21307.0 | read 3019.0 | other 21307.0 | two_looks
+hi_034 blur  check supplier_gstin right | read 27ZZZPR3173C9Z4 | other None | gstin_digit
+hi_035 blur  check supplier_name gold अन्नपूर्णा थोक विक्रेता | read आशा जनरल स्टोर, जयपुर | other आशा ज�
+hi_036 blur  check supplier_name gold अन्नपूर्णा थोक विक्रेता | read नया बाजार, पटना | other नया बाजार, प�
+hi_036 blur  check grand_total right | read 407.0 | other None | total_sum
+hi_037 photocopy  check supplier_name gold नर्मदा सप्लायर्स | read मोहन किराना, इंदौर | other मोहन किराना, इ
+hi_038 photocopy  check invoice_date gold 2026-06-28 | read 2024-08-26 | other 2026-08-26 | two_looks
+hi_038 photocopy  check taxable_value gold 23923.81 | read 23922.69 | other None | items_sum
+hi_038 photocopy  check cgst gold 598.1 | read 486.8 | other None | rate_illegal
+hi_038 photocopy  SILENT sgst gold 598.09 | read 486.08 | other None | None
+hi_038 photocopy  check grand_total gold 25120.0 | read 24920.0 | other None | total_sum
+hi_039 photocopy  check supplier_name gold गणेश ट्रेडर्स | read गणेश ट्रेड्स | other आशा जनरल स्टोर, जयपुर | t
+hi_040 photocopy  check taxable_value right | read 33580.13 | other None | line_math
+
+====================================================================================================
+hindi: 40 of 40 pages, 12 register fields each
+system      right  accepted  right of accepted  silent    95% interval  bills with one  touch/bill  95% interval  no touch
+alone       76.7%     99.2%              77.3%   22.5%   16.5% - 29.0%              28        0.10    0.00 - 0.28     95.0%
+bills       86.2%     78.3%              98.9%    0.8%     0.0% - 1.9%               3        2.60    1.75 - 3.48     20.0%
+alone: a wrong value got through on 28 of 40 bills (exact 95% interval 53.5% - 83.4%)
+bills: a wrong value got through on 3 of 40 bills (exact 95% interval 1.6% - 20.4%)
+bills with a printed error or an unreadable part: 13 of 13 stopped for a person; correct bills: 8 of 27 went through without a person
+
+field              alone: right  silent    bills: right  silent  to person
+supplier_name             57.5%   40.0%           75.0%    0.0%      35.0%
+supplier_gstin            55.0%   42.5%           87.5%    2.5%      15.0%
+buyer_gstin               62.5%   37.5%           87.5%    5.0%      12.5%
+invoice_number           100.0%    0.0%          100.0%    0.0%       2.5%
+invoice_date              90.0%   10.0%           90.0%    0.0%      15.0%
+place_of_supply           97.5%    2.5%           97.5%    0.0%       7.5%
+taxable_value             80.0%   20.0%           80.0%    0.0%      40.0%
+cgst                      72.5%   27.5%           82.5%    0.0%      25.0%
+sgst                      77.5%   22.5%           82.5%    2.5%      22.5%
+igst                      72.5%   27.5%           87.5%    0.0%      27.5%
+round_off                 80.0%   20.0%           90.0%    0.0%      22.5%
+grand_total               75.0%   20.0%           75.0%    0.0%      35.0%
+
+pages                      n  alone silent  bills silent  touch/bill
+layout=print              10         18.3%          0.8%        1.90
+layout=two                10          9.2%          0.8%        1.90
+layout=book               10         29.2%          1.7%        2.80
+layout=slip               10         33.3%          0.0%        3.80
+condition=clean            8         18.8%          0.0%        3.50
+condition=phone            8         19.8%          2.1%        3.00
+condition=skew             8         21.9%          0.0%        1.12
+condition=blur             8         22.9%          0.0%        2.38
+condition=photocopy        8         29.2%          2.1%        3.00
+digits=latin              32         15.4%          0.8%        1.47
+digits=devanagari          8         51.0%          1.0%        7.12
+
+Work per 100 bills (assumed seconds per action, low - middle - high): typing 93 - 160 - 233 min, with the app 35 - 62 - 111 min
+  saved: middle 61.0%, worst case for the app -19.0%, best 84.8%; per bill 1.05 fields to confirm, 1.55 to correct, item rows on 0.12
+Register (app, doubtful fields and item rows set right by a person): 29 of 32 bills entirely right (5 had item rows that give no split by rate; 6 faulty bills left out); 58 of 64 month x rat
+Register (Patram alone, only empty fields filled in): 11 of 32 bills entirely right (7 had item rows that give no split by rate; 6 faulty bills left out); 52 of 88 month x rate totals right;
+Patram calls per bill 5.20 {4: 17, 5: 8, 6: 5, 7: 10}; hosted API seconds per bill (median) 14.4
+Text Patram writes per bill: 1496 characters
+  (API seconds include the network and a shared server. They are not the speed or cost of a self-hosted model.)
+
+GPU speed and cost: bench_T4.json
+written: track4\results\track4_version4.json

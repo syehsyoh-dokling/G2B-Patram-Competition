@@ -1,0 +1,302 @@
+{
+ "new_002": {
+  "seconds": 7.43,
+  "calls": 4.18,
+  "questions": 3
+ },
+ "new_001": {
+  "seconds": 17.22,
+  "calls": 7.87,
+  "questions": 6
+ },
+ "new_004": {
+  "seconds": 4.72,
+  "calls": 3.43,
+  "questions": 3
+ },
+ "new_003": {
+  "seconds": 26.79,
+  "calls": 8.3,
+  "questions": 9
+ },
+ "new_005": {
+  "seconds": 13.97,
+  "calls": 9.35,
+  "questions": 6
+ },
+ "new_006": {
+  "seconds": 5.62,
+  "calls": 5.13,
+  "questions": 3
+ },
+ "new_008": {
+  "seconds": 22.77,
+  "calls": 17.43,
+  "questions": 7
+ },
+ "new_007": {
+  "seconds": 27.1,
+  "calls": 17.79,
+  "questions": 6
+ },
+ "new_009": {
+  "seconds": 14.45,
+  "calls": 7.47,
+  "questions": 6
+ },
+ "new_010": {
+  "seconds": 15.6,
+  "calls": 8.27,
+  "questions": 6
+ },
+ "new_011": {
+  "seconds": 5.1,
+  "calls": 3.88,
+  "questions": 3
+ },
+ "new_012": {
+  "seconds": 13.06,
+  "calls": 4.42,
+  "questions": 4
+ },
+ "new_013": {
+  "seconds": 18.85,
+  "calls": 6.87,
+  "questions": 6
+ },
+ "new_014": {
+  "seconds": 11.35,
+  "calls": 6.85,
+  "questions": 5
+ },
+ "new_015": {
+  "seconds": 4.86,
+  "calls": 3.59,
+  "questions": 3
+ },
+ "new_017": {
+  "seconds": 11.16,
+  "calls": 5.11,
+  "questions": 4
+ },
+ "new_018": {
+  "seconds": 4.88,
+  "calls": 3.42,
+  "questions": 3
+ },
+ "new_016": {
+  "seconds": 20.76,
+  "calls": 6.74,
+  "questions": 6
+ },
+ "new_020": {
+  "seconds": 8.18,
+  "calls": 4.74,
+  "questions": 3
+ },
+ "new_019": {
+  "seconds": 10.96,
+  "calls": 4.66,
+  "questions": 4
+ },
+ "new_022": {
+  "seconds": 8.96,
+  "calls": 6.75,
+  "questions": 3
+ },
+ "new_023": {
+  "seconds": 5.7,
+  "calls": 7.79,
+  "questions": 3
+ },
+ "new_024": {
+  "seconds": 6.26,
+  "calls": 5.83,
+  "questions": 4
+ },
+ "new_021": {
+  "seconds": 23.95,
+  "calls": 10.03,
+  "questions": 7
+ },
+ "new_025": {
+  "seconds": 5.6,
+  "calls": 3.65,
+  "questions": 3
+ },
+ "new_026": {
+  "seconds": 7.32,
+  "calls": 4.05,
+  "questions": 3
+ },
+ "new_027": {
+  "seconds": 8.29,
+  "calls": 4.35,
+  "questions": 3
+ },
+ "new_028": {
+  "seconds": 8.03,
+  "calls": 3.6,
+  "questions": 3
+ },
+ "new_030": {
+  "seconds": 8.34,
+  "calls": 4.16,
+  "questions": 3
+ },
+ "new_031": {
+  "seconds": 5.01,
+  "calls": 3.56,
+  "questions": 3
+ },
+ "new_029": {
+  "seconds": 24.0,
+  "calls": 6.51,
+  "questions": 6
+ },
+ "new_033": {
+  "seconds": 5.21,
+  "calls": 3.99,
+  "questions": 3
+ },
+ "new_032": {
+  "seconds": 14.06,
+  "calls": 6.73,
+  "questions": 5
+ },
+ "new_034": {
+  "seconds": 5.64,
+  "calls": 4.6,
+  "questions": 3
+ },
+ "new_035": {
+  "seconds": 19.0,
+  "calls": 7.63,
+  "questions": 6
+ },
+ "new_036": {
+  "seconds": 21.64,
+  "calls": 11.07,
+  "questions": 7
+ },
+ "new_037": {
+  "seconds": 18.98,
+  "calls": 16.92,
+  "questions": 6
+ },
+ "new_039": {
+  "seconds": 13.06,
+  "calls": 9.48,
+  "questions": 7
+ },
+ "new_038": {
+  "seconds": 25.79,
+  "calls": 22.15,
+  "questions": 7
+ },
+ "new_040": {
+  "seconds": 3.8,
+  "calls": 5.58,
+  "questions": 3
+ },
+ "new_041": {
+  "seconds": 7.28,
+  "calls": 4.16,
+  "questions": 3
+ },
+ "new_042": {
+  "seconds": 13.31,
+  "calls": 4.72,
+  "questions": 4
+ },
+ "new_044": {
+  "seconds": 4.99,
+  "calls": 3.76,
+  "questions": 3
+ },
+ "new_043": {
+  "seconds": 29.71,
+  "calls": 10.8,
+  "questions": 9
+ },
+ "new_045": {
+  "seconds": 16.38,
+  "calls": 6.79,
+  "questions": 7
+ },
+ "new_046": {
+  "seconds": 4.86,
+  "calls": 3.57,
+  "questions": 3
+ },
+ "new_048": {
+  "seconds": 8.47,
+  "calls": 4.5,
+  "questions": 3
+ },
+ "new_047": {
+  "seconds": 13.46,
+  "calls": 5.17,
+  "questions": 4
+ },
+ "new_049": {
+  "seconds": 5.14,
+  "calls": 4.54,
+  "questions": 3
+ },
+ "new_050": {
+  "seconds": 9.84,
+  "calls": 7.83,
+  "questions": 3
+ },
+ "new_052": {
+  "seconds": 6.65,
+  "calls": 6.71,
+  "questions": 3
+ },
+ "new_051": {
+  "seconds": 24.01,
+  "calls": 9.25,
+  "questions": 7
+ },
+ "new_053": {
+  "seconds": 12.77,
+  "calls": 7.17,
+  "questions": 6
+ },
+ "new_055": {
+  "seconds": 7.66,
+  "calls": 3.9,
+  "questions": 3
+ },
+ "new_054": {
+  "seconds": 18.84,
+  "calls": 6.66,
+  "questions": 6
+ },
+ "new_057": {
+  "seconds": 7.68,
+  "calls": 4.78,
+  "questions": 4
+ },
+ "new_056": {
+  "seconds": 18.99,
+  "calls": 8.48,
+  "questions": 7
+ },
+ "new_059": {
+  "seconds": 7.94,
+  "calls": 4.59,
+  "questions": 3
+ },
+ "new_058": {
+  "seconds": 16.1,
+  "calls": 5.43,
+  "questions": 5
+ },
+ "new_060": {
+  "seconds": 8.46,
+  "calls": 6.2,
+  "questions": 4
+ }
+}

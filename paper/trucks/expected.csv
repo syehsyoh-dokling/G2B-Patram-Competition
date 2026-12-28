@@ -1,0 +1,11 @@
+case_id,expected,what,invoice_scan,eway_bill_scan,lorry_receipt_scan,handwritten_receipt
+trucks_01,GO,clean papers,clean,clean,clean,False
+trucks_02,GO,last_valid_day,clean,clean,clean,False
+trucks_03,GO,exact_200,clean,clean,clean,True
+trucks_04,GO,harmless_stamp,clean,clean,clean,False
+trucks_05,GO,clean papers,clean,clean,clean,False
+trucks_06,HOLD,vehicle_digit,clean,clean,clean,False
+trucks_07,HOLD,expired,clean,clean,clean,False
+trucks_08,HOLD,value,clean,clean,clean,False
+trucks_09,PERSON,altered_vehicle,clean,clean,clean,False
+trucks_10,PERSON,blank_bill_no,clean,clean,clean,True

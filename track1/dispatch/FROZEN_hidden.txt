@@ -1,0 +1,8 @@
+Set hidden: the 48 clean trucks of set six, each with one value covered, scribbled out or replaced.
+Written on 26 December 2026, 16:29 WIB, before any of these papers was read. workflow4.json is unchanged since FROZEN_seven.txt.
+ff35faa5873638294c82808e0a5dffdf46cfb8be044008533c0e16642aebfb77 *track1/dispatch/workflow4.json
+36343b97cfecbaec6495669bab70523f6e6acf3b277b6f71d5563b9f81def9b0 *track1/dispatch/run_cases.py
+4f42f26c824ada6fc49ebd7991c10a6992607ff0317b53a9250adbbe804fa260 *track1/dispatch/make_hidden.py
+f1f0ea9ad6b7f13e402f1f343c35281fb600b4e3b4c63159c85128ea4f8a7b14 *track1/dispatch/hidden/expected.csv
+184723e18f2b4230bfaec13b7366c8a5f9b5b0caca985d09487fc84a815fe88f *track1/dispatch/hidden/cases.jsonl
+After the reading, make_hidden.py was changed in two points: it counts the answer "a value is altered" at the second look, where it is asked, and it no longer keeps PDFs. Papers, answers and decisions are the same.

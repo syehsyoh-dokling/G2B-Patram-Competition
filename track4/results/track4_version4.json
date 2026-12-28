@@ -1,0 +1,1342 @@
+{
+ "work_seconds_assumed": {
+  "type_field": [
+   4,
+   7,
+   10
+  ],
+  "open_bill": [
+   8,
+   12,
+   20
+  ],
+  "photo": [
+   5,
+   8,
+   15
+  ],
+  "glance": [
+   3,
+   6,
+   12
+  ],
+  "confirm": [
+   2,
+   4,
+   7
+  ],
+  "fix": [
+   6,
+   10,
+   16
+  ],
+  "rows": [
+   15,
+   30,
+   60
+  ]
+ },
+ "sets": {
+  "hindi": {
+   "pages": 40,
+   "pages_planned": 40,
+   "calls_per_page": 5.2,
+   "calls": {
+    "4": 17,
+    "5": 8,
+    "6": 5,
+    "7": 10
+   },
+   "api_seconds_p50": 14.3875,
+   "answer_characters": 1496.375,
+   "systems": {
+    "alone": {
+     "pages": 40,
+     "fields": 480,
+     "right": 0.7666666666666667,
+     "accepted": 0.9916666666666667,
+     "right_of_accepted": 0.773109243697479,
+     "silent": 0.225,
+     "silent_count": 108,
+     "silent_95": [
+      0.16458333333333333,
+      0.28958333333333336
+     ],
+     "pages_with_silent": 28,
+     "pages_with_silent_95": [
+      0.534683714745877,
+      0.8343727956067637
+     ],
+     "touch": 0.1,
+     "touch_95": [
+      0.0,
+      0.275
+     ],
+     "pages_without_touch": 0.95
+    },
+    "bills": {
+     "pages": 40,
+     "fields": 480,
+     "right": 0.8625,
+     "accepted": 0.7833333333333333,
+     "right_of_accepted": 0.9893617021276596,
+     "silent": 0.008333333333333333,
+     "silent_count": 4,
+     "silent_95": [
+      0.0,
+      0.01875
+     ],
+     "pages_with_silent": 3,
+     "pages_with_silent_95": [
+      0.015742179851041982,
+      0.20386474873289817
+     ],
+     "touch": 2.6,
+     "touch_95": [
+      1.75,
+      3.475
+     ],
+     "pages_without_touch": 0.2
+    }
+   },
+   "fields": {
+    "supplier_name": {
+     "alone": {
+      "pages": 40,
+      "fields": 40,
+      "right": 0.575,
+      "accepted": 0.975,
+      "right_of_accepted": 0.5897435897435898,
+      "silent": 0.4,
+      "silent_count": 16,
+      "silent_95": [
+       0.25,
+       0.55
+      ],
+      "pages_with_silent": 16,
+      "pages_with_silent_95": [
+       0.2486499865877443,
+       0.5667329478067025
+      ],
+      "touch": 0.025,
+      "touch_95": [
+       0.0,
+       0.075
+      ],
+      "pages_without_touch": 0.975
+     },
+     "bills": {
+      "pages": 40,
+      "fields": 40,
+      "right": 0.75,
+      "accepted": 0.65,
+      "right_of_accepted": 1.0,
+      "silent": 0.0,
+      "silent_count": 0,
+      "silent_95": [
+       0.0,
+       0.0
+      ],
+      "pages_with_silent": 0,
+      "pages_with_silent_95": [
+       0.0,
+       0.08809730287880235
+      ],
+      "touch": 0.35,
+      "touch_95": [
+       0.2,
+       0.5
+      ],
+      "pages_without_touch": 0.65
+     }
+    },
+    "supplier_gstin": {
+     "alone": {
+      "pages": 40,
+      "fields": 40,
+      "right": 0.55,
+      "accepted": 0.975,
+      "right_of_accepted": 0.5641025641025641,
+      "silent": 0.425,
+      "silent_count": 17,
+      "silent_95": [
+       0.275,
+       0.575
+      ],
+      "pages_with_silent": 17,
+      "pages_with_silent_95": [
+       0.2704290312688631,
+       0.5910994195730366
+      ],
+      "touch": 0.025,
+      "touch_95": [
+       0.0,
+       0.075
+      ],
+      "pages_without_touch": 0.975
+     },
+     "bills": {
+      "pages": 40,
+      "fields": 40,
+      "right": 0.875,
+      "accepted": 0.85,
+      "right_of_accepted": 0.9705882352941176,
+      "silent": 0.025,
+      "silent_count": 1,
+      "silent_95": [
+       0.0,
+       0.075
+      ],
+      "pages_with_silent": 1,
+      "pages_with_silent_95": [
+       0.0006327449320497891,
+       0.13158585848276516
+      ],
+      "touch": 0.15,
+      "touch_95": [
+       0.05,
+       0.275
+      ],
+      "pages_without_touch": 0.85
+     }
+    },
+    "buyer_gstin": {
+     "alone": {
+      "pages": 40,
+      "fields": 40,
+      "right": 0.625,
+      "accepted": 1.0,
+      "right_of_accepted": 0.625,
+      "silent": 0.375,
+      "silent_count": 15,
+      "silent_95": [
+       0.225,
+       0.525
+      ],
+      "pages_with_silent": 15,
+      "pages_with_silent_95": [
+       0.227262722481826,
+       0.5419852477673883
+      ],
+      "touch": 0.0,
+      "touch_95": [
+       0.0,
+       0.0
+      ],
+      "pages_without_touch": 1.0
+     },
+     "bills": {
+      "pages": 40,
+      "fields": 40,
+      "right": 0.875,
+      "accepted": 0.875,
+      "right_of_accepted": 0.9428571428571428,
+      "silent": 0.05,
+      "silent_count": 2,
+      "silent_95": [
+       0.0,
+       0.125
+      ],
+      "pages_with_silent": 2,
+      "pages_with_silent_95": [
+       0.006113646599350986,
+       0.16919686395941724
+      ],
+      "touch": 0.125,
+      "touch_95": [
+       0.05,
+       0.225
+      ],
+      "pages_without_touch": 0.875
+     }
+    },
+    "invoice_number": {
+     "alone": {
+      "pages": 40,
+      "fields": 40,
+      "right": 1.0,
+      "accepted": 1.0,
+      "right_of_accepted": 1.0,
+      "silent": 0.0,
+      "silent_count": 0,
+      "silent_95": [
+       0.0,
+       0.0
+      ],
+      "pages_with_silent": 0,
+      "pages_with_silent_95": [
+       0.0,
+       0.08809730287880235
+      ],
+      "touch": 0.0,
+      "touch_95": [
+       0.0,
+       0.0
+      ],
+      "pages_without_touch": 1.0
+     },
+     "bills": {
+      "pages": 40,
+      "fields": 40,
+      "right": 1.0,
+      "accepted": 0.975,
+      "right_of_accepted": 1.0,
+      "silent": 0.0,
+      "silent_count": 0,
+      "silent_95": [
+       0.0,
+       0.0
+      ],
+      "pages_with_silent": 0,
+      "pages_with_silent_95": [
+       0.0,
+       0.08809730287880235
+      ],
+      "touch": 0.025,
+      "touch_95": [
+       0.0,
+       0.075
+      ],
+      "pages_without_touch": 0.975
+     }
+    },
+    "invoice_date": {
+     "alone": {
+      "pages": 40,
+      "fields": 40,
+      "right": 0.9,
+      "accepted": 1.0,
+      "right_of_accepted": 0.9,
+      "silent": 0.1,
+      "silent_count": 4,
+      "silent_95": [
+       0.025,
+       0.2
+      ],
+      "pages_with_silent": 4,
+      "pages_with_silent_95": [
+       0.0279254152942201,
+       0.23663739987609933
+      ],
+      "touch": 0.0,
+      "touch_95": [
+       0.0,
+       0.0
+      ],
+      "pages_without_touch": 1.0
+     },
+     "bills": {
+      "pages": 40,
+      "fields": 40,
+      "right": 0.9,
+      "accepted": 0.85,
+      "right_of_accepted": 1.0,
+      "silent": 0.0,
+      "silent_count": 0,
+      "silent_95": [
+       0.0,
+       0.0
+      ],
+      "pages_with_silent": 0,
+      "pages_with_silent_95": [
+       0.0,
+       0.08809730287880235
+      ],
+      "touch": 0.15,
+      "touch_95": [
+       0.05,
+       0.275
+      ],
+      "pages_without_touch": 0.85
+     }
+    },
+    "place_of_supply": {
+     "alone": {
+      "pages": 40,
+      "fields": 40,
+      "right": 0.975,
+      "accepted": 1.0,
+      "right_of_accepted": 0.975,
+      "silent": 0.025,
+      "silent_count": 1,
+      "silent_95": [
+       0.0,
+       0.075
+      ],
+      "pages_with_silent": 1,
+      "pages_with_silent_95": [
+       0.0006327449320497891,
+       0.13158585848276516
+      ],
+      "touch": 0.0,
+      "touch_95": [
+       0.0,
+       0.0
+      ],
+      "pages_without_touch": 1.0
+     },
+     "bills": {
+      "pages": 40,
+      "fields": 40,
+      "right": 0.975,
+      "accepted": 0.925,
+      "right_of_accepted": 1.0,
+      "silent": 0.0,
+      "silent_count": 0,
+      "silent_95": [
+       0.0,
+       0.0
+      ],
+      "pages_with_silent": 0,
+      "pages_with_silent_95": [
+       0.0,
+       0.08809730287880235
+      ],
+      "touch": 0.075,
+      "touch_95": [
+       0.0,
+       0.15
+      ],
+      "pages_without_touch": 0.925
+     }
+    },
+    "taxable_value": {
+     "alone": {
+      "pages": 40,
+      "fields": 40,
+      "right": 0.8,
+      "accepted": 1.0,
+      "right_of_accepted": 0.8,
+      "silent": 0.2,
+      "silent_count": 8,
+      "silent_95": [
+       0.075,
+       0.325
+      ],
+      "pages_with_silent": 8,
+      "pages_with_silent_95": [
+       0.09052240939999123,
+       0.35647801867923423
+      ],
+      "touch": 0.0,
+      "touch_95": [
+       0.0,
+       0.0
+      ],
+      "pages_without_touch": 1.0
+     },
+     "bills": {
+      "pages": 40,
+      "fields": 40,
+      "right": 0.8,
+      "accepted": 0.6,
+      "right_of_accepted": 1.0,
+      "silent": 0.0,
+      "silent_count": 0,
+      "silent_95": [
+       0.0,
+       0.0
+      ],
+      "pages_with_silent": 0,
+      "pages_with_silent_95": [
+       0.0,
+       0.08809730287880235
+      ],
+      "touch": 0.4,
+      "touch_95": [
+       0.25,
+       0.55
+      ],
+      "pages_without_touch": 0.6
+     }
+    },
+    "cgst": {
+     "alone": {
+      "pages": 40,
+      "fields": 40,
+      "right": 0.725,
+      "accepted": 1.0,
+      "right_of_accepted": 0.725,
+      "silent": 0.275,
+      "silent_count": 11,
+      "silent_95": [
+       0.15,
+       0.425
+      ],
+      "pages_with_silent": 11,
+      "pages_with_silent_95": [
+       0.14600899196386585,
+       0.4388829071790479
+      ],
+      "touch": 0.0,
+      "touch_95": [
+       0.0,
+       0.0
+      ],
+      "pages_without_touch": 1.0
+     },
+     "bills": {
+      "pages": 40,
+      "fields": 40,
+      "right": 0.825,
+      "accepted": 0.75,
+      "right_of_accepted": 1.0,
+      "silent": 0.0,
+      "silent_count": 0,
+      "silent_95": [
+       0.0,
+       0.0
+      ],
+      "pages_with_silent": 0,
+      "pages_with_silent_95": [
+       0.0,
+       0.08809730287880235
+      ],
+      "touch": 0.25,
+      "touch_95": [
+       0.125,
+       0.375
+      ],
+      "pages_without_touch": 0.75
+     }
+    },
+    "sgst": {
+     "alone": {
+      "pages": 40,
+      "fields": 40,
+      "right": 0.775,
+      "accepted": 1.0,
+      "right_of_accepted": 0.775,
+      "silent": 0.225,
+      "silent_count": 9,
+      "silent_95": [
+       0.1,
+       0.35
+      ],
+      "pages_with_silent": 9,
+      "pages_with_silent_95": [
+       0.1083966389840727,
+       0.38451167730342206
+      ],
+      "touch": 0.0,
+      "touch_95": [
+       0.0,
+       0.0
+      ],
+      "pages_without_touch": 1.0
+     },
+     "bills": {
+      "pages": 40,
+      "fields": 40,
+      "right": 0.825,
+      "accepted": 0.775,
+      "right_of_accepted": 0.967741935483871,
+      "silent": 0.025,
+      "silent_count": 1,
+      "silent_95": [
+       0.0,
+       0.075
+      ],
+      "pages_with_silent": 1,
+      "pages_with_silent_95": [
+       0.0006327449320497891,
+       0.13158585848276516
+      ],
+      "touch": 0.225,
+      "touch_95": [
+       0.1,
+       0.35
+      ],
+      "pages_without_touch": 0.775
+     }
+    },
+    "igst": {
+     "alone": {
+      "pages": 40,
+      "fields": 40,
+      "right": 0.725,
+      "accepted": 1.0,
+      "right_of_accepted": 0.725,
+      "silent": 0.275,
+      "silent_count": 11,
+      "silent_95": [
+       0.15,
+       0.425
+      ],
+      "pages_with_silent": 11,
+      "pages_with_silent_95": [
+       0.14600899196386585,
+       0.4388829071790479
+      ],
+      "touch": 0.0,
+      "touch_95": [
+       0.0,
+       0.0
+      ],
+      "pages_without_touch": 1.0
+     },
+     "bills": {
+      "pages": 40,
+      "fields": 40,
+      "right": 0.875,
+      "accepted": 0.725,
+      "right_of_accepted": 1.0,
+      "silent": 0.0,
+      "silent_count": 0,
+      "silent_95": [
+       0.0,
+       0.0
+      ],
+      "pages_with_silent": 0,
+      "pages_with_silent_95": [
+       0.0,
+       0.08809730287880235
+      ],
+      "touch": 0.275,
+      "touch_95": [
+       0.15,
+       0.425
+      ],
+      "pages_without_touch": 0.725
+     }
+    },
+    "round_off": {
+     "alone": {
+      "pages": 40,
+      "fields": 40,
+      "right": 0.8,
+      "accepted": 1.0,
+      "right_of_accepted": 0.8,
+      "silent": 0.2,
+      "silent_count": 8,
+      "silent_95": [
+       0.075,
+       0.325
+      ],
+      "pages_with_silent": 8,
+      "pages_with_silent_95": [
+       0.09052240939999123,
+       0.35647801867923423
+      ],
+      "touch": 0.0,
+      "touch_95": [
+       0.0,
+       0.0
+      ],
+      "pages_without_touch": 1.0
+     },
+     "bills": {
+      "pages": 40,
+      "fields": 40,
+      "right": 0.9,
+      "accepted": 0.775,
+      "right_of_accepted": 1.0,
+      "silent": 0.0,
+      "silent_count": 0,
+      "silent_95": [
+       0.0,
+       0.0
+      ],
+      "pages_with_silent": 0,
+      "pages_with_silent_95": [
+       0.0,
+       0.08809730287880235
+      ],
+      "touch": 0.225,
+      "touch_95": [
+       0.1,
+       0.35
+      ],
+      "pages_without_touch": 0.775
+     }
+    },
+    "grand_total": {
+     "alone": {
+      "pages": 40,
+      "fields": 40,
+      "right": 0.75,
+      "accepted": 0.95,
+      "right_of_accepted": 0.7894736842105263,
+      "silent": 0.2,
+      "silent_count": 8,
+      "silent_95": [
+       0.075,
+       0.325
+      ],
+      "pages_with_silent": 8,
+      "pages_with_silent_95": [
+       0.09052240939999123,
+       0.35647801867923423
+      ],
+      "touch": 0.05,
+      "touch_95": [
+       0.0,
+       0.125
+      ],
+      "pages_without_touch": 0.95
+     },
+     "bills": {
+      "pages": 40,
+      "fields": 40,
+      "right": 0.75,
+      "accepted": 0.65,
+      "right_of_accepted": 1.0,
+      "silent": 0.0,
+      "silent_count": 0,
+      "silent_95": [
+       0.0,
+       0.0
+      ],
+      "pages_with_silent": 0,
+      "pages_with_silent_95": [
+       0.0,
+       0.08809730287880235
+      ],
+      "touch": 0.35,
+      "touch_95": [
+       0.2,
+       0.5
+      ],
+      "pages_without_touch": 0.65
+     }
+    }
+   },
+   "groups": {
+    "layout=print": {
+     "alone": {
+      "pages": 10,
+      "fields": 120,
+      "right": 0.8166666666666667,
+      "accepted": 1.0,
+      "right_of_accepted": 0.8166666666666667,
+      "silent": 0.18333333333333332,
+      "silent_count": 22,
+      "silent_95": [
+       0.075,
+       0.3
+      ],
+      "pages_with_silent": 6,
+      "pages_with_silent_95": [
+       0.2623780766069457,
+       0.8784477418801719
+      ],
+      "touch": 0.0,
+      "touch_95": [
+       0.0,
+       0.0
+      ],
+      "pages_without_touch": 1.0
+     },
+     "bills": {
+      "pages": 10,
+      "fields": 120,
+      "right": 0.8833333333333333,
+      "accepted": 0.8416666666666667,
+      "right_of_accepted": 0.9900990099009901,
+      "silent": 0.008333333333333333,
+      "silent_count": 1,
+      "silent_95": [
+       0.0,
+       0.025
+      ],
+      "pages_with_silent": 1,
+      "pages_with_silent_95": [
+       0.002528578544461979,
+       0.445016117028195
+      ],
+      "touch": 1.9,
+      "touch_95": [
+       0.6,
+       3.6
+      ],
+      "pages_without_touch": 0.2
+     }
+    },
+    "layout=two": {
+     "alone": {
+      "pages": 10,
+      "fields": 120,
+      "right": 0.9,
+      "accepted": 0.9916666666666667,
+      "right_of_accepted": 0.907563025210084,
+      "silent": 0.09166666666666666,
+      "silent_count": 11,
+      "silent_95": [
+       0.0,
+       0.20833333333333334
+      ],
+      "pages_with_silent": 3,
+      "pages_with_silent_95": [
+       0.06673951117773491,
+       0.6524528500599969
+      ],
+      "touch": 0.1,
+      "touch_95": [
+       0.0,
+       0.3
+      ],
+      "pages_without_touch": 0.9
+     },
+     "bills": {
+      "pages": 10,
+      "fields": 120,
+      "right": 0.9083333333333333,
+      "accepted": 0.8416666666666667,
+      "right_of_accepted": 0.9900990099009901,
+      "silent": 0.008333333333333333,
+      "silent_count": 1,
+      "silent_95": [
+       0.0,
+       0.025
+      ],
+      "pages_with_silent": 1,
+      "pages_with_silent_95": [
+       0.002528578544461979,
+       0.445016117028195
+      ],
+      "touch": 1.9,
+      "touch_95": [
+       0.4,
+       3.6
+      ],
+      "pages_without_touch": 0.5
+     }
+    },
+    "layout=book": {
+     "alone": {
+      "pages": 10,
+      "fields": 120,
+      "right": 0.7083333333333334,
+      "accepted": 1.0,
+      "right_of_accepted": 0.7083333333333334,
+      "silent": 0.2916666666666667,
+      "silent_count": 35,
+      "silent_95": [
+       0.175,
+       0.44166666666666665
+      ],
+      "pages_with_silent": 9,
+      "pages_with_silent_95": [
+       0.554983882971805,
+       0.997471421455538
+      ],
+      "touch": 0.0,
+      "touch_95": [
+       0.0,
+       0.0
+      ],
+      "pages_without_touch": 1.0
+     },
+     "bills": {
+      "pages": 10,
+      "fields": 120,
+      "right": 0.8166666666666667,
+      "accepted": 0.7666666666666667,
+      "right_of_accepted": 0.9782608695652174,
+      "silent": 0.016666666666666666,
+      "silent_count": 2,
+      "silent_95": [
+       0.0,
+       0.05
+      ],
+      "pages_with_silent": 1,
+      "pages_with_silent_95": [
+       0.002528578544461979,
+       0.445016117028195
+      ],
+      "touch": 2.8,
+      "touch_95": [
+       1.1,
+       5.1
+      ],
+      "pages_without_touch": 0.1
+     }
+    },
+    "layout=slip": {
+     "alone": {
+      "pages": 10,
+      "fields": 120,
+      "right": 0.6416666666666667,
+      "accepted": 0.975,
+      "right_of_accepted": 0.6581196581196581,
+      "silent": 0.3333333333333333,
+      "silent_count": 40,
+      "silent_95": [
+       0.225,
+       0.45
+      ],
+      "pages_with_silent": 10,
+      "pages_with_silent_95": [
+       0.6915028921812398,
+       1.0
+      ],
+      "touch": 0.3,
+      "touch_95": [
+       0.0,
+       0.9
+      ],
+      "pages_without_touch": 0.9
+     },
+     "bills": {
+      "pages": 10,
+      "fields": 120,
+      "right": 0.8416666666666667,
+      "accepted": 0.6833333333333333,
+      "right_of_accepted": 1.0,
+      "silent": 0.0,
+      "silent_count": 0,
+      "silent_95": [
+       0.0,
+       0.0
+      ],
+      "pages_with_silent": 0,
+      "pages_with_silent_95": [
+       0.0,
+       0.30849710781876016
+      ],
+      "touch": 3.8,
+      "touch_95": [
+       2.0,
+       5.5
+      ],
+      "pages_without_touch": 0.0
+     }
+    },
+    "condition=clean": {
+     "alone": {
+      "pages": 8,
+      "fields": 96,
+      "right": 0.78125,
+      "accepted": 0.96875,
+      "right_of_accepted": 0.8064516129032258,
+      "silent": 0.1875,
+      "silent_count": 18,
+      "silent_95": [
+       0.020833333333333332,
+       0.4166666666666667
+      ],
+      "pages_with_silent": 4,
+      "pages_with_silent_95": [
+       0.15701277048705808,
+       0.8429872295129419
+      ],
+      "touch": 0.375,
+      "touch_95": [
+       0.0,
+       1.125
+      ],
+      "pages_without_touch": 0.875
+     },
+     "bills": {
+      "pages": 8,
+      "fields": 96,
+      "right": 0.8229166666666666,
+      "accepted": 0.7083333333333334,
+      "right_of_accepted": 1.0,
+      "silent": 0.0,
+      "silent_count": 0,
+      "silent_95": [
+       0.0,
+       0.0
+      ],
+      "pages_with_silent": 0,
+      "pages_with_silent_95": [
+       0.0,
+       0.36941664755281867
+      ],
+      "touch": 3.5,
+      "touch_95": [
+       0.875,
+       6.375
+      ],
+      "pages_without_touch": 0.25
+     }
+    },
+    "condition=phone": {
+     "alone": {
+      "pages": 8,
+      "fields": 96,
+      "right": 0.7916666666666666,
+      "accepted": 0.9895833333333334,
+      "right_of_accepted": 0.8,
+      "silent": 0.19791666666666666,
+      "silent_count": 19,
+      "silent_95": [
+       0.07291666666666667,
+       0.3541666666666667
+      ],
+      "pages_with_silent": 6,
+      "pages_with_silent_95": [
+       0.3491442055871765,
+       0.9681459737500555
+      ],
+      "touch": 0.125,
+      "touch_95": [
+       0.0,
+       0.375
+      ],
+      "pages_without_touch": 0.875
+     },
+     "bills": {
+      "pages": 8,
+      "fields": 96,
+      "right": 0.8541666666666666,
+      "accepted": 0.75,
+      "right_of_accepted": 0.9722222222222222,
+      "silent": 0.020833333333333332,
+      "silent_count": 2,
+      "silent_95": [
+       0.0,
+       0.0625
+      ],
+      "pages_with_silent": 1,
+      "pages_with_silent_95": [
+       0.0031597235312519345,
+       0.526509670875206
+      ],
+      "touch": 3.0,
+      "touch_95": [
+       1.0,
+       5.375
+      ],
+      "pages_without_touch": 0.25
+     }
+    },
+    "condition=skew": {
+     "alone": {
+      "pages": 8,
+      "fields": 96,
+      "right": 0.78125,
+      "accepted": 1.0,
+      "right_of_accepted": 0.78125,
+      "silent": 0.21875,
+      "silent_count": 21,
+      "silent_95": [
+       0.07291666666666667,
+       0.3645833333333333
+      ],
+      "pages_with_silent": 5,
+      "pages_with_silent_95": [
+       0.24486321636655184,
+       0.9147665858627461
+      ],
+      "touch": 0.0,
+      "touch_95": [
+       0.0,
+       0.0
+      ],
+      "pages_without_touch": 1.0
+     },
+     "bills": {
+      "pages": 8,
+      "fields": 96,
+      "right": 0.9791666666666666,
+      "accepted": 0.90625,
+      "right_of_accepted": 1.0,
+      "silent": 0.0,
+      "silent_count": 0,
+      "silent_95": [
+       0.0,
+       0.0
+      ],
+      "pages_with_silent": 0,
+      "pages_with_silent_95": [
+       0.0,
+       0.36941664755281867
+      ],
+      "touch": 1.125,
+      "touch_95": [
+       0.5,
+       1.75
+      ],
+      "pages_without_touch": 0.25
+     }
+    },
+    "condition=blur": {
+     "alone": {
+      "pages": 8,
+      "fields": 96,
+      "right": 0.7708333333333334,
+      "accepted": 1.0,
+      "right_of_accepted": 0.7708333333333334,
+      "silent": 0.22916666666666666,
+      "silent_count": 22,
+      "silent_95": [
+       0.09375,
+       0.3645833333333333
+      ],
+      "pages_with_silent": 5,
+      "pages_with_silent_95": [
+       0.24486321636655184,
+       0.9147665858627461
+      ],
+      "touch": 0.0,
+      "touch_95": [
+       0.0,
+       0.0
+      ],
+      "pages_without_touch": 1.0
+     },
+     "bills": {
+      "pages": 8,
+      "fields": 96,
+      "right": 0.8541666666666666,
+      "accepted": 0.8020833333333334,
+      "right_of_accepted": 1.0,
+      "silent": 0.0,
+      "silent_count": 0,
+      "silent_95": [
+       0.0,
+       0.0
+      ],
+      "pages_with_silent": 0,
+      "pages_with_silent_95": [
+       0.0,
+       0.36941664755281867
+      ],
+      "touch": 2.375,
+      "touch_95": [
+       0.75,
+       4.25
+      ],
+      "pages_without_touch": 0.25
+     }
+    },
+    "condition=photocopy": {
+     "alone": {
+      "pages": 8,
+      "fields": 96,
+      "right": 0.7083333333333334,
+      "accepted": 1.0,
+      "right_of_accepted": 0.7083333333333334,
+      "silent": 0.2916666666666667,
+      "silent_count": 28,
+      "silent_95": [
+       0.23958333333333334,
+       0.3541666666666667
+      ],
+      "pages_with_silent": 8,
+      "pages_with_silent_95": [
+       0.6305833524471813,
+       1.0
+      ],
+      "touch": 0.0,
+      "touch_95": [
+       0.0,
+       0.0
+      ],
+      "pages_without_touch": 1.0
+     },
+     "bills": {
+      "pages": 8,
+      "fields": 96,
+      "right": 0.8020833333333334,
+      "accepted": 0.75,
+      "right_of_accepted": 0.9722222222222222,
+      "silent": 0.020833333333333332,
+      "silent_count": 2,
+      "silent_95": [
+       0.0,
+       0.052083333333333336
+      ],
+      "pages_with_silent": 2,
+      "pages_with_silent_95": [
+       0.03185402624994449,
+       0.6508557944128235
+      ],
+      "touch": 3.0,
+      "touch_95": [
+       1.375,
+       4.75
+      ],
+      "pages_without_touch": 0.0
+     }
+    },
+    "digits=latin": {
+     "alone": {
+      "pages": 32,
+      "fields": 384,
+      "right": 0.8359375,
+      "accepted": 0.9895833333333334,
+      "right_of_accepted": 0.8447368421052631,
+      "silent": 0.15364583333333334,
+      "silent_count": 59,
+      "silent_95": [
+       0.1015625,
+       0.20572916666666666
+      ],
+      "pages_with_silent": 20,
+      "pages_with_silent_95": [
+       0.4369224550969273,
+       0.7889996835760069
+      ],
+      "touch": 0.125,
+      "touch_95": [
+       0.0,
+       0.34375
+      ],
+      "pages_without_touch": 0.9375
+     },
+     "bills": {
+      "pages": 32,
+      "fields": 384,
+      "right": 0.9453125,
+      "accepted": 0.8776041666666666,
+      "right_of_accepted": 0.9910979228486647,
+      "silent": 0.0078125,
+      "silent_count": 3,
+      "silent_95": [
+       0.0,
+       0.020833333333333332
+      ],
+      "pages_with_silent": 2,
+      "pages_with_silent_95": [
+       0.007660736346457142,
+       0.20806942989500676
+      ],
+      "touch": 1.46875,
+      "touch_95": [
+       0.90625,
+       2.125
+      ],
+      "pages_without_touch": 0.25
+     }
+    },
+    "digits=devanagari": {
+     "alone": {
+      "pages": 8,
+      "fields": 96,
+      "right": 0.4895833333333333,
+      "accepted": 1.0,
+      "right_of_accepted": 0.4895833333333333,
+      "silent": 0.5104166666666666,
+      "silent_count": 49,
+      "silent_95": [
+       0.4270833333333333,
+       0.6041666666666666
+      ],
+      "pages_with_silent": 8,
+      "pages_with_silent_95": [
+       0.6305833524471813,
+       1.0
+      ],
+      "touch": 0.0,
+      "touch_95": [
+       0.0,
+       0.0
+      ],
+      "pages_without_touch": 1.0
+     },
+     "bills": {
+      "pages": 8,
+      "fields": 96,
+      "right": 0.53125,
+      "accepted": 0.40625,
+      "right_of_accepted": 0.9743589743589743,
+      "silent": 0.010416666666666666,
+      "silent_count": 1,
+      "silent_95": [
+       0.0,
+       0.03125
+      ],
+      "pages_with_silent": 1,
+      "pages_with_silent_95": [
+       0.0031597235312519345,
+       0.526509670875206
+      ],
+      "touch": 7.125,
+      "touch_95": [
+       6.0,
+       8.25
+      ],
+      "pages_without_touch": 0.0
+     }
+    }
+   },
+   "register": {
+    "bills": 32,
+    "bills_with_a_wrong_line": 3,
+    "bills_without_rate_split": 5,
+    "left_out_faulty": 6,
+    "cells": 64,
+    "cells_right": 58,
+    "taxable_true": 1819972.4000000001,
+    "taxable_error": 0.0,
+    "tax_true": 221413.18,
+    "tax_error": -112.00999999998021
+   },
+   "work": {
+    "confirm_per_bill": 1.05,
+    "fix_per_bill": 1.55,
+    "rows_per_bill": 0.125,
+    "typing": [
+     93.33333333333334,
+     160.0,
+     233.33333333333334
+    ],
+    "app": [
+     35.458333333333336,
+     62.41666666666667,
+     111.08333333333334
+    ],
+    "saved_middle": 0.6098958333333333,
+    "saved_worst": -0.1901785714285713,
+    "saved_best": 0.8480357142857142
+   },
+   "register_alone": {
+    "bills": 32,
+    "bills_with_a_wrong_line": 21,
+    "bills_without_rate_split": 7,
+    "left_out_faulty": 6,
+    "cells": 88,
+    "cells_right": 52,
+    "taxable_true": 1819972.4000000001,
+    "taxable_error": -115673.07000000007,
+    "tax_true": 221413.18,
+    "tax_error": -10455.910000000003
+   },
+   "faults": {
+    "faulty": 13,
+    "stopped": 13,
+    "missed": [],
+    "good": 27,
+    "good_stopped": 19
+   },
+   "reasons": {
+    "supplier_name: seen_once": 9,
+    "taxable_value: two_looks": 7,
+    "grand_total: two_looks": 7,
+    "cgst: two_looks": 6,
+    "sgst: two_looks": 6,
+    "invoice_date: two_looks": 5,
+    "supplier_name: two_looks": 5,
+    "grand_total: total_sum": 5,
+    "igst: total_sum": 4,
+    "round_off: total_sum": 4,
+    "igst: two_looks": 4,
+    "taxable_value: items_sum": 4,
+    "supplier_gstin: same_gstin": 3,
+    "buyer_gstin: same_gstin": 3,
+    "round_off: two_looks": 3,
+    "taxable_value: line_math": 3,
+    "taxable_value: seen_once": 2,
+    "cgst: seen_once": 2,
+    "sgst: seen_once": 2,
+    "igst: seen_once": 2,
+    "round_off: seen_once": 2,
+    "grand_total: not_read": 2,
+    "buyer_gstin: two_looks": 2,
+    "place_of_supply: seen_once": 2,
+    "supplier_gstin: two_looks": 2,
+    "cgst: total_sum": 1,
+    "sgst: total_sum": 1,
+    "place_of_supply: two_looks": 1,
+    "invoice_date: seen_once": 1,
+    "igst: rate_illegal": 1,
+    "invoice_number: two_looks": 1,
+    "supplier_gstin: gstin_digit": 1,
+    "cgst: rate_illegal": 1
+   }
+  }
+ }
+}

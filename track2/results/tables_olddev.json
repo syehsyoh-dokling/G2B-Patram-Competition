@@ -1,0 +1,532 @@
+{
+ "K. checks in code, no table engine": [
+  {
+   "id": "dev001",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "3 years",
+   "cited": [
+    "V03-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev002",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "25 days",
+   "cited": [
+    "V05-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev003",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Class 10",
+   "cited": [
+    "V06-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev004",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 60",
+   "cited": [
+    "V04-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev005",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "1,980 Rs per ha",
+   "cited": [
+    "V05-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev006",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "30 seats",
+   "cited": [
+    "V06-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev007",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "5 Rs",
+   "cited": [
+    "V03-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev008",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "2.6 lakh",
+   "cited": [
+    "V04-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev009",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "40%",
+   "cited": [
+    "V05-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev010",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Riverside",
+   "cited": [
+    "V04-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev011",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "July",
+   "cited": [
+    "V04-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev012",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "33 samples",
+   "cited": [
+    "V07-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev013",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 375",
+   "cited": [
+    "V06-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev014",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "By which date must forms for the two-wheeler repair course be handed in? (looking at the page itself, Patram says: not on this page)"
+  },
+  {
+   "id": "dev015",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "5,250 Rs",
+   "cited": [
+    "V02-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev016",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "26 June 2026",
+   "cited": [
+    "V02-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev017",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "45 days",
+   "cited": [
+    "V01-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev018",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "10 Rs/hour",
+   "cited": [
+    "V03-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev019",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "18-40 years",
+   "cited": [
+    "V06-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev020",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "2940 buses",
+   "cited": [
+    "V04-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev021",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "dev022",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "dev023",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "dev024",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "dev025",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  }
+ ],
+ "L. K + table engine": [
+  {
+   "id": "dev001",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "3 years",
+   "cited": [
+    "V03-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev002",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "25 days",
+   "cited": [
+    "V05-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev003",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Class 10",
+   "cited": [
+    "V06-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev004",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 60",
+   "cited": [
+    "V04-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev005",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "1,980 Rs per ha",
+   "cited": [
+    "V05-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev006",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "30 seats",
+   "cited": [
+    "V06-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev007",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "5 Rs",
+   "cited": [
+    "V03-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev008",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "2.6 lakh",
+   "cited": [
+    "V04-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev009",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "40%",
+   "cited": [
+    "V05-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev010",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Riverside",
+   "cited": [
+    "V04-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev011",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "July",
+   "cited": [
+    "V04-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev012",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "33 samples",
+   "cited": [
+    "V07-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev013",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 375",
+   "cited": [
+    "V06-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev014",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "By which date must forms for the two-wheeler repair course be handed in? (looking at the page itself, Patram says: not on this page)"
+  },
+  {
+   "id": "dev015",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "5,250 Rs",
+   "cited": [
+    "V02-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev016",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "26 June 2026",
+   "cited": [
+    "V02-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev017",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "45 days",
+   "cited": [
+    "V01-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev018",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "10 Rs/hour",
+   "cited": [
+    "V03-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev019",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "18-40 years",
+   "cited": [
+    "V06-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev020",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "2940 buses",
+   "cited": [
+    "V04-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "dev021",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "dev022",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "dev023",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "dev024",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "dev025",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  }
+ ]
+}

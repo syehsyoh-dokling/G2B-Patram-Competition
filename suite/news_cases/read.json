@@ -1,0 +1,53 @@
+[
+ {
+  "id": "tinsukia_2019",
+  "url": "https://eastmojo.com/news/2019/09/04/assam-2-timber-laden-trucks-with-same-registration-number-seized/",
+  "site": "eastmojo.com",
+  "title": "Assam: 2 timber-laden trucks with same registration number seized",
+  "date": "2019-09-04",
+  "numbers": [
+   {
+    "number": "AS01KC9625",
+    "printed": "AS 01 KC 9625",
+    "kind": "TWO TRUCKS",
+    "looks": [
+     "TWO TRUCKS",
+     "TWO TRUCKS"
+    ],
+    "sentence": "Two timber-laden trucks, plying with the same registration number (AS 01 KC 9625), were",
+    "copied": true
+   }
+  ]
+ },
+ {
+  "id": "sirmaur_2025",
+  "url": "https://www.tribuneindia.com/news/himachal/highway-heist-transport-officials-crack-code-of-overload-syndicate",
+  "site": "tribuneindia.com",
+  "title": "Highway heist: Transport officials crack code of overload syndicate - The Tribune",
+  "date": "2025-06-12",
+  "numbers": [
+   {
+    "number": "HR58E3030",
+    "printed": "HR58E-3030",
+    "kind": "WRONG PLATE",
+    "looks": [
+     "WRONG PLATE",
+     "WRONG PLATE"
+    ],
+    "sentence": "According to officials, one of the vehicles (HR58E-3030) was found overloaded with gravel, while",
+    "copied": false
+   },
+   {
+    "number": "HR58E1010",
+    "printed": "HR58E-1010",
+    "kind": "WRONG PLATE",
+    "looks": [
+     "WRONG PLATE",
+     "WRONG PLATE"
+    ],
+    "sentence": "According to officials, one of the vehicles (HR58E-3030) was found overloaded with gravel, while",
+    "copied": false
+   }
+  ]
+ }
+]

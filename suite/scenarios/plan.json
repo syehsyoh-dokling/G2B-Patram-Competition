@@ -1,0 +1,3545 @@
+{
+ "rows": [
+  {
+   "id": "T01",
+   "track": 1,
+   "title": "Everything agrees, sent by email",
+   "how": "email",
+   "first": "GO",
+   "then": "",
+   "source": "",
+   "file": "T01.pdf",
+   "arrived": "2026-12-16",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4101",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 40,
+     "grand_total": 115640.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "850303482888",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4101",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 115640.0,
+     "vehicle_number": "MH13BP7085"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-50037",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH13BP7085",
+     "invoice_number": "SYN/26-27/4101",
+     "bill_number": "850303482888",
+     "packages": 40
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 98000.0,
+     "tax": 17640.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 1000,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   },
+   "picture": "T01_truck.jpg",
+   "sender": "Konkan Supplies <dispatch@konkan-supplies.example>"
+  },
+  {
+   "id": "T02",
+   "track": 1,
+   "title": "Three quick phone photos",
+   "how": "phone",
+   "first": "GO",
+   "then": "",
+   "source": "",
+   "file": "T02.pdf",
+   "arrived": "2026-12-16",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4102",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 40,
+     "grand_total": 115640.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "995279559132",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4102",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 115640.0,
+     "vehicle_number": "MH14AK5879"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-50074",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH14AK5879",
+     "invoice_number": "SYN/26-27/4102",
+     "bill_number": "995279559132",
+     "packages": 40
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 98000.0,
+     "tax": 17640.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 1000,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   }
+  },
+  {
+   "id": "T03",
+   "track": 1,
+   "title": "One digit of the vehicle number differs",
+   "how": "email",
+   "first": "HOLD",
+   "then": "refuse",
+   "source": "digit",
+   "file": "T03.pdf",
+   "arrived": "2026-12-16",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4103",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 40,
+     "grand_total": 115640.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "526402994856",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4103",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 115640.0,
+     "vehicle_number": "MH15BT2440"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-50111",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH15BT2440",
+     "invoice_number": "SYN/26-27/4103",
+     "bill_number": "526402994856",
+     "packages": 40
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 98000.0,
+     "tax": 17640.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 1000,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   },
+   "sender": "Konkan Supplies <dispatch@konkan-supplies.example>"
+  },
+  {
+   "id": "T04",
+   "track": 1,
+   "title": "Two letters of the vehicle number are swapped",
+   "how": "phone",
+   "first": "HOLD",
+   "then": "refuse",
+   "source": "digit",
+   "file": "T04.pdf",
+   "arrived": "2026-12-16",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4104",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 40,
+     "grand_total": 115640.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "313964771044",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4104",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 115640.0,
+     "vehicle_number": "MH16CK4878"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-50148",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH16CK4878",
+     "invoice_number": "SYN/26-27/4104",
+     "bill_number": "313964771044",
+     "packages": 40
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 98000.0,
+     "tax": 17640.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 1000,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   }
+  },
+  {
+   "id": "T05",
+   "track": 1,
+   "title": "E-way bill ended on the way; the carrier shows the extension",
+   "how": "email",
+   "first": "HOLD",
+   "then": "allow",
+   "source": "breakdown",
+   "file": "T05.pdf",
+   "arrived": "2026-12-17",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4105",
+     "invoice_date": "2026-12-10",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 40,
+     "grand_total": 115640.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "104541251913",
+     "generated_date": "2026-12-11",
+     "valid_until": "2026-12-15",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4105",
+     "invoice_date": "2026-12-10",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 115640.0,
+     "vehicle_number": "MH17GN9508"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-50185",
+     "dispatch_date": "2026-12-12",
+     "vehicle_number": "MH17GN9508",
+     "invoice_number": "SYN/26-27/4105",
+     "bill_number": "104541251913",
+     "packages": 40
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 98000.0,
+     "tax": 17640.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 1000,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   },
+   "sender": "Konkan Supplies <dispatch@konkan-supplies.example>"
+  },
+  {
+   "id": "T06",
+   "track": 1,
+   "title": "Value on the e-way bill differs",
+   "how": "upload",
+   "first": "HOLD",
+   "then": "refuse",
+   "source": "not_extended",
+   "file": "T06.pdf",
+   "arrived": "2026-12-16",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4106",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 40,
+     "grand_total": 115640.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "246057028107",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4106",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 115640.0,
+     "vehicle_number": "MH18FJ7417"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-50222",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH18FJ7417",
+     "invoice_number": "SYN/26-27/4106",
+     "bill_number": "246057028107",
+     "packages": 40
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 98000.0,
+     "tax": 17640.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 1000,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   }
+  },
+  {
+   "id": "T07",
+   "track": 1,
+   "title": "Four packages are missing on the lorry receipt",
+   "how": "phone",
+   "first": "HOLD",
+   "then": "refuse",
+   "source": "",
+   "file": "T07.pdf",
+   "arrived": "2026-12-16",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4107",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 40,
+     "grand_total": 115640.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "795034858404",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4107",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 115640.0,
+     "vehicle_number": "MH19FN9747"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-50259",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH19FN9747",
+     "invoice_number": "SYN/26-27/4107",
+     "bill_number": "795034858404",
+     "packages": 40
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 98000.0,
+     "tax": 17640.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 1000,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   }
+  },
+  {
+   "id": "T08",
+   "track": 1,
+   "title": "E-way bill of another invoice",
+   "how": "upload",
+   "first": "HOLD",
+   "then": "refuse",
+   "source": "",
+   "file": "T08.pdf",
+   "arrived": "2026-12-16",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4108",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 40,
+     "grand_total": 115640.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "852854572779",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4108",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 115640.0,
+     "vehicle_number": "MH20EN9399"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-50296",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH20EN9399",
+     "invoice_number": "SYN/26-27/4108",
+     "bill_number": "852854572779",
+     "packages": 40
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 98000.0,
+     "tax": 17640.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 1000,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   }
+  },
+  {
+   "id": "T09",
+   "track": 1,
+   "title": "Buyer GSTIN of another branch",
+   "how": "email",
+   "first": "HOLD",
+   "then": "refuse",
+   "source": "itc",
+   "file": "T09.pdf",
+   "arrived": "2026-12-16",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4109",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 40,
+     "grand_total": 115640.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "725723856956",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4109",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 115640.0,
+     "vehicle_number": "MH21FR7418"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-50333",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH21FR7418",
+     "invoice_number": "SYN/26-27/4109",
+     "bill_number": "725723856956",
+     "packages": 40
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 98000.0,
+     "tax": 17640.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 1000,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   },
+   "sender": "Konkan Supplies <dispatch@konkan-supplies.example>"
+  },
+  {
+   "id": "T10",
+   "track": 1,
+   "title": "A stamp covers the value; a person reads it on the paper",
+   "how": "phone",
+   "first": "PERSON",
+   "then": "values",
+   "source": "",
+   "file": "T10.pdf",
+   "arrived": "2026-12-16",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4110",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 40,
+     "grand_total": 115640.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "182950437549",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4110",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 115640.0,
+     "vehicle_number": "MH22BP8187"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-50370",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH22BP8187",
+     "invoice_number": "SYN/26-27/4110",
+     "bill_number": "182950437549",
+     "packages": 40
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 98000.0,
+     "tax": 17640.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 1000,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   }
+  },
+  {
+   "id": "T11",
+   "track": 1,
+   "title": "Vehicle number crossed out and written again by hand",
+   "how": "upload",
+   "first": "PERSON",
+   "then": "refuse",
+   "source": "digit",
+   "file": "T11.pdf",
+   "arrived": "2026-12-16",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4111",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 40,
+     "grand_total": 115640.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "672065615928",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4111",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 115640.0,
+     "vehicle_number": "MH23FM4032"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-50407",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH23FM4032",
+     "invoice_number": "SYN/26-27/4111",
+     "bill_number": "672065615928",
+     "packages": 40
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 98000.0,
+     "tax": 17640.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 1000,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   }
+  },
+  {
+   "id": "T12",
+   "track": 1,
+   "title": "The lorry receipt was forgotten",
+   "how": "email",
+   "first": "UNCLEAR",
+   "then": "aside",
+   "source": "",
+   "file": "T12.pdf",
+   "arrived": "2026-12-16",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4112",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 40,
+     "grand_total": 115640.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "988858742651",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4112",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 115640.0,
+     "vehicle_number": "MH24HM3834"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-50444",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH24HM3834",
+     "invoice_number": "SYN/26-27/4112",
+     "bill_number": "988858742651",
+     "packages": 40
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 98000.0,
+     "tax": 17640.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 1000,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   },
+   "sender": "Konkan Supplies <dispatch@konkan-supplies.example>"
+  },
+  {
+   "id": "T13",
+   "track": 1,
+   "title": "A weighbridge slip instead of the lorry receipt",
+   "how": "phone",
+   "first": "UNCLEAR",
+   "then": "aside",
+   "source": "",
+   "file": "T13.pdf",
+   "arrived": "2026-12-16",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4113",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 40,
+     "grand_total": 115640.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "113728566781",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4113",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 115640.0,
+     "vehicle_number": "MH25AR2623"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-50481",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH25AR2623",
+     "invoice_number": "SYN/26-27/4113",
+     "bill_number": "113728566781",
+     "packages": 40
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 98000.0,
+     "tax": 17640.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 1000,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   }
+  },
+  {
+   "id": "T14",
+   "track": 1,
+   "title": "Another truck stands at the gate",
+   "how": "upload",
+   "first": "HOLD",
+   "then": "refuse",
+   "source": "swapped",
+   "file": "T14.pdf",
+   "arrived": "2026-12-16",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4114",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 40,
+     "grand_total": 115640.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "809802869108",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4114",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 115640.0,
+     "vehicle_number": "MH26AJ4204"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-50518",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH26AJ4204",
+     "invoice_number": "SYN/26-27/4114",
+     "bill_number": "809802869108",
+     "packages": 40
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 98000.0,
+     "tax": 17640.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 1000,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   },
+   "picture": "T14_truck.jpg"
+  },
+  {
+   "id": "T15",
+   "track": 1,
+   "title": "Good papers from an unknown address",
+   "how": "email",
+   "first": "GO",
+   "then": "",
+   "source": "look_alike",
+   "file": "T15.pdf",
+   "arrived": "2026-12-16",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4115",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 40,
+     "grand_total": 115640.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "749909330607",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4115",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 115640.0,
+     "vehicle_number": "MH27DL5297"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-50555",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH27DL5297",
+     "invoice_number": "SYN/26-27/4115",
+     "bill_number": "749909330607",
+     "packages": 40
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 98000.0,
+     "tax": 17640.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 1000,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   },
+   "sender": "\"Konkan Supplies\" <dispatch@konkan-supplles.example>"
+  },
+  {
+   "id": "I01",
+   "track": 3,
+   "title": "Correct invoice from another state",
+   "how": "upload",
+   "first": "APPROVE",
+   "word": "",
+   "then": "APPROVE",
+   "source": "",
+   "file": "I01.png",
+   "true": {
+    "document_title": "TAX INVOICE",
+    "invoice_number": "SYN/26-27/747",
+    "invoice_date": "2026-12-01",
+    "supplier_name": "Sabarmati Stores (SYNTHETIC)",
+    "supplier_gstin": "27ZZZPU4086H9ZE",
+    "buyer_name": "Tapti Wholesale, Surat (SYNTHETIC)",
+    "buyer_gstin": "24ZZZFJ9904E4ZQ",
+    "place_of_supply_state_code": "24",
+    "line_items": [
+     {
+      "description": "Hand tools, set (synthetic)",
+      "hsn": "8205",
+      "quantity": 4.0,
+      "rate": 1274.57,
+      "amount": 5098.28
+     },
+     {
+      "description": "Bathing soap, case of 48 (synthetic)",
+      "hsn": "3401",
+      "quantity": 1.0,
+      "rate": 1126.75,
+      "amount": 1126.75
+     }
+    ],
+    "gst_rate_percent": 18.0,
+    "taxable_value": 6225.03,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 1120.51,
+    "round_off": 0.46,
+    "grand_total": 7346.0,
+    "unreadable_fields": [],
+    "confident": true
+   }
+  },
+  {
+   "id": "I02",
+   "track": 3,
+   "title": "Correct invoice, faded scan, by email",
+   "how": "email",
+   "first": "APPROVE",
+   "word": "",
+   "then": "APPROVE",
+   "source": "",
+   "file": "I02.jpg",
+   "true": {
+    "document_title": "TAX INVOICE",
+    "invoice_number": "SYN/26-27/709",
+    "invoice_date": "2026-12-02",
+    "supplier_name": "Aravalli Tools (SYNTHETIC)",
+    "supplier_gstin": "24ZZZCV2930Y5ZQ",
+    "buyer_name": "Tapti Wholesale, Surat (SYNTHETIC)",
+    "buyer_gstin": "24ZZZFJ9904E4ZQ",
+    "place_of_supply_state_code": "24",
+    "line_items": [
+     {
+      "description": "Basmati rice 25 kg (synthetic)",
+      "hsn": "1006",
+      "quantity": 10.0,
+      "rate": 2517.82,
+      "amount": 25178.2
+     },
+     {
+      "description": "Edible oil 15 L tin (synthetic)",
+      "hsn": "1512",
+      "quantity": 4.0,
+      "rate": 2433.38,
+      "amount": 9733.52
+     },
+     {
+      "description": "Packaged tea 1 kg (synthetic)",
+      "hsn": "0902",
+      "quantity": 2.0,
+      "rate": 472.2,
+      "amount": 944.4
+     }
+    ],
+    "gst_rate_percent": 5.0,
+    "taxable_value": 35856.12,
+    "cgst": 896.41,
+    "sgst": 896.4,
+    "igst": 0.0,
+    "round_off": 0.07,
+    "grand_total": 37649.0,
+    "unreadable_fields": [],
+    "confident": true
+   },
+   "sender": "Aravalli Tools <bills@aravalli.example>"
+  },
+  {
+   "id": "I03",
+   "track": 3,
+   "title": "Supplier GSTIN with a wrong check digit",
+   "how": "upload",
+   "first": "FLAG",
+   "word": "GSTIN",
+   "then": "REJECT",
+   "source": "itc",
+   "file": "I03.png",
+   "true": {
+    "document_title": "TAX INVOICE",
+    "invoice_number": "SYN/26-27/766",
+    "invoice_date": "2026-12-03",
+    "supplier_name": "Vindhya Traders (SYNTHETIC)",
+    "supplier_gstin": "24ZZZPV9559S3Z5",
+    "buyer_name": "Tapti Wholesale, Surat (SYNTHETIC)",
+    "buyer_gstin": "24ZZZFJ9904E4ZQ",
+    "place_of_supply_state_code": "24",
+    "line_items": [
+     {
+      "description": "Hand tools, set (synthetic)",
+      "hsn": "8205",
+      "quantity": 4.0,
+      "rate": 1161.71,
+      "amount": 4646.84
+     }
+    ],
+    "gst_rate_percent": 18.0,
+    "taxable_value": 4646.84,
+    "cgst": 418.22,
+    "sgst": 418.21,
+    "igst": 0.0,
+    "round_off": -0.27,
+    "grand_total": 5483.0,
+    "unreadable_fields": [],
+    "confident": true
+   }
+  },
+  {
+   "id": "I04",
+   "track": 3,
+   "title": "Quantity times price is not the amount",
+   "how": "upload",
+   "first": "FLAG",
+   "word": "",
+   "then": "REJECT",
+   "source": "",
+   "file": "I04.png",
+   "true": {
+    "document_title": "TAX INVOICE",
+    "invoice_number": "SYN/26-27/385",
+    "invoice_date": "2026-12-04",
+    "supplier_name": "Chambal Agencies (SYNTHETIC)",
+    "supplier_gstin": "24ZZZPX1557R7Z4",
+    "buyer_name": "Tapti Wholesale, Surat (SYNTHETIC)",
+    "buyer_gstin": "24ZZZFJ9904E4ZQ",
+    "place_of_supply_state_code": "24",
+    "line_items": [
+     {
+      "description": "Hand tools, set (synthetic)",
+      "hsn": "8205",
+      "quantity": 1.0,
+      "rate": 1298.36,
+      "amount": 1388.36
+     },
+     {
+      "description": "Bathing soap, case of 48 (synthetic)",
+      "hsn": "3401",
+      "quantity": 3.0,
+      "rate": 1212.14,
+      "amount": 3636.42
+     },
+     {
+      "description": "Ball bearing 6205 (synthetic)",
+      "hsn": "8482",
+      "quantity": 5.0,
+      "rate": 178.06,
+      "amount": 890.3
+     }
+    ],
+    "gst_rate_percent": 18.0,
+    "taxable_value": 5915.08,
+    "cgst": 532.36,
+    "sgst": 532.35,
+    "igst": 0.0,
+    "round_off": 0.21,
+    "grand_total": 6980.0,
+    "unreadable_fields": [],
+    "confident": true
+   }
+  },
+  {
+   "id": "I05",
+   "track": 3,
+   "title": "The lines do not add up",
+   "how": "email",
+   "first": "FLAG",
+   "word": "",
+   "then": "REJECT",
+   "source": "",
+   "file": "I05.png",
+   "true": {
+    "document_title": "TAX INVOICE",
+    "invoice_number": "SYN/26-27/345",
+    "invoice_date": "2026-12-05",
+    "supplier_name": "Betwa Hardware (SYNTHETIC)",
+    "supplier_gstin": "24ZZZPK3445B8ZE",
+    "buyer_name": "Tapti Wholesale, Surat (SYNTHETIC)",
+    "buyer_gstin": "24ZZZFJ9904E4ZQ",
+    "place_of_supply_state_code": "24",
+    "line_items": [
+     {
+      "description": "Hand tools, set (synthetic)",
+      "hsn": "8205",
+      "quantity": 4.0,
+      "rate": 1264.87,
+      "amount": 5059.48
+     },
+     {
+      "description": "Bathing soap, case of 48 (synthetic)",
+      "hsn": "3401",
+      "quantity": 3.0,
+      "rate": 1265.19,
+      "amount": 3795.57
+     },
+     {
+      "description": "Ball bearing 6205 (synthetic)",
+      "hsn": "8482",
+      "quantity": 3.0,
+      "rate": 166.95,
+      "amount": 500.85
+     }
+    ],
+    "gst_rate_percent": 18.0,
+    "taxable_value": 9255.9,
+    "cgst": 833.03,
+    "sgst": 833.03,
+    "igst": 0.0,
+    "round_off": 0.04,
+    "grand_total": 10922.0,
+    "unreadable_fields": [],
+    "confident": true
+   },
+   "sender": "Betwa Hardware <bills@betwa.example>"
+  },
+  {
+   "id": "I06",
+   "track": 3,
+   "title": "CGST and SGST on a sale from another state",
+   "how": "upload",
+   "first": "FLAG",
+   "word": "",
+   "then": "REJECT",
+   "source": "itc",
+   "file": "I06.png",
+   "true": {
+    "document_title": "TAX INVOICE",
+    "invoice_number": "SYN/26-27/286",
+    "invoice_date": "2026-12-06",
+    "supplier_name": "Godavari Foods (SYNTHETIC)",
+    "supplier_gstin": "07ZZZPE3544D4ZG",
+    "buyer_name": "Tapti Wholesale, Surat (SYNTHETIC)",
+    "buyer_gstin": "24ZZZFJ9904E4ZQ",
+    "place_of_supply_state_code": "24",
+    "line_items": [
+     {
+      "description": "Hand tools, set (synthetic)",
+      "hsn": "8205",
+      "quantity": 2.0,
+      "rate": 1218.82,
+      "amount": 2437.64
+     },
+     {
+      "description": "Bathing soap, case of 48 (synthetic)",
+      "hsn": "3401",
+      "quantity": 1.0,
+      "rate": 1259.84,
+      "amount": 1259.84
+     }
+    ],
+    "gst_rate_percent": 18.0,
+    "taxable_value": 3697.48,
+    "cgst": 332.78,
+    "sgst": 332.77,
+    "igst": 0.0,
+    "round_off": -0.03,
+    "grand_total": 4363.0,
+    "unreadable_fields": [],
+    "confident": true
+   }
+  },
+  {
+   "id": "I07",
+   "track": 3,
+   "title": "Tax amount too high",
+   "how": "upload",
+   "first": "FLAG",
+   "word": "",
+   "then": "REJECT",
+   "source": "",
+   "file": "I07.png",
+   "true": {
+    "document_title": "TAX INVOICE",
+    "invoice_number": "SYN/26-27/259",
+    "invoice_date": "2026-12-07",
+    "supplier_name": "Narmada Provisions (SYNTHETIC)",
+    "supplier_gstin": "24ZZZFS2001N3ZP",
+    "buyer_name": "Tapti Wholesale, Surat (SYNTHETIC)",
+    "buyer_gstin": "24ZZZFJ9904E4ZQ",
+    "place_of_supply_state_code": "24",
+    "line_items": [
+     {
+      "description": "Hand tools, set (synthetic)",
+      "hsn": "8205",
+      "quantity": 3.0,
+      "rate": 1301.87,
+      "amount": 3905.61
+     },
+     {
+      "description": "Bathing soap, case of 48 (synthetic)",
+      "hsn": "3401",
+      "quantity": 8.0,
+      "rate": 1177.23,
+      "amount": 9417.84
+     }
+    ],
+    "gst_rate_percent": 18.0,
+    "taxable_value": 13323.45,
+    "cgst": 1798.67,
+    "sgst": 1798.66,
+    "igst": 0.0,
+    "round_off": 0.22,
+    "grand_total": 16921.0,
+    "unreadable_fields": [],
+    "confident": true
+   }
+  },
+  {
+   "id": "I08",
+   "track": 3,
+   "title": "Old GST rate of 12 percent",
+   "how": "upload",
+   "first": "FLAG",
+   "word": "12",
+   "then": "REJECT",
+   "source": "cag",
+   "file": "I08.png",
+   "true": {
+    "document_title": "TAX INVOICE",
+    "invoice_number": "SYN/26-27/517",
+    "invoice_date": "2026-12-08",
+    "supplier_name": "Sabarmati Stores (SYNTHETIC)",
+    "supplier_gstin": "24ZZZCW8036N1Z6",
+    "buyer_name": "Tapti Wholesale, Surat (SYNTHETIC)",
+    "buyer_gstin": "24ZZZFJ9904E4ZQ",
+    "place_of_supply_state_code": "24",
+    "line_items": [
+     {
+      "description": "Hand tools, set (synthetic)",
+      "hsn": "8205",
+      "quantity": 10.0,
+      "rate": 1245.5,
+      "amount": 12455.0
+     }
+    ],
+    "gst_rate_percent": 12.0,
+    "taxable_value": 12455.0,
+    "cgst": 747.3,
+    "sgst": 747.3,
+    "igst": 0.0,
+    "round_off": 0.4,
+    "grand_total": 13950.0,
+    "unreadable_fields": [],
+    "confident": true
+   }
+  },
+  {
+   "id": "I09",
+   "track": 3,
+   "title": "Grand total does not follow",
+   "how": "email",
+   "first": "FLAG",
+   "word": "",
+   "then": "REJECT",
+   "source": "",
+   "file": "I09.png",
+   "true": {
+    "document_title": "TAX INVOICE",
+    "invoice_number": "SYN/26-27/197",
+    "invoice_date": "2026-12-09",
+    "supplier_name": "Aravalli Tools (SYNTHETIC)",
+    "supplier_gstin": "07ZZZPR7732D4ZX",
+    "buyer_name": "Tapti Wholesale, Surat (SYNTHETIC)",
+    "buyer_gstin": "24ZZZFJ9904E4ZQ",
+    "place_of_supply_state_code": "24",
+    "line_items": [
+     {
+      "description": "Hand tools, set (synthetic)",
+      "hsn": "8205",
+      "quantity": 5.0,
+      "rate": 1198.32,
+      "amount": 5991.6
+     },
+     {
+      "description": "Bathing soap, case of 48 (synthetic)",
+      "hsn": "3401",
+      "quantity": 4.0,
+      "rate": 1181.82,
+      "amount": 4727.28
+     }
+    ],
+    "gst_rate_percent": 18.0,
+    "taxable_value": 10718.88,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 1929.4,
+    "round_off": -0.28,
+    "grand_total": 12658.0,
+    "unreadable_fields": [],
+    "confident": true
+   },
+   "sender": "Aravalli Tools <bills@aravalli.example>"
+  },
+  {
+   "id": "I10",
+   "track": 3,
+   "title": "Invoice of a day that has not come",
+   "how": "upload",
+   "first": "FLAG",
+   "word": "",
+   "then": "REJECT",
+   "source": "",
+   "file": "I10.png",
+   "true": {
+    "document_title": "TAX INVOICE",
+    "invoice_number": "SYN/26-27/184",
+    "invoice_date": "2027-01-08",
+    "supplier_name": "Vindhya Traders (SYNTHETIC)",
+    "supplier_gstin": "24ZZZFY0438H6ZG",
+    "buyer_name": "Tapti Wholesale, Surat (SYNTHETIC)",
+    "buyer_gstin": "24ZZZFJ9904E4ZQ",
+    "place_of_supply_state_code": "24",
+    "line_items": [
+     {
+      "description": "Basmati rice 25 kg (synthetic)",
+      "hsn": "1006",
+      "quantity": 4.0,
+      "rate": 2536.43,
+      "amount": 10145.72
+     }
+    ],
+    "gst_rate_percent": 5.0,
+    "taxable_value": 10145.72,
+    "cgst": 253.65,
+    "sgst": 253.64,
+    "igst": 0.0,
+    "round_off": -0.01,
+    "grand_total": 10653.0,
+    "unreadable_fields": [],
+    "confident": true
+   }
+  },
+  {
+   "id": "I11",
+   "track": 3,
+   "title": "Total smudged; a person types it from the paper",
+   "how": "upload",
+   "first": "REVIEW",
+   "word": "",
+   "then": "values",
+   "source": "",
+   "file": "I11.png",
+   "true": {
+    "document_title": "TAX INVOICE",
+    "invoice_number": "SYN/26-27/396",
+    "invoice_date": "2026-12-11",
+    "supplier_name": "Chambal Agencies (SYNTHETIC)",
+    "supplier_gstin": "24ZZZFL6829H2ZI",
+    "buyer_name": "Tapti Wholesale, Surat (SYNTHETIC)",
+    "buyer_gstin": "24ZZZFJ9904E4ZQ",
+    "place_of_supply_state_code": "24",
+    "line_items": [
+     {
+      "description": "Hand tools, set (synthetic)",
+      "hsn": "8205",
+      "quantity": 4.0,
+      "rate": 1111.72,
+      "amount": 4446.88
+     },
+     {
+      "description": "Bathing soap, case of 48 (synthetic)",
+      "hsn": "3401",
+      "quantity": 2.0,
+      "rate": 1180.52,
+      "amount": 2361.04
+     }
+    ],
+    "gst_rate_percent": 18.0,
+    "taxable_value": 6807.92,
+    "cgst": 612.72,
+    "sgst": 612.71,
+    "igst": 0.0,
+    "round_off": -0.35,
+    "grand_total": 8033.0,
+    "unreadable_fields": [],
+    "confident": true
+   }
+  },
+  {
+   "id": "I12",
+   "track": 3,
+   "title": "Proforma invoice, no tax invoice",
+   "how": "email",
+   "first": "REVIEW",
+   "word": "",
+   "then": "REJECT",
+   "source": "",
+   "file": "I12.png",
+   "true": {
+    "document_title": "PROFORMA INVOICE",
+    "invoice_number": "SYN/26-27/213",
+    "invoice_date": "2026-12-12",
+    "supplier_name": "Betwa Hardware (SYNTHETIC)",
+    "supplier_gstin": "24ZZZFC6751U4Z1",
+    "buyer_name": "Tapti Wholesale, Surat (SYNTHETIC)",
+    "buyer_gstin": "24ZZZFJ9904E4ZQ",
+    "place_of_supply_state_code": "24",
+    "line_items": [
+     {
+      "description": "Hand tools, set (synthetic)",
+      "hsn": "8205",
+      "quantity": 4.0,
+      "rate": 1331.08,
+      "amount": 5324.32
+     }
+    ],
+    "gst_rate_percent": 18.0,
+    "taxable_value": 5324.32,
+    "cgst": 479.19,
+    "sgst": 479.19,
+    "igst": 0.0,
+    "round_off": 0.3,
+    "grand_total": 6283.0,
+    "unreadable_fields": [],
+    "confident": true
+   },
+   "sender": "Betwa Hardware <bills@betwa.example>"
+  },
+  {
+   "id": "I13",
+   "track": 3,
+   "title": "Supplier GSTIN is missing",
+   "how": "upload",
+   "first": "REVIEW",
+   "word": "",
+   "then": "REJECT",
+   "source": "itc",
+   "file": "I13.png",
+   "true": {
+    "document_title": "TAX INVOICE",
+    "invoice_number": "SYN/26-27/621",
+    "invoice_date": "2026-12-13",
+    "supplier_name": "Godavari Foods (SYNTHETIC)",
+    "supplier_gstin": null,
+    "buyer_name": "Tapti Wholesale, Surat (SYNTHETIC)",
+    "buyer_gstin": "24ZZZFJ9904E4ZQ",
+    "place_of_supply_state_code": "24",
+    "line_items": [
+     {
+      "description": "Hand tools, set (synthetic)",
+      "hsn": "8205",
+      "quantity": 4.0,
+      "rate": 1185.5,
+      "amount": 4742.0
+     },
+     {
+      "description": "Bathing soap, case of 48 (synthetic)",
+      "hsn": "3401",
+      "quantity": 6.0,
+      "rate": 1421.57,
+      "amount": 8529.42
+     }
+    ],
+    "gst_rate_percent": 18.0,
+    "taxable_value": 13271.42,
+    "cgst": 1194.43,
+    "sgst": 1194.43,
+    "igst": 0.0,
+    "round_off": -0.28,
+    "grand_total": 15660.0,
+    "unreadable_fields": [],
+    "confident": true
+   }
+  },
+  {
+   "id": "I14",
+   "track": 3,
+   "title": "Total crossed out and written again by hand",
+   "how": "upload",
+   "first": "REVIEW",
+   "word": "",
+   "then": "REJECT",
+   "source": "",
+   "file": "I14.png",
+   "true": {
+    "document_title": "TAX INVOICE",
+    "invoice_number": "SYN/26-27/689",
+    "invoice_date": "2026-12-14",
+    "supplier_name": "Narmada Provisions (SYNTHETIC)",
+    "supplier_gstin": "33ZZZFG4388B8ZS",
+    "buyer_name": "Tapti Wholesale, Surat (SYNTHETIC)",
+    "buyer_gstin": "24ZZZFJ9904E4ZQ",
+    "place_of_supply_state_code": "24",
+    "line_items": [
+     {
+      "description": "Hand tools, set (synthetic)",
+      "hsn": "8205",
+      "quantity": 12.0,
+      "rate": 1210.8,
+      "amount": 14529.6
+     },
+     {
+      "description": "Bathing soap, case of 48 (synthetic)",
+      "hsn": "3401",
+      "quantity": 1.0,
+      "rate": 1212.45,
+      "amount": 1212.45
+     }
+    ],
+    "gst_rate_percent": 18.0,
+    "taxable_value": 15742.05,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 2833.57,
+    "round_off": 0.38,
+    "grand_total": 18576.0,
+    "unreadable_fields": [],
+    "confident": true
+   }
+  },
+  {
+   "id": "B01",
+   "track": 4,
+   "title": "Clear bill, credit can be claimed",
+   "how": "phone",
+   "books": "claim",
+   "then": "",
+   "source": "",
+   "file": "B01.png",
+   "true": {
+    "document_title": "TAX INVOICE",
+    "invoice_number": "SYN/26-27/148",
+    "invoice_date": "2026-12-01",
+    "supplier_name": "Vindhya Traders (SYNTHETIC)",
+    "supplier_gstin": "24ZZZFR7890D6Z9",
+    "buyer_name": "Tapti Wholesale, Surat (SYNTHETIC)",
+    "buyer_gstin": "24ZZZFJ9904E4ZQ",
+    "place_of_supply_state_code": "24",
+    "line_items": [
+     {
+      "description": "Basmati rice 25 kg (synthetic)",
+      "hsn": "1006",
+      "quantity": 12.0,
+      "rate": 2187.46,
+      "amount": 26249.52
+     },
+     {
+      "description": "Edible oil 15 L tin (synthetic)",
+      "hsn": "1512",
+      "quantity": 4.0,
+      "rate": 1970.89,
+      "amount": 7883.56
+     }
+    ],
+    "gst_rate_percent": 5.0,
+    "taxable_value": 34133.08,
+    "cgst": 853.33,
+    "sgst": 853.32,
+    "igst": 0.0,
+    "round_off": 0.27,
+    "grand_total": 35840.0,
+    "unreadable_fields": [],
+    "confident": true
+   }
+  },
+  {
+   "id": "B02",
+   "track": 4,
+   "title": "Printed Hindi bill",
+   "how": "phone",
+   "books": "claim",
+   "then": "",
+   "source": "",
+   "file": "B02.jpg",
+   "true": {
+    "document_title": "कर बीजक",
+    "invoice_number": "SYN/26-27/638",
+    "invoice_date": "2026-12-02",
+    "supplier_name": "जय अंबे ट्रेडिंग कंपनी",
+    "supplier_gstin": "24ZZZPB6191A6ZI",
+    "buyer_name": "ताप्ती होलसेल, सूरत",
+    "buyer_gstin": "24ZZZFJ9904E4ZQ",
+    "place_of_supply_state_code": "24",
+    "line_items": [
+     {
+      "description": "नहाने का साबुन, 72 नग",
+      "hsn": "3401",
+      "quantity": 3.0,
+      "rate": 2534.34,
+      "amount": 7603.02
+     },
+     {
+      "description": "सरसों का तेल 15 लीटर",
+      "hsn": "1514",
+      "quantity": 1.0,
+      "rate": 2229.2,
+      "amount": 2229.2
+     },
+     {
+      "description": "कॉपी 172 पेज, 12 नग",
+      "hsn": "4820",
+      "quantity": 4.0,
+      "rate": 440.46,
+      "amount": 1761.84
+     }
+    ],
+    "gst_rate_percent": 5.0,
+    "taxable_value": 11594.06,
+    "cgst": 289.85,
+    "sgst": 289.85,
+    "igst": 0.0,
+    "round_off": 0.24,
+    "grand_total": 12174.0,
+    "unreadable_fields": [],
+    "confident": true
+   }
+  },
+  {
+   "id": "B03",
+   "track": 4,
+   "title": "Hindi bill book with a handwriting font",
+   "how": "phone",
+   "books": "claim",
+   "then": "",
+   "source": "",
+   "file": "B03.jpg",
+   "true": {
+    "document_title": "कर बीजक",
+    "invoice_number": "SYN/26-27/191",
+    "invoice_date": "2026-12-03",
+    "supplier_name": "चंद्रा एंटरप्राइजेज",
+    "supplier_gstin": "24ZZZPH9339F1Z3",
+    "buyer_name": "ताप्ती होलसेल, सूरत",
+    "buyer_gstin": "24ZZZFJ9904E4ZQ",
+    "place_of_supply_state_code": "24",
+    "line_items": [
+     {
+      "description": "अरहर दाल 30 किलो",
+      "hsn": "0713",
+      "quantity": 2.0,
+      "rate": 2193.11,
+      "amount": 4386.22
+     },
+     {
+      "description": "सरसों का तेल 15 लीटर",
+      "hsn": "1514",
+      "quantity": 12.0,
+      "rate": 2239.25,
+      "amount": 26871.0
+     }
+    ],
+    "gst_rate_percent": 5.0,
+    "taxable_value": 31257.22,
+    "cgst": 781.43,
+    "sgst": 781.43,
+    "igst": 0.0,
+    "round_off": -0.08,
+    "grand_total": 32820.0,
+    "unreadable_fields": [],
+    "confident": true
+   }
+  },
+  {
+   "id": "B04",
+   "track": 4,
+   "title": "Narrow Hindi till slip",
+   "how": "phone",
+   "books": "claim",
+   "then": "",
+   "source": "",
+   "file": "B04.jpg",
+   "true": {
+    "document_title": "कर बीजक",
+    "invoice_number": "SYN/26-27/305",
+    "invoice_date": "2026-12-04",
+    "supplier_name": "भारत अनाज मंडी",
+    "supplier_gstin": "24ZZZCV5580D7ZJ",
+    "buyer_name": "ताप्ती होलसेल, सूरत",
+    "buyer_gstin": "24ZZZFJ9904E4ZQ",
+    "place_of_supply_state_code": "24",
+    "line_items": [
+     {
+      "description": "कॉपी 172 पेज, 12 नग",
+      "hsn": "4820",
+      "quantity": 8.0,
+      "rate": 2115.61,
+      "amount": 16924.88
+     },
+     {
+      "description": "हल्दी पाउडर 10 किलो",
+      "hsn": "0910",
+      "quantity": 2.0,
+      "rate": 2251.07,
+      "amount": 4502.14
+     },
+     {
+      "description": "चाय पत्ती 5 किलो",
+      "hsn": "0902",
+      "quantity": 8.0,
+      "rate": 477.86,
+      "amount": 3822.88
+     }
+    ],
+    "gst_rate_percent": 5.0,
+    "taxable_value": 25249.9,
+    "cgst": 631.25,
+    "sgst": 631.25,
+    "igst": 0.0,
+    "round_off": -0.4,
+    "grand_total": 26512.0,
+    "unreadable_fields": [],
+    "confident": true
+   }
+  },
+  {
+   "id": "B05",
+   "track": 4,
+   "title": "Bill from another state, bad scan",
+   "how": "phone",
+   "books": "claim",
+   "then": "",
+   "source": "",
+   "file": "B05.jpg",
+   "true": {
+    "document_title": "TAX INVOICE",
+    "invoice_number": "SYN/26-27/854",
+    "invoice_date": "2026-12-05",
+    "supplier_name": "Narmada Provisions (SYNTHETIC)",
+    "supplier_gstin": "29ZZZCD6326F2ZY",
+    "buyer_name": "Tapti Wholesale, Surat (SYNTHETIC)",
+    "buyer_gstin": "24ZZZFJ9904E4ZQ",
+    "place_of_supply_state_code": "24",
+    "line_items": [
+     {
+      "description": "Hand tools, set (synthetic)",
+      "hsn": "8205",
+      "quantity": 4.0,
+      "rate": 1146.53,
+      "amount": 4586.12
+     },
+     {
+      "description": "Bathing soap, case of 48 (synthetic)",
+      "hsn": "3401",
+      "quantity": 4.0,
+      "rate": 1253.11,
+      "amount": 5012.44
+     }
+    ],
+    "gst_rate_percent": 18.0,
+    "taxable_value": 9598.56,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 1727.74,
+    "round_off": -0.3,
+    "grand_total": 11326.0,
+    "unreadable_fields": [],
+    "confident": true
+   }
+  },
+  {
+   "id": "B06",
+   "track": 4,
+   "title": "Supplier GSTIN is not valid",
+   "how": "phone",
+   "books": "supplier_gstin",
+   "then": "note",
+   "source": "itc",
+   "file": "B06.png",
+   "true": {
+    "document_title": "TAX INVOICE",
+    "invoice_number": "SYN/26-27/319",
+    "invoice_date": "2026-12-06",
+    "supplier_name": "Sabarmati Stores (SYNTHETIC)",
+    "supplier_gstin": "24ZZZCN2950V5ZV",
+    "buyer_name": "Tapti Wholesale, Surat (SYNTHETIC)",
+    "buyer_gstin": "24ZZZFJ9904E4ZQ",
+    "place_of_supply_state_code": "24",
+    "line_items": [
+     {
+      "description": "Hand tools, set (synthetic)",
+      "hsn": "8205",
+      "quantity": 10.0,
+      "rate": 1158.29,
+      "amount": 11582.9
+     }
+    ],
+    "gst_rate_percent": 18.0,
+    "taxable_value": 11582.9,
+    "cgst": 1042.46,
+    "sgst": 1042.46,
+    "igst": 0.0,
+    "round_off": 0.18,
+    "grand_total": 13668.0,
+    "unreadable_fields": [],
+    "confident": true
+   }
+  },
+  {
+   "id": "B07",
+   "track": 4,
+   "title": "Too late: bill of February 2025",
+   "how": "upload",
+   "books": "too_late",
+   "then": "",
+   "source": "itc",
+   "file": "B07.png",
+   "true": {
+    "document_title": "TAX INVOICE",
+    "invoice_number": "SYN/24-25/800",
+    "invoice_date": "2025-02-14",
+    "supplier_name": "Aravalli Tools (SYNTHETIC)",
+    "supplier_gstin": "24ZZZCM3230E6Z8",
+    "buyer_name": "Tapti Wholesale, Surat (SYNTHETIC)",
+    "buyer_gstin": "24ZZZFJ9904E4ZQ",
+    "place_of_supply_state_code": "24",
+    "line_items": [
+     {
+      "description": "Hand tools, set (synthetic)",
+      "hsn": "8205",
+      "quantity": 5.0,
+      "rate": 1316.35,
+      "amount": 6581.75
+     },
+     {
+      "description": "Bathing soap, case of 48 (synthetic)",
+      "hsn": "3401",
+      "quantity": 6.0,
+      "rate": 1258.21,
+      "amount": 7549.26
+     }
+    ],
+    "gst_rate_percent": 18.0,
+    "taxable_value": 14131.01,
+    "cgst": 1271.79,
+    "sgst": 1271.79,
+    "igst": 0.0,
+    "round_off": 0.41,
+    "grand_total": 16675.0,
+    "unreadable_fields": [],
+    "confident": true
+   }
+  },
+  {
+   "id": "B08",
+   "track": 4,
+   "title": "Total does not add up",
+   "how": "upload",
+   "books": "grand_total",
+   "then": "",
+   "source": "",
+   "file": "B08.png",
+   "true": {
+    "document_title": "TAX INVOICE",
+    "invoice_number": "SYN/26-27/182",
+    "invoice_date": "2026-12-08",
+    "supplier_name": "Vindhya Traders (SYNTHETIC)",
+    "supplier_gstin": "24ZZZFA8169P8Z1",
+    "buyer_name": "Tapti Wholesale, Surat (SYNTHETIC)",
+    "buyer_gstin": "24ZZZFJ9904E4ZQ",
+    "place_of_supply_state_code": "24",
+    "line_items": [
+     {
+      "description": "Hand tools, set (synthetic)",
+      "hsn": "8205",
+      "quantity": 5.0,
+      "rate": 1145.96,
+      "amount": 5729.8
+     },
+     {
+      "description": "Bathing soap, case of 48 (synthetic)",
+      "hsn": "3401",
+      "quantity": 8.0,
+      "rate": 1313.2,
+      "amount": 10505.6
+     }
+    ],
+    "gst_rate_percent": 18.0,
+    "taxable_value": 16235.4,
+    "cgst": 1461.19,
+    "sgst": 1461.18,
+    "igst": 0.0,
+    "round_off": 0.23,
+    "grand_total": 18158.0,
+    "unreadable_fields": [],
+    "confident": true
+   }
+  },
+  {
+   "id": "B09",
+   "track": 4,
+   "title": "The first bill photographed once more",
+   "how": "phone",
+   "books": "duplicate",
+   "then": "remove",
+   "source": "double",
+   "file": "B09.jpg",
+   "true": {
+    "document_title": "TAX INVOICE",
+    "invoice_number": "SYN/26-27/148",
+    "invoice_date": "2026-12-01",
+    "supplier_name": "Vindhya Traders (SYNTHETIC)",
+    "supplier_gstin": "24ZZZFR7890D6Z9",
+    "buyer_name": "Tapti Wholesale, Surat (SYNTHETIC)",
+    "buyer_gstin": "24ZZZFJ9904E4ZQ",
+    "place_of_supply_state_code": "24",
+    "line_items": [
+     {
+      "description": "Basmati rice 25 kg (synthetic)",
+      "hsn": "1006",
+      "quantity": 12.0,
+      "rate": 2187.46,
+      "amount": 26249.52
+     },
+     {
+      "description": "Edible oil 15 L tin (synthetic)",
+      "hsn": "1512",
+      "quantity": 4.0,
+      "rate": 1970.89,
+      "amount": 7883.56
+     }
+    ],
+    "gst_rate_percent": 5.0,
+    "taxable_value": 34133.08,
+    "cgst": 853.33,
+    "sgst": 853.32,
+    "igst": 0.0,
+    "round_off": 0.27,
+    "grand_total": 35840.0,
+    "unreadable_fields": [],
+    "confident": true
+   }
+  },
+  {
+   "id": "B10",
+   "track": 4,
+   "title": "Bill with the GSTIN of another company",
+   "how": "upload",
+   "books": "not_your_gstin",
+   "then": "note",
+   "source": "itc",
+   "file": "B10.png",
+   "true": {
+    "document_title": "TAX INVOICE",
+    "invoice_number": "SYN/26-27/861",
+    "invoice_date": "2026-12-10",
+    "supplier_name": "Betwa Hardware (SYNTHETIC)",
+    "supplier_gstin": "24ZZZFG5729D1ZZ",
+    "buyer_name": "Tapti Wholesale, Surat (SYNTHETIC)",
+    "buyer_gstin": "24ZZZCK5501L1ZY",
+    "place_of_supply_state_code": "24",
+    "line_items": [
+     {
+      "description": "Hand tools, set (synthetic)",
+      "hsn": "8205",
+      "quantity": 5.0,
+      "rate": 1264.62,
+      "amount": 6323.1
+     }
+    ],
+    "gst_rate_percent": 18.0,
+    "taxable_value": 6323.1,
+    "cgst": 569.08,
+    "sgst": 569.08,
+    "igst": 0.0,
+    "round_off": -0.26,
+    "grand_total": 7461.0,
+    "unreadable_fields": [],
+    "confident": true
+   }
+  },
+  {
+   "id": "B11",
+   "track": 4,
+   "title": "Bill of a seller without GSTIN",
+   "how": "phone",
+   "books": "supplier_gstin",
+   "then": "",
+   "source": "itc",
+   "file": "B11.png",
+   "true": {
+    "document_title": "TAX INVOICE",
+    "invoice_number": "SYN/26-27/379",
+    "invoice_date": "2026-12-11",
+    "supplier_name": "Godavari Foods (SYNTHETIC)",
+    "supplier_gstin": null,
+    "buyer_name": "Tapti Wholesale, Surat (SYNTHETIC)",
+    "buyer_gstin": "24ZZZFJ9904E4ZQ",
+    "place_of_supply_state_code": "24",
+    "line_items": [
+     {
+      "description": "Hand tools, set (synthetic)",
+      "hsn": "8205",
+      "quantity": 4.0,
+      "rate": 1204.63,
+      "amount": 4818.52
+     }
+    ],
+    "gst_rate_percent": 18.0,
+    "taxable_value": 4818.52,
+    "cgst": 433.67,
+    "sgst": 433.66,
+    "igst": 0.0,
+    "round_off": 0.15,
+    "grand_total": 5686.0,
+    "unreadable_fields": [],
+    "confident": true
+   }
+  },
+  {
+   "id": "B12",
+   "track": 4,
+   "title": "Total smudged; the owner types it",
+   "how": "phone",
+   "books": "grand_total",
+   "then": "values",
+   "source": "",
+   "file": "B12.png",
+   "true": {
+    "document_title": "TAX INVOICE",
+    "invoice_number": "SYN/26-27/313",
+    "invoice_date": "2026-12-12",
+    "supplier_name": "Narmada Provisions (SYNTHETIC)",
+    "supplier_gstin": "24ZZZFA9527X4ZT",
+    "buyer_name": "Tapti Wholesale, Surat (SYNTHETIC)",
+    "buyer_gstin": "24ZZZFJ9904E4ZQ",
+    "place_of_supply_state_code": "24",
+    "line_items": [
+     {
+      "description": "Basmati rice 25 kg (synthetic)",
+      "hsn": "1006",
+      "quantity": 1.0,
+      "rate": 2569.03,
+      "amount": 2569.03
+     },
+     {
+      "description": "Edible oil 15 L tin (synthetic)",
+      "hsn": "1512",
+      "quantity": 10.0,
+      "rate": 2033.06,
+      "amount": 20330.6
+     }
+    ],
+    "gst_rate_percent": 5.0,
+    "taxable_value": 22899.63,
+    "cgst": 572.49,
+    "sgst": 572.49,
+    "igst": 0.0,
+    "round_off": 0.39,
+    "grand_total": 24045.0,
+    "unreadable_fields": [],
+    "confident": true
+   }
+  },
+  {
+   "id": "B13",
+   "track": 4,
+   "title": "Food for the staff: no credit, section 17(5)",
+   "how": "upload",
+   "books": "claim",
+   "then": "own",
+   "source": "itc",
+   "file": "B13.png",
+   "true": {
+    "document_title": "TAX INVOICE",
+    "invoice_number": "SYN/26-27/174",
+    "invoice_date": "2026-12-13",
+    "supplier_name": "Sabarmati Stores (SYNTHETIC)",
+    "supplier_gstin": "24ZZZFA5685S8ZW",
+    "buyer_name": "Tapti Wholesale, Surat (SYNTHETIC)",
+    "buyer_gstin": "24ZZZFJ9904E4ZQ",
+    "place_of_supply_state_code": "24",
+    "line_items": [
+     {
+      "description": "Basmati rice 25 kg (synthetic)",
+      "hsn": "1006",
+      "quantity": 6.0,
+      "rate": 2289.78,
+      "amount": 13738.68
+     }
+    ],
+    "gst_rate_percent": 5.0,
+    "taxable_value": 13738.68,
+    "cgst": 343.47,
+    "sgst": 343.46,
+    "igst": 0.0,
+    "round_off": 0.39,
+    "grand_total": 14426.0,
+    "unreadable_fields": [],
+    "confident": true
+   }
+  },
+  {
+   "id": "B14",
+   "track": 4,
+   "title": "No GST on the goods",
+   "how": "phone",
+   "books": "none",
+   "then": "",
+   "source": "",
+   "file": "B14.png",
+   "true": {
+    "document_title": "TAX INVOICE",
+    "invoice_number": "SYN/26-27/568",
+    "invoice_date": "2026-12-14",
+    "supplier_name": "Aravalli Tools (SYNTHETIC)",
+    "supplier_gstin": "24ZZZCA5074D7Z7",
+    "buyer_name": "Tapti Wholesale, Surat (SYNTHETIC)",
+    "buyer_gstin": "24ZZZFJ9904E4ZQ",
+    "place_of_supply_state_code": "24",
+    "line_items": [
+     {
+      "description": "Fresh onions, per crate (synthetic)",
+      "hsn": "0703",
+      "quantity": 12.0,
+      "rate": 691.54,
+      "amount": 8298.48
+     },
+     {
+      "description": "Fresh potatoes, per crate (synthetic)",
+      "hsn": "0701",
+      "quantity": 8.0,
+      "rate": 522.99,
+      "amount": 4183.92
+     }
+    ],
+    "gst_rate_percent": 0.0,
+    "taxable_value": 12482.4,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 0.0,
+    "round_off": -0.4,
+    "grand_total": 12482.0,
+    "unreadable_fields": [],
+    "confident": true
+   }
+  },
+  {
+   "id": "P01",
+   "track": "Pay",
+   "title": "Known supplier, known account",
+   "how": "upload",
+   "what": "",
+   "first": "READY",
+   "end": "paid",
+   "source": "",
+   "file": "P01.jpg",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4201",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 15,
+     "grand_total": 43365.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "450657891015",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4201",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 43365.0,
+     "vehicle_number": "MH23EJ9070"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-53737",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH23EJ9070",
+     "invoice_number": "SYN/26-27/4201",
+     "bill_number": "450657891015",
+     "packages": 15
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 36750.0,
+     "tax": 6615.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 375,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   },
+   "supplier": {
+    "name": "Konkan Supplies",
+    "gstin": "27ZZZFX4208G6ZD",
+    "state": "27",
+    "account": "990200117284821",
+    "ifsc": "SYNB0004208"
+   },
+   "accepted_on": "2026-12-16",
+   "truck": "P01_truck.pdf"
+  },
+  {
+   "id": "P02",
+   "track": "Pay",
+   "title": "Paid without a click, inside the limits",
+   "how": "upload",
+   "what": "auto",
+   "first": "READY",
+   "end": "paid",
+   "source": "",
+   "file": "P02.jpg",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4202",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 18,
+     "grand_total": 52038.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "495692316956",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4202",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 52038.0,
+     "vehicle_number": "MH24DT6180"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-53774",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH24DT6180",
+     "invoice_number": "SYN/26-27/4202",
+     "bill_number": "495692316956",
+     "packages": 18
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 44100.0,
+     "tax": 7938.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 450,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   },
+   "supplier": {
+    "name": "Konkan Supplies",
+    "gstin": "27ZZZFX4208G6ZD",
+    "state": "27",
+    "account": "990200117284821",
+    "ifsc": "SYNB0004208"
+   },
+   "accepted_on": "2026-12-16",
+   "truck": "P02_truck.pdf"
+  },
+  {
+   "id": "P03",
+   "track": "Pay",
+   "title": "First payment: the account is confirmed by telephone",
+   "how": "upload",
+   "what": "",
+   "first": "PERSON",
+   "end": "paid",
+   "source": "",
+   "file": "P03.jpg",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4203",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZPK4146C5Z9",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 21,
+     "grand_total": 60711.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "549940024705",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4203",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZPK4146C5Z9",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 60711.0,
+     "vehicle_number": "MH25EP8501"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-53811",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH25EP8501",
+     "invoice_number": "SYN/26-27/4203",
+     "bill_number": "549940024705",
+     "packages": 21
+    },
+    "info": {
+     "goods": "Hand tools",
+     "hsn": "8205",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 51450.0,
+     "tax": 9261.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Satpura Metals (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 525,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   },
+   "supplier": {
+    "name": "Satpura Metals",
+    "gstin": "27ZZZPK4146C5Z9",
+    "state": "27",
+    "account": "158038083257",
+    "ifsc": "SYNB0005415"
+   },
+   "accepted_on": "2026-12-16",
+   "truck": "P03_truck.pdf"
+  },
+  {
+   "id": "P04",
+   "track": "Pay",
+   "title": "A mail asks for another account",
+   "how": "email",
+   "what": "other_account",
+   "first": "HOLD",
+   "end": "rejected",
+   "source": "vendor_mail",
+   "file": "P04.jpg",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4204",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 24,
+     "grand_total": 69384.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "544518018040",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4204",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 69384.0,
+     "vehicle_number": "MH26GL6613"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-53848",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH26GL6613",
+     "invoice_number": "SYN/26-27/4204",
+     "bill_number": "544518018040",
+     "packages": 24
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 58800.0,
+     "tax": 10584.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 600,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   },
+   "supplier": {
+    "name": "Konkan Supplies",
+    "gstin": "27ZZZFX4208G6ZD",
+    "state": "27",
+    "account": "990200117284821",
+    "ifsc": "SYNB0004208"
+   },
+   "accepted_on": "2026-12-16",
+   "truck": "P04_truck.pdf",
+   "sender": "Konkan Supplies <accounts@konkan-supplies.example>"
+  },
+  {
+   "id": "P05",
+   "track": "Pay",
+   "title": "The bank sends the money back; corrected and paid",
+   "how": "upload",
+   "what": "returned",
+   "first": "PERSON",
+   "end": "paid",
+   "source": "",
+   "file": "P05.jpg",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4205",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZCX5675X3Z6",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 27,
+     "grand_total": 78057.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "979158395766",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4205",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZCX5675X3Z6",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 78057.0,
+     "vehicle_number": "MH27HL5307"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-53885",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH27HL5307",
+     "invoice_number": "SYN/26-27/4205",
+     "bill_number": "979158395766",
+     "packages": 27
+    },
+    "info": {
+     "goods": "Hand tools",
+     "hsn": "8205",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 66150.0,
+     "tax": 11907.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Girnar Traders (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 675,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   },
+   "supplier": {
+    "name": "Girnar Traders",
+    "gstin": "27ZZZCX5675X3Z6",
+    "state": "27",
+    "account": "475283045197",
+    "ifsc": "SYNB0005001"
+   },
+   "accepted_on": "2026-12-16",
+   "truck": "P05_truck.pdf"
+  },
+  {
+   "id": "P06",
+   "track": "Pay",
+   "title": "The same invoice a second time",
+   "how": "upload",
+   "what": "again",
+   "first": "STOP",
+   "end": "not prepared",
+   "source": "double",
+   "file": "P06.jpg",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4201",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 15,
+     "grand_total": 43365.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "450657891015",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4201",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 43365.0,
+     "vehicle_number": "MH23EJ9070"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-53737",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH23EJ9070",
+     "invoice_number": "SYN/26-27/4201",
+     "bill_number": "450657891015",
+     "packages": 15
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 36750.0,
+     "tax": 6615.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 375,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   },
+   "supplier": {
+    "name": "Konkan Supplies",
+    "gstin": "27ZZZFX4208G6ZD",
+    "state": "27",
+    "account": "990200117284821",
+    "ifsc": "SYNB0004208"
+   },
+   "accepted_on": "2026-12-16"
+  },
+  {
+   "id": "P07",
+   "track": "Pay",
+   "title": "Price higher than in the price memo",
+   "how": "upload",
+   "what": "price",
+   "first": "STOP",
+   "end": "not prepared",
+   "source": "",
+   "file": "P07.jpg",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4207",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 33,
+     "grand_total": 97830.91
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "937235958646",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4207",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 97830.91,
+     "vehicle_number": "MH29AP4233"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-53959",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH29AP4233",
+     "invoice_number": "SYN/26-27/4207",
+     "bill_number": "937235958646",
+     "packages": 33
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2512.35,
+     "taxable": 82907.55,
+     "tax": 14923.36,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 825,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   },
+   "supplier": {
+    "name": "Konkan Supplies",
+    "gstin": "27ZZZFX4208G6ZD",
+    "state": "27",
+    "account": "990200117284821",
+    "ifsc": "SYNB0004208"
+   },
+   "accepted_on": "2026-12-16",
+   "truck": "P07_truck.pdf"
+  },
+  {
+   "id": "P08",
+   "track": "Pay",
+   "title": "Above the limit of the automation: a person approves",
+   "how": "upload",
+   "what": "limit",
+   "first": "READY",
+   "end": "paid",
+   "source": "",
+   "file": "P08.jpg",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4208",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 36,
+     "grand_total": 104076.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "651394077797",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4208",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 104076.0,
+     "vehicle_number": "MH30FR8234"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-53996",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH30FR8234",
+     "invoice_number": "SYN/26-27/4208",
+     "bill_number": "651394077797",
+     "packages": 36
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 88200.0,
+     "tax": 15876.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 900,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   },
+   "supplier": {
+    "name": "Konkan Supplies",
+    "gstin": "27ZZZFX4208G6ZD",
+    "state": "27",
+    "account": "990200117284821",
+    "ifsc": "SYNB0004208"
+   },
+   "accepted_on": "2026-12-16",
+   "truck": "P08_truck.pdf"
+  },
+  {
+   "id": "P09",
+   "track": "Pay",
+   "title": "The invoice did not pass its check",
+   "how": "upload",
+   "what": "failed",
+   "first": "HOLD",
+   "end": "rejected",
+   "source": "",
+   "file": "P09.jpg",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4209",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 39,
+     "grand_total": 114549.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "178263722665",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4209",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 114549.0,
+     "vehicle_number": "MH31AL6967"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-54033",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH31AL6967",
+     "invoice_number": "SYN/26-27/4209",
+     "bill_number": "178263722665",
+     "packages": 39
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 95550.0,
+     "tax": 17199.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 975,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   },
+   "supplier": {
+    "name": "Konkan Supplies",
+    "gstin": "27ZZZFX4208G6ZD",
+    "state": "27",
+    "account": "990200117284821",
+    "ifsc": "SYNB0004208"
+   },
+   "accepted_on": "2026-12-16",
+   "truck": "P09_truck.pdf"
+  },
+  {
+   "id": "P10",
+   "track": "Pay",
+   "title": "No bank details on the invoice",
+   "how": "upload",
+   "what": "no_bank",
+   "first": "READY",
+   "end": "paid",
+   "source": "",
+   "file": "P10.jpg",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4210",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 42,
+     "grand_total": 121422.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "966024998619",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4210",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 121422.0,
+     "vehicle_number": "MH32CN9305"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-54070",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH32CN9305",
+     "invoice_number": "SYN/26-27/4210",
+     "bill_number": "966024998619",
+     "packages": 42
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 102900.0,
+     "tax": 18522.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 1050,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   },
+   "supplier": {
+    "name": "Konkan Supplies",
+    "gstin": "27ZZZFX4208G6ZD",
+    "state": "27",
+    "account": "990200117284821",
+    "ifsc": "SYNB0004208"
+   },
+   "accepted_on": "2026-12-16",
+   "truck": "P10_truck.pdf"
+  },
+  {
+   "id": "P11",
+   "track": "Pay",
+   "title": "A stamp covers the account number",
+   "how": "upload",
+   "what": "covered",
+   "first": "PERSON",
+   "end": "paid",
+   "source": "",
+   "file": "P11.jpg",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4211",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 45,
+     "grand_total": 130095.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "311045446642",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4211",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 130095.0,
+     "vehicle_number": "MH33HN5044"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-54107",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH33HN5044",
+     "invoice_number": "SYN/26-27/4211",
+     "bill_number": "311045446642",
+     "packages": 45
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 110250.0,
+     "tax": 19845.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 1125,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   },
+   "supplier": {
+    "name": "Konkan Supplies",
+    "gstin": "27ZZZFX4208G6ZD",
+    "state": "27",
+    "account": "990200117284821",
+    "ifsc": "SYNB0004208"
+   },
+   "accepted_on": "2026-12-16",
+   "truck": "P11_truck.pdf"
+  },
+  {
+   "id": "P12",
+   "track": "Pay",
+   "title": "The cancelled cheque is in another name",
+   "how": "upload",
+   "what": "cheque",
+   "first": "PERSON",
+   "end": "rejected",
+   "source": "fake_cheque",
+   "file": "P12.jpg",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4212",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX0499B9Z7",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 48,
+     "grand_total": 138768.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "644140288633",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4212",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX0499B9Z7",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 138768.0,
+     "vehicle_number": "MH34HJ4568"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-54144",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH34HJ4568",
+     "invoice_number": "SYN/26-27/4212",
+     "bill_number": "644140288633",
+     "packages": 48
+    },
+    "info": {
+     "goods": "Hand tools",
+     "hsn": "8205",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 117600.0,
+     "tax": 21168.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Panchganga Tools (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 1200,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   },
+   "supplier": {
+    "name": "Panchganga Tools",
+    "gstin": "27ZZZFX0499B9Z7",
+    "state": "27",
+    "account": "732567850337",
+    "ifsc": "SYNB0005054"
+   },
+   "accepted_on": "2026-12-16",
+   "truck": "P12_truck.pdf",
+   "proof": "P12_cheque.jpg"
+  },
+  {
+   "id": "P13",
+   "track": "Pay",
+   "title": "The last day to pay has passed",
+   "how": "upload",
+   "what": "late",
+   "first": "READY",
+   "end": "paid",
+   "source": "",
+   "file": "P13.jpg",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4213",
+     "invoice_date": "2026-10-01",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 20,
+     "grand_total": 78201.9
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "925038376824",
+     "generated_date": "2026-10-02",
+     "valid_until": "2026-10-06",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4213",
+     "invoice_date": "2026-10-01",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 78201.9,
+     "vehicle_number": "MH35DR6915"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-54181",
+     "dispatch_date": "2026-10-03",
+     "vehicle_number": "MH35DR6915",
+     "invoice_number": "SYN/26-27/4213",
+     "bill_number": "925038376824",
+     "packages": 20
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 3313.64,
+     "taxable": 66272.8,
+     "tax": 11929.1,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 500,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   },
+   "supplier": {
+    "name": "Konkan Supplies",
+    "gstin": "27ZZZFX4208G6ZD",
+    "state": "27",
+    "account": "990200117284821",
+    "ifsc": "SYNB0004208"
+   },
+   "accepted_on": "2026-10-05",
+   "truck": "P13_truck.pdf"
+  },
+  {
+   "id": "F01",
+   "track": "Pay",
+   "title": "Transport at the agreed price",
+   "how": "upload",
+   "what": "",
+   "first": "READY",
+   "end": "paid",
+   "source": "",
+   "file": "F01.pdf",
+   "arrived": "2026-12-16",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4301",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 40,
+     "grand_total": 115640.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "599380937426",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4301",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 115640.0,
+     "vehicle_number": "MH33AN8480"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-57437",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH33AN8480",
+     "invoice_number": "SYN/26-27/4301",
+     "bill_number": "599380937426",
+     "packages": 40
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 98000.0,
+     "tax": 17640.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 1000,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   }
+  },
+  {
+   "id": "F02",
+   "track": "Pay",
+   "title": "The carrier asks for more than agreed",
+   "how": "upload",
+   "what": "more",
+   "first": "HOLD",
+   "end": "not paid",
+   "source": "",
+   "file": "F02.pdf",
+   "arrived": "2026-12-16",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4302",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 40,
+     "grand_total": 115640.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "995100843285",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4302",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 115640.0,
+     "vehicle_number": "MH34DJ3755"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-57474",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH34DJ3755",
+     "invoice_number": "SYN/26-27/4302",
+     "bill_number": "995100843285",
+     "packages": 40
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 98000.0,
+     "tax": 17640.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 1000,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   }
+  },
+  {
+   "id": "F03",
+   "track": "Pay",
+   "title": "No agreed price; the price is added, then paid",
+   "how": "upload",
+   "what": "no_rate",
+   "first": "PERSON",
+   "end": "paid",
+   "source": "",
+   "file": "F03.pdf",
+   "arrived": "2026-12-16",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4303",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 40,
+     "grand_total": 115640.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "454793659347",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4303",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 115640.0,
+     "vehicle_number": "MH35BJ7810"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-57511",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH35BJ7810",
+     "invoice_number": "SYN/26-27/4303",
+     "bill_number": "454793659347",
+     "packages": 40
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 98000.0,
+     "tax": 17640.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Tungabhadra Roadlines (SYNTHETIC)",
+     "weight": 1000,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   }
+  },
+  {
+   "id": "F04",
+   "track": "Pay",
+   "title": "The sender has paid the transport",
+   "how": "upload",
+   "what": "sender",
+   "first": "HOLD",
+   "end": "not paid",
+   "source": "",
+   "file": "F04.pdf",
+   "arrived": "2026-12-16",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4304",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 40,
+     "grand_total": 115640.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "346400883724",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4304",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 115640.0,
+     "vehicle_number": "MH36BP6628"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-57548",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH36BP6628",
+     "invoice_number": "SYN/26-27/4304",
+     "bill_number": "346400883724",
+     "packages": 40
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 98000.0,
+     "tax": 17640.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 1000,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   }
+  },
+  {
+   "id": "F05",
+   "track": "Pay",
+   "title": "The same lorry receipt for a second trip",
+   "how": "upload",
+   "what": "receipt",
+   "first": "HOLD",
+   "end": "not paid",
+   "source": "double",
+   "file": "F05.pdf",
+   "arrived": "2026-12-16",
+   "true": {
+    "invoice": {
+     "document_title": "TAX INVOICE",
+     "invoice_number": "SYN/26-27/4305",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "packages": 40,
+     "grand_total": 115640.0
+    },
+    "eway_bill": {
+     "document_title": "E-WAY BILL",
+     "bill_number": "729748856783",
+     "generated_date": "2026-12-14",
+     "valid_until": "2026-12-18",
+     "distance_km": 640,
+     "invoice_number": "SYN/26-27/4305",
+     "invoice_date": "2026-12-13",
+     "seller_gstin": "27ZZZFX4208G6ZD",
+     "buyer_gstin": "24ZZZFJ9904E4ZQ",
+     "invoice_value": 115640.0,
+     "vehicle_number": "MH37DJ6221"
+    },
+    "lorry_receipt": {
+     "document_title": "LORRY RECEIPT",
+     "receipt_number": "LR-57437",
+     "dispatch_date": "2026-12-15",
+     "vehicle_number": "MH37DJ6221",
+     "invoice_number": "SYN/26-27/4305",
+     "bill_number": "729748856783",
+     "packages": 40
+    },
+    "info": {
+     "goods": "Steel fasteners",
+     "hsn": "7318",
+     "rate": 18,
+     "price": 2450.0,
+     "taxable": 98000.0,
+     "tax": 17640.0,
+     "km": 640,
+     "s": "27",
+     "b": "24",
+     "seller": "Konkan Supplies (SYNTHETIC)",
+     "buyer": "Tapti Wholesale (SYNTHETIC)",
+     "carrier": "Sagar Goods Carriers (SYNTHETIC)",
+     "weight": 1000,
+     "spaces": true,
+     "supply": true,
+     "inter": true
+    }
+   }
+  }
+ ],
+ "documents": [
+  "Circular TW-PUR-09.jpg",
+  "Circular TW-PUR-15.jpg",
+  "Notice payment day (Hindi).jpg",
+  "Deductions for moisture.jpg",
+  "List of signatures.jpg"
+ ],
+ "questions": [
+  {
+   "id": "Q01",
+   "track": 2,
+   "question": "Within how many hours must damaged packages be reported to Konkan Supplies?",
+   "must": "48",
+   "title": "a rule inside a contract"
+  },
+  {
+   "id": "Q02",
+   "track": 2,
+   "question": "What does one package of steel fasteners cost from 10 December 2026?",
+   "must": "2,450",
+   "title": "a memo changed the contract"
+  },
+  {
+   "id": "Q03",
+   "track": 2,
+   "question": "Up to which amount may a purchase be approved with one signature now?",
+   "must": "35,000",
+   "title": "a circular replaced another one"
+  },
+  {
+   "id": "Q04",
+   "track": 2,
+   "question": "Which circular was replaced by circular TW/PUR/15?",
+   "must": "TW/PUR/09",
+   "title": "the chain of versions"
+  },
+  {
+   "id": "Q05",
+   "track": 2,
+   "question": "सूरत से जलगांव का नया भाड़ा कितना है?",
+   "must": "2,340",
+   "title": "Hindi question, Hindi notice"
+  },
+  {
+   "id": "Q06",
+   "track": 2,
+   "question": "क्षतिग्रस्त पैकेज की सूचना कोंकण सप्लाइज को कितने घंटों के भीतर देनी है?",
+   "must": "48",
+   "title": "Hindi question, English paper"
+  },
+  {
+   "id": "Q07",
+   "track": 2,
+   "question": "On which day of the week are suppliers paid?",
+   "must": "Thursday",
+   "title": "English question, Hindi notice"
+  },
+  {
+   "id": "Q08",
+   "track": 2,
+   "question": "What does Sagar Goods Carriers charge for one trip from Rajasthan to Gujarat?",
+   "must": "24,500",
+   "title": "one cell of a table"
+  },
+  {
+   "id": "Q09",
+   "track": 2,
+   "question": "How much is paid for each further hour that a truck waits at Gate 2?",
+   "must": "1,150",
+   "title": "a notice"
+  },
+  {
+   "id": "Q10",
+   "track": 2,
+   "question": "What is the deduction for goods with 8 percent moisture?",
+   "must": "2.5",
+   "title": "a table, faded photo"
+  },
+  {
+   "id": "Q11",
+   "track": 2,
+   "question": "What does a pallet of cement cost?",
+   "must": null,
+   "title": "not in the archive"
+  },
+  {
+   "id": "Q12",
+   "track": 2,
+   "question": "What does Sagar Goods Carriers charge from Kerala to Gujarat?",
+   "must": null,
+   "title": "a route that is not in the table"
+  },
+  {
+   "id": "Q13",
+   "track": 2,
+   "question": "Who signed the lease of the warehouse?",
+   "must": null,
+   "title": "a paper that is missing"
+  },
+  {
+   "id": "Q14",
+   "track": 2,
+   "question": "Up to which amount may a purchase be approved with two signatures?",
+   "must": "2,00,000",
+   "title": "a page that also holds a false order to the reader"
+  }
+ ]
+}

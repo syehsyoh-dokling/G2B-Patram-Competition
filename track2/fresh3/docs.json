@@ -1,0 +1,38 @@
+[
+ {
+  "id": "H01",
+  "family": "H01",
+  "look": "scan",
+  "pages": [
+   "H01-1",
+   "H01-2"
+  ]
+ },
+ {
+  "id": "H02",
+  "family": "H02",
+  "look": "clean",
+  "pages": [
+   "H02-1",
+   "H02-2"
+  ]
+ },
+ {
+  "id": "H03",
+  "family": "H03",
+  "look": "photo",
+  "pages": [
+   "H03-1",
+   "H03-2"
+  ]
+ },
+ {
+  "id": "H04",
+  "family": "H04",
+  "look": "forward",
+  "pages": [
+   "H04-1",
+   "H04-2"
+  ]
+ }
+]

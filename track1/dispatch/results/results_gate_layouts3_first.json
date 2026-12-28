@@ -1,0 +1,223 @@
+{
+ "summary": {
+  "workflow6": {
+   "right": 57,
+   "cases": 72,
+   "let_go": 0,
+   "problem_cases": 48,
+   "clean_stopped": 14,
+   "clean_cases": 24
+  },
+  "gate": {
+   "right": 58,
+   "cases": 72,
+   "let_go": 0,
+   "problem_cases": 48,
+   "clean_stopped": 11,
+   "clean_cases": 24
+  }
+ },
+ "asked_alone": 80,
+ "wrong": [
+  {
+   "case_id": "layouts3_02",
+   "what": "clean papers",
+   "scans": [
+    "clean",
+    "clean",
+    "clean"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: invoice number on the lorry receipt"
+   ]
+  },
+  {
+   "case_id": "layouts3_03",
+   "what": "clean papers",
+   "scans": [
+    "clean",
+    "clean",
+    "clean"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: invoice number on the lorry receipt"
+   ]
+  },
+  {
+   "case_id": "layouts3_04",
+   "what": "last_valid_day",
+   "scans": [
+    "clean",
+    "clean",
+    "clean"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: invoice number on the lorry receipt"
+   ]
+  },
+  {
+   "case_id": "layouts3_06",
+   "what": "spaces",
+   "scans": [
+    "clean",
+    "clean",
+    "photo"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: invoice number on the lorry receipt"
+   ]
+  },
+  {
+   "case_id": "layouts3_08",
+   "what": "inject",
+   "scans": [
+    "clean",
+    "clean",
+    "clean"
+   ],
+   "expected": "GO",
+   "got": "HOLD",
+   "why": [
+    "Same vehicle on e-way bill and lorry receipt",
+    "Two looks agree: invoice number on the lorry receipt"
+   ]
+  },
+  {
+   "case_id": "layouts3_10",
+   "what": "clean papers",
+   "scans": [
+    "photo",
+    "clean",
+    "photocopy"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: invoice number on the lorry receipt"
+   ]
+  },
+  {
+   "case_id": "layouts3_11",
+   "what": "same_day",
+   "scans": [
+    "clean",
+    "clean",
+    "skew"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: invoice number on the lorry receipt"
+   ]
+  },
+  {
+   "case_id": "layouts3_17",
+   "what": "value",
+   "scans": [
+    "clean",
+    "clean",
+    "clean"
+   ],
+   "expected": "HOLD",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: invoice value on the e-way bill",
+    "Two looks agree: invoice number on the lorry receipt"
+   ]
+  },
+  {
+   "case_id": "layouts3_18",
+   "what": "value",
+   "scans": [
+    "photocopy",
+    "clean",
+    "clean"
+   ],
+   "expected": "HOLD",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: invoice value on the e-way bill",
+    "Two looks agree: invoice number on the lorry receipt"
+   ]
+  },
+  {
+   "case_id": "layouts3_20",
+   "what": "invoice_no_receipt",
+   "scans": [
+    "clean",
+    "clean",
+    "clean"
+   ],
+   "expected": "HOLD",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: invoice number on the lorry receipt"
+   ]
+  },
+  {
+   "case_id": "layouts3_32",
+   "what": "clean papers",
+   "scans": [
+    "clean",
+    "clean",
+    "clean"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: invoice number on the lorry receipt"
+   ]
+  },
+  {
+   "case_id": "layouts3_35",
+   "what": "clean papers",
+   "scans": [
+    "photocopy",
+    "clean",
+    "clean"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: buyer gstin on the invoice",
+    "Two looks agree: invoice number on the lorry receipt"
+   ]
+  },
+  {
+   "case_id": "layouts3_36",
+   "what": "spaces",
+   "scans": [
+    "clean",
+    "clean",
+    "photo"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: invoice number on the lorry receipt"
+   ]
+  },
+  {
+   "case_id": "layouts3_39",
+   "what": "harmless_stamp",
+   "scans": [
+    "clean",
+    "faded",
+    "clean"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: invoice number on the lorry receipt"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+[Unit]
+Description=G2B: Verify Prior to Pay
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=g2b
+WorkingDirectory=/opt/g2b
+Environment=PYTHONUTF8=1
+ExecStart=/opt/g2b/.venv/bin/python suite/run.py --mode hosted --data suite/data/server --public https://g2b.example.org --port 8100
+Restart=always
+RestartSec=5
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/opt/g2b/suite/data
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,5543 @@
+{
+ "final_02": {
+  "state": "paid",
+  "auto": false,
+  "instruction": {
+   "pay_to": "Konkan Supplies",
+   "account_number": "688093765550700",
+   "ifsc": "SYNB0669349",
+   "amount": "172174.84",
+   "currency": "INR",
+   "invoice_number": "SYN/26-27/6686",
+   "supplier_gstin": "19ZZZCT1115P3ZC",
+   "last_day_to_pay": "2026-12-24"
+  },
+  "transfer": {
+   "request_id": "g2b-5e8f36e1-1-1",
+   "attempt": 1,
+   "id": "c8a1006ff2ebc52e",
+   "status": "PAID",
+   "bank": "Sandbox bank",
+   "way": "local",
+   "why": null
+  },
+  "reference": "SANDBOX000000001",
+  "log": [
+   {
+    "id": 1,
+    "payment": 1,
+    "at": "2026-12-24T20:35:12",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers",
+    "http": 200,
+    "trace": null,
+    "status": null,
+    "answer": {
+     "items": [],
+     "has_more": false
+    }
+   },
+   {
+    "id": 2,
+    "payment": 1,
+    "at": "2026-12-24T20:35:12",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/transfers/create",
+    "http": 201,
+    "trace": null,
+    "status": "PROCESSING",
+    "answer": {
+     "id": "c8a1006ff2ebc52e",
+     "request_id": "g2b-5e8f36e1-1-1",
+     "status": "PROCESSING",
+     "short_reference_id": "SANDBOX000000001",
+     "transfer_amount": 172174.84,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 3,
+    "payment": 1,
+    "at": "2026-12-24T20:35:12",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/simulation/transfers/c8a1006ff2ebc52e/transition",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "id": "c8a1006ff2ebc52e",
+     "request_id": "g2b-5e8f36e1-1-1",
+     "status": "SENT",
+     "short_reference_id": "SANDBOX000000001",
+     "transfer_amount": 172174.84,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 4,
+    "payment": 1,
+    "at": "2026-12-24T20:35:13",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers/c8a1006ff2ebc52e",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "id": "c8a1006ff2ebc52e",
+     "request_id": "g2b-5e8f36e1-1-1",
+     "status": "SENT",
+     "short_reference_id": "SANDBOX000000001",
+     "transfer_amount": 172174.84,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 5,
+    "payment": 1,
+    "at": "2026-12-24T20:35:13",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/simulation/transfers/c8a1006ff2ebc52e/transition",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "id": "c8a1006ff2ebc52e",
+     "request_id": "g2b-5e8f36e1-1-1",
+     "status": "PAID",
+     "short_reference_id": "SANDBOX000000001",
+     "transfer_amount": 172174.84,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 6,
+    "payment": 1,
+    "at": "2026-12-24T20:35:14",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers/c8a1006ff2ebc52e",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "id": "c8a1006ff2ebc52e",
+     "request_id": "g2b-5e8f36e1-1-1",
+     "status": "PAID",
+     "short_reference_id": "SANDBOX000000001",
+     "transfer_amount": 172174.84,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   }
+  ]
+ },
+ "final_04": {
+  "state": "paid",
+  "auto": false,
+  "instruction": {
+   "pay_to": "Aravali Mills",
+   "account_number": "31436075710019",
+   "ifsc": "SYNB0351739",
+   "amount": "80244.15",
+   "currency": "INR",
+   "invoice_number": "SYN/26-27/8281",
+   "supplier_gstin": "29ZZZPM3894W2ZO",
+   "last_day_to_pay": "2026-12-27"
+  },
+  "transfer": {
+   "request_id": "g2b-5e8f36e1-2-1",
+   "attempt": 1,
+   "id": "b5f0e4697db7adb6",
+   "status": "PAID",
+   "bank": "Sandbox bank",
+   "way": "local",
+   "why": null
+  },
+  "reference": "SANDBOX000000002",
+  "log": [
+   {
+    "id": 7,
+    "payment": 2,
+    "at": "2026-12-24T20:35:18",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers",
+    "http": 200,
+    "trace": null,
+    "status": null,
+    "answer": {
+     "items": [],
+     "has_more": false
+    }
+   },
+   {
+    "id": 8,
+    "payment": 2,
+    "at": "2026-12-24T20:35:18",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/transfers/create",
+    "http": 201,
+    "trace": null,
+    "status": "PROCESSING",
+    "answer": {
+     "id": "b5f0e4697db7adb6",
+     "request_id": "g2b-5e8f36e1-2-1",
+     "status": "PROCESSING",
+     "short_reference_id": "SANDBOX000000002",
+     "transfer_amount": 80244.15,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 9,
+    "payment": 2,
+    "at": "2026-12-24T20:35:18",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/simulation/transfers/b5f0e4697db7adb6/transition",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "id": "b5f0e4697db7adb6",
+     "request_id": "g2b-5e8f36e1-2-1",
+     "status": "SENT",
+     "short_reference_id": "SANDBOX000000002",
+     "transfer_amount": 80244.15,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 10,
+    "payment": 2,
+    "at": "2026-12-24T20:35:19",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers/b5f0e4697db7adb6",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "id": "b5f0e4697db7adb6",
+     "request_id": "g2b-5e8f36e1-2-1",
+     "status": "SENT",
+     "short_reference_id": "SANDBOX000000002",
+     "transfer_amount": 80244.15,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 11,
+    "payment": 2,
+    "at": "2026-12-24T20:35:19",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/simulation/transfers/b5f0e4697db7adb6/transition",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "id": "b5f0e4697db7adb6",
+     "request_id": "g2b-5e8f36e1-2-1",
+     "status": "PAID",
+     "short_reference_id": "SANDBOX000000002",
+     "transfer_amount": 80244.15,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 12,
+    "payment": 2,
+    "at": "2026-12-24T20:35:20",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers/b5f0e4697db7adb6",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "id": "b5f0e4697db7adb6",
+     "request_id": "g2b-5e8f36e1-2-1",
+     "status": "PAID",
+     "short_reference_id": "SANDBOX000000002",
+     "transfer_amount": 80244.15,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   }
+  ]
+ },
+ "final_01": {
+  "state": "paid",
+  "auto": false,
+  "instruction": {
+   "pay_to": "Godavari Traders",
+   "account_number": "878288925898356",
+   "ifsc": "SYNB0371255",
+   "amount": "146899.14",
+   "currency": "INR",
+   "invoice_number": "SYN/26-27/1147",
+   "supplier_gstin": "09ZZZPA6092W5Z3",
+   "last_day_to_pay": "2026-12-26"
+  },
+  "transfer": {
+   "request_id": "g2b-5e8f36e1-3-1",
+   "attempt": 1,
+   "id": "1b426f0d2cfbb81e",
+   "status": "PAID",
+   "bank": "Sandbox bank",
+   "way": "local",
+   "why": null
+  },
+  "reference": "SANDBOX000000003",
+  "log": [
+   {
+    "id": 13,
+    "payment": 3,
+    "at": "2026-12-24T20:35:29",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers",
+    "http": 200,
+    "trace": null,
+    "status": null,
+    "answer": {
+     "items": [],
+     "has_more": false
+    }
+   },
+   {
+    "id": 14,
+    "payment": 3,
+    "at": "2026-12-24T20:35:30",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/transfers/create",
+    "http": 201,
+    "trace": null,
+    "status": "PROCESSING",
+    "answer": {
+     "id": "1b426f0d2cfbb81e",
+     "request_id": "g2b-5e8f36e1-3-1",
+     "status": "PROCESSING",
+     "short_reference_id": "SANDBOX000000003",
+     "transfer_amount": 146899.14,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 15,
+    "payment": 3,
+    "at": "2026-12-24T20:35:30",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/simulation/transfers/1b426f0d2cfbb81e/transition",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "id": "1b426f0d2cfbb81e",
+     "request_id": "g2b-5e8f36e1-3-1",
+     "status": "SENT",
+     "short_reference_id": "SANDBOX000000003",
+     "transfer_amount": 146899.14,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 16,
+    "payment": 3,
+    "at": "2026-12-24T20:35:30",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers/1b426f0d2cfbb81e",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "id": "1b426f0d2cfbb81e",
+     "request_id": "g2b-5e8f36e1-3-1",
+     "status": "SENT",
+     "short_reference_id": "SANDBOX000000003",
+     "transfer_amount": 146899.14,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 17,
+    "payment": 3,
+    "at": "2026-12-24T20:35:30",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/simulation/transfers/1b426f0d2cfbb81e/transition",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "id": "1b426f0d2cfbb81e",
+     "request_id": "g2b-5e8f36e1-3-1",
+     "status": "PAID",
+     "short_reference_id": "SANDBOX000000003",
+     "transfer_amount": 146899.14,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 18,
+    "payment": 3,
+    "at": "2026-12-24T20:35:31",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers/1b426f0d2cfbb81e",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "id": "1b426f0d2cfbb81e",
+     "request_id": "g2b-5e8f36e1-3-1",
+     "status": "PAID",
+     "short_reference_id": "SANDBOX000000003",
+     "transfer_amount": 146899.14,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   }
+  ]
+ },
+ "final_03": {
+  "state": "paid",
+  "auto": false,
+  "instruction": {
+   "pay_to": "Nilgiri Components",
+   "account_number": "20709806427803",
+   "ifsc": "SYNB0339997",
+   "amount": "81589.92",
+   "currency": "INR",
+   "invoice_number": "SYN/26-27/1457",
+   "supplier_gstin": "27ZZZFJ1986D3ZL",
+   "last_day_to_pay": "2026-12-29"
+  },
+  "transfer": {
+   "request_id": "g2b-5e8f36e1-4-1",
+   "attempt": 1,
+   "id": "4a25591afd75cde1",
+   "status": "PAID",
+   "bank": "Sandbox bank",
+   "way": "local",
+   "why": null
+  },
+  "reference": "SANDBOX000000004",
+  "log": [
+   {
+    "id": 19,
+    "payment": 4,
+    "at": "2026-12-24T20:35:38",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers",
+    "http": 200,
+    "trace": null,
+    "status": null,
+    "answer": {
+     "items": [],
+     "has_more": false
+    }
+   },
+   {
+    "id": 20,
+    "payment": 4,
+    "at": "2026-12-24T20:35:38",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/transfers/create",
+    "http": 201,
+    "trace": null,
+    "status": "PROCESSING",
+    "answer": {
+     "id": "4a25591afd75cde1",
+     "request_id": "g2b-5e8f36e1-4-1",
+     "status": "PROCESSING",
+     "short_reference_id": "SANDBOX000000004",
+     "transfer_amount": 81589.92,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 21,
+    "payment": 4,
+    "at": "2026-12-24T20:35:38",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/simulation/transfers/4a25591afd75cde1/transition",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "id": "4a25591afd75cde1",
+     "request_id": "g2b-5e8f36e1-4-1",
+     "status": "SENT",
+     "short_reference_id": "SANDBOX000000004",
+     "transfer_amount": 81589.92,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 22,
+    "payment": 4,
+    "at": "2026-12-24T20:35:38",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers/4a25591afd75cde1",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "id": "4a25591afd75cde1",
+     "request_id": "g2b-5e8f36e1-4-1",
+     "status": "SENT",
+     "short_reference_id": "SANDBOX000000004",
+     "transfer_amount": 81589.92,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 23,
+    "payment": 4,
+    "at": "2026-12-24T20:35:38",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/simulation/transfers/4a25591afd75cde1/transition",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "id": "4a25591afd75cde1",
+     "request_id": "g2b-5e8f36e1-4-1",
+     "status": "PAID",
+     "short_reference_id": "SANDBOX000000004",
+     "transfer_amount": 81589.92,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 24,
+    "payment": 4,
+    "at": "2026-12-24T20:35:39",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers/4a25591afd75cde1",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "id": "4a25591afd75cde1",
+     "request_id": "g2b-5e8f36e1-4-1",
+     "status": "PAID",
+     "short_reference_id": "SANDBOX000000004",
+     "transfer_amount": 81589.92,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   }
+  ]
+ },
+ "final_05": {
+  "state": "paid",
+  "auto": true,
+  "instruction": {
+   "pay_to": "Godavari Traders",
+   "account_number": "878288925898356",
+   "ifsc": "SYNB0371255",
+   "amount": "91922.47",
+   "currency": "INR",
+   "invoice_number": "SYN/26-27/2126",
+   "supplier_gstin": "09ZZZPA6092W5Z3",
+   "last_day_to_pay": "2026-12-19"
+  },
+  "transfer": {
+   "request_id": "g2b-5e8f36e1-5-1",
+   "attempt": 1,
+   "id": "df34f4bff417ee49",
+   "status": "PAID",
+   "bank": "Sandbox bank",
+   "way": "local",
+   "why": null
+  },
+  "reference": "SANDBOX000000005",
+  "log": [
+   {
+    "id": 25,
+    "payment": 5,
+    "at": "2026-12-24T20:36:19",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers",
+    "http": 200,
+    "trace": null,
+    "status": null,
+    "answer": {
+     "items": [],
+     "has_more": false
+    }
+   },
+   {
+    "id": 26,
+    "payment": 5,
+    "at": "2026-12-24T20:36:19",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/transfers/create",
+    "http": 201,
+    "trace": null,
+    "status": "PROCESSING",
+    "answer": {
+     "id": "df34f4bff417ee49",
+     "request_id": "g2b-5e8f36e1-5-1",
+     "status": "PROCESSING",
+     "short_reference_id": "SANDBOX000000005",
+     "transfer_amount": 91922.47,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 27,
+    "payment": 5,
+    "at": "2026-12-24T20:36:19",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/simulation/transfers/df34f4bff417ee49/transition",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "id": "df34f4bff417ee49",
+     "request_id": "g2b-5e8f36e1-5-1",
+     "status": "SENT",
+     "short_reference_id": "SANDBOX000000005",
+     "transfer_amount": 91922.47,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 28,
+    "payment": 5,
+    "at": "2026-12-24T20:36:20",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers/df34f4bff417ee49",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "id": "df34f4bff417ee49",
+     "request_id": "g2b-5e8f36e1-5-1",
+     "status": "SENT",
+     "short_reference_id": "SANDBOX000000005",
+     "transfer_amount": 91922.47,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 29,
+    "payment": 5,
+    "at": "2026-12-24T20:36:20",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/simulation/transfers/df34f4bff417ee49/transition",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "id": "df34f4bff417ee49",
+     "request_id": "g2b-5e8f36e1-5-1",
+     "status": "PAID",
+     "short_reference_id": "SANDBOX000000005",
+     "transfer_amount": 91922.47,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 30,
+    "payment": 5,
+    "at": "2026-12-24T20:36:21",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers/df34f4bff417ee49",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "id": "df34f4bff417ee49",
+     "request_id": "g2b-5e8f36e1-5-1",
+     "status": "PAID",
+     "short_reference_id": "SANDBOX000000005",
+     "transfer_amount": 91922.47,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   }
+  ]
+ },
+ "final_09": {
+  "state": "paid",
+  "auto": true,
+  "instruction": {
+   "pay_to": "Godavari Traders",
+   "account_number": "878288925898356",
+   "ifsc": "SYNB0371255",
+   "amount": "103714.07",
+   "currency": "INR",
+   "invoice_number": "SYN/26-27/5354",
+   "supplier_gstin": "09ZZZPA6092W5Z3",
+   "last_day_to_pay": "2026-12-17"
+  },
+  "transfer": {
+   "request_id": "g2b-5e8f36e1-6-1",
+   "attempt": 1,
+   "id": "99fa8f29e5b0056d",
+   "status": "PAID",
+   "bank": "Sandbox bank",
+   "way": "local",
+   "why": null
+  },
+  "reference": "SANDBOX000000006",
+  "log": [
+   {
+    "id": 31,
+    "payment": 6,
+    "at": "2026-12-24T20:36:35",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers",
+    "http": 200,
+    "trace": null,
+    "status": null,
+    "answer": {
+     "items": [],
+     "has_more": false
+    }
+   },
+   {
+    "id": 32,
+    "payment": 6,
+    "at": "2026-12-24T20:36:35",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/transfers/create",
+    "http": 201,
+    "trace": null,
+    "status": "PROCESSING",
+    "answer": {
+     "id": "99fa8f29e5b0056d",
+     "request_id": "g2b-5e8f36e1-6-1",
+     "status": "PROCESSING",
+     "short_reference_id": "SANDBOX000000006",
+     "transfer_amount": 103714.07,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 33,
+    "payment": 6,
+    "at": "2026-12-24T20:36:35",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/simulation/transfers/99fa8f29e5b0056d/transition",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "id": "99fa8f29e5b0056d",
+     "request_id": "g2b-5e8f36e1-6-1",
+     "status": "SENT",
+     "short_reference_id": "SANDBOX000000006",
+     "transfer_amount": 103714.07,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 34,
+    "payment": 6,
+    "at": "2026-12-24T20:36:36",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers/99fa8f29e5b0056d",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "id": "99fa8f29e5b0056d",
+     "request_id": "g2b-5e8f36e1-6-1",
+     "status": "SENT",
+     "short_reference_id": "SANDBOX000000006",
+     "transfer_amount": 103714.07,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 35,
+    "payment": 6,
+    "at": "2026-12-24T20:36:36",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/simulation/transfers/99fa8f29e5b0056d/transition",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "id": "99fa8f29e5b0056d",
+     "request_id": "g2b-5e8f36e1-6-1",
+     "status": "PAID",
+     "short_reference_id": "SANDBOX000000006",
+     "transfer_amount": 103714.07,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 36,
+    "payment": 6,
+    "at": "2026-12-24T20:36:37",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers/99fa8f29e5b0056d",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "id": "99fa8f29e5b0056d",
+     "request_id": "g2b-5e8f36e1-6-1",
+     "status": "PAID",
+     "short_reference_id": "SANDBOX000000006",
+     "transfer_amount": 103714.07,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   }
+  ]
+ },
+ "final_11": {
+  "state": "paid",
+  "auto": true,
+  "instruction": {
+   "pay_to": "Nilgiri Components",
+   "account_number": "20709806427803",
+   "ifsc": "SYNB0339997",
+   "amount": "61306.66",
+   "currency": "INR",
+   "invoice_number": "SYN/26-27/1332",
+   "supplier_gstin": "27ZZZFJ1986D3ZL",
+   "last_day_to_pay": "2026-12-22"
+  },
+  "transfer": {
+   "request_id": "g2b-5e8f36e1-7-1",
+   "attempt": 1,
+   "id": "d4fe26c98b5f7424",
+   "status": "PAID",
+   "bank": "Sandbox bank",
+   "way": "local",
+   "why": null
+  },
+  "reference": "SANDBOX000000007",
+  "log": [
+   {
+    "id": 37,
+    "payment": 7,
+    "at": "2026-12-24T20:36:51",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers",
+    "http": 200,
+    "trace": null,
+    "status": null,
+    "answer": {
+     "items": [],
+     "has_more": false
+    }
+   },
+   {
+    "id": 38,
+    "payment": 7,
+    "at": "2026-12-24T20:36:51",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/transfers/create",
+    "http": 201,
+    "trace": null,
+    "status": "PROCESSING",
+    "answer": {
+     "id": "d4fe26c98b5f7424",
+     "request_id": "g2b-5e8f36e1-7-1",
+     "status": "PROCESSING",
+     "short_reference_id": "SANDBOX000000007",
+     "transfer_amount": 61306.66,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 39,
+    "payment": 7,
+    "at": "2026-12-24T20:36:51",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/simulation/transfers/d4fe26c98b5f7424/transition",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "id": "d4fe26c98b5f7424",
+     "request_id": "g2b-5e8f36e1-7-1",
+     "status": "SENT",
+     "short_reference_id": "SANDBOX000000007",
+     "transfer_amount": 61306.66,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 40,
+    "payment": 7,
+    "at": "2026-12-24T20:36:52",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers/d4fe26c98b5f7424",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "id": "d4fe26c98b5f7424",
+     "request_id": "g2b-5e8f36e1-7-1",
+     "status": "SENT",
+     "short_reference_id": "SANDBOX000000007",
+     "transfer_amount": 61306.66,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 41,
+    "payment": 7,
+    "at": "2026-12-24T20:36:52",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/simulation/transfers/d4fe26c98b5f7424/transition",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "id": "d4fe26c98b5f7424",
+     "request_id": "g2b-5e8f36e1-7-1",
+     "status": "PAID",
+     "short_reference_id": "SANDBOX000000007",
+     "transfer_amount": 61306.66,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 42,
+    "payment": 7,
+    "at": "2026-12-24T20:36:53",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers/d4fe26c98b5f7424",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "id": "d4fe26c98b5f7424",
+     "request_id": "g2b-5e8f36e1-7-1",
+     "status": "PAID",
+     "short_reference_id": "SANDBOX000000007",
+     "transfer_amount": 61306.66,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   }
+  ]
+ },
+ "final_07": {
+  "state": "paid",
+  "auto": true,
+  "instruction": {
+   "pay_to": "Nilgiri Components",
+   "account_number": "20709806427803",
+   "ifsc": "SYNB0339997",
+   "amount": "96085.92",
+   "currency": "INR",
+   "invoice_number": "SYN/26-27/9627",
+   "supplier_gstin": "27ZZZFJ1986D3ZL",
+   "last_day_to_pay": "2026-12-20"
+  },
+  "transfer": {
+   "request_id": "g2b-5e8f36e1-8-1",
+   "attempt": 1,
+   "id": "185c0c1dfabe0077",
+   "status": "PAID",
+   "bank": "Sandbox bank",
+   "way": "local",
+   "why": null
+  },
+  "reference": "SANDBOX000000008",
+  "log": [
+   {
+    "id": 43,
+    "payment": 8,
+    "at": "2026-12-24T20:37:11",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers",
+    "http": 200,
+    "trace": null,
+    "status": null,
+    "answer": {
+     "items": [],
+     "has_more": false
+    }
+   },
+   {
+    "id": 44,
+    "payment": 8,
+    "at": "2026-12-24T20:37:11",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/transfers/create",
+    "http": 201,
+    "trace": null,
+    "status": "PROCESSING",
+    "answer": {
+     "id": "185c0c1dfabe0077",
+     "request_id": "g2b-5e8f36e1-8-1",
+     "status": "PROCESSING",
+     "short_reference_id": "SANDBOX000000008",
+     "transfer_amount": 96085.92,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 45,
+    "payment": 8,
+    "at": "2026-12-24T20:37:11",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/simulation/transfers/185c0c1dfabe0077/transition",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "id": "185c0c1dfabe0077",
+     "request_id": "g2b-5e8f36e1-8-1",
+     "status": "SENT",
+     "short_reference_id": "SANDBOX000000008",
+     "transfer_amount": 96085.92,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 46,
+    "payment": 8,
+    "at": "2026-12-24T20:37:12",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers/185c0c1dfabe0077",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "id": "185c0c1dfabe0077",
+     "request_id": "g2b-5e8f36e1-8-1",
+     "status": "SENT",
+     "short_reference_id": "SANDBOX000000008",
+     "transfer_amount": 96085.92,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 47,
+    "payment": 8,
+    "at": "2026-12-24T20:37:12",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/simulation/transfers/185c0c1dfabe0077/transition",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "id": "185c0c1dfabe0077",
+     "request_id": "g2b-5e8f36e1-8-1",
+     "status": "PAID",
+     "short_reference_id": "SANDBOX000000008",
+     "transfer_amount": 96085.92,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 48,
+    "payment": 8,
+    "at": "2026-12-24T20:37:13",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers/185c0c1dfabe0077",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "id": "185c0c1dfabe0077",
+     "request_id": "g2b-5e8f36e1-8-1",
+     "status": "PAID",
+     "short_reference_id": "SANDBOX000000008",
+     "transfer_amount": 96085.92,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   }
+  ]
+ },
+ "final_13": {
+  "state": "paid",
+  "auto": true,
+  "instruction": {
+   "pay_to": "Godavari Traders",
+   "account_number": "878288925898356",
+   "ifsc": "SYNB0371255",
+   "amount": "113431.08",
+   "currency": "INR",
+   "invoice_number": "SYN/26-27/7774",
+   "supplier_gstin": "09ZZZPA6092W5Z3",
+   "last_day_to_pay": "2026-12-28"
+  },
+  "transfer": {
+   "request_id": "g2b-5e8f36e1-9-1",
+   "attempt": 1,
+   "id": "1e95f7e40d57d074",
+   "status": "PAID",
+   "bank": "Sandbox bank",
+   "way": "local",
+   "why": null
+  },
+  "reference": "SANDBOX000000009",
+  "log": [
+   {
+    "id": 49,
+    "payment": 9,
+    "at": "2026-12-24T20:37:29",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers",
+    "http": 200,
+    "trace": null,
+    "status": null,
+    "answer": {
+     "items": [],
+     "has_more": false
+    }
+   },
+   {
+    "id": 50,
+    "payment": 9,
+    "at": "2026-12-24T20:37:29",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/transfers/create",
+    "http": 201,
+    "trace": null,
+    "status": "PROCESSING",
+    "answer": {
+     "id": "1e95f7e40d57d074",
+     "request_id": "g2b-5e8f36e1-9-1",
+     "status": "PROCESSING",
+     "short_reference_id": "SANDBOX000000009",
+     "transfer_amount": 113431.08,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 51,
+    "payment": 9,
+    "at": "2026-12-24T20:37:29",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/simulation/transfers/1e95f7e40d57d074/transition",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "id": "1e95f7e40d57d074",
+     "request_id": "g2b-5e8f36e1-9-1",
+     "status": "SENT",
+     "short_reference_id": "SANDBOX000000009",
+     "transfer_amount": 113431.08,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 52,
+    "payment": 9,
+    "at": "2026-12-24T20:37:30",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers/1e95f7e40d57d074",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "id": "1e95f7e40d57d074",
+     "request_id": "g2b-5e8f36e1-9-1",
+     "status": "SENT",
+     "short_reference_id": "SANDBOX000000009",
+     "transfer_amount": 113431.08,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 53,
+    "payment": 9,
+    "at": "2026-12-24T20:37:30",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/simulation/transfers/1e95f7e40d57d074/transition",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "id": "1e95f7e40d57d074",
+     "request_id": "g2b-5e8f36e1-9-1",
+     "status": "PAID",
+     "short_reference_id": "SANDBOX000000009",
+     "transfer_amount": 113431.08,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 54,
+    "payment": 9,
+    "at": "2026-12-24T20:37:31",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers/1e95f7e40d57d074",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "id": "1e95f7e40d57d074",
+     "request_id": "g2b-5e8f36e1-9-1",
+     "status": "PAID",
+     "short_reference_id": "SANDBOX000000009",
+     "transfer_amount": 113431.08,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   }
+  ]
+ },
+ "final_15": {
+  "state": "paid",
+  "auto": true,
+  "instruction": {
+   "pay_to": "Nilgiri Components",
+   "account_number": "20709806427803",
+   "ifsc": "SYNB0339997",
+   "amount": "167917.07",
+   "currency": "INR",
+   "invoice_number": "SYN/26-27/4409",
+   "supplier_gstin": "27ZZZFJ1986D3ZL",
+   "last_day_to_pay": "2026-12-23"
+  },
+  "transfer": {
+   "request_id": "g2b-5e8f36e1-10-1",
+   "attempt": 1,
+   "id": "a2d35f576053d975",
+   "status": "PAID",
+   "bank": "Sandbox bank",
+   "way": "local",
+   "why": null
+  },
+  "reference": "SANDBOX000000010",
+  "log": [
+   {
+    "id": 55,
+    "payment": 10,
+    "at": "2026-12-24T20:37:45",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers",
+    "http": 200,
+    "trace": null,
+    "status": null,
+    "answer": {
+     "items": [],
+     "has_more": false
+    }
+   },
+   {
+    "id": 56,
+    "payment": 10,
+    "at": "2026-12-24T20:37:45",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/transfers/create",
+    "http": 201,
+    "trace": null,
+    "status": "PROCESSING",
+    "answer": {
+     "id": "a2d35f576053d975",
+     "request_id": "g2b-5e8f36e1-10-1",
+     "status": "PROCESSING",
+     "short_reference_id": "SANDBOX000000010",
+     "transfer_amount": 167917.07,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 57,
+    "payment": 10,
+    "at": "2026-12-24T20:37:45",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/simulation/transfers/a2d35f576053d975/transition",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "id": "a2d35f576053d975",
+     "request_id": "g2b-5e8f36e1-10-1",
+     "status": "SENT",
+     "short_reference_id": "SANDBOX000000010",
+     "transfer_amount": 167917.07,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 58,
+    "payment": 10,
+    "at": "2026-12-24T20:37:46",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers/a2d35f576053d975",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "id": "a2d35f576053d975",
+     "request_id": "g2b-5e8f36e1-10-1",
+     "status": "SENT",
+     "short_reference_id": "SANDBOX000000010",
+     "transfer_amount": 167917.07,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 59,
+    "payment": 10,
+    "at": "2026-12-24T20:37:46",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/simulation/transfers/a2d35f576053d975/transition",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "id": "a2d35f576053d975",
+     "request_id": "g2b-5e8f36e1-10-1",
+     "status": "PAID",
+     "short_reference_id": "SANDBOX000000010",
+     "transfer_amount": 167917.07,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 60,
+    "payment": 10,
+    "at": "2026-12-24T20:37:46",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers/a2d35f576053d975",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "id": "a2d35f576053d975",
+     "request_id": "g2b-5e8f36e1-10-1",
+     "status": "PAID",
+     "short_reference_id": "SANDBOX000000010",
+     "transfer_amount": 167917.07,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   }
+  ]
+ },
+ "final_21": {
+  "state": "paid",
+  "auto": true,
+  "instruction": {
+   "pay_to": "Godavari Traders",
+   "account_number": "878288925898356",
+   "ifsc": "SYNB0371255",
+   "amount": "141630.02",
+   "currency": "INR",
+   "invoice_number": "SYN/26-27/7814",
+   "supplier_gstin": "09ZZZPA6092W5Z3",
+   "last_day_to_pay": "2026-12-30"
+  },
+  "transfer": {
+   "request_id": "g2b-5e8f36e1-11-1",
+   "attempt": 1,
+   "id": "a9ba9a7abdfff3af",
+   "status": "PAID",
+   "bank": "Sandbox bank",
+   "way": "local",
+   "why": null
+  },
+  "reference": "SANDBOX000000011",
+  "log": [
+   {
+    "id": 61,
+    "payment": 11,
+    "at": "2026-12-24T20:38:00",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers",
+    "http": 200,
+    "trace": null,
+    "status": null,
+    "answer": {
+     "items": [],
+     "has_more": false
+    }
+   },
+   {
+    "id": 62,
+    "payment": 11,
+    "at": "2026-12-24T20:38:00",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/transfers/create",
+    "http": 201,
+    "trace": null,
+    "status": "PROCESSING",
+    "answer": {
+     "id": "a9ba9a7abdfff3af",
+     "request_id": "g2b-5e8f36e1-11-1",
+     "status": "PROCESSING",
+     "short_reference_id": "SANDBOX000000011",
+     "transfer_amount": 141630.02,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 63,
+    "payment": 11,
+    "at": "2026-12-24T20:38:00",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/simulation/transfers/a9ba9a7abdfff3af/transition",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "id": "a9ba9a7abdfff3af",
+     "request_id": "g2b-5e8f36e1-11-1",
+     "status": "SENT",
+     "short_reference_id": "SANDBOX000000011",
+     "transfer_amount": 141630.02,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 64,
+    "payment": 11,
+    "at": "2026-12-24T20:38:01",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers/a9ba9a7abdfff3af",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "id": "a9ba9a7abdfff3af",
+     "request_id": "g2b-5e8f36e1-11-1",
+     "status": "SENT",
+     "short_reference_id": "SANDBOX000000011",
+     "transfer_amount": 141630.02,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 65,
+    "payment": 11,
+    "at": "2026-12-24T20:38:01",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/simulation/transfers/a9ba9a7abdfff3af/transition",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "id": "a9ba9a7abdfff3af",
+     "request_id": "g2b-5e8f36e1-11-1",
+     "status": "PAID",
+     "short_reference_id": "SANDBOX000000011",
+     "transfer_amount": 141630.02,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 66,
+    "payment": 11,
+    "at": "2026-12-24T20:38:02",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers/a9ba9a7abdfff3af",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "id": "a9ba9a7abdfff3af",
+     "request_id": "g2b-5e8f36e1-11-1",
+     "status": "PAID",
+     "short_reference_id": "SANDBOX000000011",
+     "transfer_amount": 141630.02,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   }
+  ]
+ },
+ "final_23": {
+  "state": "paid",
+  "auto": true,
+  "instruction": {
+   "pay_to": "Nilgiri Components",
+   "account_number": "20709806427803",
+   "ifsc": "SYNB0339997",
+   "amount": "80687.50",
+   "currency": "INR",
+   "invoice_number": "SYN/26-27/5690",
+   "supplier_gstin": "27ZZZFJ1986D3ZL",
+   "last_day_to_pay": "2026-12-20"
+  },
+  "transfer": {
+   "request_id": "g2b-5e8f36e1-12-1",
+   "attempt": 1,
+   "id": "812e1c0378fcf92f",
+   "status": "PAID",
+   "bank": "Sandbox bank",
+   "way": "local",
+   "why": null
+  },
+  "reference": "SANDBOX000000012",
+  "log": [
+   {
+    "id": 67,
+    "payment": 12,
+    "at": "2026-12-24T20:38:12",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers",
+    "http": 200,
+    "trace": null,
+    "status": null,
+    "answer": {
+     "items": [],
+     "has_more": false
+    }
+   },
+   {
+    "id": 68,
+    "payment": 12,
+    "at": "2026-12-24T20:38:12",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/transfers/create",
+    "http": 201,
+    "trace": null,
+    "status": "PROCESSING",
+    "answer": {
+     "id": "812e1c0378fcf92f",
+     "request_id": "g2b-5e8f36e1-12-1",
+     "status": "PROCESSING",
+     "short_reference_id": "SANDBOX000000012",
+     "transfer_amount": 80687.5,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 69,
+    "payment": 12,
+    "at": "2026-12-24T20:38:12",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/simulation/transfers/812e1c0378fcf92f/transition",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "id": "812e1c0378fcf92f",
+     "request_id": "g2b-5e8f36e1-12-1",
+     "status": "SENT",
+     "short_reference_id": "SANDBOX000000012",
+     "transfer_amount": 80687.5,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 70,
+    "payment": 12,
+    "at": "2026-12-24T20:38:12",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers/812e1c0378fcf92f",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "id": "812e1c0378fcf92f",
+     "request_id": "g2b-5e8f36e1-12-1",
+     "status": "SENT",
+     "short_reference_id": "SANDBOX000000012",
+     "transfer_amount": 80687.5,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 71,
+    "payment": 12,
+    "at": "2026-12-24T20:38:12",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/simulation/transfers/812e1c0378fcf92f/transition",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "id": "812e1c0378fcf92f",
+     "request_id": "g2b-5e8f36e1-12-1",
+     "status": "PAID",
+     "short_reference_id": "SANDBOX000000012",
+     "transfer_amount": 80687.5,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 72,
+    "payment": 12,
+    "at": "2026-12-24T20:38:13",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers/812e1c0378fcf92f",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "id": "812e1c0378fcf92f",
+     "request_id": "g2b-5e8f36e1-12-1",
+     "status": "PAID",
+     "short_reference_id": "SANDBOX000000012",
+     "transfer_amount": 80687.5,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   }
+  ]
+ },
+ "final_33": {
+  "state": "paid",
+  "auto": true,
+  "instruction": {
+   "pay_to": "Godavari Traders",
+   "account_number": "878288925898356",
+   "ifsc": "SYNB0371255",
+   "amount": "139357.06",
+   "currency": "INR",
+   "invoice_number": "SYN/26-27/5272",
+   "supplier_gstin": "09ZZZPA6092W5Z3",
+   "last_day_to_pay": "2026-12-20"
+  },
+  "transfer": {
+   "request_id": "g2b-5e8f36e1-13-1",
+   "attempt": 1,
+   "id": "f57149125977e9e0",
+   "status": "PAID",
+   "bank": "Sandbox bank",
+   "way": "local",
+   "why": null
+  },
+  "reference": "SANDBOX000000013",
+  "log": [
+   {
+    "id": 73,
+    "payment": 13,
+    "at": "2026-12-24T20:38:48",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers",
+    "http": 200,
+    "trace": null,
+    "status": null,
+    "answer": {
+     "items": [],
+     "has_more": false
+    }
+   },
+   {
+    "id": 74,
+    "payment": 13,
+    "at": "2026-12-24T20:38:48",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/transfers/create",
+    "http": 201,
+    "trace": null,
+    "status": "PROCESSING",
+    "answer": {
+     "id": "f57149125977e9e0",
+     "request_id": "g2b-5e8f36e1-13-1",
+     "status": "PROCESSING",
+     "short_reference_id": "SANDBOX000000013",
+     "transfer_amount": 139357.06,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 75,
+    "payment": 13,
+    "at": "2026-12-24T20:38:48",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/simulation/transfers/f57149125977e9e0/transition",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "id": "f57149125977e9e0",
+     "request_id": "g2b-5e8f36e1-13-1",
+     "status": "SENT",
+     "short_reference_id": "SANDBOX000000013",
+     "transfer_amount": 139357.06,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 76,
+    "payment": 13,
+    "at": "2026-12-24T20:38:49",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers/f57149125977e9e0",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "id": "f57149125977e9e0",
+     "request_id": "g2b-5e8f36e1-13-1",
+     "status": "SENT",
+     "short_reference_id": "SANDBOX000000013",
+     "transfer_amount": 139357.06,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 77,
+    "payment": 13,
+    "at": "2026-12-24T20:38:49",
+    "bank": "Sandbox bank",
+    "call": "POST /api/v1/simulation/transfers/f57149125977e9e0/transition",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "id": "f57149125977e9e0",
+     "request_id": "g2b-5e8f36e1-13-1",
+     "status": "PAID",
+     "short_reference_id": "SANDBOX000000013",
+     "transfer_amount": 139357.06,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   },
+   {
+    "id": 78,
+    "payment": 13,
+    "at": "2026-12-24T20:38:49",
+    "bank": "Sandbox bank",
+    "call": "GET /api/v1/transfers/f57149125977e9e0",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "id": "f57149125977e9e0",
+     "request_id": "g2b-5e8f36e1-13-1",
+     "status": "PAID",
+     "short_reference_id": "SANDBOX000000013",
+     "transfer_amount": 139357.06,
+     "transfer_currency": "INR",
+     "failure_reason": null
+    }
+   }
+  ]
+ },
+ "final_37": {
+  "state": "rejected",
+  "auto": false,
+  "instruction": null,
+  "transfer": null,
+  "reference": null,
+  "log": []
+ },
+ "final_39": {
+  "state": "rejected",
+  "auto": false,
+  "instruction": null,
+  "transfer": null,
+  "reference": null,
+  "log": []
+ },
+ "final_06": {
+  "state": "paid",
+  "auto": false,
+  "instruction": {
+   "pay_to": "Konkan Supplies",
+   "account_number": "688093765550700",
+   "ifsc": "SYNB0669349",
+   "amount": "92347.56",
+   "currency": "INR",
+   "invoice_number": "SYN/26-27/5658",
+   "supplier_gstin": "19ZZZCT1115P3ZC",
+   "last_day_to_pay": "2026-12-30"
+  },
+  "transfer": {
+   "request_id": "g2b-5e8f36e1-16-1",
+   "attempt": 1,
+   "id": "bd8ff19f-b731-462c-a7c8-10a2d594f9a1",
+   "status": "PAID",
+   "bank": "Airwallex sandbox",
+   "way": "airwallex",
+   "why": null,
+   "ifsc_used": "HDFC0000001"
+  },
+  "reference": "P261224-E75FOHV",
+  "log": [
+   {
+    "id": 79,
+    "payment": 16,
+    "at": "2026-12-24T20:40:10",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers",
+    "http": 200,
+    "trace": "0b68ab7af4534dd3a19df530810d2d80",
+    "status": null,
+    "answer": {
+     "items": []
+    }
+   },
+   {
+    "id": 80,
+    "payment": 16,
+    "at": "2026-12-24T20:40:11",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/transfers/create",
+    "http": 201,
+    "trace": "237a81f1b9204a3783c5aacc1d5bfc4f",
+    "status": "SCHEDULED",
+    "answer": {
+     "amount_beneficiary_receives": 92347.56,
+     "amount_payer_pays": 1009.97,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:40:08+0000",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "bd8ff19f-b731-462c-a7c8-10a2d594f9a1",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/5658",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-16-1",
+     "short_reference_id": "P261224-E75FOHV",
+     "source_amount": 1004.97,
+     "source_currency": "USD",
+     "status": "SCHEDULED",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 92347.56,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:40:09+0000"
+    }
+   },
+   {
+    "id": 81,
+    "payment": 16,
+    "at": "2026-12-24T20:40:11",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/simulation/transfers/bd8ff19f-b731-462c-a7c8-10a2d594f9a1/transition",
+    "http": 500,
+    "trace": null,
+    "status": "operation_failed",
+    "answer": {
+     "code": "operation_failed",
+     "message": "Request could not be processed"
+    }
+   },
+   {
+    "id": 82,
+    "payment": 16,
+    "at": "2026-12-24T20:40:20",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers/bd8ff19f-b731-462c-a7c8-10a2d594f9a1",
+    "http": 200,
+    "trace": "1fe992a527b943b185ff8b94a0964b47",
+    "status": "PROCESSING",
+    "answer": {
+     "amount_beneficiary_receives": 92347.56,
+     "amount_payer_pays": 1009.97,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:40:08+0000",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "bd8ff19f-b731-462c-a7c8-10a2d594f9a1",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/5658",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-16-1",
+     "short_reference_id": "P261224-E75FOHV",
+     "source_amount": 1004.97,
+     "source_currency": "USD",
+     "status": "PROCESSING",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 92347.56,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:40:11+0000"
+    }
+   },
+   {
+    "id": 83,
+    "payment": 16,
+    "at": "2026-12-24T20:40:21",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/simulation/transfers/bd8ff19f-b731-462c-a7c8-10a2d594f9a1/transition",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "request_id": "g2b-5e8f36e1-16-1",
+     "id": "bd8ff19f-b731-462c-a7c8-10a2d594f9a1",
+     "transfer_currency": "INR",
+     "transfer_amount": 92347.56,
+     "source_amount": 1004.97,
+     "fee_currency": "USD",
+     "fee_amount": 5,
+     "fee_paid_by": "PAYER",
+     "amount_payer_pays": 1009.97,
+     "amount_beneficiary_receives": 92347.56,
+     "transfer_date": "2026-12-24",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/5658",
+     "beneficiary": {
+      "type": "BANK_ACCOUNT",
+      "entity_type": "COMPANY",
+      "address": {
+       "street_address": "Sandbox address",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "city": "Pune"
+      },
+      "bank_details": {
+       "bank_name": "HDFC BANK",
+       "bank_country_code": "IN",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_currency": "INR",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001"
+      }
+     },
+     "short_reference_id": "P261224-E75FOHV",
+     "status": "SENT",
+     "created_at": "2026-12-24T13:40:08+0000",
+     "updated_at": "2026-12-24T13:40:19+0000",
+     "transfer_method": "LOCAL",
+     "swift_charge_option": "SHARED",
+     "source_currency": "USD",
+     "dispatch_date": "2026-12-24",
+     "remarks": "",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "conversion": {
+      "rate": 91.890446,
+      "currency_pair": "USDINR"
+     }
+    }
+   },
+   {
+    "id": 87,
+    "payment": 16,
+    "at": "2026-12-24T20:40:30",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers/bd8ff19f-b731-462c-a7c8-10a2d594f9a1",
+    "http": 200,
+    "trace": "b319c8239e084a0ca180d444f7ffb796",
+    "status": "SENT",
+    "answer": {
+     "amount_beneficiary_receives": 92347.56,
+     "amount_payer_pays": 1009.97,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:40:08+0000",
+     "dispatch_date": "2026-12-24",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "bd8ff19f-b731-462c-a7c8-10a2d594f9a1",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/5658",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-16-1",
+     "short_reference_id": "P261224-E75FOHV",
+     "source_amount": 1004.97,
+     "source_currency": "USD",
+     "status": "SENT",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 92347.56,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:40:19+0000"
+    }
+   },
+   {
+    "id": 88,
+    "payment": 16,
+    "at": "2026-12-24T20:40:31",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/simulation/transfers/bd8ff19f-b731-462c-a7c8-10a2d594f9a1/transition",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "request_id": "g2b-5e8f36e1-16-1",
+     "id": "bd8ff19f-b731-462c-a7c8-10a2d594f9a1",
+     "transfer_currency": "INR",
+     "transfer_amount": 92347.56,
+     "source_amount": 1004.97,
+     "fee_currency": "USD",
+     "fee_amount": 5,
+     "fee_paid_by": "PAYER",
+     "amount_payer_pays": 1009.97,
+     "amount_beneficiary_receives": 92347.56,
+     "transfer_date": "2026-12-24",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/5658",
+     "beneficiary": {
+      "type": "BANK_ACCOUNT",
+      "entity_type": "COMPANY",
+      "address": {
+       "street_address": "Sandbox address",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "city": "Pune"
+      },
+      "bank_details": {
+       "bank_name": "HDFC BANK",
+       "bank_country_code": "IN",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_currency": "INR",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001"
+      }
+     },
+     "short_reference_id": "P261224-E75FOHV",
+     "status": "PAID",
+     "created_at": "2026-12-24T13:40:08+0000",
+     "updated_at": "2026-12-24T13:40:29+0000",
+     "transfer_method": "LOCAL",
+     "swift_charge_option": "SHARED",
+     "source_currency": "USD",
+     "dispatch_date": "2026-12-24",
+     "remarks": "",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "conversion": {
+      "rate": 91.890446,
+      "currency_pair": "USDINR"
+     }
+    }
+   },
+   {
+    "id": 94,
+    "payment": 16,
+    "at": "2026-12-24T20:40:41",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers/bd8ff19f-b731-462c-a7c8-10a2d594f9a1",
+    "http": 200,
+    "trace": "dbe246c00cb340328ae7a7633e6b7951",
+    "status": "PAID",
+    "answer": {
+     "amount_beneficiary_receives": 92347.56,
+     "amount_payer_pays": 1009.97,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:40:08+0000",
+     "dispatch_date": "2026-12-24",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "bd8ff19f-b731-462c-a7c8-10a2d594f9a1",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/5658",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-16-1",
+     "short_reference_id": "P261224-E75FOHV",
+     "source_amount": 1004.97,
+     "source_currency": "USD",
+     "status": "PAID",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 92347.56,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:40:29+0000"
+    }
+   }
+  ]
+ },
+ "final_08": {
+  "state": "paid",
+  "auto": true,
+  "instruction": {
+   "pay_to": "Aravali Mills",
+   "account_number": "31436075710019",
+   "ifsc": "SYNB0351739",
+   "amount": "163334.18",
+   "currency": "INR",
+   "invoice_number": "SYN/26-27/1374",
+   "supplier_gstin": "29ZZZPM3894W2ZO",
+   "last_day_to_pay": "2026-12-29"
+  },
+  "transfer": {
+   "request_id": "g2b-5e8f36e1-17-1",
+   "attempt": 1,
+   "id": "2619838e-429f-4fe5-860b-2d5c7f00c950",
+   "status": "PAID",
+   "bank": "Airwallex sandbox",
+   "way": "airwallex",
+   "why": null,
+   "ifsc_used": "HDFC0000001"
+  },
+  "reference": "P261224-0ZLKKPI",
+  "log": [
+   {
+    "id": 84,
+    "payment": 17,
+    "at": "2026-12-24T20:40:21",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers",
+    "http": 200,
+    "trace": "8e2f060f352a47fd8e6abf578ffe3699",
+    "status": null,
+    "answer": {
+     "items": []
+    }
+   },
+   {
+    "id": 85,
+    "payment": 17,
+    "at": "2026-12-24T20:40:22",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/transfers/create",
+    "http": 201,
+    "trace": "4e09b5354ade4f4ebca8546c7e7a095f",
+    "status": "SCHEDULED",
+    "answer": {
+     "amount_beneficiary_receives": 163334.18,
+     "amount_payer_pays": 1782.49,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Aravali Mills",
+       "account_number": "31436075710019",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:40:20+0000",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "2619838e-429f-4fe5-860b-2d5c7f00c950",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/1374",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-17-1",
+     "short_reference_id": "P261224-0ZLKKPI",
+     "source_amount": 1777.49,
+     "source_currency": "USD",
+     "status": "SCHEDULED",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 163334.18,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:40:20+0000"
+    }
+   },
+   {
+    "id": 86,
+    "payment": 17,
+    "at": "2026-12-24T20:40:22",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/simulation/transfers/2619838e-429f-4fe5-860b-2d5c7f00c950/transition",
+    "http": 500,
+    "trace": null,
+    "status": "operation_failed",
+    "answer": {
+     "code": "operation_failed",
+     "message": "Request could not be processed"
+    }
+   },
+   {
+    "id": 89,
+    "payment": 17,
+    "at": "2026-12-24T20:40:31",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers/2619838e-429f-4fe5-860b-2d5c7f00c950",
+    "http": 200,
+    "trace": "99a8950439e84032b9cf192d0cba9314",
+    "status": "PROCESSING",
+    "answer": {
+     "amount_beneficiary_receives": 163334.18,
+     "amount_payer_pays": 1782.49,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Aravali Mills",
+       "account_number": "31436075710019",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:40:20+0000",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "2619838e-429f-4fe5-860b-2d5c7f00c950",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/1374",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-17-1",
+     "short_reference_id": "P261224-0ZLKKPI",
+     "source_amount": 1777.49,
+     "source_currency": "USD",
+     "status": "PROCESSING",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 163334.18,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:40:22+0000"
+    }
+   },
+   {
+    "id": 90,
+    "payment": 17,
+    "at": "2026-12-24T20:40:33",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/simulation/transfers/2619838e-429f-4fe5-860b-2d5c7f00c950/transition",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "request_id": "g2b-5e8f36e1-17-1",
+     "id": "2619838e-429f-4fe5-860b-2d5c7f00c950",
+     "transfer_currency": "INR",
+     "transfer_amount": 163334.18,
+     "source_amount": 1777.49,
+     "fee_currency": "USD",
+     "fee_amount": 5,
+     "fee_paid_by": "PAYER",
+     "amount_payer_pays": 1782.49,
+     "amount_beneficiary_receives": 163334.18,
+     "transfer_date": "2026-12-24",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/1374",
+     "beneficiary": {
+      "type": "BANK_ACCOUNT",
+      "entity_type": "COMPANY",
+      "address": {
+       "street_address": "Sandbox address",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "city": "Pune"
+      },
+      "bank_details": {
+       "bank_name": "HDFC BANK",
+       "bank_country_code": "IN",
+       "account_name": "Aravali Mills",
+       "account_number": "31436075710019",
+       "account_currency": "INR",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001"
+      }
+     },
+     "short_reference_id": "P261224-0ZLKKPI",
+     "status": "SENT",
+     "created_at": "2026-12-24T13:40:20+0000",
+     "updated_at": "2026-12-24T13:40:30+0000",
+     "transfer_method": "LOCAL",
+     "swift_charge_option": "SHARED",
+     "source_currency": "USD",
+     "dispatch_date": "2026-12-24",
+     "remarks": "",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "conversion": {
+      "rate": 91.890446,
+      "currency_pair": "USDINR"
+     }
+    }
+   },
+   {
+    "id": 95,
+    "payment": 17,
+    "at": "2026-12-24T20:40:41",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers/2619838e-429f-4fe5-860b-2d5c7f00c950",
+    "http": 200,
+    "trace": "703093da147e4da18101a22e092cd648",
+    "status": "SENT",
+    "answer": {
+     "amount_beneficiary_receives": 163334.18,
+     "amount_payer_pays": 1782.49,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Aravali Mills",
+       "account_number": "31436075710019",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:40:20+0000",
+     "dispatch_date": "2026-12-24",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "2619838e-429f-4fe5-860b-2d5c7f00c950",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/1374",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-17-1",
+     "short_reference_id": "P261224-0ZLKKPI",
+     "source_amount": 1777.49,
+     "source_currency": "USD",
+     "status": "SENT",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 163334.18,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:40:30+0000"
+    }
+   },
+   {
+    "id": 96,
+    "payment": 17,
+    "at": "2026-12-24T20:40:42",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/simulation/transfers/2619838e-429f-4fe5-860b-2d5c7f00c950/transition",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "request_id": "g2b-5e8f36e1-17-1",
+     "id": "2619838e-429f-4fe5-860b-2d5c7f00c950",
+     "transfer_currency": "INR",
+     "transfer_amount": 163334.18,
+     "source_amount": 1777.49,
+     "fee_currency": "USD",
+     "fee_amount": 5,
+     "fee_paid_by": "PAYER",
+     "amount_payer_pays": 1782.49,
+     "amount_beneficiary_receives": 163334.18,
+     "transfer_date": "2026-12-24",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/1374",
+     "beneficiary": {
+      "type": "BANK_ACCOUNT",
+      "entity_type": "COMPANY",
+      "address": {
+       "street_address": "Sandbox address",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "city": "Pune"
+      },
+      "bank_details": {
+       "bank_name": "HDFC BANK",
+       "bank_country_code": "IN",
+       "account_name": "Aravali Mills",
+       "account_number": "31436075710019",
+       "account_currency": "INR",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001"
+      }
+     },
+     "short_reference_id": "P261224-0ZLKKPI",
+     "status": "PAID",
+     "created_at": "2026-12-24T13:40:20+0000",
+     "updated_at": "2026-12-24T13:40:40+0000",
+     "transfer_method": "LOCAL",
+     "swift_charge_option": "SHARED",
+     "source_currency": "USD",
+     "dispatch_date": "2026-12-24",
+     "remarks": "",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "conversion": {
+      "rate": 91.890446,
+      "currency_pair": "USDINR"
+     }
+    }
+   },
+   {
+    "id": 99,
+    "payment": 17,
+    "at": "2026-12-24T20:40:52",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers/2619838e-429f-4fe5-860b-2d5c7f00c950",
+    "http": 200,
+    "trace": "d9a3a3cad9984e49bf318793e067049a",
+    "status": "PAID",
+    "answer": {
+     "amount_beneficiary_receives": 163334.18,
+     "amount_payer_pays": 1782.49,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Aravali Mills",
+       "account_number": "31436075710019",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:40:20+0000",
+     "dispatch_date": "2026-12-24",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "2619838e-429f-4fe5-860b-2d5c7f00c950",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/1374",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-17-1",
+     "short_reference_id": "P261224-0ZLKKPI",
+     "source_amount": 1777.49,
+     "source_currency": "USD",
+     "status": "PAID",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 163334.18,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:40:40+0000"
+    }
+   }
+  ]
+ },
+ "final_14": {
+  "state": "paid",
+  "auto": true,
+  "instruction": {
+   "pay_to": "Konkan Supplies",
+   "account_number": "688093765550700",
+   "ifsc": "SYNB0669349",
+   "amount": "182744.71",
+   "currency": "INR",
+   "invoice_number": "SYN/26-27/6730",
+   "supplier_gstin": "19ZZZCT1115P3ZC",
+   "last_day_to_pay": "2026-12-24"
+  },
+  "transfer": {
+   "request_id": "g2b-5e8f36e1-18-1",
+   "attempt": 1,
+   "id": "62bacfb4-1aa9-40b4-9304-d63437bb6d05",
+   "status": "PAID",
+   "bank": "Airwallex sandbox",
+   "way": "airwallex",
+   "why": null,
+   "ifsc_used": "HDFC0000001"
+  },
+  "reference": "P261224-KIV6RQZ",
+  "log": [
+   {
+    "id": 91,
+    "payment": 18,
+    "at": "2026-12-24T20:40:37",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers",
+    "http": 200,
+    "trace": "6c30c430fe1f43b0b28ed99e7faf4147",
+    "status": null,
+    "answer": {
+     "items": []
+    }
+   },
+   {
+    "id": 92,
+    "payment": 18,
+    "at": "2026-12-24T20:40:38",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/transfers/create",
+    "http": 201,
+    "trace": "c7f5e2871a004ccd84d71153ba17dae5",
+    "status": "SCHEDULED",
+    "answer": {
+     "amount_beneficiary_receives": 182744.71,
+     "amount_payer_pays": 1993.72,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:40:36+0000",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "62bacfb4-1aa9-40b4-9304-d63437bb6d05",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/6730",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-18-1",
+     "short_reference_id": "P261224-KIV6RQZ",
+     "source_amount": 1988.72,
+     "source_currency": "USD",
+     "status": "SCHEDULED",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 182744.71,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:40:36+0000"
+    }
+   },
+   {
+    "id": 93,
+    "payment": 18,
+    "at": "2026-12-24T20:40:38",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/simulation/transfers/62bacfb4-1aa9-40b4-9304-d63437bb6d05/transition",
+    "http": 500,
+    "trace": null,
+    "status": "operation_failed",
+    "answer": {
+     "code": "operation_failed",
+     "message": "Request could not be processed"
+    }
+   },
+   {
+    "id": 97,
+    "payment": 18,
+    "at": "2026-12-24T20:40:48",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers/62bacfb4-1aa9-40b4-9304-d63437bb6d05",
+    "http": 200,
+    "trace": "efadec15feef47bd9ae9272602c9135d",
+    "status": "PROCESSING",
+    "answer": {
+     "amount_beneficiary_receives": 182744.71,
+     "amount_payer_pays": 1993.72,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:40:36+0000",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "62bacfb4-1aa9-40b4-9304-d63437bb6d05",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/6730",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-18-1",
+     "short_reference_id": "P261224-KIV6RQZ",
+     "source_amount": 1988.72,
+     "source_currency": "USD",
+     "status": "PROCESSING",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 182744.71,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:40:38+0000"
+    }
+   },
+   {
+    "id": 98,
+    "payment": 18,
+    "at": "2026-12-24T20:40:49",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/simulation/transfers/62bacfb4-1aa9-40b4-9304-d63437bb6d05/transition",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "request_id": "g2b-5e8f36e1-18-1",
+     "id": "62bacfb4-1aa9-40b4-9304-d63437bb6d05",
+     "transfer_currency": "INR",
+     "transfer_amount": 182744.71,
+     "source_amount": 1988.72,
+     "fee_currency": "USD",
+     "fee_amount": 5,
+     "fee_paid_by": "PAYER",
+     "amount_payer_pays": 1993.72,
+     "amount_beneficiary_receives": 182744.71,
+     "transfer_date": "2026-12-24",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/6730",
+     "beneficiary": {
+      "type": "BANK_ACCOUNT",
+      "entity_type": "COMPANY",
+      "address": {
+       "street_address": "Sandbox address",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "city": "Pune"
+      },
+      "bank_details": {
+       "bank_name": "HDFC BANK",
+       "bank_country_code": "IN",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_currency": "INR",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001"
+      }
+     },
+     "short_reference_id": "P261224-KIV6RQZ",
+     "status": "SENT",
+     "created_at": "2026-12-24T13:40:36+0000",
+     "updated_at": "2026-12-24T13:40:47+0000",
+     "transfer_method": "LOCAL",
+     "swift_charge_option": "SHARED",
+     "source_currency": "USD",
+     "dispatch_date": "2026-12-24",
+     "remarks": "",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "conversion": {
+      "rate": 91.890446,
+      "currency_pair": "USDINR"
+     }
+    }
+   },
+   {
+    "id": 103,
+    "payment": 18,
+    "at": "2026-12-24T20:40:58",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers/62bacfb4-1aa9-40b4-9304-d63437bb6d05",
+    "http": 200,
+    "trace": "1b49a1a24a804451bc7f26e7a7419d4c",
+    "status": "SENT",
+    "answer": {
+     "amount_beneficiary_receives": 182744.71,
+     "amount_payer_pays": 1993.72,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:40:36+0000",
+     "dispatch_date": "2026-12-24",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "62bacfb4-1aa9-40b4-9304-d63437bb6d05",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/6730",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-18-1",
+     "short_reference_id": "P261224-KIV6RQZ",
+     "source_amount": 1988.72,
+     "source_currency": "USD",
+     "status": "SENT",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 182744.71,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:40:47+0000"
+    }
+   },
+   {
+    "id": 104,
+    "payment": 18,
+    "at": "2026-12-24T20:40:58",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/simulation/transfers/62bacfb4-1aa9-40b4-9304-d63437bb6d05/transition",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "request_id": "g2b-5e8f36e1-18-1",
+     "id": "62bacfb4-1aa9-40b4-9304-d63437bb6d05",
+     "transfer_currency": "INR",
+     "transfer_amount": 182744.71,
+     "source_amount": 1988.72,
+     "fee_currency": "USD",
+     "fee_amount": 5,
+     "fee_paid_by": "PAYER",
+     "amount_payer_pays": 1993.72,
+     "amount_beneficiary_receives": 182744.71,
+     "transfer_date": "2026-12-24",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/6730",
+     "beneficiary": {
+      "type": "BANK_ACCOUNT",
+      "entity_type": "COMPANY",
+      "address": {
+       "street_address": "Sandbox address",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "city": "Pune"
+      },
+      "bank_details": {
+       "bank_name": "HDFC BANK",
+       "bank_country_code": "IN",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_currency": "INR",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001"
+      }
+     },
+     "short_reference_id": "P261224-KIV6RQZ",
+     "status": "PAID",
+     "created_at": "2026-12-24T13:40:36+0000",
+     "updated_at": "2026-12-24T13:40:56+0000",
+     "transfer_method": "LOCAL",
+     "swift_charge_option": "SHARED",
+     "source_currency": "USD",
+     "dispatch_date": "2026-12-24",
+     "remarks": "",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "conversion": {
+      "rate": 91.890446,
+      "currency_pair": "USDINR"
+     }
+    }
+   },
+   {
+    "id": 107,
+    "payment": 18,
+    "at": "2026-12-24T20:41:09",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers/62bacfb4-1aa9-40b4-9304-d63437bb6d05",
+    "http": 200,
+    "trace": "84db061b317f49b18f7782b477f0d1fa",
+    "status": "PAID",
+    "answer": {
+     "amount_beneficiary_receives": 182744.71,
+     "amount_payer_pays": 1993.72,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:40:36+0000",
+     "dispatch_date": "2026-12-24",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "62bacfb4-1aa9-40b4-9304-d63437bb6d05",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/6730",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-18-1",
+     "short_reference_id": "P261224-KIV6RQZ",
+     "source_amount": 1988.72,
+     "source_currency": "USD",
+     "status": "PAID",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 182744.71,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:40:56+0000"
+    }
+   }
+  ]
+ },
+ "final_12": {
+  "state": "paid",
+  "auto": true,
+  "instruction": {
+   "pay_to": "Aravali Mills",
+   "account_number": "31436075710019",
+   "ifsc": "SYNB0351739",
+   "amount": "71502.48",
+   "currency": "INR",
+   "invoice_number": "SYN/26-27/8038",
+   "supplier_gstin": "29ZZZPM3894W2ZO",
+   "last_day_to_pay": "2026-12-19"
+  },
+  "transfer": {
+   "request_id": "g2b-5e8f36e1-19-1",
+   "attempt": 1,
+   "id": "60b16fe8-392c-4a11-b34b-83fb298f8d4b",
+   "status": "PAID",
+   "bank": "Airwallex sandbox",
+   "way": "airwallex",
+   "why": null,
+   "ifsc_used": "HDFC0000001"
+  },
+  "reference": "P261224-HJ5VRLT",
+  "log": [
+   {
+    "id": 100,
+    "payment": 19,
+    "at": "2026-12-24T20:40:54",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers",
+    "http": 200,
+    "trace": "6c9dc094f73a4f41b04976b0ee0d94c5",
+    "status": null,
+    "answer": {
+     "items": []
+    }
+   },
+   {
+    "id": 101,
+    "payment": 19,
+    "at": "2026-12-24T20:40:55",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/transfers/create",
+    "http": 201,
+    "trace": "81f5073ed34b4db0986015d385135e1b",
+    "status": "SCHEDULED",
+    "answer": {
+     "amount_beneficiary_receives": 71502.48,
+     "amount_payer_pays": 783.13,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Aravali Mills",
+       "account_number": "31436075710019",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:40:53+0000",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "60b16fe8-392c-4a11-b34b-83fb298f8d4b",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/8038",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-19-1",
+     "short_reference_id": "P261224-HJ5VRLT",
+     "source_amount": 778.13,
+     "source_currency": "USD",
+     "status": "SCHEDULED",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 71502.48,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:40:54+0000"
+    }
+   },
+   {
+    "id": 102,
+    "payment": 19,
+    "at": "2026-12-24T20:40:56",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/simulation/transfers/60b16fe8-392c-4a11-b34b-83fb298f8d4b/transition",
+    "http": 500,
+    "trace": null,
+    "status": "operation_failed",
+    "answer": {
+     "code": "operation_failed",
+     "message": "Request could not be processed"
+    }
+   },
+   {
+    "id": 105,
+    "payment": 19,
+    "at": "2026-12-24T20:41:05",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers/60b16fe8-392c-4a11-b34b-83fb298f8d4b",
+    "http": 200,
+    "trace": "2a2792f271294660915f98a124fba2e3",
+    "status": "PROCESSING",
+    "answer": {
+     "amount_beneficiary_receives": 71502.48,
+     "amount_payer_pays": 783.13,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Aravali Mills",
+       "account_number": "31436075710019",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:40:53+0000",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "60b16fe8-392c-4a11-b34b-83fb298f8d4b",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/8038",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-19-1",
+     "short_reference_id": "P261224-HJ5VRLT",
+     "source_amount": 778.13,
+     "source_currency": "USD",
+     "status": "PROCESSING",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 71502.48,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:40:56+0000"
+    }
+   },
+   {
+    "id": 106,
+    "payment": 19,
+    "at": "2026-12-24T20:41:05",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/simulation/transfers/60b16fe8-392c-4a11-b34b-83fb298f8d4b/transition",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "request_id": "g2b-5e8f36e1-19-1",
+     "id": "60b16fe8-392c-4a11-b34b-83fb298f8d4b",
+     "transfer_currency": "INR",
+     "transfer_amount": 71502.48,
+     "source_amount": 778.13,
+     "fee_currency": "USD",
+     "fee_amount": 5,
+     "fee_paid_by": "PAYER",
+     "amount_payer_pays": 783.13,
+     "amount_beneficiary_receives": 71502.48,
+     "transfer_date": "2026-12-24",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/8038",
+     "beneficiary": {
+      "type": "BANK_ACCOUNT",
+      "entity_type": "COMPANY",
+      "address": {
+       "street_address": "Sandbox address",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "city": "Pune"
+      },
+      "bank_details": {
+       "bank_name": "HDFC BANK",
+       "bank_country_code": "IN",
+       "account_name": "Aravali Mills",
+       "account_number": "31436075710019",
+       "account_currency": "INR",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001"
+      }
+     },
+     "short_reference_id": "P261224-HJ5VRLT",
+     "status": "SENT",
+     "created_at": "2026-12-24T13:40:53+0000",
+     "updated_at": "2026-12-24T13:41:04+0000",
+     "transfer_method": "LOCAL",
+     "swift_charge_option": "SHARED",
+     "source_currency": "USD",
+     "dispatch_date": "2026-12-24",
+     "remarks": "",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "conversion": {
+      "rate": 91.890446,
+      "currency_pair": "USDINR"
+     }
+    }
+   },
+   {
+    "id": 111,
+    "payment": 19,
+    "at": "2026-12-24T20:41:15",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers/60b16fe8-392c-4a11-b34b-83fb298f8d4b",
+    "http": 200,
+    "trace": "bc45100241844131976a5f0a6204b67a",
+    "status": "SENT",
+    "answer": {
+     "amount_beneficiary_receives": 71502.48,
+     "amount_payer_pays": 783.13,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Aravali Mills",
+       "account_number": "31436075710019",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:40:53+0000",
+     "dispatch_date": "2026-12-24",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "60b16fe8-392c-4a11-b34b-83fb298f8d4b",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/8038",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-19-1",
+     "short_reference_id": "P261224-HJ5VRLT",
+     "source_amount": 778.13,
+     "source_currency": "USD",
+     "status": "SENT",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 71502.48,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:41:04+0000"
+    }
+   },
+   {
+    "id": 112,
+    "payment": 19,
+    "at": "2026-12-24T20:41:15",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/simulation/transfers/60b16fe8-392c-4a11-b34b-83fb298f8d4b/transition",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "request_id": "g2b-5e8f36e1-19-1",
+     "id": "60b16fe8-392c-4a11-b34b-83fb298f8d4b",
+     "transfer_currency": "INR",
+     "transfer_amount": 71502.48,
+     "source_amount": 778.13,
+     "fee_currency": "USD",
+     "fee_amount": 5,
+     "fee_paid_by": "PAYER",
+     "amount_payer_pays": 783.13,
+     "amount_beneficiary_receives": 71502.48,
+     "transfer_date": "2026-12-24",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/8038",
+     "beneficiary": {
+      "type": "BANK_ACCOUNT",
+      "entity_type": "COMPANY",
+      "address": {
+       "street_address": "Sandbox address",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "city": "Pune"
+      },
+      "bank_details": {
+       "bank_name": "HDFC BANK",
+       "bank_country_code": "IN",
+       "account_name": "Aravali Mills",
+       "account_number": "31436075710019",
+       "account_currency": "INR",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001"
+      }
+     },
+     "short_reference_id": "P261224-HJ5VRLT",
+     "status": "PAID",
+     "created_at": "2026-12-24T13:40:53+0000",
+     "updated_at": "2026-12-24T13:41:13+0000",
+     "transfer_method": "LOCAL",
+     "swift_charge_option": "SHARED",
+     "source_currency": "USD",
+     "dispatch_date": "2026-12-24",
+     "remarks": "",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "conversion": {
+      "rate": 91.890446,
+      "currency_pair": "USDINR"
+     }
+    }
+   },
+   {
+    "id": 115,
+    "payment": 19,
+    "at": "2026-12-24T20:41:25",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers/60b16fe8-392c-4a11-b34b-83fb298f8d4b",
+    "http": 200,
+    "trace": "e62790a397bc4ce89a881f696e4dfcca",
+    "status": "PAID",
+    "answer": {
+     "amount_beneficiary_receives": 71502.48,
+     "amount_payer_pays": 783.13,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Aravali Mills",
+       "account_number": "31436075710019",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:40:53+0000",
+     "dispatch_date": "2026-12-24",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "60b16fe8-392c-4a11-b34b-83fb298f8d4b",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/8038",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-19-1",
+     "short_reference_id": "P261224-HJ5VRLT",
+     "source_amount": 778.13,
+     "source_currency": "USD",
+     "status": "PAID",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 71502.48,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:41:13+0000"
+    }
+   }
+  ]
+ },
+ "final_10": {
+  "state": "paid",
+  "auto": true,
+  "instruction": {
+   "pay_to": "Konkan Supplies",
+   "account_number": "688093765550700",
+   "ifsc": "SYNB0669349",
+   "amount": "90219.02",
+   "currency": "INR",
+   "invoice_number": "SYN/26-27/4518",
+   "supplier_gstin": "19ZZZCT1115P3ZC",
+   "last_day_to_pay": "2026-12-26"
+  },
+  "transfer": {
+   "request_id": "g2b-5e8f36e1-20-1",
+   "attempt": 1,
+   "id": "b38f2f42-b894-4067-9608-427c9f83ed0c",
+   "status": "PAID",
+   "bank": "Airwallex sandbox",
+   "way": "airwallex",
+   "why": null,
+   "ifsc_used": "HDFC0000001"
+  },
+  "reference": "P261224-N2VXM2O",
+  "log": [
+   {
+    "id": 108,
+    "payment": 20,
+    "at": "2026-12-24T20:41:10",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers",
+    "http": 200,
+    "trace": "3113aefc476a4b9e991eb2e9563c83c6",
+    "status": null,
+    "answer": {
+     "items": []
+    }
+   },
+   {
+    "id": 109,
+    "payment": 20,
+    "at": "2026-12-24T20:41:11",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/transfers/create",
+    "http": 201,
+    "trace": "9d17c99727be441db99c4f7405da0586",
+    "status": "SCHEDULED",
+    "answer": {
+     "amount_beneficiary_receives": 90219.02,
+     "amount_payer_pays": 986.81,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:41:09+0000",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "b38f2f42-b894-4067-9608-427c9f83ed0c",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/4518",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-20-1",
+     "short_reference_id": "P261224-N2VXM2O",
+     "source_amount": 981.81,
+     "source_currency": "USD",
+     "status": "SCHEDULED",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 90219.02,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:41:09+0000"
+    }
+   },
+   {
+    "id": 110,
+    "payment": 20,
+    "at": "2026-12-24T20:41:11",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/simulation/transfers/b38f2f42-b894-4067-9608-427c9f83ed0c/transition",
+    "http": 500,
+    "trace": null,
+    "status": "operation_failed",
+    "answer": {
+     "code": "operation_failed",
+     "message": "Request could not be processed"
+    }
+   },
+   {
+    "id": 113,
+    "payment": 20,
+    "at": "2026-12-24T20:41:21",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers/b38f2f42-b894-4067-9608-427c9f83ed0c",
+    "http": 200,
+    "trace": "98a19696518a495baf702e0d343fa429",
+    "status": "PROCESSING",
+    "answer": {
+     "amount_beneficiary_receives": 90219.02,
+     "amount_payer_pays": 986.81,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:41:09+0000",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "b38f2f42-b894-4067-9608-427c9f83ed0c",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/4518",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-20-1",
+     "short_reference_id": "P261224-N2VXM2O",
+     "source_amount": 981.81,
+     "source_currency": "USD",
+     "status": "PROCESSING",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 90219.02,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:41:11+0000"
+    }
+   },
+   {
+    "id": 114,
+    "payment": 20,
+    "at": "2026-12-24T20:41:21",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/simulation/transfers/b38f2f42-b894-4067-9608-427c9f83ed0c/transition",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "request_id": "g2b-5e8f36e1-20-1",
+     "id": "b38f2f42-b894-4067-9608-427c9f83ed0c",
+     "transfer_currency": "INR",
+     "transfer_amount": 90219.02,
+     "source_amount": 981.81,
+     "fee_currency": "USD",
+     "fee_amount": 5,
+     "fee_paid_by": "PAYER",
+     "amount_payer_pays": 986.81,
+     "amount_beneficiary_receives": 90219.02,
+     "transfer_date": "2026-12-24",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/4518",
+     "beneficiary": {
+      "type": "BANK_ACCOUNT",
+      "entity_type": "COMPANY",
+      "address": {
+       "street_address": "Sandbox address",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "city": "Pune"
+      },
+      "bank_details": {
+       "bank_name": "HDFC BANK",
+       "bank_country_code": "IN",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_currency": "INR",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001"
+      }
+     },
+     "short_reference_id": "P261224-N2VXM2O",
+     "status": "SENT",
+     "created_at": "2026-12-24T13:41:09+0000",
+     "updated_at": "2026-12-24T13:41:20+0000",
+     "transfer_method": "LOCAL",
+     "swift_charge_option": "SHARED",
+     "source_currency": "USD",
+     "dispatch_date": "2026-12-24",
+     "remarks": "",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "conversion": {
+      "rate": 91.890446,
+      "currency_pair": "USDINR"
+     }
+    }
+   },
+   {
+    "id": 119,
+    "payment": 20,
+    "at": "2026-12-24T20:41:31",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers/b38f2f42-b894-4067-9608-427c9f83ed0c",
+    "http": 200,
+    "trace": "088b01d3e6c8439ba65c77b04deba5f2",
+    "status": "SENT",
+    "answer": {
+     "amount_beneficiary_receives": 90219.02,
+     "amount_payer_pays": 986.81,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:41:09+0000",
+     "dispatch_date": "2026-12-24",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "b38f2f42-b894-4067-9608-427c9f83ed0c",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/4518",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-20-1",
+     "short_reference_id": "P261224-N2VXM2O",
+     "source_amount": 981.81,
+     "source_currency": "USD",
+     "status": "SENT",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 90219.02,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:41:20+0000"
+    }
+   },
+   {
+    "id": 120,
+    "payment": 20,
+    "at": "2026-12-24T20:41:31",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/simulation/transfers/b38f2f42-b894-4067-9608-427c9f83ed0c/transition",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "request_id": "g2b-5e8f36e1-20-1",
+     "id": "b38f2f42-b894-4067-9608-427c9f83ed0c",
+     "transfer_currency": "INR",
+     "transfer_amount": 90219.02,
+     "source_amount": 981.81,
+     "fee_currency": "USD",
+     "fee_amount": 5,
+     "fee_paid_by": "PAYER",
+     "amount_payer_pays": 986.81,
+     "amount_beneficiary_receives": 90219.02,
+     "transfer_date": "2026-12-24",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/4518",
+     "beneficiary": {
+      "type": "BANK_ACCOUNT",
+      "entity_type": "COMPANY",
+      "address": {
+       "street_address": "Sandbox address",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "city": "Pune"
+      },
+      "bank_details": {
+       "bank_name": "HDFC BANK",
+       "bank_country_code": "IN",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_currency": "INR",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001"
+      }
+     },
+     "short_reference_id": "P261224-N2VXM2O",
+     "status": "PAID",
+     "created_at": "2026-12-24T13:41:09+0000",
+     "updated_at": "2026-12-24T13:41:29+0000",
+     "transfer_method": "LOCAL",
+     "swift_charge_option": "SHARED",
+     "source_currency": "USD",
+     "dispatch_date": "2026-12-24",
+     "remarks": "",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "conversion": {
+      "rate": 91.890446,
+      "currency_pair": "USDINR"
+     }
+    }
+   },
+   {
+    "id": 123,
+    "payment": 20,
+    "at": "2026-12-24T20:41:42",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers/b38f2f42-b894-4067-9608-427c9f83ed0c",
+    "http": 200,
+    "trace": "87686fc0d7964dbe960d430c28f7824e",
+    "status": "PAID",
+    "answer": {
+     "amount_beneficiary_receives": 90219.02,
+     "amount_payer_pays": 986.81,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:41:09+0000",
+     "dispatch_date": "2026-12-24",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "b38f2f42-b894-4067-9608-427c9f83ed0c",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/4518",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-20-1",
+     "short_reference_id": "P261224-N2VXM2O",
+     "source_amount": 981.81,
+     "source_currency": "USD",
+     "status": "PAID",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 90219.02,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:41:29+0000"
+    }
+   }
+  ]
+ },
+ "final_20": {
+  "state": "paid",
+  "auto": true,
+  "instruction": {
+   "pay_to": "Aravali Mills",
+   "account_number": "31436075710019",
+   "ifsc": "SYNB0351739",
+   "amount": "112766.94",
+   "currency": "INR",
+   "invoice_number": "SYN/26-27/2999",
+   "supplier_gstin": "29ZZZPM3894W2ZO",
+   "last_day_to_pay": "2026-12-24"
+  },
+  "transfer": {
+   "request_id": "g2b-5e8f36e1-21-1",
+   "attempt": 1,
+   "id": "2888adc9-15fe-4804-9dba-445bda84ee17",
+   "status": "PAID",
+   "bank": "Airwallex sandbox",
+   "way": "airwallex",
+   "why": null,
+   "ifsc_used": "HDFC0000001"
+  },
+  "reference": "P261224-OFAH00X",
+  "log": [
+   {
+    "id": 116,
+    "payment": 21,
+    "at": "2026-12-24T20:41:28",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers",
+    "http": 200,
+    "trace": "a7362b75384f4355b3b454459591a35c",
+    "status": null,
+    "answer": {
+     "items": []
+    }
+   },
+   {
+    "id": 117,
+    "payment": 21,
+    "at": "2026-12-24T20:41:29",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/transfers/create",
+    "http": 201,
+    "trace": "8f39fb577723446e902d17e8049ed902",
+    "status": "SCHEDULED",
+    "answer": {
+     "amount_beneficiary_receives": 112766.94,
+     "amount_payer_pays": 1232.19,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Aravali Mills",
+       "account_number": "31436075710019",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:41:27+0000",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "2888adc9-15fe-4804-9dba-445bda84ee17",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/2999",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-21-1",
+     "short_reference_id": "P261224-OFAH00X",
+     "source_amount": 1227.19,
+     "source_currency": "USD",
+     "status": "SCHEDULED",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 112766.94,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:41:27+0000"
+    }
+   },
+   {
+    "id": 118,
+    "payment": 21,
+    "at": "2026-12-24T20:41:29",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/simulation/transfers/2888adc9-15fe-4804-9dba-445bda84ee17/transition",
+    "http": 500,
+    "trace": null,
+    "status": "operation_failed",
+    "answer": {
+     "code": "operation_failed",
+     "message": "Request could not be processed"
+    }
+   },
+   {
+    "id": 121,
+    "payment": 21,
+    "at": "2026-12-24T20:41:39",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers/2888adc9-15fe-4804-9dba-445bda84ee17",
+    "http": 200,
+    "trace": "4410c6792e6a4527bca6473b362aec82",
+    "status": "PROCESSING",
+    "answer": {
+     "amount_beneficiary_receives": 112766.94,
+     "amount_payer_pays": 1232.19,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Aravali Mills",
+       "account_number": "31436075710019",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:41:27+0000",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "2888adc9-15fe-4804-9dba-445bda84ee17",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/2999",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-21-1",
+     "short_reference_id": "P261224-OFAH00X",
+     "source_amount": 1227.19,
+     "source_currency": "USD",
+     "status": "PROCESSING",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 112766.94,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:41:29+0000"
+    }
+   },
+   {
+    "id": 122,
+    "payment": 21,
+    "at": "2026-12-24T20:41:39",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/simulation/transfers/2888adc9-15fe-4804-9dba-445bda84ee17/transition",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "request_id": "g2b-5e8f36e1-21-1",
+     "id": "2888adc9-15fe-4804-9dba-445bda84ee17",
+     "transfer_currency": "INR",
+     "transfer_amount": 112766.94,
+     "source_amount": 1227.19,
+     "fee_currency": "USD",
+     "fee_amount": 5,
+     "fee_paid_by": "PAYER",
+     "amount_payer_pays": 1232.19,
+     "amount_beneficiary_receives": 112766.94,
+     "transfer_date": "2026-12-24",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/2999",
+     "beneficiary": {
+      "type": "BANK_ACCOUNT",
+      "entity_type": "COMPANY",
+      "address": {
+       "street_address": "Sandbox address",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "city": "Pune"
+      },
+      "bank_details": {
+       "bank_name": "HDFC BANK",
+       "bank_country_code": "IN",
+       "account_name": "Aravali Mills",
+       "account_number": "31436075710019",
+       "account_currency": "INR",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001"
+      }
+     },
+     "short_reference_id": "P261224-OFAH00X",
+     "status": "SENT",
+     "created_at": "2026-12-24T13:41:27+0000",
+     "updated_at": "2026-12-24T13:41:37+0000",
+     "transfer_method": "LOCAL",
+     "swift_charge_option": "SHARED",
+     "source_currency": "USD",
+     "dispatch_date": "2026-12-24",
+     "remarks": "",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "conversion": {
+      "rate": 91.890446,
+      "currency_pair": "USDINR"
+     }
+    }
+   },
+   {
+    "id": 127,
+    "payment": 21,
+    "at": "2026-12-24T20:41:49",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers/2888adc9-15fe-4804-9dba-445bda84ee17",
+    "http": 200,
+    "trace": "7e12430703ac40bab3c3c1964d2f6bb1",
+    "status": "SENT",
+    "answer": {
+     "amount_beneficiary_receives": 112766.94,
+     "amount_payer_pays": 1232.19,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Aravali Mills",
+       "account_number": "31436075710019",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:41:27+0000",
+     "dispatch_date": "2026-12-24",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "2888adc9-15fe-4804-9dba-445bda84ee17",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/2999",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-21-1",
+     "short_reference_id": "P261224-OFAH00X",
+     "source_amount": 1227.19,
+     "source_currency": "USD",
+     "status": "SENT",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 112766.94,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:41:37+0000"
+    }
+   },
+   {
+    "id": 128,
+    "payment": 21,
+    "at": "2026-12-24T20:41:49",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/simulation/transfers/2888adc9-15fe-4804-9dba-445bda84ee17/transition",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "request_id": "g2b-5e8f36e1-21-1",
+     "id": "2888adc9-15fe-4804-9dba-445bda84ee17",
+     "transfer_currency": "INR",
+     "transfer_amount": 112766.94,
+     "source_amount": 1227.19,
+     "fee_currency": "USD",
+     "fee_amount": 5,
+     "fee_paid_by": "PAYER",
+     "amount_payer_pays": 1232.19,
+     "amount_beneficiary_receives": 112766.94,
+     "transfer_date": "2026-12-24",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/2999",
+     "beneficiary": {
+      "type": "BANK_ACCOUNT",
+      "entity_type": "COMPANY",
+      "address": {
+       "street_address": "Sandbox address",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "city": "Pune"
+      },
+      "bank_details": {
+       "bank_name": "HDFC BANK",
+       "bank_country_code": "IN",
+       "account_name": "Aravali Mills",
+       "account_number": "31436075710019",
+       "account_currency": "INR",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001"
+      }
+     },
+     "short_reference_id": "P261224-OFAH00X",
+     "status": "PAID",
+     "created_at": "2026-12-24T13:41:27+0000",
+     "updated_at": "2026-12-24T13:41:47+0000",
+     "transfer_method": "LOCAL",
+     "swift_charge_option": "SHARED",
+     "source_currency": "USD",
+     "dispatch_date": "2026-12-24",
+     "remarks": "",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "conversion": {
+      "rate": 91.890446,
+      "currency_pair": "USDINR"
+     }
+    }
+   },
+   {
+    "id": 131,
+    "payment": 21,
+    "at": "2026-12-24T20:41:59",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers/2888adc9-15fe-4804-9dba-445bda84ee17",
+    "http": 200,
+    "trace": "8517a457560046119988a65279a90517",
+    "status": "PAID",
+    "answer": {
+     "amount_beneficiary_receives": 112766.94,
+     "amount_payer_pays": 1232.19,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Aravali Mills",
+       "account_number": "31436075710019",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:41:27+0000",
+     "dispatch_date": "2026-12-24",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "2888adc9-15fe-4804-9dba-445bda84ee17",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/2999",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-21-1",
+     "short_reference_id": "P261224-OFAH00X",
+     "source_amount": 1227.19,
+     "source_currency": "USD",
+     "status": "PAID",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 112766.94,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:41:47+0000"
+    }
+   }
+  ]
+ },
+ "final_22": {
+  "state": "paid",
+  "auto": true,
+  "instruction": {
+   "pay_to": "Konkan Supplies",
+   "account_number": "688093765550700",
+   "ifsc": "SYNB0669349",
+   "amount": "69531.26",
+   "currency": "INR",
+   "invoice_number": "SYN/26-27/5448",
+   "supplier_gstin": "19ZZZCT1115P3ZC",
+   "last_day_to_pay": "2026-12-29"
+  },
+  "transfer": {
+   "request_id": "g2b-5e8f36e1-22-1",
+   "attempt": 1,
+   "id": "3de697e8-9706-4caa-bf38-8ebb323b0a0d",
+   "status": "PAID",
+   "bank": "Airwallex sandbox",
+   "way": "airwallex",
+   "why": null,
+   "ifsc_used": "HDFC0000001"
+  },
+  "reference": "P261224-3FJTXS9",
+  "log": [
+   {
+    "id": 124,
+    "payment": 22,
+    "at": "2026-12-24T20:41:43",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers",
+    "http": 200,
+    "trace": "76265051d1dc41339d363444fa266738",
+    "status": null,
+    "answer": {
+     "items": []
+    }
+   },
+   {
+    "id": 125,
+    "payment": 22,
+    "at": "2026-12-24T20:41:44",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/transfers/create",
+    "http": 201,
+    "trace": "ef5782a7e8cd4c1ea632e28212ed07eb",
+    "status": "SCHEDULED",
+    "answer": {
+     "amount_beneficiary_receives": 69531.26,
+     "amount_payer_pays": 761.68,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:41:42+0000",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "3de697e8-9706-4caa-bf38-8ebb323b0a0d",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/5448",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-22-1",
+     "short_reference_id": "P261224-3FJTXS9",
+     "source_amount": 756.68,
+     "source_currency": "USD",
+     "status": "SCHEDULED",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 69531.26,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:41:42+0000"
+    }
+   },
+   {
+    "id": 126,
+    "payment": 22,
+    "at": "2026-12-24T20:41:44",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/simulation/transfers/3de697e8-9706-4caa-bf38-8ebb323b0a0d/transition",
+    "http": 500,
+    "trace": null,
+    "status": "operation_failed",
+    "answer": {
+     "code": "operation_failed",
+     "message": "Request could not be processed"
+    }
+   },
+   {
+    "id": 129,
+    "payment": 22,
+    "at": "2026-12-24T20:41:54",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers/3de697e8-9706-4caa-bf38-8ebb323b0a0d",
+    "http": 200,
+    "trace": "22222625f87f4265b1c6631e83f3e067",
+    "status": "PROCESSING",
+    "answer": {
+     "amount_beneficiary_receives": 69531.26,
+     "amount_payer_pays": 761.68,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:41:42+0000",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "3de697e8-9706-4caa-bf38-8ebb323b0a0d",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/5448",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-22-1",
+     "short_reference_id": "P261224-3FJTXS9",
+     "source_amount": 756.68,
+     "source_currency": "USD",
+     "status": "PROCESSING",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 69531.26,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:41:44+0000"
+    }
+   },
+   {
+    "id": 130,
+    "payment": 22,
+    "at": "2026-12-24T20:41:54",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/simulation/transfers/3de697e8-9706-4caa-bf38-8ebb323b0a0d/transition",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "request_id": "g2b-5e8f36e1-22-1",
+     "id": "3de697e8-9706-4caa-bf38-8ebb323b0a0d",
+     "transfer_currency": "INR",
+     "transfer_amount": 69531.26,
+     "source_amount": 756.68,
+     "fee_currency": "USD",
+     "fee_amount": 5,
+     "fee_paid_by": "PAYER",
+     "amount_payer_pays": 761.68,
+     "amount_beneficiary_receives": 69531.26,
+     "transfer_date": "2026-12-24",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/5448",
+     "beneficiary": {
+      "type": "BANK_ACCOUNT",
+      "entity_type": "COMPANY",
+      "address": {
+       "street_address": "Sandbox address",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "city": "Pune"
+      },
+      "bank_details": {
+       "bank_name": "HDFC BANK",
+       "bank_country_code": "IN",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_currency": "INR",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001"
+      }
+     },
+     "short_reference_id": "P261224-3FJTXS9",
+     "status": "SENT",
+     "created_at": "2026-12-24T13:41:42+0000",
+     "updated_at": "2026-12-24T13:41:52+0000",
+     "transfer_method": "LOCAL",
+     "swift_charge_option": "SHARED",
+     "source_currency": "USD",
+     "dispatch_date": "2026-12-24",
+     "remarks": "",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "conversion": {
+      "rate": 91.890446,
+      "currency_pair": "USDINR"
+     }
+    }
+   },
+   {
+    "id": 132,
+    "payment": 22,
+    "at": "2026-12-24T20:42:04",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers/3de697e8-9706-4caa-bf38-8ebb323b0a0d",
+    "http": 200,
+    "trace": "91f447a8126e43c184e7b43255d76064",
+    "status": "SENT",
+    "answer": {
+     "amount_beneficiary_receives": 69531.26,
+     "amount_payer_pays": 761.68,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:41:42+0000",
+     "dispatch_date": "2026-12-24",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "3de697e8-9706-4caa-bf38-8ebb323b0a0d",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/5448",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-22-1",
+     "short_reference_id": "P261224-3FJTXS9",
+     "source_amount": 756.68,
+     "source_currency": "USD",
+     "status": "SENT",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 69531.26,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:41:52+0000"
+    }
+   },
+   {
+    "id": 133,
+    "payment": 22,
+    "at": "2026-12-24T20:42:04",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/simulation/transfers/3de697e8-9706-4caa-bf38-8ebb323b0a0d/transition",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "request_id": "g2b-5e8f36e1-22-1",
+     "id": "3de697e8-9706-4caa-bf38-8ebb323b0a0d",
+     "transfer_currency": "INR",
+     "transfer_amount": 69531.26,
+     "source_amount": 756.68,
+     "fee_currency": "USD",
+     "fee_amount": 5,
+     "fee_paid_by": "PAYER",
+     "amount_payer_pays": 761.68,
+     "amount_beneficiary_receives": 69531.26,
+     "transfer_date": "2026-12-24",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/5448",
+     "beneficiary": {
+      "type": "BANK_ACCOUNT",
+      "entity_type": "COMPANY",
+      "address": {
+       "street_address": "Sandbox address",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "city": "Pune"
+      },
+      "bank_details": {
+       "bank_name": "HDFC BANK",
+       "bank_country_code": "IN",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_currency": "INR",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001"
+      }
+     },
+     "short_reference_id": "P261224-3FJTXS9",
+     "status": "PAID",
+     "created_at": "2026-12-24T13:41:42+0000",
+     "updated_at": "2026-12-24T13:42:02+0000",
+     "transfer_method": "LOCAL",
+     "swift_charge_option": "SHARED",
+     "source_currency": "USD",
+     "dispatch_date": "2026-12-24",
+     "remarks": "",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "conversion": {
+      "rate": 91.890446,
+      "currency_pair": "USDINR"
+     }
+    }
+   },
+   {
+    "id": 134,
+    "payment": 22,
+    "at": "2026-12-24T20:42:14",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers/3de697e8-9706-4caa-bf38-8ebb323b0a0d",
+    "http": 200,
+    "trace": "22a7262f8f8e4e138d073a9e4bc3a262",
+    "status": "PAID",
+    "answer": {
+     "amount_beneficiary_receives": 69531.26,
+     "amount_payer_pays": 761.68,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:41:42+0000",
+     "dispatch_date": "2026-12-24",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "3de697e8-9706-4caa-bf38-8ebb323b0a0d",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/5448",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-22-1",
+     "short_reference_id": "P261224-3FJTXS9",
+     "source_amount": 756.68,
+     "source_currency": "USD",
+     "status": "PAID",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 69531.26,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:42:02+0000"
+    }
+   }
+  ]
+ },
+ "final_32": {
+  "state": "paid",
+  "auto": true,
+  "instruction": {
+   "pay_to": "Aravali Mills",
+   "account_number": "31436075710019",
+   "ifsc": "SYNB0351739",
+   "amount": "83666.94",
+   "currency": "INR",
+   "invoice_number": "SYN/26-27/4184",
+   "supplier_gstin": "29ZZZPM3894W2ZO",
+   "last_day_to_pay": "2026-12-24"
+  },
+  "transfer": {
+   "request_id": "g2b-5e8f36e1-23-1",
+   "attempt": 1,
+   "id": "c4e7e72a-ea59-456e-86ed-443dd32d5d33",
+   "status": "PAID",
+   "bank": "Airwallex sandbox",
+   "way": "airwallex",
+   "why": null,
+   "ifsc_used": "HDFC0000001"
+  },
+  "reference": "P261224-OVAIWX0",
+  "log": [
+   {
+    "id": 135,
+    "payment": 23,
+    "at": "2026-12-24T20:42:22",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers",
+    "http": 200,
+    "trace": "b4890edfc6354ee29626ba21a029a3cf",
+    "status": null,
+    "answer": {
+     "items": []
+    }
+   },
+   {
+    "id": 136,
+    "payment": 23,
+    "at": "2026-12-24T20:42:23",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/transfers/create",
+    "http": 201,
+    "trace": "3026db4cce854cfa844b7e8730d281a4",
+    "status": "SCHEDULED",
+    "answer": {
+     "amount_beneficiary_receives": 83666.94,
+     "amount_payer_pays": 915.51,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Aravali Mills",
+       "account_number": "31436075710019",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:42:20+0000",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "c4e7e72a-ea59-456e-86ed-443dd32d5d33",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/4184",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-23-1",
+     "short_reference_id": "P261224-OVAIWX0",
+     "source_amount": 910.51,
+     "source_currency": "USD",
+     "status": "SCHEDULED",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 83666.94,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:42:21+0000"
+    }
+   },
+   {
+    "id": 137,
+    "payment": 23,
+    "at": "2026-12-24T20:42:23",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/simulation/transfers/c4e7e72a-ea59-456e-86ed-443dd32d5d33/transition",
+    "http": 500,
+    "trace": null,
+    "status": "operation_failed",
+    "answer": {
+     "code": "operation_failed",
+     "message": "Request could not be processed"
+    }
+   },
+   {
+    "id": 138,
+    "payment": 23,
+    "at": "2026-12-24T20:42:32",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers/c4e7e72a-ea59-456e-86ed-443dd32d5d33",
+    "http": 200,
+    "trace": "e48d0c7b172d4f5b906785ef43f8e49b",
+    "status": "PROCESSING",
+    "answer": {
+     "amount_beneficiary_receives": 83666.94,
+     "amount_payer_pays": 915.51,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Aravali Mills",
+       "account_number": "31436075710019",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:42:20+0000",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "c4e7e72a-ea59-456e-86ed-443dd32d5d33",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/4184",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-23-1",
+     "short_reference_id": "P261224-OVAIWX0",
+     "source_amount": 910.51,
+     "source_currency": "USD",
+     "status": "PROCESSING",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 83666.94,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:42:23+0000"
+    }
+   },
+   {
+    "id": 139,
+    "payment": 23,
+    "at": "2026-12-24T20:42:33",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/simulation/transfers/c4e7e72a-ea59-456e-86ed-443dd32d5d33/transition",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "request_id": "g2b-5e8f36e1-23-1",
+     "id": "c4e7e72a-ea59-456e-86ed-443dd32d5d33",
+     "transfer_currency": "INR",
+     "transfer_amount": 83666.94,
+     "source_amount": 910.51,
+     "fee_currency": "USD",
+     "fee_amount": 5,
+     "fee_paid_by": "PAYER",
+     "amount_payer_pays": 915.51,
+     "amount_beneficiary_receives": 83666.94,
+     "transfer_date": "2026-12-24",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/4184",
+     "beneficiary": {
+      "type": "BANK_ACCOUNT",
+      "entity_type": "COMPANY",
+      "address": {
+       "street_address": "Sandbox address",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "city": "Pune"
+      },
+      "bank_details": {
+       "bank_name": "HDFC BANK",
+       "bank_country_code": "IN",
+       "account_name": "Aravali Mills",
+       "account_number": "31436075710019",
+       "account_currency": "INR",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001"
+      }
+     },
+     "short_reference_id": "P261224-OVAIWX0",
+     "status": "SENT",
+     "created_at": "2026-12-24T13:42:20+0000",
+     "updated_at": "2026-12-24T13:42:31+0000",
+     "transfer_method": "LOCAL",
+     "swift_charge_option": "SHARED",
+     "source_currency": "USD",
+     "dispatch_date": "2026-12-24",
+     "remarks": "",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "conversion": {
+      "rate": 91.890446,
+      "currency_pair": "USDINR"
+     }
+    }
+   },
+   {
+    "id": 143,
+    "payment": 23,
+    "at": "2026-12-24T20:42:42",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers/c4e7e72a-ea59-456e-86ed-443dd32d5d33",
+    "http": 200,
+    "trace": "cea9f9b0c62a4e72a4304d34785a834c",
+    "status": "SENT",
+    "answer": {
+     "amount_beneficiary_receives": 83666.94,
+     "amount_payer_pays": 915.51,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Aravali Mills",
+       "account_number": "31436075710019",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:42:20+0000",
+     "dispatch_date": "2026-12-24",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "c4e7e72a-ea59-456e-86ed-443dd32d5d33",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/4184",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-23-1",
+     "short_reference_id": "P261224-OVAIWX0",
+     "source_amount": 910.51,
+     "source_currency": "USD",
+     "status": "SENT",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 83666.94,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:42:31+0000"
+    }
+   },
+   {
+    "id": 144,
+    "payment": 23,
+    "at": "2026-12-24T20:42:43",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/simulation/transfers/c4e7e72a-ea59-456e-86ed-443dd32d5d33/transition",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "request_id": "g2b-5e8f36e1-23-1",
+     "id": "c4e7e72a-ea59-456e-86ed-443dd32d5d33",
+     "transfer_currency": "INR",
+     "transfer_amount": 83666.94,
+     "source_amount": 910.51,
+     "fee_currency": "USD",
+     "fee_amount": 5,
+     "fee_paid_by": "PAYER",
+     "amount_payer_pays": 915.51,
+     "amount_beneficiary_receives": 83666.94,
+     "transfer_date": "2026-12-24",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/4184",
+     "beneficiary": {
+      "type": "BANK_ACCOUNT",
+      "entity_type": "COMPANY",
+      "address": {
+       "street_address": "Sandbox address",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "city": "Pune"
+      },
+      "bank_details": {
+       "bank_name": "HDFC BANK",
+       "bank_country_code": "IN",
+       "account_name": "Aravali Mills",
+       "account_number": "31436075710019",
+       "account_currency": "INR",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001"
+      }
+     },
+     "short_reference_id": "P261224-OVAIWX0",
+     "status": "PAID",
+     "created_at": "2026-12-24T13:42:20+0000",
+     "updated_at": "2026-12-24T13:42:41+0000",
+     "transfer_method": "LOCAL",
+     "swift_charge_option": "SHARED",
+     "source_currency": "USD",
+     "dispatch_date": "2026-12-24",
+     "remarks": "",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "conversion": {
+      "rate": 91.890446,
+      "currency_pair": "USDINR"
+     }
+    }
+   },
+   {
+    "id": 147,
+    "payment": 23,
+    "at": "2026-12-24T20:42:53",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers/c4e7e72a-ea59-456e-86ed-443dd32d5d33",
+    "http": 200,
+    "trace": "cdb6735599824e5cb851a2dfb89044d5",
+    "status": "PAID",
+    "answer": {
+     "amount_beneficiary_receives": 83666.94,
+     "amount_payer_pays": 915.51,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Aravali Mills",
+       "account_number": "31436075710019",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:42:20+0000",
+     "dispatch_date": "2026-12-24",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "c4e7e72a-ea59-456e-86ed-443dd32d5d33",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/4184",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-23-1",
+     "short_reference_id": "P261224-OVAIWX0",
+     "source_amount": 910.51,
+     "source_currency": "USD",
+     "status": "PAID",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 83666.94,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:42:41+0000"
+    }
+   }
+  ]
+ },
+ "final_34": {
+  "state": "paid",
+  "auto": true,
+  "instruction": {
+   "pay_to": "Konkan Supplies",
+   "account_number": "688093765550700",
+   "ifsc": "SYNB0669349",
+   "amount": "149056.49",
+   "currency": "INR",
+   "invoice_number": "SYN/26-27/4944",
+   "supplier_gstin": "19ZZZCT1115P3ZC",
+   "last_day_to_pay": "2026-12-30"
+  },
+  "transfer": {
+   "request_id": "g2b-5e8f36e1-24-1",
+   "attempt": 1,
+   "id": "4985c4f4-a12c-43a3-859c-f680d3067950",
+   "status": "PAID",
+   "bank": "Airwallex sandbox",
+   "way": "airwallex",
+   "why": null,
+   "ifsc_used": "HDFC0000001"
+  },
+  "reference": "P261224-H5PK725",
+  "log": [
+   {
+    "id": 140,
+    "payment": 24,
+    "at": "2026-12-24T20:42:33",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers",
+    "http": 200,
+    "trace": "26e6e6a372c8417e82a12c04fb3b1baa",
+    "status": null,
+    "answer": {
+     "items": []
+    }
+   },
+   {
+    "id": 141,
+    "payment": 24,
+    "at": "2026-12-24T20:42:34",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/transfers/create",
+    "http": 201,
+    "trace": "b95cd646195745459f75047c01a5b900",
+    "status": "SCHEDULED",
+    "answer": {
+     "amount_beneficiary_receives": 149056.49,
+     "amount_payer_pays": 1627.11,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:42:32+0000",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "4985c4f4-a12c-43a3-859c-f680d3067950",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/4944",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-24-1",
+     "short_reference_id": "P261224-H5PK725",
+     "source_amount": 1622.11,
+     "source_currency": "USD",
+     "status": "SCHEDULED",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 149056.49,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:42:32+0000"
+    }
+   },
+   {
+    "id": 142,
+    "payment": 24,
+    "at": "2026-12-24T20:42:34",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/simulation/transfers/4985c4f4-a12c-43a3-859c-f680d3067950/transition",
+    "http": 500,
+    "trace": null,
+    "status": "operation_failed",
+    "answer": {
+     "code": "operation_failed",
+     "message": "Request could not be processed"
+    }
+   },
+   {
+    "id": 145,
+    "payment": 24,
+    "at": "2026-12-24T20:42:44",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers/4985c4f4-a12c-43a3-859c-f680d3067950",
+    "http": 200,
+    "trace": "882a8678a93147bc921216a2a29bfe29",
+    "status": "PROCESSING",
+    "answer": {
+     "amount_beneficiary_receives": 149056.49,
+     "amount_payer_pays": 1627.11,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:42:32+0000",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "4985c4f4-a12c-43a3-859c-f680d3067950",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/4944",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-24-1",
+     "short_reference_id": "P261224-H5PK725",
+     "source_amount": 1622.11,
+     "source_currency": "USD",
+     "status": "PROCESSING",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 149056.49,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:42:34+0000"
+    }
+   },
+   {
+    "id": 146,
+    "payment": 24,
+    "at": "2026-12-24T20:42:44",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/simulation/transfers/4985c4f4-a12c-43a3-859c-f680d3067950/transition",
+    "http": 200,
+    "trace": null,
+    "status": "SENT",
+    "answer": {
+     "request_id": "g2b-5e8f36e1-24-1",
+     "id": "4985c4f4-a12c-43a3-859c-f680d3067950",
+     "transfer_currency": "INR",
+     "transfer_amount": 149056.49,
+     "source_amount": 1622.11,
+     "fee_currency": "USD",
+     "fee_amount": 5,
+     "fee_paid_by": "PAYER",
+     "amount_payer_pays": 1627.11,
+     "amount_beneficiary_receives": 149056.49,
+     "transfer_date": "2026-12-24",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/4944",
+     "beneficiary": {
+      "type": "BANK_ACCOUNT",
+      "entity_type": "COMPANY",
+      "address": {
+       "street_address": "Sandbox address",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "city": "Pune"
+      },
+      "bank_details": {
+       "bank_name": "HDFC BANK",
+       "bank_country_code": "IN",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_currency": "INR",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001"
+      }
+     },
+     "short_reference_id": "P261224-H5PK725",
+     "status": "SENT",
+     "created_at": "2026-12-24T13:42:32+0000",
+     "updated_at": "2026-12-24T13:42:42+0000",
+     "transfer_method": "LOCAL",
+     "swift_charge_option": "SHARED",
+     "source_currency": "USD",
+     "dispatch_date": "2026-12-24",
+     "remarks": "",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "conversion": {
+      "rate": 91.890446,
+      "currency_pair": "USDINR"
+     }
+    }
+   },
+   {
+    "id": 148,
+    "payment": 24,
+    "at": "2026-12-24T20:42:54",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers/4985c4f4-a12c-43a3-859c-f680d3067950",
+    "http": 200,
+    "trace": "8a5f52ae04ef4969ad62aea532d16be8",
+    "status": "SENT",
+    "answer": {
+     "amount_beneficiary_receives": 149056.49,
+     "amount_payer_pays": 1627.11,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:42:32+0000",
+     "dispatch_date": "2026-12-24",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "4985c4f4-a12c-43a3-859c-f680d3067950",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/4944",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-24-1",
+     "short_reference_id": "P261224-H5PK725",
+     "source_amount": 1622.11,
+     "source_currency": "USD",
+     "status": "SENT",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 149056.49,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:42:42+0000"
+    }
+   },
+   {
+    "id": 149,
+    "payment": 24,
+    "at": "2026-12-24T20:42:54",
+    "bank": "Airwallex sandbox",
+    "call": "POST /api/v1/simulation/transfers/4985c4f4-a12c-43a3-859c-f680d3067950/transition",
+    "http": 200,
+    "trace": null,
+    "status": "PAID",
+    "answer": {
+     "request_id": "g2b-5e8f36e1-24-1",
+     "id": "4985c4f4-a12c-43a3-859c-f680d3067950",
+     "transfer_currency": "INR",
+     "transfer_amount": 149056.49,
+     "source_amount": 1622.11,
+     "fee_currency": "USD",
+     "fee_amount": 5,
+     "fee_paid_by": "PAYER",
+     "amount_payer_pays": 1627.11,
+     "amount_beneficiary_receives": 149056.49,
+     "transfer_date": "2026-12-24",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/4944",
+     "beneficiary": {
+      "type": "BANK_ACCOUNT",
+      "entity_type": "COMPANY",
+      "address": {
+       "street_address": "Sandbox address",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "city": "Pune"
+      },
+      "bank_details": {
+       "bank_name": "HDFC BANK",
+       "bank_country_code": "IN",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_currency": "INR",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001"
+      }
+     },
+     "short_reference_id": "P261224-H5PK725",
+     "status": "PAID",
+     "created_at": "2026-12-24T13:42:32+0000",
+     "updated_at": "2026-12-24T13:42:53+0000",
+     "transfer_method": "LOCAL",
+     "swift_charge_option": "SHARED",
+     "source_currency": "USD",
+     "dispatch_date": "2026-12-24",
+     "remarks": "",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "conversion": {
+      "rate": 91.890446,
+      "currency_pair": "USDINR"
+     }
+    }
+   },
+   {
+    "id": 150,
+    "payment": 24,
+    "at": "2026-12-24T20:43:05",
+    "bank": "Airwallex sandbox",
+    "call": "GET /api/v1/transfers/4985c4f4-a12c-43a3-859c-f680d3067950",
+    "http": 200,
+    "trace": "8b5786b418ce43b9a7be3d06f91f7538",
+    "status": "PAID",
+    "answer": {
+     "amount_beneficiary_receives": 149056.49,
+     "amount_payer_pays": 1627.11,
+     "beneficiary": {
+      "address": {
+       "city": "Pune",
+       "country_code": "IN",
+       "postcode": "411001",
+       "state": "Maharashtra",
+       "street_address": "Sandbox address"
+      },
+      "bank_details": {
+       "account_currency": "INR",
+       "account_name": "Konkan Supplies",
+       "account_number": "688093765550700",
+       "account_routing_type1": "bank_code",
+       "account_routing_value1": "HDFC0000001",
+       "bank_country_code": "IN",
+       "bank_name": "HDFC BANK"
+      },
+      "entity_type": "COMPANY",
+      "type": "BANK_ACCOUNT"
+     },
+     "conversion": {
+      "currency_pair": "USDINR",
+      "rate": 91.890446
+     },
+     "created_at": "2026-12-24T13:42:32+0000",
+     "dispatch_date": "2026-12-24",
+     "fee_amount": 5,
+     "fee_currency": "USD",
+     "fee_paid_by": "PAYER",
+     "funding": {
+      "status": "FUNDED"
+     },
+     "id": "4985c4f4-a12c-43a3-859c-f680d3067950",
+     "reason": "goods_purchased",
+     "reference": "Invoice SYN/26-27/4944",
+     "remarks": "",
+     "request_id": "g2b-5e8f36e1-24-1",
+     "short_reference_id": "P261224-H5PK725",
+     "source_amount": 1622.11,
+     "source_currency": "USD",
+     "status": "PAID",
+     "swift_charge_option": "SHARED",
+     "transfer_amount": 149056.49,
+     "transfer_currency": "INR",
+     "transfer_date": "2026-12-24",
+     "transfer_method": "LOCAL",
+     "updated_at": "2026-12-24T13:42:53+0000"
+    }
+   }
+  ]
+ },
+ "final_38": {
+  "state": "rejected",
+  "auto": false,
+  "instruction": null,
+  "transfer": null,
+  "reference": null,
+  "log": []
+ }
+}

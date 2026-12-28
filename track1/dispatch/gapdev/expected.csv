@@ -1,0 +1,10 @@
+case_id,expected,what,invoice_scan,eway_bill_scan,lorry_receipt_scan,handwritten_receipt
+gapdev_01,PERSON,no_invoice,clean,clean,clean,False
+gapdev_02,PERSON,no_bill,clean,clean,clean,False
+gapdev_03,PERSON,no_receipt,clean,clean,clean,False
+gapdev_04,PERSON,blank_bill,clean,clean,clean,False
+gapdev_05,PERSON,blank_receipt,clean,clean,clean,False
+gapdev_06,PERSON,order_bill_receipt,clean,clean,clean,False
+gapdev_07,PERSON,invoice_last,clean,clean,clean,False
+gapdev_08,PERSON,extra_front,clean,clean,clean,False
+gapdev_09,GO,extra_back,clean,clean,clean,False

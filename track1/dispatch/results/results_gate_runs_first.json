@@ -1,0 +1,137 @@
+{
+ "summary": {
+  "workflow6": {
+   "right": 31,
+   "cases": 48,
+   "let_go": 8,
+   "problem_cases": 20,
+   "clean_stopped": 4,
+   "clean_cases": 28
+  },
+  "gate": {
+   "right": 40,
+   "cases": 48,
+   "let_go": 1,
+   "problem_cases": 20,
+   "clean_stopped": 5,
+   "clean_cases": 28
+  }
+ },
+ "asked_alone": 45,
+ "wrong": [
+  {
+   "case_id": "runs_02",
+   "what": "clean papers",
+   "scans": [
+    "photocopy",
+    "clean",
+    "clean"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "All 15 characters of the buyer GSTIN were read on the invoice",
+    "Two looks agree: bill number on the lorry receipt",
+    "The buyer GSTIN is the same on both papers, or valid on both"
+   ]
+  },
+  {
+   "case_id": "runs_21",
+   "what": "slip",
+   "scans": [
+    "clean",
+    "photo",
+    "clean"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Page 4 is not one of the three papers that were checked: a lorry receipt"
+   ]
+  },
+  {
+   "case_id": "runs_23",
+   "what": "slip",
+   "scans": [
+    "skew",
+    "clean",
+    "clean"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Page 4 is not one of the three papers that were checked: a lorry receipt"
+   ]
+  },
+  {
+   "case_id": "runs_25",
+   "what": "slip",
+   "scans": [
+    "clean",
+    "clean",
+    "photo"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Page 4 is not one of the three papers that were checked: a lorry receipt"
+   ]
+  },
+  {
+   "case_id": "runs_27",
+   "what": "slip",
+   "scans": [
+    "clean",
+    "faded",
+    "clean"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Page 4 is not one of the three papers that were checked: a lorry receipt"
+   ]
+  },
+  {
+   "case_id": "runs_39",
+   "what": "bill_no_receipt",
+   "scans": [
+    "skew",
+    "clean",
+    "clean"
+   ],
+   "expected": "HOLD",
+   "got": "PERSON",
+   "why": [
+    "All 12 digits of the e-way bill number were read on the e-way bill",
+    "Two looks agree: bill number on the e-way bill"
+   ]
+  },
+  {
+   "case_id": "runs_41",
+   "what": "bill_no_receipt",
+   "scans": [
+    "clean",
+    "clean",
+    "photo"
+   ],
+   "expected": "HOLD",
+   "got": "PERSON",
+   "why": [
+    "All 12 digits of the e-way bill number were read on the e-way bill",
+    "Two looks agree: bill number on the e-way bill"
+   ]
+  },
+  {
+   "case_id": "runs_44",
+   "what": "row too short",
+   "scans": [
+    "clean",
+    "clean",
+    "skew"
+   ],
+   "expected": "PERSON",
+   "got": "GO",
+   "why": []
+  }
+ ]
+}

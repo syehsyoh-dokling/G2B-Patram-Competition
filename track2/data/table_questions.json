@@ -1,0 +1,1441 @@
+[
+ {
+  "id": "tabdev01",
+  "split": "dev",
+  "type": "table",
+  "lang": "en",
+  "question": "How much more does a single room cost per year than a dormitory place in seat rent, under the hostel circular now in force?",
+  "must": [
+   [
+    "5150"
+   ]
+  ],
+  "pages": [
+   "V02-2"
+  ],
+  "family": "V02"
+ },
+ {
+  "id": "tabdev02",
+  "split": "dev",
+  "type": "table",
+  "lang": "en",
+  "question": "What does a student in a double room pay altogether per year at present, with seat rent, electricity and water, and the security deposit?",
+  "must": [
+   [
+    "9350"
+   ]
+  ],
+  "pages": [
+   "V02-2"
+  ],
+  "family": "V02"
+ },
+ {
+  "id": "tabdev03",
+  "split": "dev",
+  "type": "table",
+  "lang": "en",
+  "question": "Which skill course has the most seats?",
+  "must": [
+   [
+    "Two-wheeler repair"
+   ]
+  ],
+  "pages": [
+   "V06-1"
+  ],
+  "family": "V06"
+ },
+ {
+  "id": "tabdev04",
+  "split": "dev",
+  "type": "table",
+  "lang": "en",
+  "question": "How many seats are there in all skill courses together?",
+  "must": [
+   [
+    "130"
+   ]
+  ],
+  "pages": [
+   "V06-1"
+  ],
+  "family": "V06"
+ },
+ {
+  "id": "tabdev05",
+  "split": "dev",
+  "type": "table",
+  "lang": "en",
+  "question": "What is the average fee of the short skill courses?",
+  "must": [
+   [
+    "975"
+   ]
+  ],
+  "pages": [
+   "V06-1"
+  ],
+  "family": "V06"
+ },
+ {
+  "id": "tabdev06",
+  "split": "dev",
+  "type": "table",
+  "lang": "en",
+  "question": "How many bus passes did all depots issue together in 2025-26?",
+  "must": [
+   [
+    "10495"
+   ]
+  ],
+  "pages": [
+   "V04-1"
+  ],
+  "family": "V04"
+ },
+ {
+  "id": "tabdev07",
+  "split": "dev",
+  "type": "table",
+  "lang": "en",
+  "question": "By how much did the district share of bus fares rise from 2024-25 to 2025-26?",
+  "must": [
+   [
+    "11.5"
+   ]
+  ],
+  "pages": [
+   "V04-3"
+  ],
+  "family": "V04"
+ },
+ {
+  "id": "tabdev08",
+  "split": "dev",
+  "type": "table",
+  "lang": "en",
+  "question": "What percentage of all failed water samples came from the South zone?",
+  "must": [
+   [
+    "31.3"
+   ]
+  ],
+  "pages": [
+   "V07-1"
+  ],
+  "family": "V07"
+ },
+ {
+  "id": "tabdev09",
+  "split": "dev",
+  "type": "table",
+  "lang": "en",
+  "question": "In how many zones did more than 20 water samples fail?",
+  "must": [
+   [
+    "3"
+   ]
+  ],
+  "pages": [
+   "V07-1"
+  ],
+  "family": "V07"
+ },
+ {
+  "id": "tabdev10",
+  "split": "dev",
+  "type": "table",
+  "lang": "en",
+  "question": "How much higher was the residual chlorine in January than in July?",
+  "must": [
+   [
+    "0.2"
+   ]
+  ],
+  "pages": [
+   "V07-2"
+  ],
+  "family": "V07"
+ },
+ {
+  "id": "tabdev11",
+  "split": "dev",
+  "type": "table",
+  "lang": "en",
+  "question": "For which group of seeds is the support percentage the lowest?",
+  "must": [
+   [
+    "Long duration"
+   ]
+  ],
+  "pages": [
+   "V05-2"
+  ],
+  "family": "V05"
+ },
+ {
+  "id": "tabdev12",
+  "split": "dev",
+  "type": "table",
+  "lang": "en",
+  "question": "How many more applications for bus passes came in July than in April?",
+  "must": [
+   [
+    "2200"
+   ]
+  ],
+  "pages": [
+   "V04-2"
+  ],
+  "family": "V04"
+ },
+ {
+  "id": "tabdev13",
+  "split": "dev",
+  "type": "table",
+  "lang": "en",
+  "question": "By how much did the seat rent of a dormitory place go up from the old hostel circular to the new one?",
+  "must": [
+   [
+    "250"
+   ]
+  ],
+  "pages": [
+   "V01-2",
+   "V02-2"
+  ],
+  "family": "V01"
+ },
+ {
+  "id": "tabdev14",
+  "split": "dev",
+  "type": "table",
+  "lang": "hi",
+  "question": "सभी कौशल कोर्स में कुल कितनी सीटें हैं?",
+  "must": [
+   [
+    "130"
+   ]
+  ],
+  "pages": [
+   "V06-1"
+  ],
+  "family": "V06"
+ },
+ {
+  "id": "tabdev15",
+  "split": "dev",
+  "type": "none",
+  "lang": "en",
+  "question": "What was the average age of the students on the skill courses?",
+  "must": [],
+  "pages": [],
+  "family": ""
+ },
+ {
+  "id": "tabdev16",
+  "split": "dev",
+  "type": "none",
+  "lang": "en",
+  "question": "How much more did the printing of bus passes cost in 2023-24 than in 2022-23?",
+  "must": [],
+  "pages": [],
+  "family": ""
+ },
+ {
+  "id": "tabtest01",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How much more book grant per year does a Group I student get than a Group IV student at present?",
+  "must": [
+   [
+    "2050"
+   ]
+  ],
+  "pages": [
+   "T03-2"
+  ],
+  "family": "T03"
+ },
+ {
+  "id": "tabtest02",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "By how much did the monthly maintenance of a Group I hosteller rise from Circular SCH/14/2024 to Circular SCH/09/2025?",
+  "must": [
+   [
+    "150"
+   ]
+  ],
+  "pages": [
+   "T01-2",
+   "T02-2"
+  ],
+  "family": "T01"
+ },
+ {
+  "id": "tabtest03",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How much higher is a hosteller's monthly maintenance than a day scholar's in Group III under the scholarship now in force?",
+  "must": [
+   [
+    "225"
+   ]
+  ],
+  "pages": [
+   "T03-2"
+  ],
+  "family": "T03"
+ },
+ {
+  "id": "tabtest04",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "Which certificate takes the longest at present, going by its time limit?",
+  "must": [
+   [
+    "Legal heir"
+   ]
+  ],
+  "pages": [
+   "T05-1"
+  ],
+  "family": "T05"
+ },
+ {
+  "id": "tabtest05",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How much do a residence certificate and an income certificate cost together now?",
+  "must": [
+   [
+    "90"
+   ]
+  ],
+  "pages": [
+   "T05-1"
+  ],
+  "family": "T05"
+ },
+ {
+  "id": "tabtest06",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "By how much was the fee for a solvency certificate raised in the revised order?",
+  "must": [
+   [
+    "70"
+   ]
+  ],
+  "pages": [
+   "T04-1",
+   "T05-1"
+  ],
+  "family": "T04"
+ },
+ {
+  "id": "tabtest07",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How many kinds of certificate cost more than Rs 50 now?",
+  "must": [
+   [
+    "3"
+   ]
+  ],
+  "pages": [
+   "T05-1"
+  ],
+  "family": "T05"
+ },
+ {
+  "id": "tabtest08",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "What is the difference between the weekday rent and the weekend rent of Ashoka Hall?",
+  "must": [
+   [
+    "3500"
+   ]
+  ],
+  "pages": [
+   "T06-2"
+  ],
+  "family": "T06"
+ },
+ {
+  "id": "tabtest09",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How many people can the three community halls hold together?",
+  "must": [
+   [
+    "820"
+   ]
+  ],
+  "pages": [
+   "T06-2"
+  ],
+  "family": "T06"
+ },
+ {
+  "id": "tabtest10",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "What must be paid in all for Banyan Hall on a weekday, rent and deposit together?",
+  "must": [
+   [
+    "4300"
+   ]
+  ],
+  "pages": [
+   "T06-2"
+  ],
+  "family": "T06"
+ },
+ {
+  "id": "tabtest11",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How much more per kilolitre does a factory pay than a home for monthly water use up to 10 kilolitres, at present?",
+  "must": [
+   [
+    "27.75",
+    "27.8"
+   ]
+  ],
+  "pages": [
+   "T09-1"
+  ],
+  "family": "T09"
+ },
+ {
+  "id": "tabtest12",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "What does a new 20 mm water connection cost in total now, connection fee and road repair together?",
+  "must": [
+   [
+    "3300"
+   ]
+  ],
+  "pages": [
+   "T09-2"
+  ],
+  "family": "T09"
+ },
+ {
+  "id": "tabtest13",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "By how much did the connection fee for a 25 mm pipe go up with the new water charges?",
+  "must": [
+   [
+    "500"
+   ]
+  ],
+  "pages": [
+   "T08-2",
+   "T09-2"
+  ],
+  "family": "T08"
+ },
+ {
+  "id": "tabtest14",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How much more relief is paid per hectare for an orchard than for a rain-fed crop?",
+  "must": [
+   [
+    "14000"
+   ]
+  ],
+  "pages": [
+   "T10-2"
+  ],
+  "family": "T10"
+ },
+ {
+  "id": "tabtest15",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "Which animal brings the lowest relief when it is lost?",
+  "must": [
+   [
+    "Goat or sheep",
+    "goat",
+    "sheep"
+   ]
+  ],
+  "pages": [
+   "T10-2"
+  ],
+  "family": "T10"
+ },
+ {
+  "id": "tabtest16",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How many vending places are there in all four places together?",
+  "must": [
+   [
+    "300"
+   ]
+  ],
+  "pages": [
+   "T11-2"
+  ],
+  "family": "T11"
+ },
+ {
+  "id": "tabtest17",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "Where is the monthly charge for a moving cart the highest?",
+  "must": [
+   [
+    "Clock Tower"
+   ]
+  ],
+  "pages": [
+   "T11-2"
+  ],
+  "family": "T11"
+ },
+ {
+  "id": "tabtest18",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How much cheaper is a moving cart than a fixed stall on Bus stand road?",
+  "must": [
+   [
+    "380"
+   ]
+  ],
+  "pages": [
+   "T11-2"
+  ],
+  "family": "T11"
+ },
+ {
+  "id": "tabtest19",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How many thousand applications came in for income and residence together in 2025-26?",
+  "must": [
+   [
+    "74.8"
+   ]
+  ],
+  "pages": [
+   "T12-2"
+  ],
+  "family": "T12"
+ },
+ {
+  "id": "tabtest20",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "What percentage of all complaints at the counters was about delay?",
+  "must": [
+   [
+    "35.23",
+    "35.2"
+   ]
+  ],
+  "pages": [
+   "T12-4"
+  ],
+  "family": "T12"
+ },
+ {
+  "id": "tabtest21",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How many complaints did the service counters receive in total?",
+  "must": [
+   [
+    "880"
+   ]
+  ],
+  "pages": [
+   "T12-4"
+  ],
+  "family": "T12"
+ },
+ {
+  "id": "tabtest22",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How many days faster were the town counters than the village counters in the first quarter?",
+  "must": [
+   [
+    "4.2"
+   ]
+  ],
+  "pages": [
+   "T12-3"
+  ],
+  "family": "T12"
+ },
+ {
+  "id": "tabtest23",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "By how much did the fees collected at the counters grow from 2023-24 to 2025-26?",
+  "must": [
+   [
+    "20.1"
+   ]
+  ],
+  "pages": [
+   "T12-5"
+  ],
+  "family": "T12"
+ },
+ {
+  "id": "tabtest24",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "What did the counters spend on salaries over the three years together?",
+  "must": [
+   [
+    "693.5"
+   ]
+  ],
+  "pages": [
+   "T12-5"
+  ],
+  "family": "T12"
+ },
+ {
+  "id": "tabtest25",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "In how many quarters did the village counters need more than 10 days on average?",
+  "must": [
+   [
+    "3"
+   ]
+  ],
+  "pages": [
+   "T12-3"
+  ],
+  "family": "T12"
+ },
+ {
+  "id": "tabtest26",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How many marks do all papers of the clerk recruitment test carry together?",
+  "must": [
+   [
+    "300"
+   ]
+  ],
+  "pages": [
+   "T13-2"
+  ],
+  "family": "T13"
+ },
+ {
+  "id": "tabtest27",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How many minutes longer is the general knowledge paper than the English paper?",
+  "must": [
+   [
+    "30"
+   ]
+  ],
+  "pages": [
+   "T13-2"
+  ],
+  "family": "T13"
+ },
+ {
+  "id": "tabtest28",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How much more does a non-resident pay than a resident for a cast net licence?",
+  "must": [
+   [
+    "450"
+   ]
+  ],
+  "pages": [
+   "T14-1"
+  ],
+  "family": "T14"
+ },
+ {
+  "id": "tabtest29",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "Which kind of fishing gear has the smallest daily limit?",
+  "must": [
+   [
+    "Rod and line"
+   ]
+  ],
+  "pages": [
+   "T14-1"
+  ],
+  "family": "T14"
+ },
+ {
+  "id": "tabtest30",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How much more district support does a 3 kW solar plant get than a 1 kW plant?",
+  "must": [
+   [
+    "18000"
+   ]
+  ],
+  "pages": [
+   "T15-2"
+  ],
+  "family": "T15"
+ },
+ {
+  "id": "tabtest31",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How large is the difference in the hotel limit between the capital city and other places for level 9 and above?",
+  "must": [
+   [
+    "900"
+   ]
+  ],
+  "pages": [
+   "T16-2"
+  ],
+  "family": "T16"
+ },
+ {
+  "id": "tabtest32",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "Which pay level gets the lowest daily allowance in the capital city?",
+  "must": [
+   [
+    "Level 1 to 4"
+   ]
+  ],
+  "pages": [
+   "T16-2"
+  ],
+  "family": "T16"
+ },
+ {
+  "id": "tabtest33",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How much do a house above 50 square metres and a shop pay together in a month for waste collection?",
+  "must": [
+   [
+    "200"
+   ]
+  ],
+  "pages": [
+   "T18-2"
+  ],
+  "family": "T18"
+ },
+ {
+  "id": "tabtest34",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How many boys trained at the coaching centres in all sports together in 2025-26?",
+  "must": [
+   [
+    "750"
+   ]
+  ],
+  "pages": [
+   "T20-1"
+  ],
+  "family": "T20"
+ },
+ {
+  "id": "tabtest35",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "What was the total number of girls trained in 2025-26?",
+  "must": [
+   [
+    "565"
+   ]
+  ],
+  "pages": [
+   "T20-1"
+  ],
+  "family": "T20"
+ },
+ {
+  "id": "tabtest36",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How many more boys than girls trained in football?",
+  "must": [
+   [
+    "125"
+   ]
+  ],
+  "pages": [
+   "T20-1"
+  ],
+  "family": "T20"
+ },
+ {
+  "id": "tabtest37",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How many state medals were won in all the years shown together?",
+  "must": [
+   [
+    "93"
+   ]
+  ],
+  "pages": [
+   "T20-2"
+  ],
+  "family": "T20"
+ },
+ {
+  "id": "tabtest38",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "What was the average number of state medals per year?",
+  "must": [
+   [
+    "15.5"
+   ]
+  ],
+  "pages": [
+   "T20-2"
+  ],
+  "family": "T20"
+ },
+ {
+  "id": "tabtest39",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How many pieces of furniture are to be supplied to the reading rooms in all?",
+  "must": [
+   [
+    "884"
+   ]
+  ],
+  "pages": [
+   "T21-2"
+  ],
+  "family": "T21"
+ },
+ {
+  "id": "tabtest40",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How many times as many chairs as reading tables are to be supplied?",
+  "must": [
+   [
+    "6"
+   ]
+  ],
+  "pages": [
+   "T21-2"
+  ],
+  "family": "T21"
+ },
+ {
+  "id": "tabtest41",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How many times as high is the repair charge for concrete as for gravel?",
+  "must": [
+   [
+    "8.65",
+    "8.7"
+   ]
+  ],
+  "pages": [
+   "T22-2"
+  ],
+  "family": "T22"
+ },
+ {
+  "id": "tabtest42",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "Which road surface is the cheapest to repair?",
+  "must": [
+   [
+    "Gravel"
+   ]
+  ],
+  "pages": [
+   "T22-2"
+  ],
+  "family": "T22"
+ },
+ {
+  "id": "tabtest43",
+  "split": "test",
+  "type": "table",
+  "lang": "hi",
+  "question": "चारों स्थानों पर मिलाकर ठेले वालों के लिए कुल कितने स्थान हैं?",
+  "must": [
+   [
+    "300"
+   ]
+  ],
+  "pages": [
+   "T11-2"
+  ],
+  "family": "T11"
+ },
+ {
+  "id": "tabtest44",
+  "split": "test",
+  "type": "table",
+  "lang": "hi",
+  "question": "काउंटरों पर कुल कितनी शिकायतें आईं?",
+  "must": [
+   [
+    "880"
+   ]
+  ],
+  "pages": [
+   "T12-4"
+  ],
+  "family": "T12"
+ },
+ {
+  "id": "tabtest45",
+  "split": "test",
+  "type": "table",
+  "lang": "hi",
+  "question": "कंक्रीट और बजरी की सड़क के मरम्मत शुल्क में कितना अंतर है?",
+  "must": [
+   [
+    "3670"
+   ]
+  ],
+  "pages": [
+   "T22-2"
+  ],
+  "family": "T22"
+ },
+ {
+  "id": "tabtest46",
+  "split": "test",
+  "type": "table",
+  "lang": "hi",
+  "question": "फ़ुटबॉल में लड़कों की संख्या लड़कियों से कितनी अधिक है?",
+  "must": [
+   [
+    "125"
+   ]
+  ],
+  "pages": [
+   "T20-1"
+  ],
+  "family": "T20"
+ },
+ {
+  "id": "tabtest47",
+  "split": "test",
+  "type": "none",
+  "lang": "en",
+  "question": "How much more did the counters spend on electricity than on drinking water?",
+  "must": [],
+  "pages": [],
+  "family": ""
+ },
+ {
+  "id": "tabtest48",
+  "split": "test",
+  "type": "none",
+  "lang": "en",
+  "question": "What was the average height of the trainees in athletics?",
+  "must": [],
+  "pages": [],
+  "family": ""
+ },
+ {
+  "id": "tabtest49",
+  "split": "test",
+  "type": "none",
+  "lang": "en",
+  "question": "How many state medals were won in total from 2010 to 2015?",
+  "must": [],
+  "pages": [],
+  "family": ""
+ },
+ {
+  "id": "tabtest50",
+  "split": "test",
+  "type": "none",
+  "lang": "en",
+  "question": "By how much did the price of a railway ticket rise between 2024 and 2025?",
+  "must": [],
+  "pages": [],
+  "family": ""
+ },
+ {
+  "id": "tabtest51",
+  "split": "test",
+  "type": "none",
+  "lang": "en",
+  "question": "How many more fish were caught in the reservoir in 2025 than in 2024?",
+  "must": [],
+  "pages": [],
+  "family": ""
+ },
+ {
+  "id": "tabfinal01",
+  "split": "final",
+  "type": "table",
+  "lang": "en",
+  "question": "How many marks more does the general knowledge paper carry than the typing test?",
+  "must": [
+   [
+    "75"
+   ]
+  ],
+  "pages": [
+   "T13-2"
+  ],
+  "family": "T13"
+ },
+ {
+  "id": "tabfinal02",
+  "split": "final",
+  "type": "table",
+  "lang": "en",
+  "question": "What is the average length of the English and the Hindi paper in minutes?",
+  "must": [
+   [
+    "60"
+   ]
+  ],
+  "pages": [
+   "T13-2"
+  ],
+  "family": "T13"
+ },
+ {
+  "id": "tabfinal03",
+  "split": "final",
+  "type": "table",
+  "lang": "en",
+  "question": "How much more does a non-resident pay than a resident for a boat with net?",
+  "must": [
+   [
+    "2350"
+   ]
+  ],
+  "pages": [
+   "T14-1"
+  ],
+  "family": "T14"
+ },
+ {
+  "id": "tabfinal04",
+  "split": "final",
+  "type": "table",
+  "lang": "en",
+  "question": "How many kilograms a day may be caught with a gill net more than with a cast net?",
+  "must": [
+   [
+    "25"
+   ]
+  ],
+  "pages": [
+   "T14-1"
+  ],
+  "family": "T14"
+ },
+ {
+  "id": "tabfinal05",
+  "split": "final",
+  "type": "table",
+  "lang": "en",
+  "question": "What do a rod and line licence and a cast net licence cost a resident together?",
+  "must": [
+   [
+    "470"
+   ]
+  ],
+  "pages": [
+   "T14-1"
+  ],
+  "family": "T14"
+ },
+ {
+  "id": "tabfinal06",
+  "split": "final",
+  "type": "table",
+  "lang": "en",
+  "question": "How many more units a month does a 3 kW solar plant give than a 2 kW plant?",
+  "must": [
+   [
+    "110"
+   ]
+  ],
+  "pages": [
+   "T15-2"
+  ],
+  "family": "T15"
+ },
+ {
+  "id": "tabfinal07",
+  "split": "final",
+  "type": "table",
+  "lang": "en",
+  "question": "How much lower is the daily allowance in other places than in the capital city for level 5 to 8?",
+  "must": [
+   [
+    "190"
+   ]
+  ],
+  "pages": [
+   "T16-2"
+  ],
+  "family": "T16"
+ },
+ {
+  "id": "tabfinal08",
+  "split": "final",
+  "type": "table",
+  "lang": "en",
+  "question": "Which pay level has the highest hotel limit in the capital city?",
+  "must": [
+   [
+    "Level 9"
+   ]
+  ],
+  "pages": [
+   "T16-2"
+  ],
+  "family": "T16"
+ },
+ {
+  "id": "tabfinal09",
+  "split": "final",
+  "type": "table",
+  "lang": "en",
+  "question": "How much more does a hotel pay each month for waste collection than a shop or office?",
+  "must": [
+   [
+    "610"
+   ]
+  ],
+  "pages": [
+   "T18-2"
+  ],
+  "family": "T18"
+ },
+ {
+  "id": "tabfinal10",
+  "split": "final",
+  "type": "table",
+  "lang": "en",
+  "question": "How many girls trained in hockey and kabaddi together?",
+  "must": [
+   [
+    "240"
+   ]
+  ],
+  "pages": [
+   "T20-1"
+  ],
+  "family": "T20"
+ },
+ {
+  "id": "tabfinal11",
+  "split": "final",
+  "type": "table",
+  "lang": "en",
+  "question": "In which sport did the fewest boys train?",
+  "must": [
+   [
+    "Archery"
+   ]
+  ],
+  "pages": [
+   "T20-1"
+  ],
+  "family": "T20"
+ },
+ {
+  "id": "tabfinal12",
+  "split": "final",
+  "type": "table",
+  "lang": "en",
+  "question": "What percentage of all girls trained in athletics?",
+  "must": [
+   [
+    "30.09",
+    "30.1"
+   ]
+  ],
+  "pages": [
+   "T20-1"
+  ],
+  "family": "T20"
+ },
+ {
+  "id": "tabfinal13",
+  "split": "final",
+  "type": "table",
+  "lang": "en",
+  "question": "By how many did the state medals grow from 2022-23 to 2024-25?",
+  "must": [
+   [
+    "13"
+   ]
+  ],
+  "pages": [
+   "T20-2"
+  ],
+  "family": "T20"
+ },
+ {
+  "id": "tabfinal14",
+  "split": "final",
+  "type": "table",
+  "lang": "en",
+  "question": "In how many years were more than 10 state medals won?",
+  "must": [
+   [
+    "4"
+   ]
+  ],
+  "pages": [
+   "T20-2"
+  ],
+  "family": "T20"
+ },
+ {
+  "id": "tabfinal15",
+  "split": "final",
+  "type": "table",
+  "lang": "en",
+  "question": "How many more book racks than notice boards are to be supplied?",
+  "must": [
+   [
+    "104"
+   ]
+  ],
+  "pages": [
+   "T21-2"
+  ],
+  "family": "T21"
+ },
+ {
+  "id": "tabfinal16",
+  "split": "final",
+  "type": "table",
+  "lang": "en",
+  "question": "How much higher is the guarantee deposit per square metre for concrete than for asphalt?",
+  "must": [
+   [
+    "290"
+   ]
+  ],
+  "pages": [
+   "T22-2"
+  ],
+  "family": "T22"
+ },
+ {
+  "id": "tabfinal17",
+  "split": "final",
+  "type": "table",
+  "lang": "en",
+  "question": "What are the repair charge and the guarantee deposit for paver blocks together, per square metre?",
+  "must": [
+   [
+    "1620"
+   ]
+  ],
+  "pages": [
+   "T22-2"
+  ],
+  "family": "T22"
+ },
+ {
+  "id": "tabfinal18",
+  "split": "final",
+  "type": "table",
+  "lang": "en",
+  "question": "How much more relief is paid for a cow or buffalo than for a bullock?",
+  "must": [
+   [
+    "5500"
+   ]
+  ],
+  "pages": [
+   "T10-2"
+  ],
+  "family": "T10"
+ },
+ {
+  "id": "tabfinal19",
+  "split": "final",
+  "type": "table",
+  "lang": "en",
+  "question": "What is the total monthly charge for a moving cart and a fixed stall at Temple street?",
+  "must": [
+   [
+    "590"
+   ]
+  ],
+  "pages": [
+   "T11-2"
+  ],
+  "family": "T11"
+ },
+ {
+  "id": "tabfinal20",
+  "split": "final",
+  "type": "table",
+  "lang": "en",
+  "question": "How many more complaints were about a wrong entry than about a fee dispute?",
+  "must": [
+   [
+    "90"
+   ]
+  ],
+  "pages": [
+   "T12-4"
+  ],
+  "family": "T12"
+ },
+ {
+  "id": "tabfinal21",
+  "split": "final",
+  "type": "table",
+  "lang": "en",
+  "question": "By how much did the copy fee for a map sheet go up in the revised fee order?",
+  "must": [
+   [
+    "30"
+   ]
+  ],
+  "pages": [
+   "T04-2",
+   "T05-2"
+  ],
+  "family": "T04"
+ },
+ {
+  "id": "tabfinal22",
+  "split": "final",
+  "type": "table",
+  "lang": "en",
+  "question": "How much more is the book grant of Group II than that of Group III under the scholarship now in force?",
+  "must": [
+   [
+    "650"
+   ]
+  ],
+  "pages": [
+   "T03-2"
+  ],
+  "family": "T03"
+ },
+ {
+  "id": "tabfinal23",
+  "split": "final",
+  "type": "table",
+  "lang": "hi",
+  "question": "हॉकी में लड़के लड़कियों से कितने ज़्यादा हैं?",
+  "must": [
+   [
+    "30"
+   ]
+  ],
+  "pages": [
+   "T20-1"
+  ],
+  "family": "T20"
+ },
+ {
+  "id": "tabfinal24",
+  "split": "final",
+  "type": "none",
+  "lang": "en",
+  "question": "How many more girls than boys trained in swimming?",
+  "must": [],
+  "pages": [],
+  "family": ""
+ },
+ {
+  "id": "tabfinal25",
+  "split": "final",
+  "type": "none",
+  "lang": "en",
+  "question": "What is the total weight of the furniture for the reading rooms?",
+  "must": [],
+  "pages": [],
+  "family": ""
+ },
+ {
+  "id": "tabfinal26",
+  "split": "final",
+  "type": "none",
+  "lang": "en",
+  "question": "By how much did the number of fishing licences grow from 2024 to 2025?",
+  "must": [],
+  "pages": [],
+  "family": ""
+ }
+]

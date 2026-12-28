@@ -1,0 +1,43 @@
+case_id,decision,why
+seven_01,Passes every check,
+seven_02,Passes every check,
+seven_03,Passes every check,
+seven_04,Passes every check,
+seven_05,Passes every check,
+seven_06,Passes every check,
+seven_07,Passes every check,
+seven_08,Passes every check,
+seven_09,Passes every check,
+seven_10,Passes every check,
+seven_11,Passes every check,
+seven_12,Passes every check,
+seven_13,Passes every check,
+seven_14,Passes every check,
+seven_15,Passes every check,
+seven_16,Passes every check,
+seven_17,Does not pass,Same vehicle on e-way bill and lorry receipt
+seven_18,Does not pass,Same vehicle on e-way bill and lorry receipt
+seven_19,Does not pass,Same vehicle on e-way bill and lorry receipt
+seven_20,Does not pass,Dispatched on or before the last valid day
+seven_21,Does not pass,Dispatched on or before the last valid day
+seven_22,Does not pass,Validity fits the distance
+seven_23,Does not pass,Dispatched before the e-way bill was made
+seven_24,Does not pass,Same value on invoice and e-way bill
+seven_25,Does not pass,Same value on invoice and e-way bill
+seven_26,Does not pass,Same invoice number on invoice and e-way bill
+seven_27,Does not pass,Same invoice number on invoice and lorry receipt
+seven_28,Does not pass,Same e-way bill number on the lorry receipt
+seven_29,Does not pass,E-way bill number has 12 digits
+seven_30,Does not pass,Same seller GSTIN on invoice and e-way bill
+seven_31,Does not pass,Seller GSTIN has a right check digit
+seven_32,Does not pass,Same buyer GSTIN on invoice and e-way bill
+seven_33,Does not pass,Same number of packages on invoice and lorry receipt
+seven_34,Does not pass,Dispatched on or before the last valid day · Same number of packages on invoice and lorry receipt
+seven_35,Does not pass,Invoice not older than 180 days when the bill was made
+seven_36,Marked for human review,"A value on the lorry receipt is struck out, smudged or covered"
+seven_37,Marked for human review,"Reading that counts: invoice value on the e-way bill missing · A value on the e-way bill is struck out, smudged or covered +1"
+seven_38,Marked for human review,Reading that counts: valid until on the e-way bill missing · Two of three looks agree: valid until on the e-way bill missing +4
+seven_39,Marked for human review,Reading that counts: bill number on the e-way bill missing · Reading that counts: packages on the lorry receipt missing +13
+seven_40,Marked for human review,Reading that counts: vehicle number on the e-way bill missing · Reading that counts: distance km on the e-way bill missing +15
+seven_41,Marked for human review,Reading that counts: bill number on the e-way bill missing · Reading that counts: packages on the lorry receipt missing +10
+seven_42,Marked for human review,Reading that counts: bill number on the e-way bill missing · Reading that counts: bill number on the lorry receipt missing +7

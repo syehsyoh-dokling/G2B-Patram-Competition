@@ -1,0 +1,1914 @@
+{
+ "receipts": [
+  {
+   "id": "receipt_00",
+   "kind": "paid",
+   "scan": "clean",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "receipt_number": "LR-37180",
+    "from_place": "West Bengal",
+    "to_place": "Delhi",
+    "weight_kg": "720",
+    "freight": "PAID"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "from_place": "West Bengal",
+    "to_place": "Delhi",
+    "per": "trip",
+    "price": "35055.00",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "HOLD",
+   "amount": null
+  },
+  {
+   "id": "receipt_01",
+   "kind": "paid",
+   "scan": "blur",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "receipt_number": "LR-69665",
+    "from_place": "Kerala",
+    "to_place": "Karnataka",
+    "weight_kg": "1440",
+    "freight": "PAID"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "from_place": "Kerala",
+    "to_place": "Karnataka",
+    "per": "tonne",
+    "price": "3081.15",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "HOLD",
+   "amount": null
+  },
+  {
+   "id": "receipt_02",
+   "kind": "fine",
+   "scan": "skew",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "receipt_number": "LR-31358",
+    "from_place": "Karnataka",
+    "to_place": "Delhi",
+    "weight_kg": "2750",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "from_place": "Karnataka",
+    "to_place": "Delhi",
+    "per": "tonne",
+    "price": "1562.20",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "4296.05"
+  },
+  {
+   "id": "receipt_03",
+   "kind": "other",
+   "scan": "photocopy",
+   "handwritten": true,
+   "gold": {
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "receipt_number": "LR-51322",
+    "from_place": "Telangana",
+    "to_place": "Karnataka",
+    "weight_kg": "720",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "from_place": "Telangana",
+    "to_place": "Karnataka",
+    "per": "trip",
+    "price": "12275.00",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "PERSON",
+   "amount": null
+  },
+  {
+   "id": "receipt_04",
+   "kind": "fine",
+   "scan": "clean",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "receipt_number": "LR-63604",
+    "from_place": "Telangana",
+    "to_place": "Delhi",
+    "weight_kg": "2400",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "from_place": "Telangana",
+    "to_place": "Delhi",
+    "per": "trip",
+    "price": "16340.00",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "16340.00"
+  },
+  {
+   "id": "receipt_05",
+   "kind": "paid",
+   "scan": "blur",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "receipt_number": "LR-45104",
+    "from_place": "Rajasthan",
+    "to_place": "Telangana",
+    "weight_kg": "1440",
+    "freight": "PAID"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "from_place": "Rajasthan",
+    "to_place": "Telangana",
+    "per": "tonne",
+    "price": "1484.45",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "HOLD",
+   "amount": null
+  },
+  {
+   "id": "receipt_06",
+   "kind": "fine",
+   "scan": "skew",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "receipt_number": "LR-50593",
+    "from_place": "Karnataka",
+    "to_place": "Uttar Pradesh",
+    "weight_kg": "3000",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "from_place": "Karnataka",
+    "to_place": "Uttar Pradesh",
+    "per": "tonne",
+    "price": "3892.25",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "11676.75"
+  },
+  {
+   "id": "receipt_07",
+   "kind": "fine",
+   "scan": "photocopy",
+   "handwritten": true,
+   "gold": {
+    "transporter": "Vindhya Transport (SYNTHETIC)",
+    "receipt_number": "LR-22556",
+    "from_place": "Karnataka",
+    "to_place": "Tamil Nadu",
+    "weight_kg": "864",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Vindhya Transport (SYNTHETIC)",
+    "from_place": "Karnataka",
+    "to_place": "Tamil Nadu",
+    "per": "trip",
+    "price": "37415.00",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "37415.00"
+  },
+  {
+   "id": "receipt_08",
+   "kind": "other",
+   "scan": "clean",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Vindhya Transport (SYNTHETIC)",
+    "receipt_number": "LR-94672",
+    "from_place": "Gujarat",
+    "to_place": "West Bengal",
+    "weight_kg": "2000",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Vindhya Transport (SYNTHETIC)",
+    "from_place": "Gujarat",
+    "to_place": "West Bengal",
+    "per": "tonne",
+    "price": "950.00",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "PERSON",
+   "amount": null
+  },
+  {
+   "id": "receipt_09",
+   "kind": "other",
+   "scan": "blur",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "receipt_number": "LR-76297",
+    "from_place": "Maharashtra",
+    "to_place": "West Bengal",
+    "weight_kg": "900",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "from_place": "Maharashtra",
+    "to_place": "West Bengal",
+    "per": "trip",
+    "price": "24245.00",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "PERSON",
+   "amount": null
+  },
+  {
+   "id": "receipt_10",
+   "kind": "other",
+   "scan": "skew",
+   "handwritten": true,
+   "gold": {
+    "transporter": "Vindhya Transport (SYNTHETIC)",
+    "receipt_number": "LR-62171",
+    "from_place": "Telangana",
+    "to_place": "Uttar Pradesh",
+    "weight_kg": "1440",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Vindhya Transport (SYNTHETIC)",
+    "from_place": "Telangana",
+    "to_place": "Uttar Pradesh",
+    "per": "tonne",
+    "price": "2829.65",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "PERSON",
+   "amount": null
+  },
+  {
+   "id": "receipt_11",
+   "kind": "fine",
+   "scan": "photocopy",
+   "handwritten": true,
+   "gold": {
+    "transporter": "Vindhya Transport (SYNTHETIC)",
+    "receipt_number": "LR-43018",
+    "from_place": "Telangana",
+    "to_place": "Karnataka",
+    "weight_kg": "648",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Vindhya Transport (SYNTHETIC)",
+    "from_place": "Telangana",
+    "to_place": "Karnataka",
+    "per": "trip",
+    "price": "33250.00",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "33250.00"
+  },
+  {
+   "id": "receipt_12",
+   "kind": "fine",
+   "scan": "clean",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "receipt_number": "LR-12583",
+    "from_place": "Maharashtra",
+    "to_place": "Telangana",
+    "weight_kg": "720",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "from_place": "Maharashtra",
+    "to_place": "Telangana",
+    "per": "tonne",
+    "price": "3052.45",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "2197.76"
+  },
+  {
+   "id": "receipt_13",
+   "kind": "other",
+   "scan": "blur",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "receipt_number": "LR-69510",
+    "from_place": "Gujarat",
+    "to_place": "Rajasthan",
+    "weight_kg": "648",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "from_place": "Gujarat",
+    "to_place": "Rajasthan",
+    "per": "tonne",
+    "price": "1358.75",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "PERSON",
+   "amount": null
+  },
+  {
+   "id": "receipt_14",
+   "kind": "fine",
+   "scan": "skew",
+   "handwritten": true,
+   "gold": {
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "receipt_number": "LR-32117",
+    "from_place": "Delhi",
+    "to_place": "Gujarat",
+    "weight_kg": "3000",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "from_place": "Delhi",
+    "to_place": "Gujarat",
+    "per": "tonne",
+    "price": "3763.60",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "11290.80"
+  },
+  {
+   "id": "receipt_15",
+   "kind": "fine",
+   "scan": "photocopy",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "receipt_number": "LR-88730",
+    "from_place": "Gujarat",
+    "to_place": "Tamil Nadu",
+    "weight_kg": "600",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "from_place": "Gujarat",
+    "to_place": "Tamil Nadu",
+    "per": "trip",
+    "price": "38100.00",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "38100.00"
+  },
+  {
+   "id": "receipt_16",
+   "kind": "fine",
+   "scan": "clean",
+   "handwritten": true,
+   "gold": {
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "receipt_number": "LR-51183",
+    "from_place": "Kerala",
+    "to_place": "Telangana",
+    "weight_kg": "576",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "from_place": "Kerala",
+    "to_place": "Telangana",
+    "per": "tonne",
+    "price": "3822.00",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "2201.47"
+  },
+  {
+   "id": "receipt_17",
+   "kind": "fine",
+   "scan": "blur",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Vindhya Transport (SYNTHETIC)",
+    "receipt_number": "LR-35893",
+    "from_place": "West Bengal",
+    "to_place": "Maharashtra",
+    "weight_kg": "960",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Vindhya Transport (SYNTHETIC)",
+    "from_place": "West Bengal",
+    "to_place": "Maharashtra",
+    "per": "trip",
+    "price": "19400.00",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "19400.00"
+  },
+  {
+   "id": "receipt_18",
+   "kind": "fine",
+   "scan": "skew",
+   "handwritten": true,
+   "gold": {
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "receipt_number": "LR-10716",
+    "from_place": "Telangana",
+    "to_place": "Delhi",
+    "weight_kg": "2160",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "from_place": "Telangana",
+    "to_place": "Delhi",
+    "per": "tonne",
+    "price": "2370.65",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "5120.60"
+  },
+  {
+   "id": "receipt_19",
+   "kind": "paid",
+   "scan": "photocopy",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "receipt_number": "LR-15168",
+    "from_place": "Uttar Pradesh",
+    "to_place": "Kerala",
+    "weight_kg": "432",
+    "freight": "Freight paid"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "from_place": "Uttar Pradesh",
+    "to_place": "Kerala",
+    "per": "trip",
+    "price": "17220.00",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "HOLD",
+   "amount": null
+  },
+  {
+   "id": "receipt_20",
+   "kind": "paid",
+   "scan": "clean",
+   "handwritten": true,
+   "gold": {
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "receipt_number": "LR-26023",
+    "from_place": "Delhi",
+    "to_place": "Maharashtra",
+    "weight_kg": "1350",
+    "freight": "PAID"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "from_place": "Delhi",
+    "to_place": "Maharashtra",
+    "per": "tonne",
+    "price": "3939.20",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "HOLD",
+   "amount": null
+  },
+  {
+   "id": "receipt_21",
+   "kind": "fine",
+   "scan": "blur",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "receipt_number": "LR-53345",
+    "from_place": "Kerala",
+    "to_place": "Tamil Nadu",
+    "weight_kg": "600",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "from_place": "Kerala",
+    "to_place": "Tamil Nadu",
+    "per": "tonne",
+    "price": "2003.65",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "1202.19"
+  },
+  {
+   "id": "receipt_22",
+   "kind": "paid",
+   "scan": "skew",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Vindhya Transport (SYNTHETIC)",
+    "receipt_number": "LR-41618",
+    "from_place": "Rajasthan",
+    "to_place": "Delhi",
+    "weight_kg": "2400",
+    "freight": "Prepaid by consignor"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Vindhya Transport (SYNTHETIC)",
+    "from_place": "Rajasthan",
+    "to_place": "Delhi",
+    "per": "tonne",
+    "price": "1364.85",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "HOLD",
+   "amount": null
+  },
+  {
+   "id": "receipt_23",
+   "kind": "fine",
+   "scan": "photocopy",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "receipt_number": "LR-55772",
+    "from_place": "Gujarat",
+    "to_place": "West Bengal",
+    "weight_kg": "1980",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "from_place": "Gujarat",
+    "to_place": "West Bengal",
+    "per": "tonne",
+    "price": "3599.35",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "7126.71"
+  },
+  {
+   "id": "receipt_24",
+   "kind": "other",
+   "scan": "clean",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "receipt_number": "LR-55127",
+    "from_place": "Gujarat",
+    "to_place": "Tamil Nadu",
+    "weight_kg": "2750",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "from_place": "Gujarat",
+    "to_place": "Tamil Nadu",
+    "per": "tonne",
+    "price": "2057.65",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "PERSON",
+   "amount": null
+  },
+  {
+   "id": "receipt_25",
+   "kind": "fine",
+   "scan": "blur",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "receipt_number": "LR-98743",
+    "from_place": "Kerala",
+    "to_place": "Maharashtra",
+    "weight_kg": "600",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "from_place": "Kerala",
+    "to_place": "Maharashtra",
+    "per": "trip",
+    "price": "41720.00",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "41720.00"
+  },
+  {
+   "id": "receipt_26",
+   "kind": "other",
+   "scan": "skew",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "receipt_number": "LR-60655",
+    "from_place": "West Bengal",
+    "to_place": "Kerala",
+    "weight_kg": "1728",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "from_place": "West Bengal",
+    "to_place": "Kerala",
+    "per": "tonne",
+    "price": "3640.75",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "PERSON",
+   "amount": null
+  },
+  {
+   "id": "receipt_27",
+   "kind": "fine",
+   "scan": "photocopy",
+   "handwritten": true,
+   "gold": {
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "receipt_number": "LR-98027",
+    "from_place": "Kerala",
+    "to_place": "Tamil Nadu",
+    "weight_kg": "1320",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "from_place": "Kerala",
+    "to_place": "Tamil Nadu",
+    "per": "tonne",
+    "price": "3337.25",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "4405.17"
+  },
+  {
+   "id": "receipt_28",
+   "kind": "fine",
+   "scan": "clean",
+   "handwritten": true,
+   "gold": {
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "receipt_number": "LR-88406",
+    "from_place": "Tamil Nadu",
+    "to_place": "Rajasthan",
+    "weight_kg": "1000",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "from_place": "Tamil Nadu",
+    "to_place": "Rajasthan",
+    "per": "tonne",
+    "price": "3200.85",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "3200.85"
+  },
+  {
+   "id": "receipt_29",
+   "kind": "fine",
+   "scan": "blur",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "receipt_number": "LR-49089",
+    "from_place": "Kerala",
+    "to_place": "Uttar Pradesh",
+    "weight_kg": "1728",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "from_place": "Kerala",
+    "to_place": "Uttar Pradesh",
+    "per": "tonne",
+    "price": "3822.80",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "6605.80"
+  },
+  {
+   "id": "receipt_30",
+   "kind": "fine",
+   "scan": "skew",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "receipt_number": "LR-35983",
+    "from_place": "Uttar Pradesh",
+    "to_place": "Karnataka",
+    "weight_kg": "2160",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "from_place": "Uttar Pradesh",
+    "to_place": "Karnataka",
+    "per": "trip",
+    "price": "22220.00",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "22220.00"
+  },
+  {
+   "id": "receipt_31",
+   "kind": "torn",
+   "scan": "photocopy",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "receipt_number": "LR-67284",
+    "from_place": "Karnataka",
+    "to_place": "Kerala",
+    "weight_kg": "720",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "from_place": "Karnataka",
+    "to_place": "Kerala",
+    "per": "tonne",
+    "price": "946.20",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "PERSON",
+   "amount": null
+  },
+  {
+   "id": "receipt_32",
+   "kind": "paid",
+   "scan": "clean",
+   "handwritten": true,
+   "gold": {
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "receipt_number": "LR-50866",
+    "from_place": "Rajasthan",
+    "to_place": "Telangana",
+    "weight_kg": "720",
+    "freight": "Freight paid"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "from_place": "Rajasthan",
+    "to_place": "Telangana",
+    "per": "tonne",
+    "price": "2164.05",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "HOLD",
+   "amount": null
+  },
+  {
+   "id": "receipt_33",
+   "kind": "fine",
+   "scan": "blur",
+   "handwritten": true,
+   "gold": {
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "receipt_number": "LR-50643",
+    "from_place": "Maharashtra",
+    "to_place": "Rajasthan",
+    "weight_kg": "960",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "from_place": "Maharashtra",
+    "to_place": "Rajasthan",
+    "per": "tonne",
+    "price": "1149.70",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "1103.71"
+  },
+  {
+   "id": "receipt_34",
+   "kind": "fine",
+   "scan": "skew",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "receipt_number": "LR-15827",
+    "from_place": "Delhi",
+    "to_place": "Rajasthan",
+    "weight_kg": "1875",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "from_place": "Delhi",
+    "to_place": "Rajasthan",
+    "per": "tonne",
+    "price": "1884.90",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "3534.19"
+  },
+  {
+   "id": "receipt_35",
+   "kind": "fine",
+   "scan": "photocopy",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Vindhya Transport (SYNTHETIC)",
+    "receipt_number": "LR-91287",
+    "from_place": "Kerala",
+    "to_place": "Tamil Nadu",
+    "weight_kg": "1080",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Vindhya Transport (SYNTHETIC)",
+    "from_place": "Kerala",
+    "to_place": "Tamil Nadu",
+    "per": "tonne",
+    "price": "3797.45",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "4101.25"
+  },
+  {
+   "id": "receipt_36",
+   "kind": "fine",
+   "scan": "clean",
+   "handwritten": true,
+   "gold": {
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "receipt_number": "LR-35825",
+    "from_place": "Maharashtra",
+    "to_place": "West Bengal",
+    "weight_kg": "648",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "from_place": "Maharashtra",
+    "to_place": "West Bengal",
+    "per": "trip",
+    "price": "23650.00",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "23650.00"
+  },
+  {
+   "id": "receipt_37",
+   "kind": "fine",
+   "scan": "blur",
+   "handwritten": true,
+   "gold": {
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "receipt_number": "LR-23928",
+    "from_place": "Gujarat",
+    "to_place": "Tamil Nadu",
+    "weight_kg": "864",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "from_place": "Gujarat",
+    "to_place": "Tamil Nadu",
+    "per": "trip",
+    "price": "32740.00",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "32740.00"
+  },
+  {
+   "id": "receipt_38",
+   "kind": "fine",
+   "scan": "skew",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "receipt_number": "LR-18032",
+    "from_place": "Kerala",
+    "to_place": "Delhi",
+    "weight_kg": "3000",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "from_place": "Kerala",
+    "to_place": "Delhi",
+    "per": "tonne",
+    "price": "3851.50",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "11554.50"
+  },
+  {
+   "id": "receipt_39",
+   "kind": "fine",
+   "scan": "photocopy",
+   "handwritten": true,
+   "gold": {
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "receipt_number": "LR-22840",
+    "from_place": "Tamil Nadu",
+    "to_place": "Maharashtra",
+    "weight_kg": "3000",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "from_place": "Tamil Nadu",
+    "to_place": "Maharashtra",
+    "per": "tonne",
+    "price": "4021.80",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "12065.40"
+  },
+  {
+   "id": "receipt_40",
+   "kind": "fine",
+   "scan": "clean",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "receipt_number": "LR-82124",
+    "from_place": "Delhi",
+    "to_place": "West Bengal",
+    "weight_kg": "576",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "from_place": "Delhi",
+    "to_place": "West Bengal",
+    "per": "tonne",
+    "price": "2771.75",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "1596.53"
+  },
+  {
+   "id": "receipt_41",
+   "kind": "fine",
+   "scan": "blur",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "receipt_number": "LR-88345",
+    "from_place": "West Bengal",
+    "to_place": "Gujarat",
+    "weight_kg": "288",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "from_place": "West Bengal",
+    "to_place": "Gujarat",
+    "per": "tonne",
+    "price": "2038.40",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "587.06"
+  },
+  {
+   "id": "receipt_42",
+   "kind": "paid",
+   "scan": "skew",
+   "handwritten": true,
+   "gold": {
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "receipt_number": "LR-64345",
+    "from_place": "Delhi",
+    "to_place": "Rajasthan",
+    "weight_kg": "1728",
+    "freight": "Paid"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "from_place": "Delhi",
+    "to_place": "Rajasthan",
+    "per": "tonne",
+    "price": "3049.60",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "HOLD",
+   "amount": null
+  },
+  {
+   "id": "receipt_43",
+   "kind": "fine",
+   "scan": "photocopy",
+   "handwritten": true,
+   "gold": {
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "receipt_number": "LR-12957",
+    "from_place": "Delhi",
+    "to_place": "Gujarat",
+    "weight_kg": "3600",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "from_place": "Delhi",
+    "to_place": "Gujarat",
+    "per": "tonne",
+    "price": "2005.70",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "7220.52"
+  },
+  {
+   "id": "receipt_44",
+   "kind": "fine",
+   "scan": "clean",
+   "handwritten": true,
+   "gold": {
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "receipt_number": "LR-15346",
+    "from_place": "Kerala",
+    "to_place": "Maharashtra",
+    "weight_kg": "2750",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "from_place": "Kerala",
+    "to_place": "Maharashtra",
+    "per": "tonne",
+    "price": "3200.55",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "8801.51"
+  },
+  {
+   "id": "receipt_45",
+   "kind": "other",
+   "scan": "blur",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Vindhya Transport (SYNTHETIC)",
+    "receipt_number": "LR-62716",
+    "from_place": "Gujarat",
+    "to_place": "Karnataka",
+    "weight_kg": "2592",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Vindhya Transport (SYNTHETIC)",
+    "from_place": "Gujarat",
+    "to_place": "Karnataka",
+    "per": "tonne",
+    "price": "1720.35",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "PERSON",
+   "amount": null
+  },
+  {
+   "id": "receipt_46",
+   "kind": "fine",
+   "scan": "skew",
+   "handwritten": true,
+   "gold": {
+    "transporter": "Vindhya Transport (SYNTHETIC)",
+    "receipt_number": "LR-84993",
+    "from_place": "Delhi",
+    "to_place": "Telangana",
+    "weight_kg": "1200",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Vindhya Transport (SYNTHETIC)",
+    "from_place": "Delhi",
+    "to_place": "Telangana",
+    "per": "tonne",
+    "price": "3429.50",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "4115.40"
+  },
+  {
+   "id": "receipt_47",
+   "kind": "torn",
+   "scan": "photocopy",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "receipt_number": "LR-36317",
+    "from_place": "Kerala",
+    "to_place": "Rajasthan",
+    "weight_kg": "576",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "from_place": "Kerala",
+    "to_place": "Rajasthan",
+    "per": "tonne",
+    "price": "3666.05",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "PERSON",
+   "amount": null
+  },
+  {
+   "id": "receipt_48",
+   "kind": "fine",
+   "scan": "clean",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "receipt_number": "LR-48522",
+    "from_place": "Maharashtra",
+    "to_place": "Gujarat",
+    "weight_kg": "3000",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "from_place": "Maharashtra",
+    "to_place": "Gujarat",
+    "per": "tonne",
+    "price": "4079.80",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "12239.40"
+  },
+  {
+   "id": "receipt_49",
+   "kind": "torn",
+   "scan": "blur",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Vindhya Transport (SYNTHETIC)",
+    "receipt_number": "LR-27480",
+    "from_place": "Maharashtra",
+    "to_place": "Kerala",
+    "weight_kg": "1728",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Vindhya Transport (SYNTHETIC)",
+    "from_place": "Maharashtra",
+    "to_place": "Kerala",
+    "per": "tonne",
+    "price": "4025.40",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "PERSON",
+   "amount": null
+  },
+  {
+   "id": "receipt_50",
+   "kind": "torn",
+   "scan": "skew",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Vindhya Transport (SYNTHETIC)",
+    "receipt_number": "LR-36340",
+    "from_place": "Delhi",
+    "to_place": "Kerala",
+    "weight_kg": "1875",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Vindhya Transport (SYNTHETIC)",
+    "from_place": "Delhi",
+    "to_place": "Kerala",
+    "per": "tonne",
+    "price": "2127.10",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "PERSON",
+   "amount": null
+  },
+  {
+   "id": "receipt_51",
+   "kind": "fine",
+   "scan": "photocopy",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Vindhya Transport (SYNTHETIC)",
+    "receipt_number": "LR-14819",
+    "from_place": "Maharashtra",
+    "to_place": "Delhi",
+    "weight_kg": "2592",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Vindhya Transport (SYNTHETIC)",
+    "from_place": "Maharashtra",
+    "to_place": "Delhi",
+    "per": "trip",
+    "price": "25730.00",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "25730.00"
+  },
+  {
+   "id": "receipt_52",
+   "kind": "torn",
+   "scan": "clean",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "receipt_number": "LR-29967",
+    "from_place": "Delhi",
+    "to_place": "Karnataka",
+    "weight_kg": "2592",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "from_place": "Delhi",
+    "to_place": "Karnataka",
+    "per": "tonne",
+    "price": "3107.10",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "PERSON",
+   "amount": null
+  },
+  {
+   "id": "receipt_53",
+   "kind": "torn",
+   "scan": "blur",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Vindhya Transport (SYNTHETIC)",
+    "receipt_number": "LR-59474",
+    "from_place": "Rajasthan",
+    "to_place": "Kerala",
+    "weight_kg": "576",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Vindhya Transport (SYNTHETIC)",
+    "from_place": "Rajasthan",
+    "to_place": "Kerala",
+    "per": "tonne",
+    "price": "3513.85",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "PERSON",
+   "amount": null
+  },
+  {
+   "id": "receipt_54",
+   "kind": "fine",
+   "scan": "skew",
+   "handwritten": true,
+   "gold": {
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "receipt_number": "LR-37035",
+    "from_place": "Kerala",
+    "to_place": "Uttar Pradesh",
+    "weight_kg": "1152",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "from_place": "Kerala",
+    "to_place": "Uttar Pradesh",
+    "per": "tonne",
+    "price": "1680.55",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "1935.99"
+  },
+  {
+   "id": "receipt_55",
+   "kind": "fine",
+   "scan": "photocopy",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "receipt_number": "LR-41328",
+    "from_place": "Gujarat",
+    "to_place": "Kerala",
+    "weight_kg": "1500",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "from_place": "Gujarat",
+    "to_place": "Kerala",
+    "per": "trip",
+    "price": "27040.00",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "27040.00"
+  },
+  {
+   "id": "receipt_56",
+   "kind": "torn",
+   "scan": "clean",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "receipt_number": "LR-16975",
+    "from_place": "Gujarat",
+    "to_place": "Kerala",
+    "weight_kg": "576",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Sagar Goods Carriers (SYNTHETIC)",
+    "from_place": "Gujarat",
+    "to_place": "Kerala",
+    "per": "tonne",
+    "price": "2981.15",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "PERSON",
+   "amount": null
+  },
+  {
+   "id": "receipt_57",
+   "kind": "torn",
+   "scan": "blur",
+   "handwritten": false,
+   "gold": {
+    "transporter": "Vindhya Transport (SYNTHETIC)",
+    "receipt_number": "LR-75684",
+    "from_place": "Tamil Nadu",
+    "to_place": "Maharashtra",
+    "weight_kg": "2160",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Vindhya Transport (SYNTHETIC)",
+    "from_place": "Tamil Nadu",
+    "to_place": "Maharashtra",
+    "per": "tonne",
+    "price": "3219.80",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "PERSON",
+   "amount": null
+  },
+  {
+   "id": "receipt_58",
+   "kind": "fine",
+   "scan": "skew",
+   "handwritten": true,
+   "gold": {
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "receipt_number": "LR-94846",
+    "from_place": "Delhi",
+    "to_place": "Rajasthan",
+    "weight_kg": "288",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "from_place": "Delhi",
+    "to_place": "Rajasthan",
+    "per": "tonne",
+    "price": "3867.80",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "1113.93"
+  },
+  {
+   "id": "receipt_59",
+   "kind": "fine",
+   "scan": "photocopy",
+   "handwritten": true,
+   "gold": {
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "receipt_number": "LR-20016",
+    "from_place": "Kerala",
+    "to_place": "Tamil Nadu",
+    "weight_kg": "1440",
+    "freight": "To be billed"
+   },
+   "rate": {
+    "id": 1,
+    "transporter": "Himgiri Roadlines (SYNTHETIC)",
+    "from_place": "Kerala",
+    "to_place": "Tamil Nadu",
+    "per": "tonne",
+    "price": "4074.55",
+    "valid_from": "2026-04-01",
+    "valid_until": null
+   },
+   "expected": "READY",
+   "amount": "5867.35"
+  }
+ ],
+ "papers": [
+  {
+   "id": "paper_00",
+   "scan": "clean",
+   "gold": {
+    "transporter": "Godavari Freight Lines",
+    "valid_from": "2026-04-01",
+    "valid_until": "2027-03-31",
+    "rows": [
+     {
+      "from_place": "Nashik",
+      "to_place": "Kota",
+      "per": "trip",
+      "price": "15535.00"
+     },
+     {
+      "from_place": "Salem",
+      "to_place": "Kota",
+      "per": "tonne",
+      "price": "3494.15"
+     },
+     {
+      "from_place": "Indore",
+      "to_place": "Kota",
+      "per": "tonne",
+      "price": "2946.55"
+     }
+    ]
+   }
+  },
+  {
+   "id": "paper_01",
+   "scan": "blur",
+   "gold": {
+    "transporter": "Aravalli Logistics",
+    "valid_from": "2026-04-01",
+    "valid_until": "2027-03-31",
+    "rows": [
+     {
+      "from_place": "Nashik",
+      "to_place": "Vapi",
+      "per": "tonne",
+      "price": "3410.80"
+     },
+     {
+      "from_place": "Indore",
+      "to_place": "Vapi",
+      "per": "trip",
+      "price": "35075.00"
+     },
+     {
+      "from_place": "Kota",
+      "to_place": "Vapi",
+      "per": "trip",
+      "price": "33155.00"
+     }
+    ]
+   }
+  },
+  {
+   "id": "paper_02",
+   "scan": "skew",
+   "gold": {
+    "transporter": "Betwa Transport Service",
+    "valid_from": "2026-04-01",
+    "valid_until": "2027-03-31",
+    "rows": [
+     {
+      "from_place": "Kota",
+      "to_place": "Hubballi",
+      "per": "trip",
+      "price": "30810.00"
+     },
+     {
+      "from_place": "Jaipur",
+      "to_place": "Hubballi",
+      "per": "tonne",
+      "price": "3465.00"
+     },
+     {
+      "from_place": "Indore",
+      "to_place": "Hubballi",
+      "per": "trip",
+      "price": "20405.00"
+     }
+    ]
+   }
+  },
+  {
+   "id": "paper_03",
+   "scan": "photocopy",
+   "gold": {
+    "transporter": "Kaveri Cargo Movers",
+    "valid_from": "2026-04-01",
+    "valid_until": "2027-03-31",
+    "rows": [
+     {
+      "from_place": "Nagpur",
+      "to_place": "Indore",
+      "per": "trip",
+      "price": "34610.00"
+     },
+     {
+      "from_place": "Pune",
+      "to_place": "Indore",
+      "per": "tonne",
+      "price": "2025.75"
+     },
+     {
+      "from_place": "Rajkot",
+      "to_place": "Indore",
+      "per": "trip",
+      "price": "12035.00"
+     }
+    ]
+   }
+  },
+  {
+   "id": "paper_04",
+   "scan": "clean",
+   "gold": {
+    "transporter": "Godavari Freight Lines",
+    "valid_from": "2026-04-01",
+    "valid_until": "2027-03-31",
+    "rows": [
+     {
+      "from_place": "Hubballi",
+      "to_place": "Pune",
+      "per": "tonne",
+      "price": "2727.85"
+     },
+     {
+      "from_place": "Jaipur",
+      "to_place": "Pune",
+      "per": "trip",
+      "price": "34515.00"
+     },
+     {
+      "from_place": "Kota",
+      "to_place": "Pune",
+      "per": "trip",
+      "price": "18355.00"
+     }
+    ]
+   }
+  },
+  {
+   "id": "paper_05",
+   "scan": "blur",
+   "gold": {
+    "transporter": "Kaveri Cargo Movers",
+    "valid_from": "2026-04-01",
+    "valid_until": "2027-03-31",
+    "rows": [
+     {
+      "from_place": "Vapi",
+      "to_place": "Hubballi",
+      "per": "tonne",
+      "price": "3764.50"
+     },
+     {
+      "from_place": "Pune",
+      "to_place": "Hubballi",
+      "per": "tonne",
+      "price": "1649.95"
+     },
+     {
+      "from_place": "Salem",
+      "to_place": "Hubballi",
+      "per": "trip",
+      "price": "15145.00"
+     }
+    ]
+   }
+  },
+  {
+   "id": "paper_06",
+   "scan": "skew",
+   "gold": {
+    "transporter": "Kaveri Cargo Movers",
+    "valid_from": "2026-04-01",
+    "valid_until": "2027-03-31",
+    "rows": [
+     {
+      "from_place": "Kota",
+      "to_place": "Rajkot",
+      "per": "trip",
+      "price": "11110.00"
+     },
+     {
+      "from_place": "Indore",
+      "to_place": "Rajkot",
+      "per": "tonne",
+      "price": "3969.70"
+     },
+     {
+      "from_place": "Salem",
+      "to_place": "Rajkot",
+      "per": "tonne",
+      "price": "1207.10"
+     }
+    ]
+   }
+  },
+  {
+   "id": "paper_07",
+   "scan": "photocopy",
+   "gold": {
+    "transporter": "Betwa Transport Service",
+    "valid_from": "2026-04-01",
+    "valid_until": "2027-03-31",
+    "rows": [
+     {
+      "from_place": "Jaipur",
+      "to_place": "Pune",
+      "per": "trip",
+      "price": "19235.00"
+     },
+     {
+      "from_place": "Vapi",
+      "to_place": "Pune",
+      "per": "trip",
+      "price": "15020.00"
+     },
+     {
+      "from_place": "Rajkot",
+      "to_place": "Pune",
+      "per": "tonne",
+      "price": "3500.95"
+     }
+    ]
+   }
+  },
+  {
+   "id": "paper_08",
+   "scan": "clean",
+   "gold": {
+    "transporter": "Godavari Freight Lines",
+    "valid_from": "2026-04-01",
+    "valid_until": "2027-03-31",
+    "rows": [
+     {
+      "from_place": "Rajkot",
+      "to_place": "Kota",
+      "per": "trip",
+      "price": "11495.00"
+     },
+     {
+      "from_place": "Indore",
+      "to_place": "Kota",
+      "per": "tonne",
+      "price": "1437.45"
+     },
+     {
+      "from_place": "Jaipur",
+      "to_place": "Kota",
+      "per": "tonne",
+      "price": "1011.90"
+     }
+    ]
+   }
+  },
+  {
+   "id": "paper_09",
+   "scan": "blur",
+   "gold": {
+    "transporter": "Betwa Transport Service",
+    "valid_from": "2026-04-01",
+    "valid_until": "2027-03-31",
+    "rows": [
+     {
+      "from_place": "Nashik",
+      "to_place": "Pune",
+      "per": "trip",
+      "price": "23380.00"
+     },
+     {
+      "from_place": "Hubballi",
+      "to_place": "Pune",
+      "per": "trip",
+      "price": "28370.00"
+     },
+     {
+      "from_place": "Kota",
+      "to_place": "Pune",
+      "per": "trip",
+      "price": "19440.00"
+     }
+    ]
+   }
+  },
+  {
+   "id": "paper_10",
+   "scan": "skew",
+   "gold": {
+    "transporter": "Kaveri Cargo Movers",
+    "valid_from": "2026-04-01",
+    "valid_until": "2027-03-31",
+    "rows": [
+     {
+      "from_place": "Vapi",
+      "to_place": "Nagpur",
+      "per": "trip",
+      "price": "12860.00"
+     },
+     {
+      "from_place": "Rajkot",
+      "to_place": "Nagpur",
+      "per": "trip",
+      "price": "35855.00"
+     },
+     {
+      "from_place": "Indore",
+      "to_place": "Nagpur",
+      "per": "trip",
+      "price": "14520.00"
+     }
+    ]
+   }
+  },
+  {
+   "id": "paper_11",
+   "scan": "photocopy",
+   "gold": {
+    "transporter": "Kaveri Cargo Movers",
+    "valid_from": "2026-04-01",
+    "valid_until": "2027-03-31",
+    "rows": [
+     {
+      "from_place": "Indore",
+      "to_place": "Hubballi",
+      "per": "tonne",
+      "price": "3354.05"
+     },
+     {
+      "from_place": "Salem",
+      "to_place": "Hubballi",
+      "per": "trip",
+      "price": "28330.00"
+     },
+     {
+      "from_place": "Pune",
+      "to_place": "Hubballi",
+      "per": "trip",
+      "price": "30230.00"
+     }
+    ]
+   }
+  }
+ ]
+}

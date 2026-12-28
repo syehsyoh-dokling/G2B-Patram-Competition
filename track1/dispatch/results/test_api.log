@@ -1,0 +1,24 @@
+[20/294]
+[40/294]
+[60/294]
+[80/294]
+[100/294]
+[120/294]
+[140/294]
+[160/294]
+[180/294]
+[200/294]
+[220/294]
+[240/294]
+[260/294]
+[280/294]
+[294/294]
+Patram decides alone       right 16/42 =  38.1%   problem trucks let go 25/26   clean trucks stopped 0/16
+One look + rules           right 38/42 =  90.5%   problem trucks let go 0/26   clean trucks stopped 2/16
+Workflow (two looks)       right 39/42 =  92.9%   problem trucks let go 0/26   clean trucks stopped 3/16
+fields read right at first look: 751/756 = 99.3%
+
+cases that differ from the expected outcome
+  test_05 exact_200 ['photocopy', 'clean', 'skew']: expected GO, got PERSON; ['All 15 characters of the buyer GSTIN were read on the invoice', 'Two looks agree: buyer gstin on the invoice']
+  test_06 clean papers ['skew', 'photocopy', 'photo']: expected GO, got PERSON; ['Two looks agree: grand total on the invoice']
+  test_15 harmless_stamp ['photocopy', 'photocopy', 'clean']: expected GO, got PERSON; ['All 15 characters of the seller GSTIN were read on the invoice', 'Two looks agree: seller gstin on the invoice', 'All 15 characters of the seller GSTIN were read on the e-way bill', 'Two looks agree: seller gstin on the e-way bill']

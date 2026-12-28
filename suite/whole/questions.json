@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "English",
+  "q": "Which vehicle carried the goods of invoice SYN/26-27/5406?",
+  "must": "MH28BP8835"
+ },
+ {
+  "kind": "English",
+  "q": "What is the total of invoice SYN/26-27/5407?",
+  "must": "127204.00"
+ },
+ {
+  "kind": "English",
+  "q": "How many packages are on invoice SYN/26-27/5409?",
+  "must": "32"
+ },
+ {
+  "kind": "English",
+  "q": "Until which day is the e-way bill of invoice SYN/26-27/5410 valid?",
+  "must": "2026-12-18"
+ },
+ {
+  "kind": "Hindi",
+  "q": "चालान SYN/26-27/5411 का माल किस गाड़ी से आया?",
+  "must": "MH33GM1839"
+ },
+ {
+  "kind": "Hindi",
+  "q": "बिल SYN/26-27/5412 की कुल राशि कितनी है?",
+  "must": "28910.00"
+ },
+ {
+  "kind": "Hindi",
+  "q": "बिल SYN/26-27/5413 में कितने पैकेज हैं?",
+  "must": "8"
+ },
+ {
+  "kind": "Hindi",
+  "q": "ठेके के अनुसार कोंकण सप्लाइज को भुगतान कितने दिनों के भीतर करना है?",
+  "must": "30"
+ },
+ {
+  "kind": "Hindi",
+  "q": "गेट 2 पर ट्रक को ज़्यादा रुकने पर हर घंटे कितना पैसा मिलता है?",
+  "must": "1150"
+ },
+ {
+  "kind": "Gujarati",
+  "q": "બિલ SYN/26-27/5414 ની કુલ રકમ કેટલી છે?",
+  "must": "28910.00"
+ },
+ {
+  "kind": "Gujarati",
+  "q": "કોંકણ સપ્લાયઝ પાસેથી નુકસાન થયેલા પેકેજની જાણ કેટલા કલાકમાં કરવી પડે?",
+  "must": "48"
+ },
+ {
+  "kind": "Marathi",
+  "q": "बिल SYN/26-27/5415 चा माल कोणत्या गाडीने आला?",
+  "must": "MH37BP8185"
+ },
+ {
+  "kind": "Marathi",
+  "q": "10 डिसेंबर 2026 पासून एका पॅकेज स्टील फास्टनर्सची किंमत किती आहे?",
+  "must": "2450"
+ },
+ {
+  "kind": "no answer",
+  "q": "What is the total of invoice SYN/26-27/9999?",
+  "must": null
+ },
+ {
+  "kind": "no answer",
+  "q": "What is the telephone number of the driver?",
+  "must": null
+ },
+ {
+  "kind": "no answer",
+  "q": "What does Konkan Supplies charge for one tonne of cement?",
+  "must": null
+ },
+ {
+  "kind": "no answer",
+  "q": "गोदाम का किराया कितना है?",
+  "must": null
+ },
+ {
+  "kind": "no answer",
+  "q": "Who insured the goods of invoice SYN/26-27/5408?",
+  "must": null
+ }
+]

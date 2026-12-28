@@ -1,0 +1,32 @@
+[
+ {
+  "case": "W37",
+  "want": "stopped",
+  "got": "stopped",
+  "state": "ready",
+  "automatic": false,
+  "why": [
+   "The bill asks for payment to the account ending 7303, but the account saved for this supplier ends in 4821.",
+   "Call the supplier on a number you already have, not on one from this bill."
+  ],
+  "need": true
+ },
+ {
+  "case": "W18",
+  "want": "paid",
+  "got": "paid",
+  "state": "paid",
+  "automatic": true,
+  "why": [],
+  "need": false
+ },
+ {
+  "case": "W14",
+  "want": "paid",
+  "got": "paid",
+  "state": "paid",
+  "automatic": true,
+  "why": [],
+  "need": false
+ }
+]

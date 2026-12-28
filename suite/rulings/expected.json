@@ -1,0 +1,47 @@
+[
+ {
+  "id": "hindustan_herbal_2024",
+  "kind": "VEHICLE",
+  "written": "3552",
+  "right": "5332",
+  "result": "CANCELLED",
+  "amount": null,
+  "decided": "2024-01-02"
+ },
+ {
+  "id": "sl_yadav_cranes_2025",
+  "kind": "VEHICLE",
+  "written": "HR-46C-4623",
+  "right": "HR-58C-4623",
+  "result": "DECIDE AGAIN",
+  "amount": "Rs.59,00,000/-",
+  "decided": "2025-03-07"
+ },
+ {
+  "id": "vishnu_singh_2025",
+  "kind": "INVOICE NUMBER",
+  "written": "770455482",
+  "right": null,
+  "result": "CANCELLED",
+  "amount": null,
+  "decided": "2025-02-20"
+ },
+ {
+  "id": "tata_hitachi_2025",
+  "kind": "PART B EMPTY",
+  "written": null,
+  "right": null,
+  "result": "CANCELLED",
+  "amount": null,
+  "decided": "2025-05-09"
+ },
+ {
+  "id": "bm_computers_2025",
+  "kind": "PART B EMPTY",
+  "written": null,
+  "right": null,
+  "result": "KEPT",
+  "amount": null,
+  "decided": "2025-04-10"
+ }
+]

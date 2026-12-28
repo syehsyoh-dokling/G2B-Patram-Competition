@@ -1,0 +1,13 @@
+case_id,expected,what,forms,invoice_scan,eway_bill_scan,lorry_receipt_scan,handwritten_receipt
+layoutdev_01,GO,clean papers,AAA,clean,clean,clean,False
+layoutdev_02,GO,clean papers,BBB,clean,clean,clean,False
+layoutdev_03,GO,clean papers,CCC,clean,clean,clean,True
+layoutdev_04,GO,clean papers,ABC,photocopy,clean,clean,True
+layoutdev_05,GO,harmless_stamp,BCA,clean,faded,clean,False
+layoutdev_06,GO,clean papers,CAB,photo,clean,photocopy,False
+layoutdev_07,HOLD,vehicle_digit,ACB,clean,clean,clean,False
+layoutdev_08,HOLD,expired,BAC,clean,clean,clean,True
+layoutdev_09,HOLD,value,CBA,photocopy,clean,clean,False
+layoutdev_10,HOLD,packages,AAB,clean,clean,clean,False
+layoutdev_11,PERSON,altered_vehicle,BBC,clean,clean,clean,True
+layoutdev_12,PERSON,smudged_validity,CCA,clean,clean,clean,True

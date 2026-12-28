@@ -1,0 +1,6 @@
+Frozen 26 December 2026, before any page of track3/discounts was read (version 6 of the steps).
+18a86e3df767ed300d9fb5d650201a8a45dae019abf07b3a616d024a954cf155 *track1/rules.py
+e5514a20915299d22bd91d138844386ca3967fa88cb64f515307589374fccba4 *track3/review.py
+4cdd5d38f2cb27947ef29c453ff1776d8574ef3c627f33c5e47670202968fb91 *track3/trust.py
+fb287f96b4484a205d68d21b02d76dc648e48e1ce28ac4bb398cb6847e3bde37 *track3/run_trust.py
+05fe338f55dbe930eeb520d62bdfaeb94566b7daedd63209f74a6a0d42615c8c *track3/discounts/cases.jsonl

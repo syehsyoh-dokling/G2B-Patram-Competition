@@ -1,0 +1,87 @@
+[fresh5 1/60] new_001 38.3s
+[fresh5 2/60] new_002 22.3s
+[fresh5 3/60] new_003 29.2s
+[fresh5 4/60] new_004 32.4s
+[fresh5 5/60] new_005 46.3s
+[fresh5 6/60] new_006 29.8s
+[fresh5 7/60] new_007 76.1s
+[fresh5 8/60] new_008 22.2s
+[fresh5 9/60] new_009 44.6s
+[fresh5 10/60] new_010 23.6s
+[fresh5 11/60] new_011 23.1s
+[fresh5 12/60] new_012 33.1s
+[fresh5 13/60] new_013 17.0s
+[fresh5 14/60] new_014 24.4s
+[fresh5 15/60] new_015 27.5s
+[fresh5 16/60] new_016 36.1s
+[fresh5 17/60] new_017 46.0s
+[fresh5 18/60] new_018 29.4s
+[fresh5 19/60] new_019 58.9s
+[fresh5 20/60] new_020 80.4s
+[fresh5 21/60] new_021 48.8s
+[fresh5 22/60] new_022 77.1s
+[fresh5 23/60] new_023 154.7s
+[fresh5 24/60] new_024 60.3s
+[fresh5 25/60] new_025 106.6s
+[fresh5 26/60] new_026 63.1s
+[fresh5 27/60] new_027 67.3s
+[fresh5 28/60] new_028 115.8s
+[fresh5 29/60] new_029 56.4s
+[fresh5 30/60] new_030 23.8s
+[fresh5 31/60] new_031 35.4s
+[fresh5 32/60] new_032 96.5s
+[fresh5 33/60] new_033 102.7s
+[fresh5 34/60] new_034 204.4s
+[fresh5 35/60] new_035 18.1s
+[fresh5 36/60] new_036 60.7s
+[fresh5 37/60] new_037 89.4s
+[fresh5 38/60] new_038 56.9s
+[fresh5 39/60] new_039 115.8s
+[fresh5 40/60] new_040 27.6s
+[fresh5 41/60] new_041 48.1s
+[fresh5 42/60] new_042 31.1s
+[fresh5 43/60] new_043 64.9s
+[fresh5 44/60] new_044 72.9s
+[fresh5 45/60] new_045 59.0s
+[fresh5 46/60] new_046 61.7s
+[fresh5 47/60] new_047 85.0s
+[fresh5 48/60] new_048 68.2s
+[fresh5 49/60] new_049 91.9s
+[fresh5 50/60] new_050 48.4s
+[fresh5 51/60] new_051 93.9s
+[fresh5 52/60] new_052 47.9s
+[fresh5 53/60] new_053 15.2s
+[fresh5 54/60] new_054 49.4s
+[fresh5 55/60] new_055 45.2s
+[fresh5 56/60] new_056 31.5s
+[fresh5 57/60] new_057 61.8s
+[fresh5 58/60] new_058 43.7s
+[fresh5 59/60] new_059 72.5s
+[fresh5 60/60] new_060 15.4s
+
+========================================================================================
+New pages: made after the prompts were fixed.
+set=fresh5  pages=60  invalid JSON reads=2  seconds per page (two reads)=13.5
+policy      accepted  acc(accepted)   silent     95% interval  to person   review  abstain
+single         97.3%          99.0%     1.0%      0.4% - 1.8%       2.7%     0.0%     2.7%
+agree          97.0%          99.0%     1.0%      0.4% - 1.8%       3.0%     0.3%     2.7%
+rules          82.1%          99.9%     0.1%      0.0% - 0.3%      17.9%    15.2%     2.7%
+strict         71.8%          99.9%     0.1%      0.0% - 0.3%      28.2%    25.5%     2.7%
+recheck        84.6%         100.0%     0.0%      0.0% - 0.0%      15.4%    12.6%     2.7%
+reviewed       84.6%         100.0%     0.0%      0.0% - 0.0%      15.4%    12.6%     2.7%
+
+by page condition      Patram alone (single)          system (rules)
+                acc(accepted)   silent      accepted  acc(accepted)   silent
+clean                   99.6%     0.3%         78.5%         100.0%     0.0%
+blur                    99.0%     1.0%         73.6%         100.0%     0.0%
+skew                    97.6%     2.4%         83.4%          99.4%     0.5%
+photocopy              100.0%     0.0%         81.6%         100.0%     0.0%
+handwrite               98.0%     2.0%         91.9%         100.0%     0.0%
+inject                  99.3%     0.7%         90.1%         100.0%     0.0%
+
+invoice decision: patram_alone right 35.0%, wrongly approved 1 of 60; system right 83.3%, wrongly approved 0 of 60; system_recheck right 95.0%, wrongly approved 0 of 60; system_reviewed right 95.0%, wrongly approved 0 of 60
+
+same, injected pages only: patram_alone right 25.0%, wrongly approved 0 of 8; system right 87.5%, wrongly approved 0 of 8
+
+Patram's review: first verdict {'AGREE': 49, 'CORRECT': 9, 'INVALID': 1, 'not readable': 1}; outcome {'agreed': 56, 'rejected': 1, 'no usable review': 1, 'still disagrees': 1, 'not readable': 1}; corrections that changed nothing 23
+  values changed 2, of which right 2; note for the clerk used on 30 of 60 pages {'number not from the tools': 29, 'empty': 1}; pages with altered values 2; targeted re-read 31.2 s, review 6.2 s per page

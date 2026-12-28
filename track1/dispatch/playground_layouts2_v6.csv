@@ -1,0 +1,33 @@
+case_id,decision,why
+layouts2_01,Passes every check,
+layouts2_02,Passes every check,
+layouts2_03,Passes every check,
+layouts2_04,Passes every check,
+layouts2_05,Marked for human review,All 12 digits of the e-way bill number were read on the lorry receipt
+layouts2_06,Passes every check,
+layouts2_07,Passes every check,
+layouts2_08,Marked for human review,Reading that counts: dispatch date on the lorry receipt missing · Two of three looks agree: dispatch date on the lorry receipt missing +4
+layouts2_09,Passes every check,
+layouts2_10,Passes every check,
+layouts2_11,Passes every check,
+layouts2_12,Passes every check,
+layouts2_13,Marked for human review,Two of three looks agree: vehicle number on the e-way bill
+layouts2_14,Does not pass,Reading that counts: dispatch date on the lorry receipt missing · Two of three looks agree: dispatch date on the lorry receipt missing +4
+layouts2_15,Does not pass,Dispatched on or before the last valid day
+layouts2_16,Does not pass,Reading that counts: dispatch date on the lorry receipt missing · Two of three looks agree: dispatch date on the lorry receipt missing +4
+layouts2_17,Does not pass,All 12 digits of the e-way bill number were read on the lorry receipt · Same value on invoice and e-way bill
+layouts2_18,Does not pass,"The seller GSTIN is the same on both papers, or valid on both · The buyer GSTIN is the same on both papers, or valid on both +1"
+layouts2_19,Does not pass,Same invoice number on invoice and e-way bill
+layouts2_20,Does not pass,Same invoice number on invoice and lorry receipt
+layouts2_21,Does not pass,Reading that counts: dispatch date on the lorry receipt missing · Two of three looks agree: dispatch date on the lorry receipt missing +4
+layouts2_22,Marked for human review,Reading that counts: dispatch date on the lorry receipt missing · All 15 characters of the seller GSTIN were read on the invoice +7
+layouts2_23,Does not pass,Same buyer GSTIN on invoice and e-way bill
+layouts2_24,Does not pass,Same e-way bill number on the lorry receipt · Same number of packages on invoice and lorry receipt
+layouts2_25,Marked for human review,"A value on the lorry receipt is struck out, smudged or covered"
+layouts2_26,Marked for human review,The vehicle number on the e-way bill has its 6 digits missing · Two of three looks agree: vehicle number on the e-way bill +1
+layouts2_27,Marked for human review,Reading that counts: valid until on the e-way bill missing · Reading that counts: dispatch date on the lorry receipt missing +7
+layouts2_28,Marked for human review,Two of three looks agree: packages on the lorry receipt · All 12 digits of the e-way bill number were read on the lorry receipt missing +2
+layouts2_29,Marked for human review,Reading that counts: distance km on the e-way bill missing · Reading that counts: valid until on the e-way bill missing +9
+layouts2_30,Marked for human review,Reading that counts: dispatch date on the lorry receipt missing · This paper is the lorry receipt +5
+layouts2_31,Passes every check,
+layouts2_32,Passes every check,

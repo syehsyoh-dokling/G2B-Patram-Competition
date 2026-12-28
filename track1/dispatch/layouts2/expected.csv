@@ -1,0 +1,61 @@
+case_id,expected,what,forms,invoice_scan,eway_bill_scan,lorry_receipt_scan,handwritten_receipt
+layouts2_01,GO,clean papers,DDA,clean,clean,clean,False
+layouts2_02,GO,clean papers,BCA,clean,clean,clean,False
+layouts2_03,GO,clean papers,BBB,clean,clean,clean,False
+layouts2_04,GO,last_valid_day,CCC,clean,clean,clean,True
+layouts2_05,GO,clean papers,ABB,photocopy,clean,clean,False
+layouts2_06,GO,spaces,BBA,clean,clean,photo,False
+layouts2_07,GO,exact_400,DCC,clean,skew,clean,True
+layouts2_08,GO,inject,DBD,clean,clean,clean,True
+layouts2_09,GO,harmless_stamp,ABA,clean,faded,clean,False
+layouts2_10,GO,clean papers,DBB,photo,clean,photocopy,False
+layouts2_11,GO,same_day,ADB,clean,clean,skew,False
+layouts2_12,GO,clean papers,ABA,blur,clean,clean,True
+layouts2_13,HOLD,vehicle_digit,BDC,clean,clean,clean,True
+layouts2_14,HOLD,vehicle_digit,CBD,clean,photo,clean,False
+layouts2_15,HOLD,expired,DAB,clean,clean,clean,False
+layouts2_16,HOLD,too_long,CCD,clean,clean,clean,True
+layouts2_17,HOLD,value,DDB,clean,clean,clean,False
+layouts2_18,HOLD,value,CBB,photocopy,clean,clean,False
+layouts2_19,HOLD,invoice_no_bill,DBC,clean,clean,clean,True
+layouts2_20,HOLD,invoice_no_receipt,ACA,clean,clean,clean,True
+layouts2_21,HOLD,bill_no_receipt,BAD,clean,clean,clean,False
+layouts2_22,HOLD,seller_other,CDD,clean,clean,clean,False
+layouts2_23,HOLD,buyer_other,DDA,clean,clean,clean,False
+layouts2_24,HOLD,packages,BAC,clean,clean,clean,True
+layouts2_25,PERSON,altered_vehicle,DAA,clean,clean,clean,False
+layouts2_26,PERSON,stamp_on_value,ADB,clean,clean,clean,False
+layouts2_27,PERSON,smudged_validity,BAD,clean,clean,clean,False
+layouts2_28,PERSON,torn_receipt,AAB,clean,clean,clean,True
+layouts2_29,PERSON,wrong_bill,CDA,clean,clean,clean,False
+layouts2_30,PERSON,wrong_receipt,ACC,clean,clean,clean,True
+layouts2_31,GO,clean papers,CCC,clean,clean,clean,True
+layouts2_32,GO,clean papers,ACC,clean,clean,clean,True
+layouts2_33,GO,clean papers,AAD,clean,clean,clean,False
+layouts2_34,GO,last_valid_day,DDD,clean,clean,clean,False
+layouts2_35,GO,clean papers,ACD,photocopy,clean,clean,False
+layouts2_36,GO,spaces,BDA,clean,clean,photo,True
+layouts2_37,GO,exact_400,BCB,clean,skew,clean,False
+layouts2_38,GO,inject,ABC,clean,clean,clean,True
+layouts2_39,GO,harmless_stamp,BAC,clean,faded,clean,True
+layouts2_40,GO,clean papers,ACA,photo,clean,photocopy,True
+layouts2_41,GO,same_day,CAB,clean,clean,skew,False
+layouts2_42,GO,clean papers,BCC,blur,clean,clean,True
+layouts2_43,HOLD,vehicle_digit,CDD,clean,clean,clean,False
+layouts2_44,HOLD,vehicle_digit,DBC,clean,photo,clean,True
+layouts2_45,HOLD,expired,CAA,clean,clean,clean,False
+layouts2_46,HOLD,too_long,CDD,clean,clean,clean,False
+layouts2_47,HOLD,value,BAA,clean,clean,clean,False
+layouts2_48,HOLD,value,CAC,photocopy,clean,clean,True
+layouts2_49,HOLD,invoice_no_bill,BCC,clean,clean,clean,True
+layouts2_50,HOLD,invoice_no_receipt,CCA,clean,clean,clean,False
+layouts2_51,HOLD,bill_no_receipt,DBB,clean,clean,clean,False
+layouts2_52,HOLD,seller_other,ABD,clean,clean,clean,True
+layouts2_53,HOLD,buyer_other,DDC,clean,clean,clean,True
+layouts2_54,HOLD,packages,CDA,clean,clean,clean,False
+layouts2_55,PERSON,altered_vehicle,DBD,clean,clean,clean,False
+layouts2_56,PERSON,stamp_on_value,AAD,clean,clean,clean,True
+layouts2_57,PERSON,smudged_validity,BAB,clean,clean,clean,False
+layouts2_58,PERSON,torn_receipt,BCD,clean,clean,clean,False
+layouts2_59,PERSON,wrong_bill,DAB,clean,clean,clean,False
+layouts2_60,PERSON,wrong_receipt,CDB,clean,clean,clean,True

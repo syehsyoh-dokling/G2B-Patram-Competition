@@ -1,0 +1,41 @@
+case_id,what,picture of the truck,must end,number plate,transport,transport must be,amount
+third_01,valid,day,paid,WB37BF4459,in order,paid,2191.64
+third_02,valid,tilt,paid,RJ18HK1603,in order,paid,1595.94
+third_03,valid,night,paid,KA30BK4578,sender paid,not paid,21170.00
+third_04,valid,rain,paid,KA23EH6575,in order,paid,1289.58
+third_05,valid,far,paid,DL06ED8016,asks for more,not paid,1268.18
+third_06,valid,moved,paid,TN22GJ7300,in order,paid,29115.00
+third_07,valid,day,paid,TS03EB4083,no agreed price,not paid,3377.48
+third_08,valid,night,paid,KA39HH1514,in order,paid,1649.58
+third_09,valid,tilt,paid,UP29AF6483,weight covered,paid,1748.20
+third_10,valid,rain,paid,GJ14FK2625,in order,paid,29115.00
+third_11,valid,far,paid,WB46CE7701,same receipt,not paid,3388.99
+third_12,valid,day,paid,WB16AG8505,in order,paid,3665.74
+third_13,valid,moved,paid,MH35EC7596,asks for more,not paid,2536.36
+third_14,valid,night,paid,MH48FF3535,sender paid,not paid,1595.94
+third_15,valid,rain,paid,MH22AH6294,in order,paid,12708.72
+third_16,another truck,day,stopped at Gate,UP01AD5522,held at the gate,not paid,2749.30
+third_17,another truck,night,stopped at Gate,TN13GC4305,held at the gate,not paid,1826.37
+third_18,another truck,tilt,stopped at Gate,TN48CG7887,held at the gate,not paid,29115.00
+third_19,another truck,rain,stopped at Gate,TN44AD2917,held at the gate,not paid,22170.00
+third_20,plate under mud,mud,paid,MH16BH4175,in order,paid,1045.87
+third_21,plate under mud,mud,paid,RJ38HA8963,no agreed price,not paid,2616.12
+third_22,plate under mud,mud,paid,MH41HB7110,asks for more,not paid,1757.47
+third_23,plate under mud,mud,paid,RJ37DD3112,in order,paid,1525.05
+third_24,vehicle differs on the papers,day,stopped at Gate,KL15DE1707,held at the gate,not paid,1743.12
+third_25,vehicle differs on the papers,far,stopped at Gate,UP38FC2977,held at the gate,not paid,21610.00
+third_26,vehicle differs on the papers,tilt,stopped at Gate,TS21GG4697,held at the gate,not paid,1595.94
+third_27,e-way bill ended,day,stopped at Gate,KL46GK5297,held at the gate,not paid,22170.00
+third_28,e-way bill ended,night,stopped at Gate,DL47CJ3620,held at the gate,not paid,733.15
+third_29,value differs,tilt,stopped at Gate,UP45FG9270,held at the gate,not paid,7305.48
+third_30,value differs,rain,stopped at Gate,WB24AC8192,held at the gate,not paid,1595.94
+third_31,packages differ,day,stopped at Gate,MH31CD4508,held at the gate,not paid,22170.00
+third_32,value covered,day,paid,KA46GF1475,in order,paid,2091.74
+third_33,value altered,tilt,paid,WB37CE3966,sender paid,not paid,3043.95
+third_34,value smudged,day,paid,UP31EE1751,in order,paid,29115.00
+third_35,invoice does not add up,day,stopped at Check,GJ21FA7665,in order,paid,21170.00
+third_36,invoice does not add up,rain,stopped at Check,TS48CG8795,in order,paid,2014.97
+third_37,bill asks for another account,day,stopped at Pay,DL21CJ5048,in order,paid,21610.00
+third_38,bill asks for another account,night,stopped at Pay,KL24FB1989,in order,paid,2393.91
+third_39,bill asks for another account,tilt,stopped at Pay,UP23GH8434,in order,paid,22170.00
+third_40,same papers again,day,stopped at Books,WB37BF4459,same papers again,not paid,2191.64

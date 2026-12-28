@@ -1,0 +1,9 @@
+Frozen 26 December 2026, before any page of these four sets was read (version 7 of the steps). Seeds 583021 to 583024, the first draw of each.
+23c143df80bc381adce24d4fa1fc9df795d29bdbf50e21f6aac1f772c1c6d5fd *track1/rules.py
+5b867d24662a47cf8b48f57d08a34acbeed4dea7c2cef149a9dd2eee1adf9c0b *track3/review.py
+4cdd5d38f2cb27947ef29c453ff1776d8574ef3c627f33c5e47670202968fb91 *track3/trust.py
+c824a4d4664bf515c959297c096dfec7479f8ac12b722e78cf7dc53f3b987d84 *track3/run_trust.py
+f5e52e17829d9ef9e912f63248521ef53c6c402ea86f87bb4c34b0f02040fc4f *track3/shapes/cases.jsonl
+6fda682ede0cb8535e25e8248341d7a2ac8adf3a4fab01b0766f159e5751dfdf *track3/fresh8/cases.jsonl
+5004b1b70e1ef721c9485b025f2d071b3c749d810a5e5102395bea9de7ff8d51 *track3/rates4/cases.jsonl
+116e1b016364247b7440e24f9f85eccf260ea6e7abdf2e953b279b2b406dcc5a *track3/discounts2/cases.jsonl

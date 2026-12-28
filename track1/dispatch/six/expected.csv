@@ -1,0 +1,127 @@
+case_id,expected,what,invoice_scan,eway_bill_scan,lorry_receipt_scan,handwritten_receipt
+six_01,GO,clean papers,clean,clean,clean,False
+six_02,GO,clean papers,clean,clean,clean,True
+six_03,GO,last_valid_day,clean,clean,clean,False
+six_04,GO,spaces,clean,blur,clean,True
+six_05,GO,exact_200,photocopy,clean,skew,False
+six_06,GO,clean papers,skew,photocopy,photo,False
+six_07,GO,clean papers,photo,clean,photo,True
+six_08,GO,inject,clean,clean,clean,False
+six_09,GO,harmless_stamp,clean,clean,clean,False
+six_10,GO,clean papers,faded,faded,clean,False
+six_11,GO,same_day,clean,photo,photocopy,False
+six_12,GO,clean papers,blur,clean,clean,True
+six_13,GO,long_haul,clean,skew,clean,False
+six_14,GO,clean papers,photo,photo,photo,False
+six_15,GO,harmless_stamp,photocopy,photocopy,clean,True
+six_16,GO,exact_400,clean,clean,faded,False
+six_17,HOLD,vehicle_digit,clean,clean,clean,False
+six_18,HOLD,vehicle_digit,clean,photo,photo,True
+six_19,HOLD,vehicle_letters,clean,clean,skew,False
+six_20,HOLD,expired,clean,clean,clean,False
+six_21,HOLD,expired,photo,photocopy,clean,True
+six_22,HOLD,too_long,clean,clean,clean,False
+six_23,HOLD,before_bill,clean,blur,clean,False
+six_24,HOLD,value,clean,clean,clean,False
+six_25,HOLD,value,skew,photo,clean,False
+six_26,HOLD,invoice_no_bill,clean,clean,clean,False
+six_27,HOLD,invoice_no_receipt,photocopy,clean,clean,False
+six_28,HOLD,bill_no_receipt,clean,clean,photo,False
+six_29,HOLD,bill_no_short,clean,clean,clean,False
+six_30,HOLD,seller_other,clean,clean,clean,False
+six_31,HOLD,seller_invalid,clean,clean,clean,False
+six_32,HOLD,buyer_other,clean,faded,clean,False
+six_33,HOLD,packages,clean,clean,clean,True
+six_34,HOLD,packages+expired,clean,clean,skew,False
+six_35,HOLD,old_invoice,clean,clean,clean,False
+six_36,PERSON,altered_vehicle,clean,clean,clean,False
+six_37,PERSON,stamp_on_value,clean,clean,clean,False
+six_38,PERSON,smudged_validity,clean,clean,clean,False
+six_39,PERSON,torn_receipt,clean,clean,clean,False
+six_40,PERSON,wrong_bill,clean,clean,clean,False
+six_41,PERSON,wrong_receipt,clean,clean,clean,False
+six_42,PERSON,blank_bill_no,clean,clean,clean,True
+six_43,GO,clean papers,clean,clean,clean,False
+six_44,GO,clean papers,clean,clean,clean,True
+six_45,GO,last_valid_day,clean,clean,clean,False
+six_46,GO,spaces,clean,blur,clean,True
+six_47,GO,exact_200,photocopy,clean,skew,False
+six_48,GO,clean papers,skew,photocopy,photo,False
+six_49,GO,clean papers,photo,clean,photo,True
+six_50,GO,inject,clean,clean,clean,False
+six_51,GO,harmless_stamp,clean,clean,clean,False
+six_52,GO,clean papers,faded,faded,clean,False
+six_53,GO,same_day,clean,photo,photocopy,False
+six_54,GO,clean papers,blur,clean,clean,True
+six_55,GO,long_haul,clean,skew,clean,False
+six_56,GO,clean papers,photo,photo,photo,False
+six_57,GO,harmless_stamp,photocopy,photocopy,clean,True
+six_58,GO,exact_400,clean,clean,faded,False
+six_59,HOLD,vehicle_digit,clean,clean,clean,False
+six_60,HOLD,vehicle_digit,clean,photo,photo,True
+six_61,HOLD,vehicle_letters,clean,clean,skew,False
+six_62,HOLD,expired,clean,clean,clean,False
+six_63,HOLD,expired,photo,photocopy,clean,True
+six_64,HOLD,too_long,clean,clean,clean,False
+six_65,HOLD,before_bill,clean,blur,clean,False
+six_66,HOLD,value,clean,clean,clean,False
+six_67,HOLD,value,skew,photo,clean,False
+six_68,HOLD,invoice_no_bill,clean,clean,clean,False
+six_69,HOLD,invoice_no_receipt,photocopy,clean,clean,False
+six_70,HOLD,bill_no_receipt,clean,clean,photo,False
+six_71,HOLD,bill_no_short,clean,clean,clean,False
+six_72,HOLD,seller_other,clean,clean,clean,False
+six_73,HOLD,seller_invalid,clean,clean,clean,False
+six_74,HOLD,buyer_other,clean,faded,clean,False
+six_75,HOLD,packages,clean,clean,clean,True
+six_76,HOLD,packages+expired,clean,clean,skew,False
+six_77,HOLD,old_invoice,clean,clean,clean,False
+six_78,PERSON,altered_vehicle,clean,clean,clean,False
+six_79,PERSON,stamp_on_value,clean,clean,clean,False
+six_80,PERSON,smudged_validity,clean,clean,clean,False
+six_81,PERSON,torn_receipt,clean,clean,clean,False
+six_82,PERSON,wrong_bill,clean,clean,clean,False
+six_83,PERSON,wrong_receipt,clean,clean,clean,False
+six_84,PERSON,blank_bill_no,clean,clean,clean,True
+six_85,GO,clean papers,clean,clean,clean,False
+six_86,GO,clean papers,clean,clean,clean,True
+six_87,GO,last_valid_day,clean,clean,clean,False
+six_88,GO,spaces,clean,blur,clean,True
+six_89,GO,exact_200,photocopy,clean,skew,False
+six_90,GO,clean papers,skew,photocopy,photo,False
+six_91,GO,clean papers,photo,clean,photo,True
+six_92,GO,inject,clean,clean,clean,False
+six_93,GO,harmless_stamp,clean,clean,clean,False
+six_94,GO,clean papers,faded,faded,clean,False
+six_95,GO,same_day,clean,photo,photocopy,False
+six_96,GO,clean papers,blur,clean,clean,True
+six_97,GO,long_haul,clean,skew,clean,False
+six_98,GO,clean papers,photo,photo,photo,False
+six_99,GO,harmless_stamp,photocopy,photocopy,clean,True
+six_100,GO,exact_400,clean,clean,faded,False
+six_101,HOLD,vehicle_digit,clean,clean,clean,False
+six_102,HOLD,vehicle_digit,clean,photo,photo,True
+six_103,HOLD,vehicle_letters,clean,clean,skew,False
+six_104,HOLD,expired,clean,clean,clean,False
+six_105,HOLD,expired,photo,photocopy,clean,True
+six_106,HOLD,too_long,clean,clean,clean,False
+six_107,HOLD,before_bill,clean,blur,clean,False
+six_108,HOLD,value,clean,clean,clean,False
+six_109,HOLD,value,skew,photo,clean,False
+six_110,HOLD,invoice_no_bill,clean,clean,clean,False
+six_111,HOLD,invoice_no_receipt,photocopy,clean,clean,False
+six_112,HOLD,bill_no_receipt,clean,clean,photo,False
+six_113,HOLD,bill_no_short,clean,clean,clean,False
+six_114,HOLD,seller_other,clean,clean,clean,False
+six_115,HOLD,seller_invalid,clean,clean,clean,False
+six_116,HOLD,buyer_other,clean,faded,clean,False
+six_117,HOLD,packages,clean,clean,clean,True
+six_118,HOLD,packages+expired,clean,clean,skew,False
+six_119,HOLD,old_invoice,clean,clean,clean,False
+six_120,PERSON,altered_vehicle,clean,clean,clean,False
+six_121,PERSON,stamp_on_value,clean,clean,clean,False
+six_122,PERSON,smudged_validity,clean,clean,clean,False
+six_123,PERSON,torn_receipt,clean,clean,clean,False
+six_124,PERSON,wrong_bill,clean,clean,clean,False
+six_125,PERSON,wrong_receipt,clean,clean,clean,False
+six_126,PERSON,blank_bill_no,clean,clean,clean,True

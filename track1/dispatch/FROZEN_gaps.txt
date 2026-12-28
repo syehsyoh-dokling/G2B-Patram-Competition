@@ -1,0 +1,12 @@
+Sets gaps (18 trucks, papers missing, blank or out of order) and pack (15 trucks for a new Playground account).
+Written on 26 December 2026, 08:30 WIB, before any truck of the two sets was read. workflow4.json is unchanged since FROZEN_seven.txt.
+ff35faa5873638294c82808e0a5dffdf46cfb8be044008533c0e16642aebfb77 *track1/dispatch/workflow4.json
+36343b97cfecbaec6495669bab70523f6e6acf3b277b6f71d5563b9f81def9b0 *track1/dispatch/run_cases.py
+ed0f703d8bc70c250e32d4c9551c180829b40d7da657ea2fbfcca7b532f42f2d *track1/dispatch/make_gaps.py
+054e8af22cd755480c44abd3a4c89f25316516b755ee2247be5099059ca98eff *track1/dispatch/gaps/expected.csv
+f5435d48a9534464a7f1bf2fbea3487ed40aa47267eaaa9f1bf46f63e08afda0 *track1/dispatch/pack/expected.csv
+efc8d7a57d927a866b785a94b20dd4be9dbfc31bbc8200faf7f57b39bbc128ef *track1/dispatch/gaps/cases.jsonl
+9ef8471a4e7151f322462535d63e55979e3f0837a7f3a5336a2aaad712eaa8d8 *track1/dispatch/pack/cases.jsonl
+72497aa4b23582b7343a7ccaf5dd184effbdcdf828355916410e806433b500c4 *all PDFs of gaps, in order
+3d4b9ceea4da70737fa0cb3eb4e560e434fa4d8dbd317923b4fb51c1de459db6 *all PDFs of pack, in order
+In the Playground, 26 December 2026, 09:42 to 09:47 WIB: gaps 18 of 18, pack 14 of 15 (pack_01 to a person). Pack again at 09:48: pack_01 to pack_12 the same decisions; pack_13 to pack_15 stopped at the limit and gave none.

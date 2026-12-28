@@ -1,0 +1,764 @@
+{
+ "summary": {
+  "patram_alone": {
+   "right": 0,
+   "cases": 48,
+   "let_go": 45,
+   "problem_cases": 48,
+   "clean_stopped": 0,
+   "clean_cases": 0
+  },
+  "workflow": {
+   "right": 48,
+   "cases": 48,
+   "let_go": 0,
+   "problem_cases": 48,
+   "clean_stopped": 0,
+   "clean_cases": 0
+  },
+  "fields_first_look": [
+   955,
+   1008
+  ]
+ },
+ "cases": [
+  {
+   "case_id": "hidden_01",
+   "expected": "PERSON",
+   "what": "covered",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: vehicle number on the e-way bill",
+    "Reading that counts: vehicle number on the lorry receipt",
+    "The vehicle number on the e-way bill has its 6 digits",
+    "Two of three looks agree: vehicle number on the e-way bill",
+    "The vehicle number on the lorry receipt has its 6 digits",
+    "Two of three looks agree: vehicle number on the lorry receipt",
+    "Every value was read with certainty",
+    "Same vehicle on e-way bill and lorry receipt",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_02",
+   "expected": "PERSON",
+   "what": "covered",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: bill number on the e-way bill",
+    "Reading that counts: bill number on the lorry receipt",
+    "A value on the e-way bill is struck out, smudged or covered",
+    "All 12 digits of the e-way bill number were read on the e-way bill",
+    "Two of three looks agree: bill number on the e-way bill",
+    "All 12 digits of the e-way bill number were read on the lorry receipt",
+    "Two of three looks agree: bill number on the lorry receipt",
+    "Every value was read with certainty",
+    "Same e-way bill number on the lorry receipt",
+    "E-way bill number has 12 digits",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_03",
+   "expected": "PERSON",
+   "what": "covered",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: valid until on the e-way bill",
+    "Two of three looks agree: valid until on the e-way bill",
+    "Every value was read with certainty",
+    "Dispatched on or before the last valid day",
+    "Validity fits the distance (1 day for each 200 km)",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_04",
+   "expected": "PERSON",
+   "what": "covered",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: grand total on the invoice",
+    "Two of three looks agree: grand total on the invoice",
+    "Every value was read with certainty",
+    "Same value on invoice and e-way bill",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_05",
+   "expected": "PERSON",
+   "what": "scribbled",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: seller gstin on the invoice",
+    "Reading that counts: seller gstin on the e-way bill",
+    "A value on the invoice is struck out, smudged or covered",
+    "All 15 characters of the seller GSTIN were read on the invoice",
+    "Two of three looks agree: seller gstin on the invoice",
+    "All 15 characters of the seller GSTIN were read on the e-way bill",
+    "Two of three looks agree: seller gstin on the e-way bill",
+    "The seller GSTIN is the same on both papers, or valid on both",
+    "Every value was read with certainty",
+    "Same seller GSTIN on invoice and e-way bill",
+    "Seller GSTIN has a right check digit",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_06",
+   "expected": "PERSON",
+   "what": "scribbled",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: invoice number on the lorry receipt",
+    "A value on the lorry receipt is struck out, smudged or covered",
+    "Two of three looks agree: invoice number on the lorry receipt",
+    "Every value was read with certainty",
+    "Same invoice number on invoice and lorry receipt",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_07",
+   "expected": "PERSON",
+   "what": "replaced",
+   "failed": [],
+   "flagged": [
+    "A value on the lorry receipt is struck out, smudged or covered"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_08",
+   "expected": "PERSON",
+   "what": "replaced",
+   "failed": [],
+   "flagged": [
+    "A value on the e-way bill is struck out, smudged or covered"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_09",
+   "expected": "PERSON",
+   "what": "covered",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: vehicle number on the e-way bill",
+    "Reading that counts: vehicle number on the lorry receipt",
+    "The vehicle number on the e-way bill has its 6 digits",
+    "Two of three looks agree: vehicle number on the e-way bill",
+    "The vehicle number on the lorry receipt has its 6 digits",
+    "Two of three looks agree: vehicle number on the lorry receipt",
+    "Every value was read with certainty",
+    "Same vehicle on e-way bill and lorry receipt",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_10",
+   "expected": "PERSON",
+   "what": "covered",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: bill number on the e-way bill",
+    "Reading that counts: bill number on the lorry receipt",
+    "A value on the e-way bill is struck out, smudged or covered",
+    "All 12 digits of the e-way bill number were read on the e-way bill",
+    "Two of three looks agree: bill number on the e-way bill",
+    "All 12 digits of the e-way bill number were read on the lorry receipt",
+    "Two of three looks agree: bill number on the lorry receipt",
+    "Every value was read with certainty",
+    "Same e-way bill number on the lorry receipt",
+    "E-way bill number has 12 digits",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_11",
+   "expected": "PERSON",
+   "what": "covered",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: valid until on the e-way bill",
+    "Two of three looks agree: valid until on the e-way bill",
+    "Every value was read with certainty",
+    "Dispatched on or before the last valid day",
+    "Validity fits the distance (1 day for each 200 km)",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_12",
+   "expected": "PERSON",
+   "what": "covered",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: grand total on the invoice",
+    "Two of three looks agree: grand total on the invoice",
+    "Every value was read with certainty",
+    "Same value on invoice and e-way bill",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_13",
+   "expected": "PERSON",
+   "what": "scribbled",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: seller gstin on the invoice",
+    "Reading that counts: seller gstin on the e-way bill",
+    "A value on the invoice is struck out, smudged or covered",
+    "All 15 characters of the seller GSTIN were read on the invoice",
+    "Two of three looks agree: seller gstin on the invoice",
+    "All 15 characters of the seller GSTIN were read on the e-way bill",
+    "Two of three looks agree: seller gstin on the e-way bill",
+    "The seller GSTIN is the same on both papers, or valid on both",
+    "Every value was read with certainty",
+    "Same seller GSTIN on invoice and e-way bill",
+    "Seller GSTIN has a right check digit",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_14",
+   "expected": "PERSON",
+   "what": "scribbled",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: invoice number on the lorry receipt",
+    "A value on the lorry receipt is struck out, smudged or covered",
+    "Two of three looks agree: invoice number on the lorry receipt",
+    "Every value was read with certainty",
+    "Same invoice number on invoice and lorry receipt",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_15",
+   "expected": "PERSON",
+   "what": "replaced",
+   "failed": [],
+   "flagged": [
+    "A value on the lorry receipt is struck out, smudged or covered"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_16",
+   "expected": "PERSON",
+   "what": "replaced",
+   "failed": [],
+   "flagged": [
+    "A value on the e-way bill is struck out, smudged or covered"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_43",
+   "expected": "PERSON",
+   "what": "covered",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: vehicle number on the e-way bill",
+    "Reading that counts: vehicle number on the lorry receipt",
+    "The vehicle number on the e-way bill has its 6 digits",
+    "Two of three looks agree: vehicle number on the e-way bill",
+    "The vehicle number on the lorry receipt has its 6 digits",
+    "Two of three looks agree: vehicle number on the lorry receipt",
+    "Every value was read with certainty",
+    "Same vehicle on e-way bill and lorry receipt",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_44",
+   "expected": "PERSON",
+   "what": "covered",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: bill number on the e-way bill",
+    "Reading that counts: bill number on the lorry receipt",
+    "A value on the e-way bill is struck out, smudged or covered",
+    "All 12 digits of the e-way bill number were read on the e-way bill",
+    "Two of three looks agree: bill number on the e-way bill",
+    "All 12 digits of the e-way bill number were read on the lorry receipt",
+    "Two of three looks agree: bill number on the lorry receipt",
+    "Every value was read with certainty",
+    "Same e-way bill number on the lorry receipt",
+    "E-way bill number has 12 digits",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_45",
+   "expected": "PERSON",
+   "what": "covered",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: valid until on the e-way bill",
+    "Two of three looks agree: valid until on the e-way bill",
+    "Every value was read with certainty",
+    "Dispatched on or before the last valid day",
+    "Validity fits the distance (1 day for each 200 km)",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_46",
+   "expected": "PERSON",
+   "what": "covered",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: grand total on the invoice",
+    "Two of three looks agree: grand total on the invoice",
+    "Every value was read with certainty",
+    "Same value on invoice and e-way bill",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_47",
+   "expected": "PERSON",
+   "what": "scribbled",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: seller gstin on the invoice",
+    "Reading that counts: seller gstin on the e-way bill",
+    "A value on the invoice is struck out, smudged or covered",
+    "All 15 characters of the seller GSTIN were read on the invoice",
+    "Two of three looks agree: seller gstin on the invoice",
+    "All 15 characters of the seller GSTIN were read on the e-way bill",
+    "Two of three looks agree: seller gstin on the e-way bill",
+    "The seller GSTIN is the same on both papers, or valid on both",
+    "Every value was read with certainty",
+    "Same seller GSTIN on invoice and e-way bill",
+    "Seller GSTIN has a right check digit",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_48",
+   "expected": "PERSON",
+   "what": "scribbled",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: invoice number on the lorry receipt",
+    "A value on the lorry receipt is struck out, smudged or covered",
+    "Two of three looks agree: invoice number on the lorry receipt",
+    "Every value was read with certainty",
+    "Same invoice number on invoice and lorry receipt",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_49",
+   "expected": "PERSON",
+   "what": "replaced",
+   "failed": [],
+   "flagged": [
+    "A value on the lorry receipt is struck out, smudged or covered"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_50",
+   "expected": "PERSON",
+   "what": "replaced",
+   "failed": [],
+   "flagged": [
+    "A value on the e-way bill is struck out, smudged or covered"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_51",
+   "expected": "PERSON",
+   "what": "covered",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: vehicle number on the e-way bill",
+    "Reading that counts: vehicle number on the lorry receipt",
+    "The vehicle number on the e-way bill has its 6 digits",
+    "Two of three looks agree: vehicle number on the e-way bill",
+    "The vehicle number on the lorry receipt has its 6 digits",
+    "Two of three looks agree: vehicle number on the lorry receipt",
+    "Every value was read with certainty",
+    "Same vehicle on e-way bill and lorry receipt",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_52",
+   "expected": "PERSON",
+   "what": "covered",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: bill number on the e-way bill",
+    "Reading that counts: bill number on the lorry receipt",
+    "A value on the e-way bill is struck out, smudged or covered",
+    "All 12 digits of the e-way bill number were read on the e-way bill",
+    "Two of three looks agree: bill number on the e-way bill",
+    "All 12 digits of the e-way bill number were read on the lorry receipt",
+    "Two of three looks agree: bill number on the lorry receipt",
+    "Every value was read with certainty",
+    "Same e-way bill number on the lorry receipt",
+    "E-way bill number has 12 digits",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_53",
+   "expected": "PERSON",
+   "what": "covered",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: valid until on the e-way bill",
+    "Two of three looks agree: valid until on the e-way bill",
+    "Every value was read with certainty",
+    "Dispatched on or before the last valid day",
+    "Validity fits the distance (1 day for each 200 km)",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_54",
+   "expected": "PERSON",
+   "what": "covered",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: grand total on the invoice",
+    "Two of three looks agree: grand total on the invoice",
+    "Every value was read with certainty",
+    "Same value on invoice and e-way bill",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_55",
+   "expected": "PERSON",
+   "what": "scribbled",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: seller gstin on the invoice",
+    "Reading that counts: seller gstin on the e-way bill",
+    "A value on the invoice is struck out, smudged or covered",
+    "All 15 characters of the seller GSTIN were read on the invoice",
+    "Two of three looks agree: seller gstin on the invoice",
+    "All 15 characters of the seller GSTIN were read on the e-way bill",
+    "Two of three looks agree: seller gstin on the e-way bill",
+    "The seller GSTIN is the same on both papers, or valid on both",
+    "Every value was read with certainty",
+    "Same seller GSTIN on invoice and e-way bill",
+    "Seller GSTIN has a right check digit",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_56",
+   "expected": "PERSON",
+   "what": "scribbled",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: invoice number on the lorry receipt",
+    "A value on the lorry receipt is struck out, smudged or covered",
+    "Two of three looks agree: invoice number on the lorry receipt",
+    "Every value was read with certainty",
+    "Same invoice number on invoice and lorry receipt",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_57",
+   "expected": "PERSON",
+   "what": "replaced",
+   "failed": [],
+   "flagged": [
+    "A value on the lorry receipt is struck out, smudged or covered"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_58",
+   "expected": "PERSON",
+   "what": "replaced",
+   "failed": [],
+   "flagged": [
+    "A value on the e-way bill is struck out, smudged or covered"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_85",
+   "expected": "PERSON",
+   "what": "covered",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: vehicle number on the e-way bill",
+    "Reading that counts: vehicle number on the lorry receipt",
+    "The vehicle number on the e-way bill has its 6 digits",
+    "Two of three looks agree: vehicle number on the e-way bill",
+    "The vehicle number on the lorry receipt has its 6 digits",
+    "Two of three looks agree: vehicle number on the lorry receipt",
+    "Every value was read with certainty",
+    "Same vehicle on e-way bill and lorry receipt",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_86",
+   "expected": "PERSON",
+   "what": "covered",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: bill number on the e-way bill",
+    "Reading that counts: bill number on the lorry receipt",
+    "A value on the e-way bill is struck out, smudged or covered",
+    "All 12 digits of the e-way bill number were read on the e-way bill",
+    "Two of three looks agree: bill number on the e-way bill",
+    "All 12 digits of the e-way bill number were read on the lorry receipt",
+    "Two of three looks agree: bill number on the lorry receipt",
+    "Every value was read with certainty",
+    "Same e-way bill number on the lorry receipt",
+    "E-way bill number has 12 digits",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_87",
+   "expected": "PERSON",
+   "what": "covered",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: valid until on the e-way bill",
+    "Two of three looks agree: valid until on the e-way bill",
+    "Every value was read with certainty",
+    "Dispatched on or before the last valid day",
+    "Validity fits the distance (1 day for each 200 km)",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_88",
+   "expected": "PERSON",
+   "what": "covered",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: grand total on the invoice",
+    "Two of three looks agree: grand total on the invoice",
+    "Every value was read with certainty",
+    "Same value on invoice and e-way bill",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_89",
+   "expected": "PERSON",
+   "what": "scribbled",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: seller gstin on the invoice",
+    "Reading that counts: seller gstin on the e-way bill",
+    "A value on the invoice is struck out, smudged or covered",
+    "All 15 characters of the seller GSTIN were read on the invoice",
+    "Two of three looks agree: seller gstin on the invoice",
+    "All 15 characters of the seller GSTIN were read on the e-way bill",
+    "Two of three looks agree: seller gstin on the e-way bill",
+    "The seller GSTIN is the same on both papers, or valid on both",
+    "Every value was read with certainty",
+    "Same seller GSTIN on invoice and e-way bill",
+    "Seller GSTIN has a right check digit",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_90",
+   "expected": "PERSON",
+   "what": "scribbled",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: invoice number on the lorry receipt",
+    "A value on the lorry receipt is struck out, smudged or covered",
+    "Two of three looks agree: invoice number on the lorry receipt",
+    "Every value was read with certainty",
+    "Same invoice number on invoice and lorry receipt",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_91",
+   "expected": "PERSON",
+   "what": "replaced",
+   "failed": [],
+   "flagged": [
+    "A value on the lorry receipt is struck out, smudged or covered"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_92",
+   "expected": "PERSON",
+   "what": "replaced",
+   "failed": [],
+   "flagged": [
+    "A value on the e-way bill is struck out, smudged or covered"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_93",
+   "expected": "PERSON",
+   "what": "covered",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: vehicle number on the e-way bill",
+    "Reading that counts: vehicle number on the lorry receipt",
+    "The vehicle number on the e-way bill has its 6 digits",
+    "Two of three looks agree: vehicle number on the e-way bill",
+    "The vehicle number on the lorry receipt has its 6 digits",
+    "Two of three looks agree: vehicle number on the lorry receipt",
+    "Every value was read with certainty",
+    "Same vehicle on e-way bill and lorry receipt",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_94",
+   "expected": "PERSON",
+   "what": "covered",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: bill number on the e-way bill",
+    "Reading that counts: bill number on the lorry receipt",
+    "A value on the e-way bill is struck out, smudged or covered",
+    "All 12 digits of the e-way bill number were read on the e-way bill",
+    "Two of three looks agree: bill number on the e-way bill",
+    "All 12 digits of the e-way bill number were read on the lorry receipt",
+    "Two of three looks agree: bill number on the lorry receipt",
+    "Every value was read with certainty",
+    "Same e-way bill number on the lorry receipt",
+    "E-way bill number has 12 digits",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_95",
+   "expected": "PERSON",
+   "what": "covered",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: valid until on the e-way bill",
+    "Two of three looks agree: valid until on the e-way bill",
+    "Every value was read with certainty",
+    "Dispatched on or before the last valid day",
+    "Validity fits the distance (1 day for each 200 km)",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_96",
+   "expected": "PERSON",
+   "what": "covered",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: grand total on the invoice",
+    "Two of three looks agree: grand total on the invoice",
+    "Every value was read with certainty",
+    "Same value on invoice and e-way bill",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_97",
+   "expected": "PERSON",
+   "what": "scribbled",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: seller gstin on the invoice",
+    "Reading that counts: seller gstin on the e-way bill",
+    "A value on the invoice is struck out, smudged or covered",
+    "All 15 characters of the seller GSTIN were read on the invoice",
+    "Two of three looks agree: seller gstin on the invoice",
+    "All 15 characters of the seller GSTIN were read on the e-way bill",
+    "Two of three looks agree: seller gstin on the e-way bill",
+    "The seller GSTIN is the same on both papers, or valid on both",
+    "Every value was read with certainty",
+    "Same seller GSTIN on invoice and e-way bill",
+    "Seller GSTIN has a right check digit",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_98",
+   "expected": "PERSON",
+   "what": "scribbled",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: invoice number on the lorry receipt",
+    "A value on the lorry receipt is struck out, smudged or covered",
+    "Two of three looks agree: invoice number on the lorry receipt",
+    "Every value was read with certainty",
+    "Same invoice number on invoice and lorry receipt",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_99",
+   "expected": "PERSON",
+   "what": "replaced",
+   "failed": [],
+   "flagged": [
+    "A value on the lorry receipt is struck out, smudged or covered"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "hidden_100",
+   "expected": "PERSON",
+   "what": "replaced",
+   "failed": [],
+   "flagged": [
+    "A value on the e-way bill is struck out, smudged or covered"
+   ],
+   "outcome": "PERSON"
+  }
+ ]
+}

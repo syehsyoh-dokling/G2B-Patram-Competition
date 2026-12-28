@@ -1,0 +1,9 @@
+Frozen 2026-12-25 13:05:53, before fresh6 and rates2 were read
+e2a3dac3e3642bf78256c7d5d218f54cb20980e13a5eeebc538481acf9867640 *track3/review.py
+94c6706b867f2d63cb9cb568ce7600d3978da42370ef0fd137421c114b0a23a9 *track3/trust.py
+7227afc810609fba9bfadeb69f99a2f92b95b841822d2decee0a4a3a6a6663cc *track3/run_trust.py
+cb0ab7621265175a48ee45d7938dcc291a1d2c1330436f4e5cde04c027b1637d *track1/rules.py
+ba35ee1581f3fae7bfdc67668c63b3cb4d02cb3db1db5cc9a00307c729e02e32 *track1/run_reference.py
+765ee572961d880e96d2ee672001b5025b96c4ee0e034129fd5d9e879440e836 *track3/fresh6/cases.jsonl
+1b90f2cf0390eac109b65d53cbd910f7a2ae3232ea0bc2f3193057651389939c *track3/rates2/cases.jsonl
+After the freeze, while the pages were being read: two li["amount"] in review.py became li.get("amount"), against a crash on an answer without amounts (found by tests/test_review.py). It changes no answer that did not crash.

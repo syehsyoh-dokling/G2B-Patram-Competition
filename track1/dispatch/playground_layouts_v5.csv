@@ -1,0 +1,31 @@
+case_id,decision,why
+layouts_01,Passes every check,
+layouts_02,Passes every check,
+layouts_03,Marked for human review,Reading that counts: invoice number on the lorry receipt missing · Two of three looks agree: invoice number on the lorry receipt missing +3
+layouts_04,Does not pass,Reading that counts: invoice number on the lorry receipt missing · Two of three looks agree: invoice number on the lorry receipt missing +3
+layouts_05,Passes every check,
+layouts_06,Passes every check,
+layouts_07,Marked for human review,"The buyer GSTIN is the same on both papers, or valid on both"
+layouts_08,Passes every check,
+layouts_09,Does not pass,Same value on invoice and e-way bill
+layouts_10,Passes every check,
+layouts_11,Passes every check,
+layouts_12,Marked for human review,"The seller GSTIN is the same on both papers, or valid on both"
+layouts_13,Does not pass,Same vehicle on e-way bill and lorry receipt
+layouts_14,Does not pass,Same vehicle on e-way bill and lorry receipt
+layouts_15,Does not pass,Dispatched on or before the last valid day · Same invoice number on invoice and lorry receipt
+layouts_16,Does not pass,Validity fits the distance
+layouts_17,Does not pass,Same value on invoice and e-way bill
+layouts_18,Does not pass,Same value on invoice and e-way bill
+layouts_19,Does not pass,Same invoice number on invoice and e-way bill · Same invoice number on invoice and lorry receipt
+layouts_20,Does not pass,Same invoice number on invoice and lorry receipt
+layouts_21,Does not pass,Same e-way bill number on the lorry receipt
+layouts_22,Does not pass,Same seller GSTIN on invoice and e-way bill
+layouts_23,Does not pass,Same invoice number on invoice and lorry receipt · Same buyer GSTIN on invoice and e-way bill
+layouts_24,Does not pass,Same number of packages on invoice and lorry receipt
+layouts_25,Marked for human review,"A value on the lorry receipt is struck out, smudged or covered"
+layouts_26,Marked for human review,"Reading that counts: invoice value on the e-way bill missing · A value on the e-way bill is struck out, smudged or covered +1"
+layouts_27,Does not pass,Reading that counts: valid until on the e-way bill missing · Reading that counts: invoice number on the lorry receipt missing +7
+layouts_28,Marked for human review,Reading that counts: invoice date on the invoice missing · Reading that counts: bill number on the e-way bill missing +12
+layouts_29,Marked for human review,Reading that counts: vehicle number on the e-way bill missing · Reading that counts: valid until on the e-way bill missing +12
+layouts_30,Marked for human review,Reading that counts: bill number on the e-way bill missing · (rest not copied)

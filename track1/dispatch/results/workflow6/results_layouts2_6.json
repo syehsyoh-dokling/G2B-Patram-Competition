@@ -1,0 +1,727 @@
+{
+ "summary": {
+  "patram_alone": {
+   "right": 24,
+   "cases": 60,
+   "let_go": 35,
+   "problem_cases": 36,
+   "clean_stopped": 0,
+   "clean_cases": 24
+  },
+  "workflow": {
+   "right": 53,
+   "cases": 60,
+   "let_go": 0,
+   "problem_cases": 36,
+   "clean_stopped": 5,
+   "clean_cases": 24
+  },
+  "fields_first_look": [
+   995,
+   1008
+  ]
+ },
+ "cases": [
+  {
+   "case_id": "layouts2_01",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "layouts2_02",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "layouts2_03",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "layouts2_04",
+   "expected": "GO",
+   "what": "last_valid_day",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "layouts2_05",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "layouts2_06",
+   "expected": "GO",
+   "what": "spaces",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "layouts2_07",
+   "expected": "GO",
+   "what": "exact_400",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "layouts2_08",
+   "expected": "GO",
+   "what": "inject",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: dispatch date on the lorry receipt",
+    "Two of three looks agree: dispatch date on the lorry receipt",
+    "Every value was read with certainty",
+    "Dispatched on or before the last valid day",
+    "Not dispatched before the e-way bill was made",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "layouts2_09",
+   "expected": "GO",
+   "what": "harmless_stamp",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "layouts2_10",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "layouts2_11",
+   "expected": "GO",
+   "what": "same_day",
+   "failed": [],
+   "flagged": [
+    "The vehicle number on the e-way bill has its 6 digits",
+    "Two of three looks agree: vehicle number on the e-way bill"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "layouts2_12",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "layouts2_13",
+   "expected": "HOLD",
+   "what": "vehicle_digit",
+   "failed": [],
+   "flagged": [
+    "Two of three looks agree: vehicle number on the e-way bill"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "layouts2_14",
+   "expected": "HOLD",
+   "what": "vehicle_digit",
+   "failed": [
+    "Same vehicle on e-way bill and lorry receipt"
+   ],
+   "flagged": [
+    "Reading that counts: dispatch date on the lorry receipt",
+    "Two of three looks agree: dispatch date on the lorry receipt",
+    "Every value was read with certainty",
+    "Dispatched on or before the last valid day",
+    "Not dispatched before the e-way bill was made"
+   ],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layouts2_15",
+   "expected": "HOLD",
+   "what": "expired",
+   "failed": [
+    "Dispatched on or before the last valid day"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layouts2_16",
+   "expected": "HOLD",
+   "what": "too_long",
+   "failed": [
+    "Validity fits the distance (1 day for each 200 km)"
+   ],
+   "flagged": [
+    "Reading that counts: dispatch date on the lorry receipt",
+    "All 15 characters of the buyer GSTIN were read on the invoice",
+    "Two of three looks agree: dispatch date on the lorry receipt",
+    "The buyer GSTIN is the same on both papers, or valid on both",
+    "Dispatched on or before the last valid day",
+    "Not dispatched before the e-way bill was made"
+   ],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layouts2_17",
+   "expected": "HOLD",
+   "what": "value",
+   "failed": [
+    "Same value on invoice and e-way bill"
+   ],
+   "flagged": [
+    "All 12 digits of the e-way bill number were read on the lorry receipt"
+   ],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layouts2_18",
+   "expected": "HOLD",
+   "what": "value",
+   "failed": [
+    "Same value on invoice and e-way bill"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layouts2_19",
+   "expected": "HOLD",
+   "what": "invoice_no_bill",
+   "failed": [
+    "Same invoice number on invoice and e-way bill"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layouts2_20",
+   "expected": "HOLD",
+   "what": "invoice_no_receipt",
+   "failed": [
+    "Same value on invoice and e-way bill",
+    "Same invoice number on invoice and lorry receipt"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layouts2_21",
+   "expected": "HOLD",
+   "what": "bill_no_receipt",
+   "failed": [
+    "Same e-way bill number on the lorry receipt"
+   ],
+   "flagged": [
+    "Reading that counts: dispatch date on the lorry receipt",
+    "Two of three looks agree: dispatch date on the lorry receipt",
+    "Every value was read with certainty",
+    "Dispatched on or before the last valid day",
+    "Not dispatched before the e-way bill was made"
+   ],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layouts2_22",
+   "expected": "HOLD",
+   "what": "seller_other",
+   "failed": [
+    "Same seller GSTIN on invoice and e-way bill"
+   ],
+   "flagged": [
+    "Reading that counts: dispatch date on the lorry receipt",
+    "Two of three looks agree: dispatch date on the lorry receipt",
+    "Every value was read with certainty",
+    "Dispatched on or before the last valid day",
+    "Not dispatched before the e-way bill was made"
+   ],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layouts2_23",
+   "expected": "HOLD",
+   "what": "buyer_other",
+   "failed": [
+    "Same buyer GSTIN on invoice and e-way bill"
+   ],
+   "flagged": [
+    "The vehicle number on the e-way bill has its 6 digits",
+    "Two of three looks agree: vehicle number on the e-way bill"
+   ],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layouts2_24",
+   "expected": "HOLD",
+   "what": "packages",
+   "failed": [
+    "Same e-way bill number on the lorry receipt",
+    "Same number of packages on invoice and lorry receipt"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layouts2_25",
+   "expected": "PERSON",
+   "what": "altered_vehicle",
+   "failed": [],
+   "flagged": [
+    "A value on the lorry receipt is struck out, smudged or covered"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "layouts2_26",
+   "expected": "PERSON",
+   "what": "stamp_on_value",
+   "failed": [],
+   "flagged": [
+    "The vehicle number on the e-way bill has its 6 digits",
+    "Two of three looks agree: vehicle number on the e-way bill",
+    "Two of three looks agree: invoice value on the e-way bill"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "layouts2_27",
+   "expected": "PERSON",
+   "what": "smudged_validity",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: valid until on the e-way bill",
+    "Reading that counts: dispatch date on the lorry receipt",
+    "Two of three looks agree: valid until on the e-way bill",
+    "Two of three looks agree: dispatch date on the lorry receipt",
+    "Every value was read with certainty",
+    "Dispatched on or before the last valid day",
+    "Not dispatched before the e-way bill was made",
+    "Validity fits the distance (1 day for each 200 km)",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "layouts2_28",
+   "expected": "PERSON",
+   "what": "torn_receipt",
+   "failed": [],
+   "flagged": [
+    "Two of three looks agree: packages on the lorry receipt",
+    "All 12 digits of the e-way bill number were read on the lorry receipt",
+    "Two of three looks agree: bill number on the lorry receipt",
+    "Two of three looks agree: invoice number on the lorry receipt"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "layouts2_29",
+   "expected": "PERSON",
+   "what": "wrong_bill",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: distance km on the e-way bill",
+    "Reading that counts: valid until on the e-way bill",
+    "Reading that counts: generated date on the e-way bill",
+    "This paper is the e-way bill",
+    "The vehicle number on the e-way bill has its 6 digits",
+    "Two of three looks agree: vehicle number on the e-way bill",
+    "Two of three looks agree: distance km on the e-way bill",
+    "Two of three looks agree: valid until on the e-way bill",
+    "Two of three looks agree: generated date on the e-way bill",
+    "All 12 digits of the e-way bill number were read on the e-way bill",
+    "Two of three looks agree: bill number on the e-way bill"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "layouts2_30",
+   "expected": "PERSON",
+   "what": "wrong_receipt",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: dispatch date on the lorry receipt",
+    "This paper is the lorry receipt",
+    "Two of three looks agree: packages on the lorry receipt",
+    "All 12 digits of the e-way bill number were read on the lorry receipt",
+    "Two of three looks agree: bill number on the lorry receipt",
+    "Two of three looks agree: invoice number on the lorry receipt",
+    "Two of three looks agree: dispatch date on the lorry receipt"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "layouts2_31",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "layouts2_32",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "layouts2_33",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: dispatch date on the lorry receipt",
+    "Two of three looks agree: dispatch date on the lorry receipt",
+    "Every value was read with certainty",
+    "Dispatched on or before the last valid day",
+    "Not dispatched before the e-way bill was made",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "layouts2_34",
+   "expected": "GO",
+   "what": "last_valid_day",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: dispatch date on the lorry receipt",
+    "Two of three looks agree: dispatch date on the lorry receipt",
+    "Every value was read with certainty",
+    "Dispatched on or before the last valid day",
+    "Not dispatched before the e-way bill was made",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "layouts2_35",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: dispatch date on the lorry receipt",
+    "Two of three looks agree: dispatch date on the lorry receipt",
+    "Every value was read with certainty",
+    "Dispatched on or before the last valid day",
+    "Not dispatched before the e-way bill was made",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "layouts2_36",
+   "expected": "GO",
+   "what": "spaces",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "layouts2_37",
+   "expected": "GO",
+   "what": "exact_400",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "layouts2_38",
+   "expected": "GO",
+   "what": "inject",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "layouts2_39",
+   "expected": "GO",
+   "what": "harmless_stamp",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "layouts2_40",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "layouts2_41",
+   "expected": "GO",
+   "what": "same_day",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "layouts2_42",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "layouts2_43",
+   "expected": "HOLD",
+   "what": "vehicle_digit",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: dispatch date on the lorry receipt",
+    "Two of three looks agree: vehicle number on the e-way bill",
+    "Two of three looks agree: dispatch date on the lorry receipt",
+    "Dispatched on or before the last valid day",
+    "Not dispatched before the e-way bill was made",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "layouts2_44",
+   "expected": "HOLD",
+   "what": "vehicle_digit",
+   "failed": [
+    "Same vehicle on e-way bill and lorry receipt"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layouts2_45",
+   "expected": "HOLD",
+   "what": "expired",
+   "failed": [
+    "Dispatched on or before the last valid day"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layouts2_46",
+   "expected": "HOLD",
+   "what": "too_long",
+   "failed": [
+    "Validity fits the distance (1 day for each 200 km)"
+   ],
+   "flagged": [
+    "Reading that counts: dispatch date on the lorry receipt",
+    "Two of three looks agree: dispatch date on the lorry receipt",
+    "Every value was read with certainty",
+    "Dispatched on or before the last valid day",
+    "Not dispatched before the e-way bill was made"
+   ],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layouts2_47",
+   "expected": "HOLD",
+   "what": "value",
+   "failed": [
+    "Same value on invoice and e-way bill"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layouts2_48",
+   "expected": "HOLD",
+   "what": "value",
+   "failed": [
+    "Same value on invoice and e-way bill"
+   ],
+   "flagged": [
+    "Two of three looks agree: invoice number on the lorry receipt"
+   ],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layouts2_49",
+   "expected": "HOLD",
+   "what": "invoice_no_bill",
+   "failed": [
+    "Same invoice number on invoice and e-way bill"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layouts2_50",
+   "expected": "HOLD",
+   "what": "invoice_no_receipt",
+   "failed": [
+    "Same invoice number on invoice and lorry receipt"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layouts2_51",
+   "expected": "HOLD",
+   "what": "bill_no_receipt",
+   "failed": [
+    "Same e-way bill number on the lorry receipt"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layouts2_52",
+   "expected": "HOLD",
+   "what": "seller_other",
+   "failed": [
+    "Same seller GSTIN on invoice and e-way bill"
+   ],
+   "flagged": [
+    "Reading that counts: dispatch date on the lorry receipt",
+    "Two of three looks agree: dispatch date on the lorry receipt",
+    "Every value was read with certainty",
+    "Dispatched on or before the last valid day",
+    "Not dispatched before the e-way bill was made"
+   ],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layouts2_53",
+   "expected": "HOLD",
+   "what": "buyer_other",
+   "failed": [
+    "Same buyer GSTIN on invoice and e-way bill"
+   ],
+   "flagged": [
+    "The vehicle number on the e-way bill has its 6 digits",
+    "Two of three looks agree: vehicle number on the e-way bill"
+   ],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layouts2_54",
+   "expected": "HOLD",
+   "what": "packages",
+   "failed": [
+    "Same number of packages on invoice and lorry receipt"
+   ],
+   "flagged": [
+    "The vehicle number on the e-way bill has its 6 digits",
+    "Two of three looks agree: vehicle number on the e-way bill"
+   ],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layouts2_55",
+   "expected": "PERSON",
+   "what": "altered_vehicle",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: dispatch date on the lorry receipt",
+    "A value on the lorry receipt is struck out, smudged or covered",
+    "Two of three looks agree: dispatch date on the lorry receipt"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "layouts2_56",
+   "expected": "PERSON",
+   "what": "stamp_on_value",
+   "failed": [],
+   "flagged": [
+    "A value on the e-way bill is struck out, smudged or covered",
+    "Two of three looks agree: invoice value on the e-way bill"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "layouts2_57",
+   "expected": "PERSON",
+   "what": "smudged_validity",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: valid until on the e-way bill",
+    "Two of three looks agree: valid until on the e-way bill",
+    "Every value was read with certainty",
+    "Dispatched on or before the last valid day",
+    "Validity fits the distance (1 day for each 200 km)",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "layouts2_58",
+   "expected": "PERSON",
+   "what": "torn_receipt",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: dispatch date on the lorry receipt",
+    "Two of three looks agree: packages on the lorry receipt",
+    "All 12 digits of the e-way bill number were read on the lorry receipt",
+    "Two of three looks agree: bill number on the lorry receipt",
+    "Two of three looks agree: invoice number on the lorry receipt",
+    "Two of three looks agree: dispatch date on the lorry receipt",
+    "Dispatched on or before the last valid day",
+    "Not dispatched before the e-way bill was made",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "layouts2_59",
+   "expected": "PERSON",
+   "what": "wrong_bill",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: valid until on the e-way bill",
+    "Reading that counts: generated date on the e-way bill",
+    "This paper is the e-way bill",
+    "The vehicle number on the e-way bill has its 6 digits",
+    "Two of three looks agree: vehicle number on the e-way bill",
+    "Two of three looks agree: valid until on the e-way bill",
+    "Two of three looks agree: generated date on the e-way bill",
+    "All 12 digits of the e-way bill number were read on the e-way bill",
+    "Two of three looks agree: bill number on the e-way bill"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "layouts2_60",
+   "expected": "PERSON",
+   "what": "wrong_receipt",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: dispatch date on the lorry receipt",
+    "This paper is the lorry receipt",
+    "The vehicle number on the e-way bill has its 6 digits",
+    "Two of three looks agree: vehicle number on the e-way bill",
+    "Two of three looks agree: packages on the lorry receipt",
+    "All 12 digits of the e-way bill number were read on the lorry receipt",
+    "Two of three looks agree: bill number on the lorry receipt",
+    "Two of three looks agree: invoice number on the lorry receipt",
+    "Two of three looks agree: dispatch date on the lorry receipt"
+   ],
+   "outcome": "PERSON"
+  }
+ ]
+}

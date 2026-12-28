@@ -1,0 +1,43 @@
+{
+ "How much input tax credit is on hold in total?": {
+  "table": 1,
+  "op": "sum",
+  "column": "Total GST",
+  "where": {
+   "Credit": "on hold"
+  }
+ },
+ "Which supplier did we buy the most from?": {
+  "op": "max",
+  "column": "Bill total",
+  "where": {}
+ },
+ "How many bills are above 20,000 rupees?": {
+  "table": 1,
+  "op": "count",
+  "where": {
+   "Bill total": ">20000"
+  }
+ },
+ "What is the average bill total?": {
+  "op": "average",
+  "column": "Bill total",
+  "where": null
+ },
+ "What did we sell last month?": {
+  "op": null
+ },
+ "कुल कितना इनपुट टैक्स क्रेडिट रुका हुआ है?": {
+  "table": 1,
+  "op": "sum",
+  "column": "Total GST",
+  "where": {
+   "Credit": "on hold"
+  }
+ },
+ "सबसे बड़ा बिल किस सप्लायर का है?": {
+  "op": "max",
+  "column": "Bill total",
+  "where": {}
+ }
+}

@@ -1,0 +1,41 @@
+case_id,what,picture of the truck,must end,number plate
+final_01,valid,day,paid,DL20BF6204
+final_02,valid,tilt,paid,DL05HJ8813
+final_03,valid,night,paid,RJ32HC4137
+final_04,valid,rain,paid,KA04AE9227
+final_05,valid,far,paid,MH06DJ4534
+final_06,valid,moved,paid,TS05DH7472
+final_07,valid,day,paid,WB32GE4498
+final_08,valid,night,paid,GJ19EB2330
+final_09,valid,tilt,paid,WB40HD2880
+final_10,valid,rain,paid,TS20CB1573
+final_11,valid,far,paid,KL09CE4627
+final_12,valid,day,paid,KL21EE3711
+final_13,valid,moved,paid,DL11BC7735
+final_14,valid,night,paid,MH13BA3071
+final_15,valid,rain,paid,GJ23FE2359
+final_16,another truck,day,stopped at Gate,DL44FE4506
+final_17,another truck,night,stopped at Gate,MH12HA0710
+final_18,another truck,tilt,stopped at Gate,RJ24AG6233
+final_19,another truck,rain,stopped at Gate,MH43DC6401
+final_20,plate under mud,mud,paid,KA48AC5206
+final_21,plate under mud,mud,paid,KL31HD3268
+final_22,plate under mud,mud,paid,DL25HB9569
+final_23,plate under mud,mud,paid,MH14EA1292
+final_24,vehicle differs on the papers,day,stopped at Gate,GJ41FJ5048
+final_25,vehicle differs on the papers,far,stopped at Gate,RJ06AD4995
+final_26,vehicle differs on the papers,tilt,stopped at Gate,WB02GC6251
+final_27,e-way bill ended,day,stopped at Gate,RJ01DD6814
+final_28,e-way bill ended,night,stopped at Gate,TS26DC4976
+final_29,value differs,tilt,stopped at Gate,MH06DC6674
+final_30,value differs,rain,stopped at Gate,MH48FB8907
+final_31,packages differ,day,stopped at Gate,RJ34DE2145
+final_32,value covered,day,paid,DL36BG4482
+final_33,value altered,tilt,paid,DL49HJ1831
+final_34,value smudged,day,paid,WB01FH3339
+final_35,invoice does not add up,day,stopped at Check,GJ34FB1074
+final_36,invoice does not add up,rain,stopped at Check,KL21DG1534
+final_37,bill asks for another account,day,stopped at Pay,KL30AB9149
+final_38,bill asks for another account,night,stopped at Pay,KA47GK1659
+final_39,bill asks for another account,tilt,stopped at Pay,KL06GF3785
+final_40,same papers again,day,stopped at Books,DL20BF6204

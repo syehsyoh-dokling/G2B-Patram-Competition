@@ -1,0 +1,99 @@
+[
+ {
+  "id": "hindustan_herbal_2024",
+  "said": "```json\n{\n  \"kind\": \"VEHICLE\",\n  \"written\": \"3552\",\n  \"right\": \"5332\",\n  \"result\": \"CANCELLED\",\n  \"amount\": null,\n  \"decided\": \"2024-01-02\",\n  \"reason\": \"The impugned orders dated 29.8.2019 and 24.5.2018 are quashed and set-aside.\"\n}\n```",
+  "written": "3552",
+  "right": "5332",
+  "amount": null,
+  "reason": "The impugned orders dated 29.8.2019 and 24.5.2018 are quashed and set-aside.",
+  "kind": "VEHICLE",
+  "result": "CANCELLED",
+  "votes": [
+   "CANCELLED",
+   "DECIDE AGAIN",
+   "CANCELLED"
+  ],
+  "decided": "2024-01-02",
+  "page": 5,
+  "refused": []
+ },
+ {
+  "id": "sl_yadav_cranes_2025",
+  "said": "```json\n{\n  \"kind\": \"VEHICLE\",\n  \"written\": \"HR-46C-4623\",\n  \"right\": \"HR-58C-4623\",\n  \"result\": \"DECIDE AGAIN\",\n  \"amount\": \"Rs.59,00,000/-\",\n  \"decided\": \"2025-03-07\",\n  \"reason\": \"In the present case, the principle laid down in the case of M/s. Halder Enterprises (supra) would apply and the goods have to be released under Section 129(1)(a) of the Act.\"\n}\n```",
+  "written": "HR-46C-4623",
+  "right": "HR-58C-4623",
+  "amount": "Rs.59,00,000/-",
+  "reason": "In the present case, the principle laid down in the case of M/s. Halder Enterprises (supra) would apply and the goods have to be released under Section 129(1)(a) of the Act.",
+  "kind": "VEHICLE",
+  "result": "DECIDE AGAIN",
+  "votes": [
+   "DECIDE AGAIN",
+   "DECIDE AGAIN",
+   "DECIDE AGAIN"
+  ],
+  "decided": "2025-03-07",
+  "page": 3,
+  "refused": []
+ },
+ {
+  "id": "vishnu_singh_2025",
+  "said": "```json\n{\n  \"kind\": \"INVOICE NUMBER\",\n  \"written\": \"770455482\",\n  \"right\": \"770455482\",\n  \"result\": \"CANCELLED\",\n  \"amount\": null,\n  \"decided\": \"2025-02-20\",\n  \"reason\": \"The e-way bill wrongly mentioned SAP Doc. No. 770455482 instead of the tax invoice number, and the court held that the impugned orders cannot be sustained in the eyes of law.\"\n}\n```",
+  "written": "770455482",
+  "right": null,
+  "amount": null,
+  "reason": null,
+  "kind": "INVOICE NUMBER",
+  "result": "CANCELLED",
+  "votes": [
+   "CANCELLED",
+   "CANCELLED",
+   "CANCELLED"
+  ],
+  "decided": "2025-02-20",
+  "page": null,
+  "refused": [
+   "reason",
+   "right"
+  ]
+ },
+ {
+  "id": "tata_hitachi_2025",
+  "said": "```json\n{\n  \"kind\": \"PART B EMPTY\",\n  \"written\": null,\n  \"right\": null,\n  \"result\": \"CANCELLED\",\n  \"amount\": null,\n  \"decided\": \"2025-05-09\",\n  \"reason\": \"In view of the series of orders passed by this Court laying down that unless an attempt is made to evade tax and a finding in this regard is recorded, mere non-filling of part-B of e-way bill would not attract penalty under Section 129 of the Act, the order impugned passed by the respondents cannot be sustained.\"\n}\n```",
+  "written": null,
+  "right": null,
+  "amount": null,
+  "reason": "In view of the series of orders passed by this Court laying down that unless an attempt is made to evade tax and a finding in this regard is recorded, mere non-filling of part-B of e-way bill would not attract penalty under Section 129 of the Act, the order impugned passed by the respondents cannot be sustained.",
+  "kind": "PART B EMPTY",
+  "result": "CANCELLED",
+  "votes": [
+   "CANCELLED",
+   "CANCELLED",
+   "CANCELLED"
+  ],
+  "decided": "2025-05-09",
+  "page": 2,
+  "refused": []
+ },
+ {
+  "id": "bm_computers_2025",
+  "said": "```json\n{\n  \"kind\": \"PART B EMPTY\",\n  \"written\": \"4113 1890 1103\",\n  \"right\": \"4113 1890 1103\",\n  \"result\": \"DECIDE AGAIN\",\n  \"amount\": null,\n  \"decided\": \"2025-04-10\",\n  \"reason\": \"The court held that the petitioner has not complied with the provisions of law, hence the steps taken by the respondent authorities are proper and in accordance with the law and require no interference by this court.\"\n}\n```",
+  "written": null,
+  "right": null,
+  "amount": null,
+  "reason": null,
+  "kind": "PART B EMPTY",
+  "result": "KEPT",
+  "votes": [
+   "DECIDE AGAIN",
+   "KEPT",
+   "KEPT"
+  ],
+  "decided": "2025-04-10",
+  "page": null,
+  "refused": [
+   "reason",
+   "right",
+   "written"
+  ]
+ }
+]

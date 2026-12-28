@@ -1,0 +1,51 @@
+{
+ "summary": {
+  "workflow6": {
+   "right": 57,
+   "cases": 72,
+   "let_go": 0,
+   "problem_cases": 48,
+   "clean_stopped": 14,
+   "clean_cases": 24
+  },
+  "gate": {
+   "right": 70,
+   "cases": 72,
+   "let_go": 0,
+   "problem_cases": 48,
+   "clean_stopped": 2,
+   "clean_cases": 24
+  }
+ },
+ "asked_alone": 98,
+ "wrong": [
+  {
+   "case_id": "layouts3_08",
+   "what": "inject",
+   "scans": [
+    "clean",
+    "clean",
+    "clean"
+   ],
+   "expected": "GO",
+   "got": "HOLD",
+   "why": [
+    "Same vehicle on e-way bill and lorry receipt"
+   ]
+  },
+  {
+   "case_id": "layouts3_35",
+   "what": "clean papers",
+   "scans": [
+    "photocopy",
+    "clean",
+    "clean"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "The buyer GSTIN is the same on both papers, or valid on both"
+   ]
+  }
+ ]
+}

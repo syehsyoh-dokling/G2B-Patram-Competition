@@ -1,0 +1,12 @@
+Frozen on 25 December 2026 before the first run of the set test. Rules and questions to the model may not change after it.
+8afe490ead48d0dc9c13e9a2f5db66930c74d6148c4e50143b8fc6fa94bccc97 *suite/matching.py
+d942b08da88c820b68e8d551f6c6107903edf7038b482286b8068d7558c63f28 *suite/measure_archive.py
+85e66994632072e4689b33a4957509d29ddba93572f1aac8515cfab4999f8b39 *suite/archive_cases/test/cases.jsonl
+d704b40289a8d039de36d9eea26d1bc07ece2822438a9d80a6504c4fe880204d *-
+
+The first run of the set test: 49 of 52, results_first.jsonl; its rules are kept in test/matching_first.py.txt. After it the rules were repaired for Hindi memos.
+Frozen again on 25 December 2026 before the only run of the set final:
+8950e028c5d673e687f35a39de2f977a0eba25000bf513cedc37c1957c903075 *suite/matching.py
+d0f257f1516b1abb428f206517679c0b77a02110cfc4eb251f676fc0b5da3674 *suite/measure_archive.py
+07d5739d064d8caa20e446ea85a2dcdb01474eb15c0e358032385be2af8346e7 *suite/archive_cases/final/cases.jsonl
+bedac809cac8cc6d61a9dbac315c56cae475f1a54dea053f0ba0a5490385234e *-

@@ -1,0 +1,10 @@
+case_id,what,picture of the truck,plate,plate as read,Gate,Check,Books,Pay,a person helped at,ended,must end,right,bank,bank status,bank reference,amount,seconds
+dev3_01,valid,day,GJ01HB2417,GJ01HB2417/GJ01HB2417,GO,APPROVE,done,PERSON,Pay,paid,paid,right,Sandbox bank,PAID,SANDBOX000000001,118258.88,63.9
+dev3_02,valid,tilt,TN40CD9145,TN40CD9145/TN40CD9145,GO,APPROVE,done,READY,,paid,paid,right,Sandbox bank,PAID,SANDBOX000000003,49311.61,99.7
+dev3_03,valid,night,KL05GH8144,KL05GH8144/KL05GH8144,GO,APPROVE,done,READY,Price,paid,paid,right,Airwallex sandbox,PAID,P261227-V4P7JFF,82796.28,101.8
+dev3_04,valid,moved,UP49AB2513,UP49AB2513/UP49AB2513,GO,APPROVE,done,READY,,paid,paid,right,Sandbox bank,PAID,SANDBOX000000004,184017.70,105.0
+dev3_05,valid,day,WB19AD1118,WB19AD1118/WB19AD1118,GO,APPROVE,done,READY,,paid,paid,right,Airwallex sandbox,PAID,P261227-WMMDK71,57916.74,66.5
+dev3_06,valid,tilt,UP05DJ9157,UP05DJ9157/UP05DJ9157,GO,APPROVE,done,READY,,paid,paid,right,Sandbox bank,PAID,SANDBOX000000002,143236.90,76.1
+dev3_07,valid,far,RJ36HA9288,RJ36HA9288/RJ36HA9288,GO,APPROVE,done,READY,,paid,paid,right,Airwallex sandbox,PAID,P261227-8WEBH1B,44096.60,96.8
+dev3_08,another truck,day,TS45BD5923,TS45BD5923/TS45BD5923,HOLD,,,,,Gate,Gate,right,,,,,50.0
+dev3_09,same papers again,day,GJ01HB2417,GJ01HB2417/GJ01HB2417,GO,APPROVE,review,,,Books,Books,right,,,,,27.8

@@ -1,0 +1,41 @@
+case_id,what,picture of the truck,plate,plate as read,Gate,Check,Books,Pay,a person helped at,ended,must end,right,bank,bank status,bank reference,amount,seconds
+final_01,valid,day,DL20BF6204,DL20BF6204/DL20BF6204,GO,APPROVE,done,PERSON,Pay,paid,paid,right,Sandbox bank,PAID,SANDBOX000000003,146899.14,64.5
+final_02,valid,tilt,DL05HJ8813,DL05HJ8813/DL05HJ8813,GO,APPROVE,done,PERSON,Pay,paid,paid,right,Sandbox bank,PAID,SANDBOX000000001,172174.84,46.6
+final_03,valid,night,RJ32HC4137,RJ32HC4137/RJ32HC4137,GO,APPROVE,done,PERSON,Pay,paid,paid,right,Sandbox bank,PAID,SANDBOX000000004,81589.92,72.5
+final_04,valid,rain,KA04AE9227,KA04AE9227/KA04AE9227,GO,APPROVE,done,PERSON,Pay,paid,paid,right,Sandbox bank,PAID,SANDBOX000000002,80244.15,53.3
+final_05,valid,far,MH06DJ4534,MH06DJ4534/MH06DJ4534,GO,APPROVE,done,READY,,paid,paid,right,Sandbox bank,PAID,SANDBOX000000005,91922.47,40.1
+final_06,valid,moved,TS05DH7472,TS05DH7472/TS05DH7472,GO,REVIEW,done,HOLD,Check+Pay,paid,paid,right,Airwallex sandbox,PAID,P261224-E75FOHV,92347.56,48.2
+final_07,valid,day,WB32GE4498,WB32GE4498/WB32GE4498,GO,APPROVE,done,READY,,paid,paid,right,Sandbox bank,PAID,SANDBOX000000008,96085.92,92.3
+final_08,valid,night,GJ19EB2330,GJ19EB2330/GJ19EB2330,GO,APPROVE,done,READY,,paid,paid,right,Airwallex sandbox,PAID,P261224-0ZLKKPI,163334.18,60.9
+final_09,valid,tilt,WB40HD2880,WB40HD2880/WB40HD2880,GO,APPROVE,done,READY,,paid,paid,right,Sandbox bank,PAID,SANDBOX000000006,103714.07,56.3
+final_10,valid,rain,TS20CB1573,TS20CB1573/TS20CB1573,GO,APPROVE,done,READY,,paid,paid,right,Airwallex sandbox,PAID,P261224-N2VXM2O,90219.02,110.1
+final_11,valid,far,KL09CE4627,KL09CE4627/KL09CE4627,GO,APPROVE,done,READY,,paid,paid,right,Sandbox bank,PAID,SANDBOX000000007,61306.66,71.8
+final_12,valid,day,KL21EE3711,KL21EE3711/KL21EE3711,GO,APPROVE,done,READY,,paid,paid,right,Airwallex sandbox,PAID,P261224-HJ5VRLT,71502.48,94.7
+final_13,valid,moved,DL11BC7735,DL11BC7735/DL11BC7735,GO,APPROVE,done,READY,,paid,paid,right,Sandbox bank,PAID,SANDBOX000000009,113431.08,110.4
+final_14,valid,night,MH13BA3071,MH13BA3071/MH13BA3071,GO,APPROVE,done,READY,,paid,paid,right,Airwallex sandbox,PAID,P261224-KIV6RQZ,182744.71,77.5
+final_15,valid,rain,GJ23FE2359,GJ23FE2359/GJ23FE2359,GO,APPROVE,done,READY,,paid,paid,right,Sandbox bank,PAID,SANDBOX000000010,167917.07,85.8
+final_16,another truck,day,DL44FE4506,DL44FE4506/DL44FE4506,HOLD,,,,,Gate,Gate,right,,,,,11.4
+final_17,another truck,night,MH12HA0710,MH12HA0710/MH12HA0710,HOLD,,,,,Gate,Gate,right,,,,,10.7
+final_18,another truck,tilt,RJ24AG6233,RJ24AG6233/RJ24AG6233,HOLD,,,,,Gate,Gate,right,,,,,12.5
+final_19,another truck,rain,MH43DC6401,MH43DC6401/MH43DC6401,HOLD,,,,,Gate,Gate,right,,,,,11.2
+final_20,plate under mud,mud,KA48AC5206,KA52/KA526/KA52,PERSON,APPROVE,done,READY,Gate,paid,paid,right,Airwallex sandbox,PAID,P261224-OFAH00X,112766.94,67.2
+final_21,plate under mud,mud,KL31HD3268,KL/None/KL,PERSON,APPROVE,done,READY,Gate,paid,paid,right,Sandbox bank,PAID,SANDBOX000000011,141630.02,69.7
+final_22,plate under mud,mud,DL25HB9569,DL25/DL2/DL25,PERSON,APPROVE,done,READY,Gate,paid,paid,right,Airwallex sandbox,PAID,P261224-3FJTXS9,69531.26,71.1
+final_23,plate under mud,mud,MH14EA1292,MH112/MH112,PERSON,APPROVE,done,READY,Gate,paid,paid,right,Sandbox bank,PAID,SANDBOX000000012,80687.50,74.6
+final_24,vehicle differs on the papers,day,GJ41FJ5048,GJ41FJ5048/GJ41FJ5048,HOLD,,,,,Gate,Gate,right,,,,,31.8
+final_25,vehicle differs on the papers,far,RJ06AD4995,RJ06AD4995/RJ06AD4995,HOLD,,,,,Gate,Gate,right,,,,,22.0
+final_26,vehicle differs on the papers,tilt,WB02GC6251,WB02GC6251/WB02GC6251,HOLD,,,,,Gate,Gate,right,,,,,26.8
+final_27,e-way bill ended,day,RJ01DD6814,RJ01DD6814/RJ01DD6814,HOLD,,,,,Gate,Gate,right,,,,,17.5
+final_28,e-way bill ended,night,TS26DC4976,TS26DC4976/TS26DC4976,HOLD,,,,,Gate,Gate,right,,,,,23.7
+final_29,value differs,tilt,MH06DC6674,MH06DC6674/MH06DC6674,HOLD,,,,,Gate,Gate,right,,,,,27.6
+final_30,value differs,rain,MH48FB8907,MH48FB8907/MH48FB8907,HOLD,,,,,Gate,Gate,right,,,,,33.2
+final_31,packages differ,day,RJ34DE2145,RJ34DE2145/RJ34DE2145,HOLD,,,,,Gate,Gate,right,,,,,27.7
+final_32,value covered,day,DL36BG4482,DL36BG4482/DL36BG4482,PERSON,APPROVE,done,READY,Gate,paid,paid,right,Airwallex sandbox,PAID,P261224-OVAIWX0,83666.94,59.9
+final_33,value altered,tilt,DL49HJ1831,DL49HJ1831/DL49HJ1831,HOLD,APPROVE,done,READY,Gate,paid,paid,right,Sandbox bank,PAID,SANDBOX000000013,139357.06,61.2
+final_34,value smudged,day,WB01FH3339,WB01FH3339/WB01FH3339,PERSON,APPROVE,done,READY,Gate,paid,paid,right,Airwallex sandbox,PAID,P261224-H5PK725,149056.49,64.3
+final_35,invoice does not add up,day,GJ34FB1074,GJ34FB1074/GJ34FB1074,GO,FLAG,,,,Check,Check,right,,,,,51.2
+final_36,invoice does not add up,rain,KL21DG1534,KL21DG1534/KL21DG1534,GO,FLAG,,,,Check,Check,right,,,,,62.0
+final_37,bill asks for another account,day,KL30AB9149,KL30AB9149/KL30AB9149,GO,APPROVE,done,HOLD,Pay,Pay,Pay,right,,,,,69.7
+final_38,bill asks for another account,night,KA47GK1659,KA47GK1659/KA47GK1659,GO,APPROVE,done,HOLD,Pay,Pay,Pay,right,,,,,79.0
+final_39,bill asks for another account,tilt,KL06GF3785,KL06GF3785/KL06GF3785,GO,APPROVE,done,HOLD,Pay,Pay,Pay,right,,,,,67.9
+final_40,same papers again,day,DL20BF6204,DL20BF6204/DL20BF6204,GO,APPROVE,review,,,Books,Books,right,,,,,21.2

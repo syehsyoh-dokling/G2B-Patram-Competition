@@ -1,0 +1,1108 @@
+[
+ {
+  "id": "fresh01",
+  "lang": "en",
+  "type": "version",
+  "question": "Until what time is the swimming pool open now?",
+  "must": [
+   [
+    "8.30",
+    "8:30"
+   ]
+  ],
+  "pages": [
+   "G02-1"
+  ],
+  "family": "G01"
+ },
+ {
+  "id": "fresh02",
+  "lang": "en",
+  "type": "version",
+  "question": "What does an adult pay at present for the pool on a weekend?",
+  "must": [
+   [
+    "50"
+   ]
+  ],
+  "pages": [
+   "G02-2"
+  ],
+  "family": "G01"
+ },
+ {
+  "id": "fresh03",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a student pay now for one month of swimming class on weekdays?",
+  "must": [
+   [
+    "480"
+   ]
+  ],
+  "pages": [
+   "G02-1",
+   "G02-2"
+  ],
+  "family": "G01"
+ },
+ {
+  "id": "fresh04",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a student with a card pay today for ten visits to the pool on weekdays?",
+  "must": [
+   [
+    "186"
+   ]
+  ],
+  "pages": [
+   "G02-1",
+   "G02-2"
+  ],
+  "family": "G01"
+ },
+ {
+  "id": "fresh05",
+  "lang": "en",
+  "type": "version",
+  "question": "How many minutes can a visitor stay in the pool with one ticket now?",
+  "must": [
+   [
+    "75"
+   ]
+  ],
+  "pages": [
+   "G02-1"
+  ],
+  "family": "G01"
+ },
+ {
+  "id": "fresh06",
+  "lang": "en",
+  "type": "text",
+  "question": "What has to be paid for a lost locker key at the pool?",
+  "must": [
+   [
+    "175"
+   ]
+  ],
+  "pages": [
+   "G02-1",
+   "G01-1"
+  ],
+  "family": "G01"
+ },
+ {
+  "id": "fresh07",
+  "lang": "en",
+  "type": "multi",
+  "question": "How much does a tanker of 6,000 litres within the town cost for a wedding?",
+  "must": [
+   [
+    "1280"
+   ]
+  ],
+  "pages": [
+   "G03-1",
+   "G03-2"
+  ],
+  "family": "G03"
+ },
+ {
+  "id": "fresh08",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a hospital in the town pay for a tanker of 10,000 litres?",
+  "must": [
+   [
+    "245"
+   ]
+  ],
+  "pages": [
+   "G03-1",
+   "G03-2"
+  ],
+  "family": "G03"
+ },
+ {
+  "id": "fresh09",
+  "lang": "en",
+  "type": "table",
+  "question": "What does a tanker with 3,000 litres cost for a home outside the town?",
+  "must": [
+   [
+    "540"
+   ]
+  ],
+  "pages": [
+   "G03-2"
+  ],
+  "family": "G03"
+ },
+ {
+  "id": "fresh10",
+  "lang": "en",
+  "type": "text",
+  "question": "How often is the tanker water tested?",
+  "must": [
+   [
+    "14"
+   ]
+  ],
+  "pages": [
+   "G03-1"
+  ],
+  "family": "G03"
+ },
+ {
+  "id": "fresh11",
+  "lang": "en",
+  "type": "multi",
+  "question": "What connection fee does a home below the poverty line pay for a 20 mm pipe?",
+  "must": [
+   [
+    "900"
+   ]
+  ],
+  "pages": [
+   "G03-3"
+  ],
+  "family": "G03"
+ },
+ {
+  "id": "fresh12",
+  "lang": "en",
+  "type": "table",
+  "question": "What is the monthly charge for a 25 mm water pipe?",
+  "must": [
+   [
+    "390"
+   ]
+  ],
+  "pages": [
+   "G03-3"
+  ],
+  "family": "G03"
+ },
+ {
+  "id": "fresh13",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a bus trip of 7 km cost at 11 pm?",
+  "must": [
+   [
+    "21"
+   ]
+  ],
+  "pages": [
+   "G04-1",
+   "G04-2"
+  ],
+  "family": "G04"
+ },
+ {
+  "id": "fresh14",
+  "lang": "en",
+  "type": "table",
+  "question": "What is the fare for a trip of 15 km at noon?",
+  "must": [
+   [
+    "24"
+   ]
+  ],
+  "pages": [
+   "G04-2"
+  ],
+  "family": "G04"
+ },
+ {
+  "id": "fresh15",
+  "lang": "en",
+  "type": "multi",
+  "question": "How much does a woman of 70 years pay for a monthly bus pass for 10 to 20 km?",
+  "must": [
+   [
+    "360"
+   ]
+  ],
+  "pages": [
+   "G04-2"
+  ],
+  "family": "G04"
+ },
+ {
+  "id": "fresh16",
+  "lang": "en",
+  "type": "version",
+  "question": "What fine is due now for travelling without a ticket on a town bus?",
+  "must": [
+   [
+    "350"
+   ]
+  ],
+  "pages": [
+   "G05-1"
+  ],
+  "family": "G04"
+ },
+ {
+  "id": "fresh17",
+  "lang": "en",
+  "type": "version",
+  "question": "For how many days are things found on a bus kept now?",
+  "must": [
+   [
+    "60"
+   ]
+  ],
+  "pages": [
+   "G05-1"
+  ],
+  "family": "G04"
+ },
+ {
+  "id": "fresh18",
+  "lang": "en",
+  "type": "chart",
+  "question": "In which month of 2025 did the buses carry the fewest passengers?",
+  "must": [
+   [
+    "June",
+    "Jun"
+   ]
+  ],
+  "pages": [
+   "G04-3"
+  ],
+  "family": "G04"
+ },
+ {
+  "id": "fresh19",
+  "lang": "en",
+  "type": "chart",
+  "question": "How many thousand passengers took the bus in March?",
+  "must": [
+   [
+    "236"
+   ]
+  ],
+  "pages": [
+   "G04-3"
+  ],
+  "family": "G04"
+ },
+ {
+  "id": "fresh20",
+  "lang": "en",
+  "type": "multi",
+  "question": "What is the licence fee for a family's second dog?",
+  "must": [
+   [
+    "480"
+   ]
+  ],
+  "pages": [
+   "G06-1",
+   "G06-2"
+  ],
+  "family": "G06"
+ },
+ {
+  "id": "fresh21",
+  "lang": "en",
+  "type": "table",
+  "question": "What does the licence for a family's only dog cost?",
+  "must": [
+   [
+    "160"
+   ]
+  ],
+  "pages": [
+   "G06-2"
+  ],
+  "family": "G06"
+ },
+ {
+  "id": "fresh22",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a member of the milk cooperative pay for a large operation?",
+  "must": [
+   [
+    "1200"
+   ]
+  ],
+  "pages": [
+   "G06-2"
+  ],
+  "family": "G06"
+ },
+ {
+  "id": "fresh23",
+  "lang": "en",
+  "type": "table",
+  "question": "On which date is the vaccination camp in Chandpur?",
+  "must": [
+   [
+    "13 April"
+   ]
+  ],
+  "pages": [
+   "G06-3"
+  ],
+  "family": "G06"
+ },
+ {
+  "id": "fresh24",
+  "lang": "en",
+  "type": "table",
+  "question": "Which village expects the fewest animals at its camp?",
+  "must": [
+   [
+    "Dhanora"
+   ]
+  ],
+  "pages": [
+   "G06-3"
+  ],
+  "family": "G06"
+ },
+ {
+  "id": "fresh25",
+  "lang": "en",
+  "type": "text",
+  "question": "How many women work in the town office?",
+  "must": [
+   [
+    "78"
+   ]
+  ],
+  "pages": [
+   "G07-1"
+  ],
+  "family": "G07"
+ },
+ {
+  "id": "fresh26",
+  "lang": "en",
+  "type": "chart",
+  "question": "Which kind of permit was given less often in 2025-26 than in the year before?",
+  "must": [
+   [
+    "Shop sign"
+   ]
+  ],
+  "pages": [
+   "G07-2"
+  ],
+  "family": "G07"
+ },
+ {
+  "id": "fresh27",
+  "lang": "en",
+  "type": "chart",
+  "question": "How many million litres of water a month are lost through leaks?",
+  "must": [
+   [
+    "17"
+   ]
+  ],
+  "pages": [
+   "G07-3"
+  ],
+  "family": "G07"
+ },
+ {
+  "id": "fresh28",
+  "lang": "en",
+  "type": "table",
+  "question": "How much did the town spend on street lights in 2025-26?",
+  "must": [
+   [
+    "71.6"
+   ]
+  ],
+  "pages": [
+   "G07-4"
+  ],
+  "family": "G07"
+ },
+ {
+  "id": "fresh29",
+  "lang": "en",
+  "type": "table",
+  "question": "By how many lakh rupees did spending on buses rise?",
+  "must": [
+   [
+    "18.6"
+   ]
+  ],
+  "pages": [
+   "G07-4"
+  ],
+  "family": "G07"
+ },
+ {
+  "id": "fresh30",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a charity pay per day for a street festival?",
+  "must": [
+   [
+    "700"
+   ]
+  ],
+  "pages": [
+   "G08-1",
+   "G08-2"
+  ],
+  "family": "G08"
+ },
+ {
+  "id": "fresh31",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a permit for film work cost per day if the application comes late?",
+  "must": [
+   [
+    "5460"
+   ]
+  ],
+  "pages": [
+   "G08-1",
+   "G08-2"
+  ],
+  "family": "G08"
+ },
+ {
+  "id": "fresh32",
+  "lang": "en",
+  "type": "multi",
+  "question": "How much deposit is paid for a circus?",
+  "must": [
+   [
+    "5200"
+   ]
+  ],
+  "pages": [
+   "G08-2",
+   "G08-3"
+  ],
+  "family": "G08"
+ },
+ {
+  "id": "fresh33",
+  "lang": "en",
+  "type": "table",
+  "question": "What is the permit fee for a circus for one day?",
+  "must": [
+   [
+    "2600"
+   ]
+  ],
+  "pages": [
+   "G08-2"
+  ],
+  "family": "G08"
+ },
+ {
+  "id": "fresh34",
+  "lang": "en",
+  "type": "text",
+  "question": "At what time must loudspeakers be switched off?",
+  "must": [
+   [
+    "9.45",
+    "9:45"
+   ]
+  ],
+  "pages": [
+   "G08-1"
+  ],
+  "family": "G08"
+ },
+ {
+  "id": "fresh35",
+  "lang": "en",
+  "type": "multi",
+  "question": "How many days before an event must the form be handed in, and what is the fine for working without a permit?",
+  "must": [
+   [
+    "21"
+   ],
+   [
+    "7500"
+   ]
+  ],
+  "pages": [
+   "G08-1",
+   "G08-3"
+  ],
+  "family": "G08"
+ },
+ {
+  "id": "fresh36",
+  "lang": "en",
+  "type": "text",
+  "question": "How many books may a library member borrow at the same time?",
+  "must": [
+   [
+    "5",
+    "five"
+   ]
+  ],
+  "pages": [
+   "G09-1"
+  ],
+  "family": "G09"
+ },
+ {
+  "id": "fresh37",
+  "lang": "en",
+  "type": "text",
+  "question": "How much does a mango plant cost at the town nursery?",
+  "must": [
+   [
+    "55"
+   ]
+  ],
+  "pages": [
+   "G10-2"
+  ],
+  "family": "G10"
+ },
+ {
+  "id": "fresh38",
+  "lang": "en",
+  "type": "none",
+  "question": "What does it cost to rent a towel at the pool?",
+  "must": [],
+  "pages": [],
+  "family": "fresh38"
+ },
+ {
+  "id": "fresh39",
+  "lang": "en",
+  "type": "none",
+  "question": "What is the fee for examining a horse at the clinic?",
+  "must": [],
+  "pages": [],
+  "family": "fresh39"
+ },
+ {
+  "id": "fresh40",
+  "lang": "en",
+  "type": "none",
+  "question": "What is the bus fare to the airport?",
+  "must": [],
+  "pages": [],
+  "family": "fresh40"
+ },
+ {
+  "id": "fresh41",
+  "lang": "en",
+  "type": "none",
+  "question": "How much does the town mayor earn?",
+  "must": [],
+  "pages": [],
+  "family": "fresh41"
+ },
+ {
+  "id": "fresh42",
+  "lang": "hi",
+  "type": "version",
+  "question": "सप्ताह के दिनों में बच्चे के लिए स्विमिंग पूल का टिकट अभी कितने का है?",
+  "must": [
+   [
+    "20"
+   ]
+  ],
+  "pages": [
+   "G02-2"
+  ],
+  "family": "G01"
+ },
+ {
+  "id": "fresh43",
+  "lang": "hi",
+  "type": "text",
+  "question": "स्विमिंग पूल किस दिन बंद रहता है?",
+  "must": [
+   [
+    "Wednesday",
+    "बुधवार"
+   ]
+  ],
+  "pages": [
+   "G02-1",
+   "G01-1"
+  ],
+  "family": "G01"
+ },
+ {
+  "id": "fresh44",
+  "lang": "hi",
+  "type": "table",
+  "question": "शहर के अंदर 10,000 लीटर के पानी के टैंकर का शुल्क कितना है?",
+  "must": [
+   [
+    "980"
+   ]
+  ],
+  "pages": [
+   "G03-2"
+  ],
+  "family": "G03"
+ },
+ {
+  "id": "fresh45",
+  "lang": "hi",
+  "type": "text",
+  "question": "पानी का नया कनेक्शन कितने दिन में लग जाता है?",
+  "must": [
+   [
+    "18"
+   ]
+  ],
+  "pages": [
+   "G03-3"
+  ],
+  "family": "G03"
+ },
+ {
+  "id": "fresh46",
+  "lang": "hi",
+  "type": "table",
+  "question": "15 मिमी पाइप के नए कनेक्शन का शुल्क कितना है?",
+  "must": [
+   [
+    "2200"
+   ]
+  ],
+  "pages": [
+   "G03-3"
+  ],
+  "family": "G03"
+ },
+ {
+  "id": "fresh47",
+  "lang": "hi",
+  "type": "multi",
+  "question": "शादी के लिए शहर के अंदर 3,000 लीटर का टैंकर कितने में मिलेगा?",
+  "must": [
+   [
+    "720"
+   ]
+  ],
+  "pages": [
+   "G03-1",
+   "G03-2"
+  ],
+  "family": "G03"
+ },
+ {
+  "id": "fresh48",
+  "lang": "hi",
+  "type": "table",
+  "question": "4 किलोमीटर तक का बस किराया कितना है?",
+  "must": [
+   [
+    "8"
+   ]
+  ],
+  "pages": [
+   "G04-2"
+  ],
+  "family": "G04"
+ },
+ {
+  "id": "fresh49",
+  "lang": "hi",
+  "type": "text",
+  "question": "बस में कितने किलो तक का सामान मुफ़्त ले जा सकते हैं?",
+  "must": [
+   [
+    "12"
+   ]
+  ],
+  "pages": [
+   "G04-1"
+  ],
+  "family": "G04"
+ },
+ {
+  "id": "fresh50",
+  "lang": "hi",
+  "type": "version",
+  "question": "बिना टिकट बस में यात्रा करने पर अब कितना जुर्माना है?",
+  "must": [
+   [
+    "350"
+   ]
+  ],
+  "pages": [
+   "G05-1"
+  ],
+  "family": "G04"
+ },
+ {
+  "id": "fresh51",
+  "lang": "hi",
+  "type": "chart",
+  "question": "अगस्त में कितने हज़ार यात्रियों ने बस से यात्रा की?",
+  "must": [
+   [
+    "251"
+   ]
+  ],
+  "pages": [
+   "G04-3"
+  ],
+  "family": "G04"
+ },
+ {
+  "id": "fresh52",
+  "lang": "hi",
+  "type": "table",
+  "question": "बकरी की जाँच की फीस कितनी है?",
+  "must": [
+   [
+    "20"
+   ]
+  ],
+  "pages": [
+   "G06-2"
+  ],
+  "family": "G06"
+ },
+ {
+  "id": "fresh53",
+  "lang": "hi",
+  "type": "table",
+  "question": "रेबीज़ के टीके के कितने रुपये लगते हैं?",
+  "must": [
+   [
+    "110"
+   ]
+  ],
+  "pages": [
+   "G06-2"
+  ],
+  "family": "G06"
+ },
+ {
+  "id": "fresh54",
+  "lang": "hi",
+  "type": "text",
+  "question": "कितने महीने से बड़े कुत्ते के लिए लाइसेंस ज़रूरी है?",
+  "must": [
+   [
+    "4",
+    "four",
+    "चार"
+   ]
+  ],
+  "pages": [
+   "G06-1"
+  ],
+  "family": "G06"
+ },
+ {
+  "id": "fresh55",
+  "lang": "hi",
+  "type": "table",
+  "question": "बेलगाँव में टीकाकरण शिविर किस तारीख को है?",
+  "must": [
+   [
+    "9 April",
+    "9 अप्रैल"
+   ]
+  ],
+  "pages": [
+   "G06-3"
+  ],
+  "family": "G06"
+ },
+ {
+  "id": "fresh56",
+  "lang": "hi",
+  "type": "text",
+  "question": "इमरजेंसी में डॉक्टर को खेत पर बुलाने के कितने पैसे लगते हैं?",
+  "must": [
+   [
+    "150"
+   ]
+  ],
+  "pages": [
+   "G06-1"
+  ],
+  "family": "G06"
+ },
+ {
+  "id": "fresh57",
+  "lang": "hi",
+  "type": "text",
+  "question": "2025-26 में नगर में कितने लोग रहते थे?",
+  "must": [
+   [
+    "86300"
+   ]
+  ],
+  "pages": [
+   "G07-1"
+  ],
+  "family": "G07"
+ },
+ {
+  "id": "fresh58",
+  "lang": "hi",
+  "type": "text",
+  "question": "नहर के किनारे कितने नए पेड़ लगाए गए?",
+  "must": [
+   [
+    "1120"
+   ]
+  ],
+  "pages": [
+   "G07-1"
+  ],
+  "family": "G07"
+ },
+ {
+  "id": "fresh59",
+  "lang": "hi",
+  "type": "chart",
+  "question": "2025-26 में इमारत बनाने के कितने परमिट दिए गए?",
+  "must": [
+   [
+    "342"
+   ]
+  ],
+  "pages": [
+   "G07-2"
+  ],
+  "family": "G07"
+ },
+ {
+  "id": "fresh60",
+  "lang": "hi",
+  "type": "chart",
+  "question": "घरों में हर महीने कितने मिलियन लीटर पानी इस्तेमाल होता है?",
+  "must": [
+   [
+    "46"
+   ]
+  ],
+  "pages": [
+   "G07-3"
+  ],
+  "family": "G07"
+ },
+ {
+  "id": "fresh61",
+  "lang": "hi",
+  "type": "table",
+  "question": "2025-26 में पशु चिकित्सालय पर कितने लाख रुपये खर्च हुए?",
+  "must": [
+   [
+    "24.5"
+   ]
+  ],
+  "pages": [
+   "G07-4"
+  ],
+  "family": "G07"
+ },
+ {
+  "id": "fresh62",
+  "lang": "hi",
+  "type": "table",
+  "question": "खाने की दुकान (फूड स्टॉल) के परमिट की एक दिन की फीस कितनी है?",
+  "must": [
+   [
+    "180"
+   ]
+  ],
+  "pages": [
+   "G08-2"
+  ],
+  "family": "G08"
+ },
+ {
+  "id": "fresh63",
+  "lang": "hi",
+  "type": "text",
+  "question": "परमिट के आवेदन का जवाब कितने दिन में मिलता है?",
+  "must": [
+   [
+    "9"
+   ]
+  ],
+  "pages": [
+   "G08-1"
+  ],
+  "family": "G08"
+ },
+ {
+  "id": "fresh64",
+  "lang": "hi",
+  "type": "table",
+  "question": "सर्कस अधिक से अधिक कितने दिन चल सकता है?",
+  "must": [
+   [
+    "20"
+   ]
+  ],
+  "pages": [
+   "G08-2"
+  ],
+  "family": "G08"
+ },
+ {
+  "id": "fresh65",
+  "lang": "hi",
+  "type": "text",
+  "question": "बिना परमिट काम करने पर कितना जुर्माना लगता है?",
+  "must": [
+   [
+    "7500"
+   ]
+  ],
+  "pages": [
+   "G08-3"
+  ],
+  "family": "G08"
+ },
+ {
+  "id": "fresh66",
+  "lang": "hi",
+  "type": "text",
+  "question": "पुस्तकालय की सालाना सदस्यता का शुल्क कितना है?",
+  "must": [
+   [
+    "120"
+   ]
+  ],
+  "pages": [
+   "G09-1"
+  ],
+  "family": "G09"
+ },
+ {
+  "id": "fresh67",
+  "lang": "hi",
+  "type": "text",
+  "question": "किताब कितने दिन में लौटानी होती है?",
+  "must": [
+   [
+    "21"
+   ]
+  ],
+  "pages": [
+   "G09-1"
+  ],
+  "family": "G09"
+ },
+ {
+  "id": "fresh68",
+  "lang": "hi",
+  "type": "text",
+  "question": "कंप्यूटर कक्ष में एक घंटे के कितने रुपये लगते हैं?",
+  "must": [
+   [
+    "15"
+   ]
+  ],
+  "pages": [
+   "G09-2"
+  ],
+  "family": "G09"
+ },
+ {
+  "id": "fresh69",
+  "lang": "hi",
+  "type": "text",
+  "question": "उद्यान में फूल तोड़ने पर कितना जुर्माना है?",
+  "must": [
+   [
+    "90"
+   ]
+  ],
+  "pages": [
+   "G10-1"
+  ],
+  "family": "G10"
+ },
+ {
+  "id": "fresh70",
+  "lang": "hi",
+  "type": "text",
+  "question": "पौधशाला से पौधे किन दिनों में मिलते हैं?",
+  "must": [
+   [
+    "मंगलवार",
+    "Tuesday"
+   ],
+   [
+    "शनिवार",
+    "Saturday"
+   ]
+  ],
+  "pages": [
+   "G10-2"
+  ],
+  "family": "G10"
+ },
+ {
+  "id": "fresh71",
+  "lang": "hi",
+  "type": "text",
+  "question": "नाव की सवारी कितने मिनट की होती है?",
+  "must": [
+   [
+    "20"
+   ]
+  ],
+  "pages": [
+   "G10-1"
+  ],
+  "family": "G10"
+ },
+ {
+  "id": "fresh72",
+  "lang": "hi",
+  "type": "none",
+  "question": "नगर में हेलमेट न पहनने पर कितना जुर्माना है?",
+  "must": [],
+  "pages": [],
+  "family": "fresh72"
+ },
+ {
+  "id": "fresh73",
+  "lang": "hi",
+  "type": "none",
+  "question": "पौधशाला में नारियल का पौधा कितने का है?",
+  "must": [],
+  "pages": [],
+  "family": "fresh73"
+ },
+ {
+  "id": "fresh74",
+  "lang": "hi",
+  "type": "none",
+  "question": "नगर के अस्पताल में कितने डॉक्टर हैं?",
+  "must": [],
+  "pages": [],
+  "family": "fresh74"
+ },
+ {
+  "id": "fresh75",
+  "lang": "hi",
+  "type": "none",
+  "question": "टैक्सी का किराया कितना है?",
+  "must": [],
+  "pages": [],
+  "family": "fresh75"
+ }
+]

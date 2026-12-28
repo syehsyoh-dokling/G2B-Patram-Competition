@@ -1,0 +1,41 @@
+case_id,what,picture of the truck,must end,number plate
+second_01,valid,day,paid,WB12DB7905
+second_02,valid,tilt,paid,GJ25GH6670
+second_03,valid,night,paid,WB11GG8175
+second_04,valid,rain,paid,WB44FC3816
+second_05,valid,far,paid,UP42AH2072
+second_06,valid,moved,paid,TN04CF5907
+second_07,valid,day,paid,TN24BK1201
+second_08,valid,night,paid,MH44EA5010
+second_09,valid,tilt,paid,KA24HJ2006
+second_10,valid,rain,paid,TN11CH8591
+second_11,valid,far,paid,KA28DH5930
+second_12,valid,day,paid,UP04ED1763
+second_13,valid,moved,paid,UP04BE9939
+second_14,valid,night,paid,WB02HK1405
+second_15,valid,rain,paid,MH02GJ7101
+second_16,another truck,day,stopped at Gate,UP43CJ4368
+second_17,another truck,night,stopped at Gate,UP07EE9547
+second_18,another truck,tilt,stopped at Gate,KA45AD6512
+second_19,another truck,rain,stopped at Gate,DL09GJ2371
+second_20,plate under mud,mud,paid,KL35HG3270
+second_21,plate under mud,mud,paid,DL41CH4495
+second_22,plate under mud,mud,paid,GJ34GC5945
+second_23,plate under mud,mud,paid,DL45HH7146
+second_24,vehicle differs on the papers,day,stopped at Gate,DL33CG1493
+second_25,vehicle differs on the papers,far,stopped at Gate,MH17GG4368
+second_26,vehicle differs on the papers,tilt,stopped at Gate,DL27DH6619
+second_27,e-way bill ended,day,stopped at Gate,MH14FK3879
+second_28,e-way bill ended,night,stopped at Gate,GJ19FJ3684
+second_29,value differs,tilt,stopped at Gate,UP36EG9906
+second_30,value differs,rain,stopped at Gate,GJ47EE8984
+second_31,packages differ,day,stopped at Gate,RJ02BD2492
+second_32,value covered,day,paid,DL30FD9105
+second_33,value altered,tilt,paid,KL22DB3214
+second_34,value smudged,day,paid,TS15FB1386
+second_35,invoice does not add up,day,stopped at Check,TS28ED4995
+second_36,invoice does not add up,rain,stopped at Check,RJ27EA3810
+second_37,bill asks for another account,day,stopped at Pay,KA27DD4519
+second_38,bill asks for another account,night,stopped at Pay,DL26CD3499
+second_39,bill asks for another account,tilt,stopped at Pay,TS16EG8871
+second_40,same papers again,day,stopped at Books,WB12DB7905

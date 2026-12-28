@@ -1,0 +1,1925 @@
+[
+ {
+  "id": "dev001",
+  "split": "dev",
+  "type": "text",
+  "lang": "en",
+  "question": "How long is a district library membership card valid?",
+  "must": [
+   [
+    "three years",
+    "3 years"
+   ]
+  ],
+  "pages": [
+   "V03-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "dev002",
+  "split": "dev",
+  "type": "text",
+  "lang": "en",
+  "question": "Within how many days of buying seed must the farmer file the claim?",
+  "must": [
+   [
+    "25"
+   ]
+  ],
+  "pages": [
+   "V05-3"
+  ],
+  "why": ""
+ },
+ {
+  "id": "dev003",
+  "split": "dev",
+  "type": "text",
+  "lang": "en",
+  "question": "What is the minimum schooling needed to join the solar panel fitting course?",
+  "must": [
+   [
+    "class 10",
+    "10th"
+   ]
+  ],
+  "pages": [
+   "V06-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "dev004",
+  "split": "dev",
+  "type": "text",
+  "lang": "en",
+  "question": "What does it cost to replace a lost student bus pass?",
+  "must": [
+   [
+    "60"
+   ]
+  ],
+  "pages": [
+   "V04-3"
+  ],
+  "why": ""
+ },
+ {
+  "id": "dev005",
+  "split": "dev",
+  "type": "table",
+  "lang": "en",
+  "question": "What is the ceiling of seed support per hectare for pigeon pea?",
+  "must": [
+   [
+    "1980"
+   ]
+  ],
+  "pages": [
+   "V05-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "dev006",
+  "split": "dev",
+  "type": "table",
+  "lang": "en",
+  "question": "How many seats does the bakery course have?",
+  "must": [
+   [
+    "30"
+   ]
+  ],
+  "pages": [
+   "V06-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "dev007",
+  "split": "dev",
+  "type": "table",
+  "lang": "en",
+  "question": "What is the charge for scanning a page in the library's digital room?",
+  "must": [
+   [
+    "5"
+   ]
+  ],
+  "pages": [
+   "V03-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "dev008",
+  "split": "dev",
+  "type": "table",
+  "lang": "en",
+  "question": "How much did the district spend on printing bus passes in 2025-26?",
+  "must": [
+   [
+    "2.6"
+   ]
+  ],
+  "pages": [
+   "V04-3"
+  ],
+  "why": ""
+ },
+ {
+  "id": "dev009",
+  "split": "dev",
+  "type": "table",
+  "lang": "en",
+  "question": "What percentage of the price is supported for long duration paddy seed?",
+  "must": [
+   [
+    "40"
+   ]
+  ],
+  "pages": [
+   "V05-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "dev010",
+  "split": "dev",
+  "type": "chart",
+  "lang": "en",
+  "question": "Which depot issued the fewest student bus passes in 2025-26?",
+  "must": [
+   [
+    "Riverside"
+   ]
+  ],
+  "pages": [
+   "V04-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "dev011",
+  "split": "dev",
+  "type": "chart",
+  "lang": "en",
+  "question": "In which month did applications for student bus passes peak?",
+  "must": [
+   [
+    "Jul",
+    "July"
+   ]
+  ],
+  "pages": [
+   "V04-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "dev012",
+  "split": "dev",
+  "type": "chart",
+  "lang": "en",
+  "question": "How many water samples failed the test in the Central zone?",
+  "must": [
+   [
+    "33"
+   ]
+  ],
+  "pages": [
+   "V07-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "dev013",
+  "split": "dev",
+  "type": "multi",
+  "lang": "en",
+  "question": "What is the fee for the tailoring course for a woman applicant?",
+  "must": [
+   [
+    "375"
+   ]
+  ],
+  "pages": [
+   "V06-1",
+   "V06-2"
+  ],
+  "why": "750 / 2"
+ },
+ {
+  "id": "dev014",
+  "split": "dev",
+  "type": "multi",
+  "lang": "en",
+  "question": "By which date must forms for the two-wheeler repair course be handed in, and how long is the course?",
+  "must": [
+   [
+    "12 June 2026"
+   ],
+   [
+    "12 weeks"
+   ]
+  ],
+  "pages": [
+   "V06-2",
+   "V06-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "dev015",
+  "split": "dev",
+  "type": "version",
+  "lang": "en",
+  "question": "What is the current yearly seat rent for a double room in the government student hostel?",
+  "must": [
+   [
+    "5250"
+   ]
+  ],
+  "pages": [
+   "V02-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "dev016",
+  "split": "dev",
+  "type": "version",
+  "lang": "en",
+  "question": "What is the last date for hostel forms now in force?",
+  "must": [
+   [
+    "26 June 2026"
+   ]
+  ],
+  "pages": [
+   "V02-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "dev017",
+  "split": "dev",
+  "type": "version",
+  "lang": "en",
+  "question": "Under Circular HST/11/2025, within how many days was the hostel security deposit returned?",
+  "must": [
+   [
+    "45"
+   ]
+  ],
+  "pages": [
+   "V01-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "dev018",
+  "split": "dev",
+  "type": "table",
+  "lang": "hi",
+  "question": "ज़िला पुस्तकालय में कंप्यूटर इस्तेमाल करने का शुल्क प्रति घंटा कितना है?",
+  "must": [
+   [
+    "10"
+   ]
+  ],
+  "pages": [
+   "V03-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "dev019",
+  "split": "dev",
+  "type": "text",
+  "lang": "hi",
+  "question": "कौशल प्रशिक्षण कोर्स में प्रवेश के लिए आयु सीमा क्या है?",
+  "must": [
+   [
+    "18"
+   ],
+   [
+    "40"
+   ]
+  ],
+  "pages": [
+   "V06-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "dev020",
+  "split": "dev",
+  "type": "chart",
+  "lang": "hi",
+  "question": "2025-26 में कॉलेज गेट डिपो से कितने बस पास जारी हुए?",
+  "must": [
+   [
+    "2940"
+   ]
+  ],
+  "pages": [
+   "V04-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "dev021",
+  "split": "dev",
+  "type": "none",
+  "lang": "en",
+  "question": "What is the fee for the beautician course at the Training Centre?",
+  "must": [],
+  "pages": [],
+  "why": "no such course"
+ },
+ {
+  "id": "dev022",
+  "split": "dev",
+  "type": "none",
+  "lang": "en",
+  "question": "How much seed support is given for cotton?",
+  "must": [],
+  "pages": [],
+  "why": "crop not in the table"
+ },
+ {
+  "id": "dev023",
+  "split": "dev",
+  "type": "none",
+  "lang": "en",
+  "question": "What is the monthly mess charge in the government student hostel?",
+  "must": [],
+  "pages": [],
+  "why": "mess never mentioned"
+ },
+ {
+  "id": "dev024",
+  "split": "dev",
+  "type": "none",
+  "lang": "en",
+  "question": "How many arsenic tests failed in Suryapur town in 2025?",
+  "must": [],
+  "pages": [],
+  "why": "arsenic never mentioned"
+ },
+ {
+  "id": "dev025",
+  "split": "dev",
+  "type": "none",
+  "lang": "en",
+  "question": "What is the phone number of the District Librarian?",
+  "must": [],
+  "pages": [],
+  "why": "no phone number printed"
+ },
+ {
+  "id": "test001",
+  "split": "test",
+  "type": "text",
+  "lang": "en",
+  "question": "How close to a hospital entrance may a street vendor sell?",
+  "must": [
+   [
+    "100"
+   ]
+  ],
+  "pages": [
+   "T11-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test002",
+  "split": "test",
+  "type": "text",
+  "lang": "en",
+  "question": "For how many years is a vending certificate given?",
+  "must": [
+   [
+    "five",
+    "5"
+   ]
+  ],
+  "pages": [
+   "T11-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test003",
+  "split": "test",
+  "type": "text",
+  "lang": "en",
+  "question": "How soon must a farmer inform the village officer about crop damage?",
+  "must": [
+   [
+    "72"
+   ]
+  ],
+  "pages": [
+   "T10-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test004",
+  "split": "test",
+  "type": "text",
+  "lang": "en",
+  "question": "To whom can one appeal if the relief assessment seems wrong?",
+  "must": [
+   [
+    "Additional Collector"
+   ]
+  ],
+  "pages": [
+   "T10-3"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test005",
+  "split": "test",
+  "type": "text",
+  "lang": "en",
+  "question": "What trunk size makes tree felling subject to permission?",
+  "must": [
+   [
+    "50"
+   ]
+  ],
+  "pages": [
+   "T19-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test006",
+  "split": "test",
+  "type": "text",
+  "lang": "en",
+  "question": "How many saplings must be planted for one felled tree?",
+  "must": [
+   [
+    "three",
+    "3"
+   ]
+  ],
+  "pages": [
+   "T19-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test007",
+  "split": "test",
+  "type": "text",
+  "lang": "en",
+  "question": "What is the smallest net mesh allowed in the reservoir?",
+  "must": [
+   [
+    "40"
+   ]
+  ],
+  "pages": [
+   "T14-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test008",
+  "split": "test",
+  "type": "text",
+  "lang": "en",
+  "question": "What do staff get per kilometre when they go on duty by their own motor cycle?",
+  "must": [
+   [
+    "7.50"
+   ]
+  ],
+  "pages": [
+   "T16-3"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test009",
+  "split": "test",
+  "type": "text",
+  "lang": "en",
+  "question": "How much of the expected travel cost can staff draw in advance?",
+  "must": [
+   [
+    "80"
+   ]
+  ],
+  "pages": [
+   "T16-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test010",
+  "split": "test",
+  "type": "text",
+  "lang": "en",
+  "question": "During which months is road cutting banned?",
+  "must": [
+   [
+    "15 June"
+   ],
+   [
+    "30 September"
+   ]
+  ],
+  "pages": [
+   "T22-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test011",
+  "split": "test",
+  "type": "text",
+  "lang": "en",
+  "question": "What does an objection to the answer key of the clerk test cost?",
+  "must": [
+   [
+    "75"
+   ]
+  ],
+  "pages": [
+   "T13-3"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test012",
+  "split": "test",
+  "type": "text",
+  "lang": "en",
+  "question": "How long does the company repair a rooftop solar plant for free?",
+  "must": [
+   [
+    "five",
+    "5"
+   ]
+  ],
+  "pages": [
+   "T15-3"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test013",
+  "split": "test",
+  "type": "text",
+  "lang": "en",
+  "question": "How much earnest money goes with a bid for reading room furniture?",
+  "must": [
+   [
+    "36800"
+   ]
+  ],
+  "pages": [
+   "T21-3"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test014",
+  "split": "test",
+  "type": "text",
+  "lang": "hi",
+  "question": "सार्वजनिक काउंटर पर आवेदन कितने बजे तक लिए जाते हैं?",
+  "must": [
+   [
+    "4.30"
+   ]
+  ],
+  "pages": [
+   "T17-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test015",
+  "split": "test",
+  "type": "text",
+  "lang": "hi",
+  "question": "बिना लाइसेंस के पहली बार मछली पकड़ने पर कितना जुर्माना है?",
+  "must": [
+   [
+    "2500"
+   ]
+  ],
+  "pages": [
+   "T14-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test016",
+  "split": "test",
+  "type": "text",
+  "lang": "hi",
+  "question": "क्लर्क भर्ती परीक्षा में मोबाइल फोन ले जाने की अनुमति है क्या?",
+  "must": [
+   [
+    "not allowed",
+    "no",
+    "नहीं",
+    "not permitted"
+   ]
+  ],
+  "pages": [
+   "T13-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test017",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "What relief is paid for the death of a bullock?",
+  "must": [
+   [
+    "32000"
+   ]
+  ],
+  "pages": [
+   "T10-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test018",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How much does the district pay when a house is partly damaged by flood?",
+  "must": [
+   [
+    "6500"
+   ]
+  ],
+  "pages": [
+   "T10-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test019",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "What is the monthly charge for a fixed stall on Temple street?",
+  "must": [
+   [
+    "430"
+   ]
+  ],
+  "pages": [
+   "T11-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test020",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How many vending places are there on the river front?",
+  "must": [
+   [
+    "45"
+   ]
+  ],
+  "pages": [
+   "T11-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test021",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "What does a non-resident pay for a gill net licence?",
+  "must": [
+   [
+    "2200"
+   ]
+  ],
+  "pages": [
+   "T14-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test022",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How many kilograms a day may be caught with a cast net?",
+  "must": [
+   [
+    "20"
+   ]
+  ],
+  "pages": [
+   "T14-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test023",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "What is the hotel limit per night outside the capital for staff of level 5 to 8?",
+  "must": [
+   [
+    "1200"
+   ]
+  ],
+  "pages": [
+   "T16-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test024",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "Which class of train may staff at pay level 3 use?",
+  "must": [
+   [
+    "Sleeper"
+   ]
+  ],
+  "pages": [
+   "T16-3"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test025",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "What is the length of the arithmetic paper?",
+  "must": [
+   [
+    "75"
+   ]
+  ],
+  "pages": [
+   "T13-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test026",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "At what time does the Hindi paper of the clerk test start?",
+  "must": [
+   [
+    "2.30"
+   ]
+  ],
+  "pages": [
+   "T13-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test027",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "What is the district support for a 3 kW solar plant?",
+  "must": [
+   [
+    "30000"
+   ]
+  ],
+  "pages": [
+   "T15-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test028",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "On which days is dry waste collected in ward 12?",
+  "must": [
+   [
+    "Monday"
+   ],
+   [
+    "Thursday"
+   ]
+  ],
+  "pages": [
+   "T18-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test029",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "What repair charge per square metre applies to a paver block road?",
+  "must": [
+   [
+    "1350"
+   ]
+  ],
+  "pages": [
+   "T22-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test030",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How many book racks are to be supplied to the reading rooms?",
+  "must": [
+   [
+    "130"
+   ]
+  ],
+  "pages": [
+   "T21-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test031",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "How many people fit in Banyan Hall?",
+  "must": [
+   [
+    "120"
+   ]
+  ],
+  "pages": [
+   "T06-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test032",
+  "split": "test",
+  "type": "table",
+  "lang": "en",
+  "question": "What did the service counters spend on salaries in 2024-25?",
+  "must": [
+   [
+    "229.8"
+   ]
+  ],
+  "pages": [
+   "T12-5"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test033",
+  "split": "test",
+  "type": "table",
+  "lang": "hi",
+  "question": "होटल या रेस्तरां के लिए कचरा उठाने का मासिक शुल्क कितना है?",
+  "must": [
+   [
+    "750"
+   ]
+  ],
+  "pages": [
+   "T18-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test034",
+  "split": "test",
+  "type": "table",
+  "lang": "hi",
+  "question": "भैंस की मृत्यु पर कितनी राहत राशि मिलती है?",
+  "must": [
+   [
+    "37500"
+   ]
+  ],
+  "pages": [
+   "T10-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test035",
+  "split": "test",
+  "type": "table",
+  "lang": "hi",
+  "question": "नदी मेला 2026 में किस तारीख को है?",
+  "must": [
+   [
+    "23 March 2026",
+    "23 मार्च 2026"
+   ]
+  ],
+  "pages": [
+   "T17-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test036",
+  "split": "test",
+  "type": "table",
+  "lang": "hi",
+  "question": "2 किलोवाट के सोलर प्लांट के लिए ऋण पर ब्याज दर क्या है?",
+  "must": [
+   [
+    "6.5"
+   ]
+  ],
+  "pages": [
+   "T15-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test037",
+  "split": "test",
+  "type": "chart",
+  "lang": "en",
+  "question": "Which service got the most applications at the counters in 2025-26?",
+  "must": [
+   [
+    "Income"
+   ]
+  ],
+  "pages": [
+   "T12-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test038",
+  "split": "test",
+  "type": "chart",
+  "lang": "en",
+  "question": "How many thousand pension applications came to the service counters in 2025-26?",
+  "must": [
+   [
+    "14.8"
+   ]
+  ],
+  "pages": [
+   "T12-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test039",
+  "split": "test",
+  "type": "chart",
+  "lang": "en",
+  "question": "What was the average number of days to issue a certificate at village counters in the third quarter?",
+  "must": [
+   [
+    "10.3"
+   ]
+  ],
+  "pages": [
+   "T12-3"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test040",
+  "split": "test",
+  "type": "chart",
+  "lang": "en",
+  "question": "How many days did town counters need on average in Q4 to issue a certificate?",
+  "must": [
+   [
+    "5.1"
+   ]
+  ],
+  "pages": [
+   "T12-3"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test041",
+  "split": "test",
+  "type": "chart",
+  "lang": "en",
+  "question": "What was the second most common cause of complaints at the counters?",
+  "must": [
+   [
+    "System down"
+   ]
+  ],
+  "pages": [
+   "T12-4"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test042",
+  "split": "test",
+  "type": "chart",
+  "lang": "en",
+  "question": "Which cause led to the smallest number of complaints at the service counters?",
+  "must": [
+   [
+    "Behaviour",
+    "Behavior"
+   ]
+  ],
+  "pages": [
+   "T12-4"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test043",
+  "split": "test",
+  "type": "chart",
+  "lang": "en",
+  "question": "In which sport do girls outnumber boys at the coaching centres?",
+  "must": [
+   [
+    "Archery"
+   ]
+  ],
+  "pages": [
+   "T20-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test044",
+  "split": "test",
+  "type": "chart",
+  "lang": "en",
+  "question": "How many girls trained in athletics in 2025-26?",
+  "must": [
+   [
+    "170"
+   ]
+  ],
+  "pages": [
+   "T20-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test045",
+  "split": "test",
+  "type": "chart",
+  "lang": "en",
+  "question": "How many state medals were won in 2023-24?",
+  "must": [
+   [
+    "17"
+   ]
+  ],
+  "pages": [
+   "T20-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test046",
+  "split": "test",
+  "type": "chart",
+  "lang": "en",
+  "question": "In which year did the number of state medals fall compared with the year before?",
+  "must": [
+   [
+    "2022-23",
+    "2022-2023"
+   ]
+  ],
+  "pages": [
+   "T20-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test047",
+  "split": "test",
+  "type": "chart",
+  "lang": "hi",
+  "question": "2025-26 में कितने लड़कों ने कबड्डी का प्रशिक्षण लिया?",
+  "must": [
+   [
+    "140"
+   ]
+  ],
+  "pages": [
+   "T20-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test048",
+  "split": "test",
+  "type": "chart",
+  "lang": "hi",
+  "question": "2025-26 में राज्य स्तर पर कितने पदक जीते गए?",
+  "must": [
+   [
+    "28"
+   ]
+  ],
+  "pages": [
+   "T20-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test049",
+  "split": "test",
+  "type": "multi",
+  "lang": "en",
+  "question": "What does a registered self-help group pay for Lotus Hall on a weekday, and by when must a hall be handed back clean?",
+  "must": [
+   [
+    "3300"
+   ],
+   [
+    "9.00",
+    "9 am",
+    "9:00"
+   ]
+  ],
+  "pages": [
+   "T06-2",
+   "T06-3"
+  ],
+  "why": "60% of 5,500"
+ },
+ {
+  "id": "test050",
+  "split": "test",
+  "type": "multi",
+  "lang": "en",
+  "question": "How much would a widow who heads her home get for a 1 kW solar plant, and within how many days of inspection is it paid?",
+  "must": [
+   [
+    "13800"
+   ],
+   [
+    "21"
+   ]
+  ],
+  "pages": [
+   "T15-2",
+   "T15-3"
+  ],
+  "why": "12,000 x 1.15"
+ },
+ {
+  "id": "test051",
+  "split": "test",
+  "type": "multi",
+  "lang": "en",
+  "question": "When is the clerk typing test held and when is the result published?",
+  "must": [
+   [
+    "18 April"
+   ],
+   [
+    "22 May"
+   ]
+  ],
+  "pages": [
+   "T13-2",
+   "T13-3"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test052",
+  "split": "test",
+  "type": "multi",
+  "lang": "en",
+  "question": "How much relief can a farmer get at most for irrigated crops, given the land limit?",
+  "must": [
+   [
+    "34000"
+   ]
+  ],
+  "pages": [
+   "T10-1",
+   "T10-2"
+  ],
+  "why": "17,000 x 2"
+ },
+ {
+  "id": "test053",
+  "split": "test",
+  "type": "multi",
+  "lang": "en",
+  "question": "What is the repair charge per square metre for an asphalt road that was laid last year?",
+  "must": [
+   [
+    "5400"
+   ]
+  ],
+  "pages": [
+   "T22-1",
+   "T22-2"
+  ],
+  "why": "2,700 x 2"
+ },
+ {
+  "id": "test054",
+  "split": "test",
+  "type": "multi",
+  "lang": "en",
+  "question": "How many reading tables are to be supplied, and what guarantee must the furniture carry?",
+  "must": [
+   [
+    "104"
+   ],
+   [
+    "24"
+   ]
+  ],
+  "pages": [
+   "T21-2",
+   "T21-3"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test055",
+  "split": "test",
+  "type": "multi",
+  "lang": "en",
+  "question": "What is the registration fee for a fixed stall and the monthly charge for one at the Clock Tower market?",
+  "must": [
+   [
+    "400"
+   ],
+   [
+    "680"
+   ]
+  ],
+  "pages": [
+   "T11-1",
+   "T11-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test056",
+  "split": "test",
+  "type": "multi",
+  "lang": "en",
+  "question": "What does a resident pay for a boat with net, and during which months is fishing closed?",
+  "must": [
+   [
+    "1750"
+   ],
+   [
+    "1 June",
+    "June"
+   ],
+   [
+    "31 August",
+    "August"
+   ]
+  ],
+  "pages": [
+   "T14-1",
+   "T14-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test057",
+  "split": "test",
+  "type": "multi",
+  "lang": "en",
+  "question": "What is the deadline for staff to file a travel claim, and what is the daily allowance in the capital for level 9?",
+  "must": [
+   [
+    "60"
+   ],
+   [
+    "1000"
+   ]
+  ],
+  "pages": [
+   "T16-1",
+   "T16-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test058",
+  "split": "test",
+  "type": "multi",
+  "lang": "en",
+  "question": "How many applications did the counters receive in 2025-26 and how much was collected in fees that year?",
+  "must": [
+   [
+    "148300"
+   ],
+   [
+    "58.7"
+   ]
+  ],
+  "pages": [
+   "T12-1",
+   "T12-5"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test059",
+  "split": "test",
+  "type": "version",
+  "lang": "en",
+  "question": "What is the family income limit for the Suryodaya scholarship at present?",
+  "must": [
+   [
+    "300000"
+   ]
+  ],
+  "pages": [
+   "T03-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test060",
+  "split": "test",
+  "type": "version",
+  "lang": "en",
+  "question": "What is the monthly maintenance for a day scholar in classes 11 and 12 under the scholarship now in force?",
+  "must": [
+   [
+    "290"
+   ]
+  ],
+  "pages": [
+   "T03-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test061",
+  "split": "test",
+  "type": "version",
+  "lang": "en",
+  "question": "By what date must institutions forward Suryodaya scholarship applications this session (2026-27)?",
+  "must": [
+   [
+    "31 October 2026"
+   ]
+  ],
+  "pages": [
+   "T03-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test062",
+  "split": "test",
+  "type": "version",
+  "lang": "en",
+  "question": "What book grant did a Group I student receive under Circular SCH/09/2025?",
+  "must": [
+   [
+    "2700"
+   ]
+  ],
+  "pages": [
+   "T02-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test063",
+  "split": "test",
+  "type": "version",
+  "lang": "en",
+  "question": "What attendance was needed to renew the scholarship under Circular SCH/14/2024?",
+  "must": [
+   [
+    "70"
+   ]
+  ],
+  "pages": [
+   "T01-3"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test064",
+  "split": "test",
+  "type": "version",
+  "lang": "en",
+  "question": "What is the present fee for an income certificate?",
+  "must": [
+   [
+    "45"
+   ]
+  ],
+  "pages": [
+   "T05-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test065",
+  "split": "test",
+  "type": "version",
+  "lang": "en",
+  "question": "How much extra is now charged for urgent issue of a certificate?",
+  "must": [
+   [
+    "175"
+   ]
+  ],
+  "pages": [
+   "T05-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test066",
+  "split": "test",
+  "type": "version",
+  "lang": "en",
+  "question": "What was the fee for a legal heir certificate under Order FEE/02/2025?",
+  "must": [
+   [
+    "120"
+   ]
+  ],
+  "pages": [
+   "T04-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test067",
+  "split": "test",
+  "type": "version",
+  "lang": "en",
+  "question": "How early can a community hall be booked for an event in June 2026?",
+  "must": [
+   [
+    "120"
+   ]
+  ],
+  "pages": [
+   "T07-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test068",
+  "split": "test",
+  "type": "version",
+  "lang": "en",
+  "question": "What cleaning charge applies now if a community hall is not handed back clean?",
+  "must": [
+   [
+    "1600"
+   ]
+  ],
+  "pages": [
+   "T07-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test069",
+  "split": "test",
+  "type": "version",
+  "lang": "en",
+  "question": "What does a home pay per kilolitre at present for water use above 20 kilolitres?",
+  "must": [
+   [
+    "16.75"
+   ]
+  ],
+  "pages": [
+   "T09-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test070",
+  "split": "test",
+  "type": "version",
+  "lang": "en",
+  "question": "What monthly surcharge is now added to an unpaid water bill?",
+  "must": [
+   [
+    "2"
+   ]
+  ],
+  "pages": [
+   "T09-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test071",
+  "split": "test",
+  "type": "version",
+  "lang": "hi",
+  "question": "सूर्योदय छात्रवृत्ति के लिए अभी न्यूनतम अंक कितने प्रतिशत चाहिए?",
+  "must": [
+   [
+    "55"
+   ]
+  ],
+  "pages": [
+   "T03-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test072",
+  "split": "test",
+  "type": "version",
+  "lang": "hi",
+  "question": "अभी निवास प्रमाण पत्र की फीस कितनी है?",
+  "must": [
+   [
+    "45"
+   ]
+  ],
+  "pages": [
+   "T05-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test073",
+  "split": "test",
+  "type": "table",
+  "lang": "hi",
+  "question": "अशोका हॉल का सप्ताहांत का किराया कितना है?",
+  "must": [
+   [
+    "12500"
+   ]
+  ],
+  "pages": [
+   "T06-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test074",
+  "split": "test",
+  "type": "text",
+  "lang": "hi",
+  "question": "पेड़ काटने की अनुमति कितने दिन तक मान्य रहती है?",
+  "must": [
+   [
+    "45"
+   ]
+  ],
+  "pages": [
+   "T19-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test075",
+  "split": "test",
+  "type": "table",
+  "lang": "hi",
+  "question": "15 mm पाइप के नए पानी के कनेक्शन की फीस अभी कितनी है?",
+  "must": [
+   [
+    "1650"
+   ]
+  ],
+  "pages": [
+   "T09-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test076",
+  "split": "test",
+  "type": "text",
+  "lang": "hi",
+  "question": "यात्रा भत्ते का दावा कितने दिनों के अंदर करना होता है?",
+  "must": [
+   [
+    "60"
+   ]
+  ],
+  "pages": [
+   "T16-1"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test077",
+  "split": "test",
+  "type": "text",
+  "lang": "hi",
+  "question": "घर का मालिक सोलर पैनल कितने समय में एक बार साफ करता है?",
+  "must": [
+   [
+    "two weeks",
+    "2 weeks",
+    "दो सप्ताह",
+    "2 सप्ताह",
+    "दो हफ्ते",
+    "दो हफ़्ते",
+    "14"
+   ]
+  ],
+  "pages": [
+   "T15-3"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test078",
+  "split": "test",
+  "type": "table",
+  "lang": "hi",
+  "question": "कंक्रीट सड़क काटने पर मरम्मत शुल्क प्रति वर्ग मीटर कितना है?",
+  "must": [
+   [
+    "4150"
+   ]
+  ],
+  "pages": [
+   "T22-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test079",
+  "split": "test",
+  "type": "table",
+  "lang": "hi",
+  "question": "टाइपिंग टेस्ट कितने अंक का है?",
+  "must": [
+   [
+    "25"
+   ]
+  ],
+  "pages": [
+   "T13-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test080",
+  "split": "test",
+  "type": "table",
+  "lang": "hi",
+  "question": "बस स्टैंड रोड पर चलती ठेली का मासिक शुल्क कितना है?",
+  "must": [
+   [
+    "210"
+   ]
+  ],
+  "pages": [
+   "T11-2"
+  ],
+  "why": ""
+ },
+ {
+  "id": "test081",
+  "split": "test",
+  "type": "none",
+  "lang": "en",
+  "question": "What is the fee for a birth certificate at the service counter?",
+  "must": [],
+  "pages": [],
+  "why": "certificate not in Schedule A"
+ },
+ {
+  "id": "test082",
+  "split": "test",
+  "type": "none",
+  "lang": "en",
+  "question": "How much relief is paid for the loss of a camel?",
+  "must": [],
+  "pages": [],
+  "why": "animal not in the table"
+ },
+ {
+  "id": "test083",
+  "split": "test",
+  "type": "none",
+  "lang": "en",
+  "question": "What is the monthly charge for a fixed stall at the railway station?",
+  "must": [],
+  "pages": [],
+  "why": "place not in the table"
+ },
+ {
+  "id": "test084",
+  "split": "test",
+  "type": "none",
+  "lang": "en",
+  "question": "What is the licence fee for fishing with explosives?",
+  "must": [],
+  "pages": [],
+  "why": "gear not in the table"
+ },
+ {
+  "id": "test085",
+  "split": "test",
+  "type": "none",
+  "lang": "en",
+  "question": "What support does the district give for a 10 kW rooftop solar plant?",
+  "must": [],
+  "pages": [],
+  "why": "table ends at 5 kW"
+ },
+ {
+  "id": "test086",
+  "split": "test",
+  "type": "none",
+  "lang": "en",
+  "question": "What is the rent of Mango Hall on a weekday?",
+  "must": [],
+  "pages": [],
+  "why": "no such hall"
+ },
+ {
+  "id": "test087",
+  "split": "test",
+  "type": "none",
+  "lang": "en",
+  "question": "On which date is the interview for the clerk recruitment held?",
+  "must": [],
+  "pages": [],
+  "why": "no interview mentioned"
+ },
+ {
+  "id": "test088",
+  "split": "test",
+  "type": "none",
+  "lang": "en",
+  "question": "How much do staff get per kilometre for using their own bicycle?",
+  "must": [],
+  "pages": [],
+  "why": "only motor cycle and car"
+ },
+ {
+  "id": "test089",
+  "split": "test",
+  "type": "none",
+  "lang": "en",
+  "question": "How many trainees took up swimming in 2025-26?",
+  "must": [],
+  "pages": [],
+  "why": "sport not in the chart"
+ },
+ {
+  "id": "test090",
+  "split": "test",
+  "type": "none",
+  "lang": "en",
+  "question": "How many state medals were won in 2018-19?",
+  "must": [],
+  "pages": [],
+  "why": "chart starts in 2020-21"
+ },
+ {
+  "id": "test091",
+  "split": "test",
+  "type": "none",
+  "lang": "en",
+  "question": "What is the scholarship for students of doctoral research?",
+  "must": [],
+  "pages": [],
+  "why": "group not in the table"
+ },
+ {
+  "id": "test092",
+  "split": "test",
+  "type": "none",
+  "lang": "en",
+  "question": "What is the water charge for schools?",
+  "must": [],
+  "pages": [],
+  "why": "only home, shop, factory"
+ },
+ {
+  "id": "test093",
+  "split": "test",
+  "type": "none",
+  "lang": "en",
+  "question": "Which company won the bid for the reading room furniture?",
+  "must": [],
+  "pages": [],
+  "why": "the notice only invites bids"
+ },
+ {
+  "id": "test094",
+  "split": "test",
+  "type": "none",
+  "lang": "en",
+  "question": "What is the charge for repairing a cut in a cobblestone road?",
+  "must": [],
+  "pages": [],
+  "why": "surface not in the table"
+ },
+ {
+  "id": "test095",
+  "split": "test",
+  "type": "none",
+  "lang": "en",
+  "question": "How much does the office charge for collecting electronic waste?",
+  "must": [],
+  "pages": [],
+  "why": "never mentioned"
+ },
+ {
+  "id": "test096",
+  "split": "test",
+  "type": "none",
+  "lang": "en",
+  "question": "What is the name of the Tree Officer?",
+  "must": [],
+  "pages": [],
+  "why": "only the title is printed"
+ },
+ {
+  "id": "test097",
+  "split": "test",
+  "type": "none",
+  "lang": "en",
+  "question": "What is the income limit to get relief for a damaged house?",
+  "must": [],
+  "pages": [],
+  "why": "no income limit there"
+ },
+ {
+  "id": "test098",
+  "split": "test",
+  "type": "none",
+  "lang": "hi",
+  "question": "पासपोर्ट सत्यापन की फीस कितनी है?",
+  "must": [],
+  "pages": [],
+  "why": "never mentioned"
+ },
+ {
+  "id": "test099",
+  "split": "test",
+  "type": "none",
+  "lang": "hi",
+  "question": "लोटस हॉल में खाने का शुल्क प्रति व्यक्ति कितना है?",
+  "must": [],
+  "pages": [],
+  "why": "catering never mentioned"
+ },
+ {
+  "id": "test100",
+  "split": "test",
+  "type": "none",
+  "lang": "hi",
+  "question": "पेड़ काटने वाले मज़दूर की रोज़ की मज़दूरी कितनी है?",
+  "must": [],
+  "pages": [],
+  "why": "never mentioned"
+ }
+]

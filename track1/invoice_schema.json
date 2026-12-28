@@ -1,0 +1,200 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "InvoiceReadOut",
+  "description": "Fields the Extract step copies from one GST tax invoice page. Copy exactly what is printed; never compute or correct a value.",
+  "type": "object",
+  "required": [
+    "document_title",
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply_state_code",
+    "line_items",
+    "cgst_rate_percent",
+    "sgst_rate_percent",
+    "igst_rate_percent",
+    "taxable_value",
+    "cgst",
+    "sgst",
+    "igst",
+    "round_off",
+    "grand_total",
+    "unreadable_fields",
+    "confident"
+  ],
+  "properties": {
+    "document_title": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "The document's printed title, e.g. TAX INVOICE, PROFORMA INVOICE, DELIVERY CHALLAN"
+    },
+    "invoice_number": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "invoice_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "As YYYY-MM-DD"
+    },
+    "supplier_name": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "supplier_gstin": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "15 characters, exactly as printed"
+    },
+    "buyer_name": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "buyer_gstin": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "15 characters as printed, or null if none is printed"
+    },
+    "place_of_supply_state_code": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Two-digit state code printed next to Place of supply"
+    },
+    "line_items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "description",
+          "hsn",
+          "quantity",
+          "rate",
+          "amount"
+        ],
+        "properties": {
+          "description": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "hsn": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "quantity": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "rate": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "amount": {
+            "type": [
+              "number",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "cgst_rate_percent": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Percentage printed on the CGST line, e.g. 2.5; 0 if there is no such line"
+    },
+    "sgst_rate_percent": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Percentage printed on the SGST line, e.g. 2.5; 0 if there is no such line"
+    },
+    "igst_rate_percent": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Percentage printed on the IGST line, e.g. 2.5; 0 if there is no such line"
+    },
+    "taxable_value": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "cgst": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "0 if the invoice shows none"
+    },
+    "sgst": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "0 if the invoice shows none"
+    },
+    "igst": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "0 if the invoice shows none"
+    },
+    "round_off": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "0 if the invoice shows none"
+    },
+    "grand_total": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "unreadable_fields": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Names of fields that are printed but cannot be read with certainty (smudged, stamped over, cut off, or overwritten by hand)"
+    },
+    "confident": {
+      "type": "boolean",
+      "description": "false if any value was a guess"
+    }
+  }
+}

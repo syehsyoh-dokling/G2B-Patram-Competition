@@ -1,0 +1,8 @@
+Frozen on 26 December 2026 before any page of layouts/ was read. sha256:
+8b22ef27d58af2666924eddb955824c6c33d473dd40ba22470a19e0d039ef9ea  workflow5.json
+9a02c925a11670a11dc4f07f5bc08b73ee48ed5157609c02645435f78f25c5e5  run_cases.py
+224a11de8874f94d130e67e3b881349f1e5dbb7bd2679be813b9c1678fca732b  baseline.py
+bff54e5fd863d54a377fcdbcbe476867d0bf20292d2bd7d88e60d5e7e69b3827  make_layouts.py
+db681e71809a1ab7e60982eee89892daae10857afbed43b01fa3f7c7b77e77c7  layouts/cases.jsonl
+57981c059684f4b4611d03a38026f5ff2157d3f7f6a67671363497c7c30c701d  layouts/expected.csv
+4dae5cf45c0db83e24a222400ecbaf13b6e4ad9dc592c4da9e37d04fbc69c649  layouts/pages (all pictures, in the order of their names)

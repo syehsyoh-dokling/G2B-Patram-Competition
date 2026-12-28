@@ -1,0 +1,22 @@
+{
+ "summary": {
+  "workflow6": {
+   "right": 55,
+   "cases": 72,
+   "let_go": 0,
+   "problem_cases": 48,
+   "clean_stopped": 16,
+   "clean_cases": 24
+  },
+  "gate": {
+   "right": 72,
+   "cases": 72,
+   "let_go": 0,
+   "problem_cases": 48,
+   "clean_stopped": 0,
+   "clean_cases": 24
+  }
+ },
+ "asked_alone": 122,
+ "wrong": []
+}

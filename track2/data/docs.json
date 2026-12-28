@@ -1,0 +1,334 @@
+[
+ {
+  "id": "V01",
+  "split": "dev",
+  "kind": "circular",
+  "look": "clean",
+  "family": "V01",
+  "pages": [
+   "V01-1",
+   "V01-2"
+  ]
+ },
+ {
+  "id": "V02",
+  "split": "dev",
+  "kind": "circular",
+  "look": "scan",
+  "family": "V01",
+  "pages": [
+   "V02-1",
+   "V02-2"
+  ]
+ },
+ {
+  "id": "V03",
+  "split": "dev",
+  "kind": "notice",
+  "look": "clean",
+  "family": "V03",
+  "pages": [
+   "V03-1",
+   "V03-2"
+  ]
+ },
+ {
+  "id": "V04",
+  "split": "dev",
+  "kind": "report",
+  "look": "clean",
+  "family": "V04",
+  "pages": [
+   "V04-1",
+   "V04-2",
+   "V04-3"
+  ]
+ },
+ {
+  "id": "V05",
+  "split": "dev",
+  "kind": "scheme",
+  "look": "forward",
+  "family": "V05",
+  "pages": [
+   "V05-1",
+   "V05-2",
+   "V05-3"
+  ]
+ },
+ {
+  "id": "V06",
+  "split": "dev",
+  "kind": "notice",
+  "look": "photo",
+  "family": "V06",
+  "pages": [
+   "V06-1",
+   "V06-2"
+  ]
+ },
+ {
+  "id": "V07",
+  "split": "dev",
+  "kind": "report",
+  "look": "clean",
+  "family": "V07",
+  "pages": [
+   "V07-1",
+   "V07-2"
+  ]
+ },
+ {
+  "id": "T01",
+  "split": "test",
+  "kind": "circular",
+  "look": "scan",
+  "family": "T01",
+  "pages": [
+   "T01-1",
+   "T01-2",
+   "T01-3"
+  ]
+ },
+ {
+  "id": "T02",
+  "split": "test",
+  "kind": "circular",
+  "look": "forward",
+  "family": "T01",
+  "pages": [
+   "T02-1",
+   "T02-2",
+   "T02-3"
+  ]
+ },
+ {
+  "id": "T03",
+  "split": "test",
+  "kind": "circular",
+  "look": "clean",
+  "family": "T01",
+  "pages": [
+   "T03-1",
+   "T03-2",
+   "T03-3"
+  ]
+ },
+ {
+  "id": "T04",
+  "split": "test",
+  "kind": "order",
+  "look": "clean",
+  "family": "T04",
+  "pages": [
+   "T04-1",
+   "T04-2"
+  ]
+ },
+ {
+  "id": "T05",
+  "split": "test",
+  "kind": "order",
+  "look": "photo",
+  "family": "T04",
+  "pages": [
+   "T05-1",
+   "T05-2"
+  ]
+ },
+ {
+  "id": "T06",
+  "split": "test",
+  "kind": "rules",
+  "look": "photo",
+  "family": "T06",
+  "pages": [
+   "T06-1",
+   "T06-2",
+   "T06-3"
+  ]
+ },
+ {
+  "id": "T07",
+  "split": "test",
+  "kind": "corrigendum",
+  "look": "clean",
+  "family": "T06",
+  "pages": [
+   "T07-1"
+  ]
+ },
+ {
+  "id": "T08",
+  "split": "test",
+  "kind": "order",
+  "look": "clean",
+  "family": "T08",
+  "pages": [
+   "T08-1",
+   "T08-2"
+  ]
+ },
+ {
+  "id": "T09",
+  "split": "test",
+  "kind": "order",
+  "look": "scan",
+  "family": "T08",
+  "pages": [
+   "T09-1",
+   "T09-2"
+  ]
+ },
+ {
+  "id": "T10",
+  "split": "test",
+  "kind": "norms",
+  "look": "forward",
+  "family": "T10",
+  "pages": [
+   "T10-1",
+   "T10-2",
+   "T10-3"
+  ]
+ },
+ {
+  "id": "T11",
+  "split": "test",
+  "kind": "notice",
+  "look": "clean",
+  "family": "T11",
+  "pages": [
+   "T11-1",
+   "T11-2"
+  ]
+ },
+ {
+  "id": "T12",
+  "split": "test",
+  "kind": "report",
+  "look": "clean",
+  "family": "T12",
+  "pages": [
+   "T12-1",
+   "T12-2",
+   "T12-3",
+   "T12-4",
+   "T12-5"
+  ]
+ },
+ {
+  "id": "T13",
+  "split": "test",
+  "kind": "instructions",
+  "look": "forward",
+  "family": "T13",
+  "pages": [
+   "T13-1",
+   "T13-2",
+   "T13-3"
+  ]
+ },
+ {
+  "id": "T14",
+  "split": "test",
+  "kind": "notice",
+  "look": "photo",
+  "family": "T14",
+  "pages": [
+   "T14-1",
+   "T14-2"
+  ]
+ },
+ {
+  "id": "T15",
+  "split": "test",
+  "kind": "scheme",
+  "look": "scan",
+  "family": "T15",
+  "pages": [
+   "T15-1",
+   "T15-2",
+   "T15-3"
+  ]
+ },
+ {
+  "id": "T16",
+  "split": "test",
+  "kind": "rules",
+  "look": "photo",
+  "family": "T16",
+  "pages": [
+   "T16-1",
+   "T16-2",
+   "T16-3"
+  ]
+ },
+ {
+  "id": "T17",
+  "split": "test",
+  "kind": "circular",
+  "look": "clean",
+  "family": "T17",
+  "pages": [
+   "T17-1",
+   "T17-2"
+  ]
+ },
+ {
+  "id": "T18",
+  "split": "test",
+  "kind": "notice",
+  "look": "forward",
+  "family": "T18",
+  "pages": [
+   "T18-1",
+   "T18-2"
+  ]
+ },
+ {
+  "id": "T19",
+  "split": "test",
+  "kind": "procedure",
+  "look": "clean",
+  "family": "T19",
+  "pages": [
+   "T19-1",
+   "T19-2"
+  ]
+ },
+ {
+  "id": "T20",
+  "split": "test",
+  "kind": "report",
+  "look": "forward",
+  "family": "T20",
+  "pages": [
+   "T20-1",
+   "T20-2"
+  ]
+ },
+ {
+  "id": "T21",
+  "split": "test",
+  "kind": "tender",
+  "look": "scan",
+  "family": "T21",
+  "pages": [
+   "T21-1",
+   "T21-2",
+   "T21-3"
+  ]
+ },
+ {
+  "id": "T22",
+  "split": "test",
+  "kind": "order",
+  "look": "scan",
+  "family": "T22",
+  "pages": [
+   "T22-1",
+   "T22-2"
+  ]
+ }
+]

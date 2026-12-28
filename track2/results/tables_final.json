@@ -1,0 +1,1032 @@
+{
+ "Patram alone (reads the text it made)": [
+  {
+   "id": "tabfinal01",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "75 marks",
+   "cited": [
+    "T13-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal02",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "60 minutes",
+   "cited": [
+    "T13-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal03",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "2,350 Rs",
+   "cited": [
+    "T14-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal04",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "25 kg",
+   "cited": [
+    "T14-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal05",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "470 Rs",
+   "cited": [
+    "T14-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal06",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "110 units a month",
+   "cited": [
+    "T15-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal07",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "100 Rs",
+   "cited": [
+    "T16-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal08",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Level 9 and above",
+   "cited": [
+    "T16-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal09",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal10",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "240",
+   "cited": [
+    "T20-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal11",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Archery",
+   "cited": [
+    "T20-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal12",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "68%",
+   "cited": [
+    "T20-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal13",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "13",
+   "cited": [
+    "T20-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal14",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "3 years",
+   "cited": [
+    "T20-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal15",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "104",
+   "cited": [
+    "T21-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal16",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "290 Rs per sq m",
+   "cited": [
+    "T22-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal17",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "1620 Rs per sq m",
+   "cited": [
+    "T22-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal18",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "5,500",
+   "cited": [
+    "T10-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal19",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "590 Rs",
+   "cited": [
+    "T11-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal20",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "90",
+   "cited": [
+    "T12-4"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal21",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "30 Rs",
+   "cited": [
+    "T05-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal22",
+   "ok": false,
+   "cite_ok": false,
+   "answer": "550 Rs",
+   "cited": [
+    "T01-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal23",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "30 boys",
+   "cited": [
+    "T20-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal24",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal25",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal26",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": ""
+  }
+ ],
+ "K. checks in code, no table engine": [
+  {
+   "id": "tabfinal01",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "75",
+   "cited": [
+    "T13-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal02",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "120",
+   "cited": [
+    "T13-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal03",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 2,350",
+   "cited": [
+    "T14-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal04",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "25",
+   "cited": [
+    "T14-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal05",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 470",
+   "cited": [
+    "T14-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal06",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 110",
+   "cited": [
+    "T15-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal07",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "Rs 100",
+   "cited": [
+    "T16-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal08",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Level 9 and above",
+   "cited": [
+    "T16-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal09",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "tabfinal10",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "240",
+   "cited": [
+    "T20-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal11",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Archery",
+   "cited": [
+    "T20-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal12",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "1",
+   "cited": [
+    "T20-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal13",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "13",
+   "cited": [
+    "T20-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal14",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "the number 4 is not on the cited page"
+  },
+  {
+   "id": "tabfinal15",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "104",
+   "cited": [
+    "T21-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal16",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 290",
+   "cited": [
+    "T22-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal17",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 1,620",
+   "cited": [
+    "T22-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal18",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "5,500",
+   "cited": [
+    "T10-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal19",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 590",
+   "cited": [
+    "T11-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal20",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "90",
+   "cited": [
+    "T12-4"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal21",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "tabfinal22",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 650",
+   "cited": [
+    "T03-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal23",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "30",
+   "cited": [
+    "T20-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal24",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "tabfinal25",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "tabfinal26",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  }
+ ],
+ "L. K + table engine": [
+  {
+   "id": "tabfinal01",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "The general knowledge paper carries 75 more marks than the typing test.",
+   "cited": [
+    "T13-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "difference",
+    "rows": [
+     "General knowledge",
+     "Typing test"
+    ],
+    "columns": [
+     "Marks"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabfinal02",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "The average length is 60 minutes.",
+   "cited": [
+    "T13-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "average",
+    "rows": [
+     "English",
+     "Hindi"
+    ],
+    "columns": [
+     "Length"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabfinal03",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 2,350",
+   "cited": [
+    "T14-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal04",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "25",
+   "cited": [
+    "T14-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal05",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "The combined cost of a rod and line licence and a cast net licence is Rs 470.",
+   "cited": [
+    "T14-1"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "sum",
+    "rows": [
+     "Resident (Rs)"
+    ],
+    "columns": [
+     "Rod and line",
+     "Cast net"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabfinal06",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 110",
+   "cited": [
+    "T15-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabfinal07",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "The daily allowance in other places is 190 lower than in the capital city.",
+   "cited": [
+    "T16-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "difference",
+    "rows": [
+     "Level 5 to 8"
+    ],
+    "columns": [
+     "Daily allowance (Rs) Capital city",
+     "Daily allowance (Rs) Other places"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabfinal08",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Level 9 and above has the highest hotel limit of 3,200 Rs per night in the capital city.",
+   "cited": [
+    "T16-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "max",
+    "rows": [],
+    "columns": [
+     "Hotel limit per night (Rs) Capital city"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabfinal09",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "A hotel pays 610 more per month for waste collection than a shop or office.",
+   "cited": [
+    "T18-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "difference",
+    "rows": [
+     "Hotel or restaurant",
+     "Shop or office"
+    ],
+    "columns": [
+     "Charge (Rs)"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabfinal10",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "240 girls trained in hockey and kabaddi together.",
+   "cited": [
+    "T20-1"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "sum",
+    "rows": [
+     "Girls",
+     "Hockey",
+     "Kabaddi"
+    ],
+    "columns": [
+     "Girls"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabfinal11",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Archery.",
+   "cited": [
+    "T20-1"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "min",
+    "rows": [],
+    "columns": [
+     "Boys"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabfinal12",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "30.1 per cent.",
+   "cited": [
+    "T20-1"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "share",
+    "rows": [
+     "Girls"
+    ],
+    "columns": [
+     "Athletics"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabfinal13",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "The state medals grew by 13 from 2022-23 to 2024-25.",
+   "cited": [
+    "T20-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "difference",
+    "rows": [
+     "2022-23",
+     "2024-25"
+    ],
+    "columns": [
+     "medals"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabfinal14",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "4 years.",
+   "cited": [
+    "T20-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "count",
+    "rows": [],
+    "columns": [
+     "year",
+     "medals"
+    ],
+    "if": ">10"
+   },
+   "why": ""
+  },
+  {
+   "id": "tabfinal15",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "104 more book racks than notice boards.",
+   "cited": [
+    "T21-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "difference",
+    "rows": [
+     "Book rack",
+     "Notice board"
+    ],
+    "columns": [
+     "Quantity"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabfinal16",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "The guarantee deposit per square metre for concrete is 290 higher than for asphalt.",
+   "cited": [
+    "T22-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "difference",
+    "rows": [
+     "Concrete",
+     "Asphalt"
+    ],
+    "columns": [
+     "Guarantee deposit (Rs per sq m)"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabfinal17",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Repair charge and guarantee deposit together for paver blocks: 1,620 Rs per sq m.",
+   "cited": [
+    "T22-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "sum",
+    "rows": [
+     "Paver blocks"
+    ],
+    "columns": [
+     "Charge (Rs per sq m)",
+     "Guarantee deposit (Rs per sq m)"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabfinal18",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "The relief paid for a cow or buffalo is 5,500 Rs more than for a bullock.",
+   "cited": [
+    "T10-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "difference",
+    "rows": [
+     "Cow or buffalo",
+     "Bullock"
+    ],
+    "columns": [
+     "Relief (Rs)"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabfinal19",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "The total monthly charge is 590 Rs.",
+   "cited": [
+    "T11-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "sum",
+    "rows": [
+     "Temple street"
+    ],
+    "columns": [
+     "Moving cart (Rs)",
+     "Fixed stall (Rs)"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabfinal20",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "90 more complaints were about a wrong entry than about a fee dispute.",
+   "cited": [
+    "T12-4"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "difference",
+    "rows": [
+     "Wrong entry",
+     "Fee dispute"
+    ],
+    "columns": [
+     "Complaints"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabfinal21",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "The copy fee for a map sheet went up by 30 Rs.",
+   "cited": [
+    "T05-2",
+    "T04-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "difference",
+    "rows": [],
+    "columns": [
+     "Copy of a map, per sheet"
+    ],
+    "minus_table": 5
+   },
+   "why": ""
+  },
+  {
+   "id": "tabfinal22",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "The book grant of Group II is Rs 650 higher than that of Group III.",
+   "cited": [
+    "T03-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "difference",
+    "rows": [
+     "Group II",
+     "Group III"
+    ],
+    "columns": [
+     "Book grant per year (Rs)"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabfinal23",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "30 more boys than girls.",
+   "cited": [
+    "T20-1"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "difference",
+    "rows": [
+     "Boys",
+     "Girls"
+    ],
+    "columns": [
+     "Hockey"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabfinal24",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "tabfinal25",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "tabfinal26",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  }
+ ]
+}

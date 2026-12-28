@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+httpx
+python-multipart
+openai
+pillow==13.0.0
+pypdfium2
+duckdb>=1.1
+z3-solver==5.5.0.0
+opencv-python-headless
+numpy

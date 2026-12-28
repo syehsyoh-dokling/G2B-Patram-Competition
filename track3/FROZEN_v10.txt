@@ -1,0 +1,7 @@
+Frozen 27 December 2026, 17:17 WIB, before any page of this set was read (version 10 of the steps). Seed 583051, the first draw.
+8c639a10de058d8fed6e90708a2ab96f8338bd99d130ae7ee31f7910021f8478 *track1/rules.py
+302041945461ea9374baed82ab1b75582021d8a356559c046cd6c30de8b48b3d *track3/review.py
+e993c2ec91d7c673a09021fd8a976d3d0a1165f5bdff1db73d3286069fd1794d *track3/trust.py
+5d5d7b53ac638b46d53358e77f3b626157d7f40aa79a02de81d4b913c25a85c2 *track3/run_trust.py
+2dbb9d93c8cfc71e895dd2722e4121ce04473b0ffc111bce04d839f39b9481ce *track3/make_discounts.py
+271277091e22152d86117bbfed0dd05157248351a1db0ff9566b4c8fc3b5b551 *track3/discounts4/cases.jsonl

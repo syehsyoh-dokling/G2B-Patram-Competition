@@ -1,0 +1,8 @@
+Frozen 2026-12-26 04:57 before the first of the 40 pages of track4/hindi was sent to Patram. sha256:
+178e943966a25499e4fd7b75a3e1fc922bcaa99e0f3a979d8042831119e83c74 *track4/bills.py
+33b0c8606796f9bc0fce18546802af87962aa1219d3ab348d15ce374d3a015dd *track4/engine.py
+60f24a9f08023e4376531f71ed921eab8027e17e1f9a30431e21194e7d64a2b7 *track4/books.py
+4598dbdd1a2b99bc3b25604d73d74c33f8f0e844d26e2674caa8ec71d92ae5ce *track4/readers.py
+4a114b9f1a18a0c7f09abda8970d8c8837975718d13aa902858ec4229e6e0743 *track4/run_track4.py
+49c06b6614978ab7b2025de93c8768d0bd6a140e0fc2739539b29fedb852382f *track4/make_hindi.py
+e85f97166bb1ef087b214931c73fcee53e0c575be69da84069f6ee2f15c500ab *track4/hindi/cases.jsonl

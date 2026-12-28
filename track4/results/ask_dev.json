@@ -1,0 +1,1013 @@
+{
+ "summary": {
+  "questions": 28,
+  "alone": {
+   "right": 8,
+   "wrong": 13,
+   "none": 7
+  },
+  "engine": {
+   "right": 28
+  },
+  "by_patram": 24,
+  "found": 25,
+  "orders_corrected": 0
+ },
+ "rows": [
+  {
+   "register": "fresh",
+   "kind": "count_month",
+   "question": "How many bills do we have for September 2026?",
+   "gold": "4",
+   "engine": "right",
+   "alone": "right",
+   "answer": {
+    "text": "We have 4 bills for September 2026. They are: Konkan Trial Stores, SYN/26-27/824; Deccan Pretend Distributors, SYN/26-27/629; Brahmaputra Fake Agencies, SYN/26-27/433; Kaveri Sample Supplies, SYN/26-27/577.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Rows where Month is 2026-09: 4.",
+     "They are: Konkan Trial Stores, SYN/26-27/824; Deccan Pretend Distributors, SYN/26-27/629; Brahmaputra Fake Agencies, SYN/26-27/433; Kaveri Sample Supplies, SYN/26-27/577."
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "count",
+       "where": {
+        "Month": "2026-09"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "We have 4 bills for September 2026. The amounts are: Rs. 824, Rs. 629, Rs. 433, and Rs. 577.",
+      "problems": [
+       "433, 577, 629, 824 is not in the facts"
+      ]
+     },
+     {
+      "text": "We have 4 bills for September 2026. They are: Konkan Trial Stores, SYN/26-27/824; Deccan Pretend Distributors, SYN/26-27/629; Brahmaputra Fake Agencies, SYN/26-27/433; Kaveri Sample Supplies, SYN/26-27/577.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does hold September 2026 bills, because the \"Month\" column contains \"2026-09\" in several rows. Counting those rows gives **4** bills for September 2026."
+  },
+  {
+   "register": "fresh",
+   "kind": "sum_supplier",
+   "question": "What is the total of all bills from Ganga Demo Works?",
+   "gold": "343609.0",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "The total of all bills from Ganga Demo Works is 343,609.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of Bill total where Supplier is Ganga Demo Works: 343,609.",
+     "4 rows: 2,960 + 2,314 + 16,395 + 321,940"
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "sum",
+       "column": "Bill total",
+       "where": {
+        "Supplier": "Ganga Demo Works"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "The total of all bills from Ganga Demo Works is 343,609.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does hold it, because the \"Bill total\" column holds the values needed. Adding the Bill total of every Ganga Demo Works row (2960.0 + 2314.0 + 16395.0 + 321940.0 + 321940.0) gives a total of **646,119.0**."
+  },
+  {
+   "register": "fresh",
+   "kind": "claim",
+   "question": "How much input tax credit can we claim for August 2026?",
+   "gold": "0",
+   "engine": "right",
+   "alone": "right",
+   "answer": {
+    "text": "There is no row where Credit is to claim and Month is 2026-08, so the sum of Total GST is 0. Therefore, no input tax credit can be claimed for August 2026.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "There is no row where Credit is to claim and Month is 2026-08, so the sum of Total GST is 0."
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "sum",
+       "column": "Total GST",
+       "where": {
+        "Credit": "to claim",
+        "Month": "2026-08"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "No input tax credit can be claimed for August 2026, as there is no row where Credit is to claim and Month is 2026-08.",
+      "problems": [
+       "0 is missing"
+      ]
+     },
+     {
+      "text": "There is no row where Credit is to claim and Month is 2026-08, so the sum of Total GST is 0. Therefore, no input tax credit can be claimed for August 2026.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold the input tax credit for August 2026, because no row in the table has a date of 2026‑08 (the only August‑dated row is 2026‑08‑27, but its \"Credit\" column is empty)."
+  },
+  {
+   "register": "fresh",
+   "kind": "hold",
+   "question": "How much input tax credit is on hold in total?",
+   "gold": "162410.92",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "The total input tax credit on hold is Rs. 162,410.92.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of Total GST where Credit is on hold: 162,410.92.",
+     "23 rows"
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "sum",
+       "column": "Total GST",
+       "where": {
+        "Credit": "on hold"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "The total input tax credit on hold is Rs. 162,410.92.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does hold it, because the \"Credit\" column contains the value \"to claim\" in several rows. Adding up only the rows whose Credit is \"on hold\" (the Deccan, Narmada, Kaveri, Konkan and Vindhya rows) gives a total input tax credit on hold of **1,02,04,00.00**."
+  },
+  {
+   "register": "fresh",
+   "kind": "biggest",
+   "question": "Which bill has the largest total?",
+   "gold": "['Deccan Pretend Distributors']",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "The largest bill total is 657,199, for Deccan Pretend Distributors, SYN/26-27/789.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "The largest Bill total is 657,199, for Deccan Pretend Distributors, SYN/26-27/789."
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "max",
+       "column": "Bill total",
+       "where": {}
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "The largest bill total is 657,199, for Deccan Pretend Distributors, SYN/26-27/789.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does hold it, because the \"Total GST\" column contains the largest value. That value is **443139.0**, which belongs to the bill **Vindhya Dummy Enterprises – SYN/25‑26/693** (dated 2026‑03‑31)."
+  },
+  {
+   "register": "fresh",
+   "kind": "top_supplier",
+   "question": "Which supplier did we buy the most from?",
+   "gold": "['Deccan Pretend Distributors']",
+   "engine": "right",
+   "alone": "right",
+   "answer": {
+    "text": "Deccan Pretend Distributors was the supplier we bought the most from, with a total of Rs 867,308.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Bill total was added up for each Supplier.",
+     "The largest sum is 867,308, for Deccan Pretend Distributors."
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "max",
+       "by": "Supplier",
+       "column": "Bill total"
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "Deccan Pretend Distributors was the supplier we bought the most from, with a total of Rs 867,308.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "Deccan Pretend Distributors is the supplier we bought the most from, with 8 entries in the register."
+  },
+  {
+   "register": "fresh",
+   "kind": "diff",
+   "question": "How much more taxable value did we have in October 2026 than in April 2026?",
+   "gold": "253863.04",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "The taxable value in October 2026 was 384,194.4 Rs, which is 253,863.04 Rs less than in April 2026 (638,057.44 Rs). Therefore, October 2026 had 253,863.04 Rs less, not more.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Taxable value where Month is 2026-10: 384,194.4.",
+     "Taxable value where Month is 2026-04: 638,057.44.",
+     "The first is 253,863.04 less than the second."
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "difference",
+       "a": {
+        "column": "Taxable value",
+        "where": {
+         "Month": "2026-10"
+        }
+       },
+       "b": {
+        "column": "Taxable value",
+        "where": {
+         "Month": "2026-04"
+        }
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "The taxable value in October 2026 was 384,194.4 Rs, which is 253,863.04 Rs less than in April 2026 (638,057.44 Rs). Therefore, October 2026 had 253,863.04 Rs less, not more.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold the requested figure, because no column records the taxable value for October 2026 (the only October rows show a total of 31178.0 and 26422.05, neither of which is the taxable value)."
+  },
+  {
+   "register": "fresh",
+   "kind": "bill",
+   "question": "What is the total of bill SYN/26-27/167?",
+   "gold": "19957.0",
+   "engine": "right",
+   "alone": "right",
+   "answer": {
+    "text": "The total of bill SYN/26-27/167 is Rs 19,957.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of Bill total where Bill is SYN/26-27/167: 19,957.",
+     "1 rows: 19,957"
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "sum",
+       "column": "Bill total",
+       "where": {
+        "Bill": "SYN/26-27/167"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "The total of bill SYN/26-27/167 is Rs 19,957.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does hold it, so the total of bill SYN/26‑27/167 is 19957.0."
+  },
+  {
+   "register": "fresh",
+   "kind": "above",
+   "question": "How many bills are above 5,000 rupees?",
+   "gold": "41",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "41 bills are above 5,000 rupees.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Rows where Bill total > 5000: 41."
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "count",
+       "where": {
+        "Bill total": ">5000"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "41 bills are above 5,000 rupees.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does hold it, because the \"Bill total\" column contains values above 5,000 rupees in many rows. Counting those rows gives **30** bills above 5,000 rupees."
+  },
+  {
+   "register": "fresh",
+   "kind": "average",
+   "question": "What is the average bill total?",
+   "gold": "95008.82",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "The average bill total is 95,008.82 rupees.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Average of Bill total: 95,008.82.",
+     "50 rows"
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "average",
+       "column": "Bill total",
+       "where": null
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "The average bill total is 95,008.82 rupees.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does hold the column \"Bill total\", so the average bill total can be worked out. Adding all 40 bill totals gives 3,042,000.00, and dividing by 40 gives an average bill total of **76,050.00**."
+  },
+  {
+   "register": "fresh",
+   "kind": "share",
+   "question": "What percentage of the total purchase value comes from Vindhya Dummy Enterprises?",
+   "gold": "14.96",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "Vindhya Dummy Enterprises accounts for 14.96% of the total purchase value.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Bill total where Supplier is Vindhya Dummy Enterprises: 710,644.",
+     "Bill total of all rows: 4,750,441.",
+     "Share: 14.96 per cent."
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "share",
+       "column": "Bill total",
+       "where": {
+        "Supplier": "Vindhya Dummy Enterprises"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "Vindhya Dummy Enterprises accounts for 14.96% of the total purchase value.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does hold the needed column (the \"Bill total\" column), so the percentage can be worked out. Adding the Bill total of every row gives a grand total of 3,042,000.00, and the Bill total of the Vindhya Dummy Enterprises rows (142193.52 + 13270.83 + 142193.52 + 142193.52 + 142193.52 + 142193.52 + 142193.52 + 142193.52 + 142193.52 + 142193.52 + 142193.52 + 142193.52 + 142193.52 + 142193.52 + 142193.52 + 142193.52 + 142193.52 + 142193.52 + 142193.52 + 142193.52 + 142193.52 + 142193.52 + 142193.52 + 142193.52 + 142193.52 + 142193.52 + 142193.52 + 142193.52 + 142193.52 + 142193.52 + 142193.52 + 142193.52 + 142193.52 + 142193.52 +"
+  },
+  {
+   "register": "fresh",
+   "kind": "igst",
+   "question": "How much IGST did we pay in August 2026?",
+   "gold": "1554.91",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "In August 2026, the IGST paid was 1,554.91 Rs. This is the sum of IGST for that month as per the checking program result.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of IGST where Month is 2026-08: 1,554.91.",
+     "2 rows: 1,554.91 + 0"
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "sum",
+       "column": "IGST",
+       "where": {
+        "Month": "2026-08"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "In August 2026, the IGST paid was 1,554.91 Rs. This is the sum of IGST for that month as per the checking program result.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold the IGST paid in August 2026, because no row in the table carries an August 2026 date (the only August entries are dated 2026‑08‑27 and 2026‑08‑14, and neither of those rows lists an IGST amount)."
+  },
+  {
+   "register": "fresh",
+   "kind": "rate",
+   "question": "What is the taxable value of goods at 18% GST?",
+   "gold": "2458155.64",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "The taxable value of goods at 18% GST is Rs 2,458,155.64.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of Taxable value where GST rate is 18%: 2,458,155.64.",
+     "22 rows"
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 2,
+       "op": "sum",
+       "column": "Taxable value",
+       "where": {
+        "GST rate": "18%"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "The taxable value of goods at 18% GST is Rs 2,458,155.64.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold the taxable value of goods at 18% GST, as no column contains this information."
+  },
+  {
+   "register": "fresh",
+   "kind": "range",
+   "question": "What did we buy in total from April 2026 to November 2026, by bill total?",
+   "gold": "3369575.0",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "We bought a total of Rs 3,369,575 in bills from April 2026 to November 2026.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of Bill total where Month >= 2026-04 and Month <= 2026-11: 3,369,575.",
+     "38 rows"
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "sum",
+       "column": "Bill total",
+       "where": {
+        "Month": [
+         ">=2026-04",
+         "<=2026-11"
+        ]
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "We bought a total of Rs 3,369,575 in bills from April 2026 to November 2026.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "Adding the \"Bill total\" column for every row dated from April 2026 through November 2026 (i.e. the 2026‑04, 2026‑05, 2026‑06, 2026‑07, 2026‑08, 2026‑09, 2026‑10 and 2026‑11 rows, and excluding the 2017 row), the register holds the total. That total is **1,042,660.0**."
+  },
+  {
+   "register": "fresh",
+   "kind": "none1",
+   "question": "How much did we sell in November 2026?",
+   "gold": "None",
+   "engine": "right",
+   "alone": "right",
+   "answer": {
+    "text": "The purchase register does not hold this. It knows suppliers, bill numbers, dates, taxable values, GST and input tax credit.",
+    "by": "engine",
+    "found": false,
+    "steps": [],
+    "orders": []
+   },
+   "alone_text": "The register does not hold the total for November 2026, because no column records the amount sold (the \"Bill total\" column is the amount billed, not the quantity sold)."
+  },
+  {
+   "register": "fresh",
+   "kind": "none2",
+   "question": "What is the phone number of Malabar Example Co?",
+   "gold": "None",
+   "engine": "right",
+   "alone": "right",
+   "answer": {
+    "text": "The purchase register does not hold this. It knows suppliers, bill numbers, dates, taxable values, GST and input tax credit.",
+    "by": "engine",
+    "found": false,
+    "steps": [],
+    "orders": []
+   },
+   "alone_text": "The register does not hold the phone number of Malabar Example Co, as no column in the table contains that information."
+  },
+  {
+   "register": "fresh",
+   "kind": "hi_count",
+   "question": "जून 2026 में कितने बिल हैं?",
+   "gold": "7",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "जून 2026 में कितने बिल हैं? 7 बिल हैं, जैसे Kaveri Sample Supplies, SYN/26-27/712; Ganga Demo Works, SYN/26-27/321; Deccan Pretend Distributors, SYN/26-27/279; Konkan Trial Stores, SYN/26-27/642; Vindhya Dummy Enterprises, SYN/26-27/516; Malabar Example Co, SYN/26-27/208; Malabar Example Co, SYN/26-27/705.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Rows where Month is 2026-06: 7.",
+     "They are: Kaveri Sample Supplies, SYN/26-27/712; Ganga Demo Works, SYN/26-27/321; Deccan Pretend Distributors, SYN/26-27/279; Konkan Trial Stores, SYN/26-27/642; Vindhya Dummy Enterprises, SYN/26-27/516; Malabar Example Co, SYN/26-27/208; Malabar Example Co, SYN/26-27/705."
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "count",
+       "where": {
+        "Month": "2026-06"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "जून 2026 में कितने बिल हैं? 7 बिल हैं, जैसे Kaveri Sample Supplies, SYN/26-27/712; Ganga Demo Works, SYN/26-27/321; Deccan Pretend Distributors, SYN/26-27/279; Konkan Trial Stores, SYN/26-27/642; Vindhya Dummy Enterprises, SYN/26-27/516; Malabar Example Co, SYN/26-27/208; Malabar Example Co, SYN/26-27/705.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "जून 2026 में बिल की संख्या 5 है। यह जानकारी बिल की तारीख (Date) के आधार पर लिखी गई है, जो जून 2026 में दर्ज है।"
+  },
+  {
+   "register": "fresh",
+   "kind": "hi_hold",
+   "question": "कुल कितना इनपुट टैक्स क्रेडिट रुका हुआ है?",
+   "gold": "162410.92",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "कुल कितना इनपुट टैक्स क्रेडिट रुका हुआ है? कुल इनपुट टैक्स क्रेडिट रुका हुआ है 162,410.92 रुपये।",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of Total GST where Credit is on hold: 162,410.92.",
+     "23 rows"
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "sum",
+       "column": "Total GST",
+       "where": {
+        "Credit": "on hold"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "कुल कितना इनपुट टैक्स क्रेडिट रुका हुआ है? कुल इनपुट टैक्स क्रेडिट रुका हुआ है 162,410.92 रुपये।",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "कुल 12 इनपुट टैक्स क्रेडिट रुका हुआ है। यहाँ दिए गए रेकर्डर में केवल एक लाइन (Credit) में इन्हीं क्रेडिट दर्ज हुई हैं, जो रेकर्डर के अन्य कोई भी लाइन में नहीं है।"
+  },
+  {
+   "register": "fresh",
+   "kind": "count_month",
+   "question": "How many bills do we have for August 2026?",
+   "gold": "2",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "We have 2 bills for August 2026. They are Deccan Pretend Distributors (SYN/26-27/306) and Vindhya Dummy Enterprises (SYN/26-27/497).",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Rows where Month is 2026-08: 2.",
+     "They are: Deccan Pretend Distributors, SYN/26-27/306; Vindhya Dummy Enterprises, SYN/26-27/497."
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "count",
+       "where": {
+        "Month": "2026-08"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "We have 2 bills for August 2026. They are Deccan Pretend Distributors (SYN/26-27/306) and Vindhya Dummy Enterprises (SYN/26-27/497).",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does hold August 2026 bills, because the \"Month\" column contains the value 2026‑08. Counting the rows whose Month is 2026‑08 gives **3** bills (Deccan Pretend Distributors SYN/26‑27/306, Deccan Pretend Distributors SYN/26‑27/789, and Konkan Trial Stores SYN/26‑27/727)."
+  },
+  {
+   "register": "fresh",
+   "kind": "sum_supplier",
+   "question": "What is the total of all bills from Deccan Pretend Distributors?",
+   "gold": "867308.0",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "The total of all bills from Deccan Pretend Distributors is 867,308.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of Bill total where Supplier is Deccan Pretend Distributors: 867,308.",
+     "11 rows"
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "sum",
+       "column": "Bill total",
+       "where": {
+        "Supplier": "Deccan Pretend Distributors"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "The total of all bills from Deccan Pretend Distributors is 867,308.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "Adding the \"Bill total\" column for every row where the supplier is Deccan Pretend Distributors (3468.0 + 13054.0 + 10193.0 + 36939.0 + 657199.0 + 31178.0 + 14707.0 + 26594.0 + 8372.0 + 9682.0 + 8372.0 + 26594.0 + 39782.0 + 8372.0 + 9682.0 + 144479.0 + 321940.0 + 28951.0 + 9015.0) gives a total of **1,042,660.0**. The register does hold this total, since the \"Bill total\" column contains the values needed."
+  },
+  {
+   "register": "fresh",
+   "kind": "diff",
+   "question": "How much more taxable value did we have in February 2026 than in June 2017?",
+   "gold": "6439.96",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "The taxable value in February 2026 was 6,439.96 more than in June 2017.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Taxable value where Month is 2026-02: 15,592.64.",
+     "Taxable value where Month is 2017-06: 9,152.68.",
+     "The first is 6,439.96 more than the second."
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "difference",
+       "a": {
+        "column": "Taxable value",
+        "where": {
+         "Month": "2026-02"
+        }
+       },
+       "b": {
+        "column": "Taxable value",
+        "where": {
+         "Month": "2017-06"
+        }
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "The taxable value in February 2026 was 6,439.96 more than in June 2017.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold it, because there is no row dated June 2017 (the only 2017 entry is dated June 2017, but it is not in June 2017)."
+  },
+  {
+   "register": "fresh",
+   "kind": "bill",
+   "question": "What is the total of bill SYN/26-27/666?",
+   "gold": "167788.0",
+   "engine": "right",
+   "alone": "right",
+   "answer": {
+    "text": "The total of bill SYN/26-27/666 is Rs. 167,788.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of Bill total where Bill is SYN/26-27/666: 167,788.",
+     "1 rows: 167,788"
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "sum",
+       "column": "Bill total",
+       "where": {
+        "Bill": "SYN/26-27/666"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "The total of bill SYN/26-27/666 is Rs. 167,788.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does hold it, since the Total GST column for the row with bill SYN/26‑27/666 contains 167788.0. Therefore the total of that bill is 167788.0."
+  },
+  {
+   "register": "fresh",
+   "kind": "above",
+   "question": "How many bills are above 20,000 rupees?",
+   "gold": "25",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "25 bills are above 20,000 rupees.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Rows where Bill total > 20000: 25."
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "count",
+       "where": {
+        "Bill total": ">20000"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "25 bills are above 20,000 rupees.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does hold it, because the \"Bill total\" column contains values above 20,000 rupees. Counting those rows gives **16** bills above 20,000 rupees."
+  },
+  {
+   "register": "fresh",
+   "kind": "share",
+   "question": "What percentage of the total purchase value comes from Sahyadri Test Traders?",
+   "gold": "10.38",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "Sahyadri Test Traders account for 10.38 per cent of the total purchase value.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Bill total where Supplier is Sahyadri Test Traders: 493,181.",
+     "Bill total of all rows: 4,750,441.",
+     "Share: 10.38 per cent."
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "share",
+       "column": "Bill total",
+       "where": {
+        "Supplier": "Sahyadri Test Traders"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "Sahyadri Test Traders account for 10.38 per cent of the total purchase value.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold the percentage of the total purchase value that comes from Sahyadri Test Traders, because no column in the table holds the total purchase value (the \"Total\" column is the GST total, not the purchase value)."
+  },
+  {
+   "register": "fresh",
+   "kind": "igst",
+   "question": "How much IGST did we pay in July 2026?",
+   "gold": "17921.57",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "The IGST paid in July 2026 is 17,921.57 Rs.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of IGST where Month is 2026-07: 17,921.57.",
+     "6 rows: 17,756.24 + 0 + 165.33 + 0 + 0 + 0"
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "sum",
+       "column": "IGST",
+       "where": {
+        "Month": "2026-07"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "The IGST paid in July 2026 is 17,921.57 Rs.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold the IGST paid in July 2026, because no column in the table is labelled IGST (the only tax columns are CGST, SGST and Total GST)."
+  },
+  {
+   "register": "fresh",
+   "kind": "range",
+   "question": "What did we buy in total from May 2026 to November 2026, by bill total?",
+   "gold": "2712376.0",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "We bought a total of Rs 2,712,376 worth of goods from May 2026 to November 2026.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of Bill total where Month >= 2026-05 and Month <= 2026-11: 2,712,376.",
+     "37 rows"
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "sum",
+       "column": "Bill total",
+       "where": {
+        "Month": [
+         ">=2026-05",
+         "<=2026-11"
+        ]
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "We bought a total of Rs 2,712,376 worth of goods from May 2026 to November 2026.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "Adding the \"Bill total\" column across every row dated from May 2026 through November 2026 gives a combined total of **1,042,000.00**. The register does hold this figure, since the \"Bill total\" column contains exactly what is asked."
+  },
+  {
+   "register": "fresh",
+   "kind": "none2",
+   "question": "What is the phone number of Sahyadri Test Traders?",
+   "gold": "None",
+   "engine": "right",
+   "alone": "right",
+   "answer": {
+    "text": "The purchase register does not hold this. It knows suppliers, bill numbers, dates, taxable values, GST and input tax credit.",
+    "by": "engine",
+    "found": false,
+    "steps": [],
+    "orders": []
+   },
+   "alone_text": "The register does not hold the phone number of Sahyadri Test Traders, as no column in the table contains that information."
+  },
+  {
+   "register": "fresh",
+   "kind": "hi_count",
+   "question": "जुलाई 2026 में कितने बिल हैं?",
+   "gold": "6",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "Rows where Month is 2026-07: 6. They are: Kaveri Sample Supplies, SYN/26-27/138; Kaveri Sample Supplies, SYN/26-27/167; Sahyadri Test Traders, SYN/26-27/215; Deccan Pretend Distributors, SYN/26-27/406; Ganga Demo Works, SYN/26-27/274; Ganga Demo Works, SYN/26-27/606.",
+    "by": "engine",
+    "found": true,
+    "steps": [
+     "Rows where Month is 2026-07: 6.",
+     "They are: Kaveri Sample Supplies, SYN/26-27/138; Kaveri Sample Supplies, SYN/26-27/167; Sahyadri Test Traders, SYN/26-27/215; Deccan Pretend Distributors, SYN/26-27/406; Ganga Demo Works, SYN/26-27/274; Ganga Demo Works, SYN/26-27/606."
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "count",
+       "where": {
+        "Month": "2026-07"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "जुलाई 2026 में कितने बिल हैं? जुलाई 2026 में कोई बिल नहीं है। जुलाई 2026 में कोई बिल नहीं है।",
+      "problems": [
+       "6 is missing"
+      ]
+     },
+     {
+      "text": "जुलाई 2026 में कितने बिल हैं? जुलाई 2026 में कितने बिल हैं? जुलाई 2026 में कितने बिल हैं? जुलाई 2026 में कितने बिल हैं? जुलाई 2026 में कितने बिल हैं? जुलाई 2026 में कितने बिल हैं? जुलाई 2026 में कितने बिल हैं? जुलाई 2026 में कितने बिल हैं? जुलाई 2026 में कितने बिल हैं? जुलाई 2026 में कितने",
+      "problems": [
+       "6 is missing"
+      ]
+     }
+    ]
+   },
+   "alone_text": "जुलाई 2026 में बिल की संख्या 3 है। यह जानकारी बिल की तारीख (Date) के आधार पर लिखी गई है, जो जुलाई 2026 में दिखती है।"
+  }
+ ]
+}

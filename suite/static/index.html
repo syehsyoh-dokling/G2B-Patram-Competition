@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>G2B: Verify Prior to Pay</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="/static/desk.css">
+<link rel="stylesheet" href="/static/dashboard.css">
+<link rel="stylesheet" href="/static/trip.css">
+<link rel="stylesheet" href="/static/paylist.css">
+<link rel="stylesheet" href="/static/menu.css">
+<link rel="stylesheet" href="/static/pages.css">
+<link rel="stylesheet" href="/static/first.css">
+<link rel="stylesheet" href="/static/evidence.css">
+<link rel="stylesheet" href="/static/orders.css">
+</head>
+<body class="closed">
+<div id="front"></div>
+<div id="desk">
+  <header>
+    <div class="menubox"><div>
+    <a class="brand" href="#/"><strong>G2B</strong> <span>Verify Prior to Pay</span></a>
+    <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="#/" data-for="goods"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Dashboard</a>
+      <a href="#/po" data-for="goods"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM15 3v4h4M9 12h7M9 16h4"/></svg>POs &amp; Contracts</a>
+      <div class="group" id="g_truck">
+        <button type="button" aria-expanded="false" aria-controls="s_truck"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h12v10H2zM14 9h4l4 4v3h-8"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Truck Tracking <b class="num"></b></button>
+        <div class="subs" id="s_truck">
+          <a href="#/inbox" data-for="goods">Document Inbox <b class="num" id="count"></b></a>
+          <a href="#/gate" data-for="goods">Gate Clearance <b class="num" id="n_gate"></b></a>
+          <a href="#/passes" data-for="goods">Dispatch Approval</a>
+          <a href="#/arrivals" data-for="goods">Arrival Log</a>
+          <a href="#/camera" data-for="goods">Gate Camera</a>
+        </div>
+      </div>
+      <div class="group" id="g_archive">
+        <button type="button" aria-expanded="false" aria-controls="s_archive"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v5H3zM5 9v11h14V9M10 13h4"/></svg>Live Archive <b class="num"></b></button>
+        <div class="subs" id="s_archive">
+          <a href="#/archive" data-for="goods">Document Library</a>
+          <a href="#/library" data-for="goods">Ask Patram</a>
+        </div>
+      </div>
+      <div class="group" id="g_invoices">
+        <button type="button" aria-expanded="false" aria-controls="s_invoices"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 10h18M7 15h4"/></svg>Invoices &amp; Payments <b class="num"></b></button>
+        <div class="subs" id="s_invoices">
+          <a href="#/check" data-for="goods">Invoice Verification <b class="num" id="n_check"></b></a>
+          <a href="#/vendors" data-for="goods">Vendor Directory</a>
+          <a href="#/payments" data-for="goods">Supplier Payments <b class="num" id="n_payments"></b></a>
+          <a href="#/freight" data-for="goods">Freight &amp; Rates</a>
+        </div>
+      </div>
+      <div class="group" id="g_books">
+        <button type="button" aria-expanded="false" aria-controls="s_books"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-2-5-2-8-2v14c3 0 6 0 8 2 2-2 5-2 8-2V4c-3 0-6 0-8 2zM12 6v14"/></svg>Books &amp; Ledger <b class="num"></b></button>
+        <div class="subs" id="s_books">
+          <a href="#/books" data-for="goods">Purchase Register <b class="num" id="n_books"></b></a>
+          <a href="#/billing" data-for="sells">Customer Billing</a>
+          <a href="#/accounts" data-for="any">General Ledger</a>
+          <a href="#/accounts/profit" data-for="any">Financial Statements</a>
+          <a href="#/accounts/loan" data-for="root">Bank &amp; Loan Reports</a>
+          <a href="#/accounts/enter" data-for="any">Journal Entry</a>
+        </div>
+      </div>
+      <div class="group" id="g_reconcile">
+        <button type="button" aria-expanded="false" aria-controls="s_reconcile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h14l-4-4M20 16H6l4 4"/></svg>Reconciliation <b class="num"></b></button>
+        <div class="subs" id="s_reconcile">
+          <a href="#/report" data-for="goods">Purchase Report</a>
+          <a href="#/report/payments" data-for="goods">Payment History</a>
+          <a href="#/report/tax" data-for="root">GST History</a>
+          <a href="#/accounts/gstr3b" data-for="root">Tax Returns</a>
+        </div>
+      </div>
+      <div class="group apart" id="g_users">
+        <button type="button" aria-expanded="false" aria-controls="s_users"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-4 3-6 6.5-6s6.5 2 6.5 6M16 4.8a3.5 3.5 0 010 6.4M18 14.5c2.200.8 3.500 2.700 3.500 5.500"/></svg>User Management <b class="num"></b></button>
+        <div class="subs" id="s_users">
+          <a href="#/settings/people" data-for="root">Users &amp; Roles</a>
+          <a href="#/settings/phones" data-for="root">Mobile Devices</a>
+        </div>
+      </div>
+      <div class="group" id="g_system">
+        <button type="button" aria-expanded="false" aria-controls="s_system"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.500"/><circle cx="8" cy="17" r="2.500"/></svg>System Settings <b class="num"></b></button>
+        <div class="subs" id="s_system">
+          <a href="#/settings" data-for="root">Setup Checklist</a>
+          <a href="#/settings/company" data-for="root">Company Profile</a>
+          <a href="#/settings/keys" data-for="root">Connections &amp; Keys</a>
+          <a href="#/settings/model" data-for="root">AI Model</a>
+          <a href="#/settings/mails" data-for="root">Email Integration</a>
+          <a href="#/settings/sources" data-for="root">Folders &amp; Drives</a>
+          <a href="#/settings/camera" data-for="root">Camera Setup</a>
+          <a href="#/settings/documents" data-for="root">Document Upload</a>
+          <a href="#/settings/payments" data-for="root">Payment Automation</a>
+          <a href="#/settings/modules" data-for="root">System Health</a>
+          <a href="#/results" data-for="root">Accuracy Results</a>
+        </div>
+      </div>
+    </nav>
+    </div></div>
+    <div id="who"></div>
+  </header>
+  <div id="side">
+    <p id="mode" role="note"></p>
+    <main id="main"></main>
+    <footer>Powered by Patram 1.5</footer>
+  </div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/static/app.js"></script>
+<script src="/static/steps.js"></script>
+<script src="/static/trip.js"></script>
+<script src="/static/paylist.js"></script>
+<script src="/static/scene.js"></script>
+<script src="/static/front.js"></script>
+<script src="/static/home.js"></script>
+<script src="/static/dashboard.js"></script>
+<script src="/static/simulations.js"></script>
+<script src="/static/evidence.js"></script>
+<script src="/static/menu.js"></script>
+<script src="/static/pages.js"></script>
+<script src="/static/camera.js"></script>
+<script src="/static/arrivals.js"></script>
+<script src="/static/documents.js"></script>
+<script src="/static/archive.js"></script>
+<script src="/static/outside.js"></script>
+<script src="/static/ledger.js"></script>
+<script src="/static/freight.js"></script>
+<script src="/static/billing.js"></script>
+<script src="/static/people.js"></script>
+<script src="/static/keys.js"></script>
+<script src="/static/vendors.js"></script>
+<script src="/static/report.js"></script>
+<script src="/static/orders.js"></script>
+<script src="/static/settings.js"></script>
+</body>
+</html>

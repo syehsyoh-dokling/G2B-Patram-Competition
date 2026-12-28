@@ -1,0 +1,1075 @@
+[
+ {
+  "id": "T01",
+  "track": 1,
+  "title": "Everything agrees, sent by email",
+  "first": "GO",
+  "last": "arrived, GO",
+  "text": "",
+  "txn": "TX-000001",
+  "record": 1,
+  "ok": true,
+  "seconds": 4.9
+ },
+ {
+  "id": "T02",
+  "track": 1,
+  "title": "Three quick phone photos",
+  "first": "GO",
+  "last": "GO on the phone",
+  "text": "",
+  "txn": "TX-000002",
+  "record": 2,
+  "ok": true,
+  "seconds": 4.8
+ },
+ {
+  "id": "T03",
+  "track": 1,
+  "title": "One digit of the vehicle number differs",
+  "first": "HOLD",
+  "last": "refused",
+  "text": "Same vehicle on e-way bill and lorry receipt",
+  "txn": "TX-000003",
+  "record": 3,
+  "ok": true,
+  "seconds": 1.1
+ },
+ {
+  "id": "T04",
+  "track": 1,
+  "title": "Two letters of the vehicle number are swapped",
+  "first": "HOLD",
+  "last": "refused",
+  "text": "Same vehicle on e-way bill and lorry receipt",
+  "txn": "TX-000004",
+  "record": 4,
+  "ok": true,
+  "seconds": 2.0
+ },
+ {
+  "id": "T05",
+  "track": 1,
+  "title": "E-way bill ended on the way; the carrier shows the extension",
+  "first": "HOLD",
+  "last": "allowed",
+  "text": "E-way bill still valid on the day of arrival",
+  "txn": "TX-000005",
+  "record": 5,
+  "ok": true,
+  "seconds": 0.7
+ },
+ {
+  "id": "T06",
+  "track": 1,
+  "title": "Value on the e-way bill differs",
+  "first": "PERSON",
+  "last": "refused",
+  "text": "Two looks agree: grand total on the invoice",
+  "txn": "TX-000006",
+  "record": 6,
+  "ok": false,
+  "seconds": 1.2
+ },
+ {
+  "id": "T07",
+  "track": 1,
+  "title": "Four packages are missing on the lorry receipt",
+  "first": "HOLD",
+  "last": "refused",
+  "text": "Same number of packages on invoice and lorry receipt",
+  "txn": "TX-000007",
+  "record": 7,
+  "ok": true,
+  "seconds": 1.3
+ },
+ {
+  "id": "T08",
+  "track": 1,
+  "title": "E-way bill of another invoice",
+  "first": "HOLD",
+  "last": "refused",
+  "text": "Same invoice number on invoice and e-way bill",
+  "txn": "TX-000008",
+  "record": 8,
+  "ok": true,
+  "seconds": 1.6
+ },
+ {
+  "id": "T09",
+  "track": 1,
+  "title": "Buyer GSTIN of another branch",
+  "first": "HOLD",
+  "last": "refused",
+  "text": "Same buyer GSTIN on invoice and e-way bill",
+  "txn": "TX-000009",
+  "record": 9,
+  "ok": true,
+  "seconds": 1.8
+ },
+ {
+  "id": "T10",
+  "track": 1,
+  "title": "A stamp covers the value; a person reads it on the paper",
+  "first": "PERSON",
+  "last": "GO",
+  "text": "A value on the e-way bill is struck out, smudged or covered Two looks agree: invoice value on the e-way bill",
+  "txn": "TX-000010",
+  "record": 10,
+  "ok": true,
+  "seconds": 1.5
+ },
+ {
+  "id": "T11",
+  "track": 1,
+  "title": "Vehicle number crossed out and written again by hand",
+  "first": "PERSON",
+  "last": "refused",
+  "text": "A value on the lorry receipt is struck out, smudged or covered",
+  "txn": "TX-000011",
+  "record": 11,
+  "ok": true,
+  "seconds": 0.6
+ },
+ {
+  "id": "T12",
+  "track": 1,
+  "title": "The lorry receipt was forgotten",
+  "first": "UNCLEAR",
+  "last": "put aside",
+  "text": "A set for the gate needs one tax invoice, one e-way bill and one lorry receipt",
+  "ok": true,
+  "seconds": 0.0
+ },
+ {
+  "id": "T13",
+  "track": 1,
+  "title": "A weighbridge slip instead of the lorry receipt",
+  "first": "PERSON",
+  "last": "refused",
+  "text": "This paper is the lorry receipt Two looks agree: packages on the lorry receipt All 12 digits of the e-way bill number were read on the lorry receipt Two looks agree: bill number on the lorry receipt Two looks agree: invoice number on the lorry receipt Two looks agree: dispatch date on the lorry receipt",
+  "txn": "TX-000012",
+  "record": 12,
+  "ok": false,
+  "seconds": 1.3
+ },
+ {
+  "id": "T14",
+  "track": 1,
+  "title": "Another truck stands at the gate",
+  "first": "HOLD",
+  "last": "refused",
+  "text": "The truck at the gate is the one on the papers",
+  "txn": "TX-000013",
+  "record": 13,
+  "ok": true,
+  "seconds": 0.6
+ },
+ {
+  "id": "T15",
+  "track": 1,
+  "title": "Good papers from an unknown address",
+  "first": "GO",
+  "last": "waits for a person",
+  "text": "From dispatch@konkan-supplles.example, an address that is not known",
+  "ok": true,
+  "seconds": 0.0
+ },
+ {
+  "id": "I01",
+  "track": 3,
+  "title": "Correct invoice from another state",
+  "first": "APPROVE",
+  "last": "approved",
+  "text": "",
+  "txn": "TX-000014",
+  "ok": true,
+  "seconds": 2.2
+ },
+ {
+  "id": "I02",
+  "track": 3,
+  "title": "Correct invoice, faded scan, by email",
+  "first": "APPROVE",
+  "last": "approved",
+  "text": "",
+  "txn": "TX-000015",
+  "ok": true,
+  "seconds": 0.5
+ },
+ {
+  "id": "I03",
+  "track": 3,
+  "title": "Supplier GSTIN with a wrong check digit",
+  "first": "FLAG",
+  "last": "rejected",
+  "text": "The supplier GSTIN 24ZZZPV9559S3Z5 is not valid (format or check digit). Patram does not agree with this result: igst.",
+  "txn": "TX-000016",
+  "ok": true,
+  "seconds": 0.9
+ },
+ {
+  "id": "I04",
+  "track": 3,
+  "title": "Quantity times price is not the amount",
+  "first": "FLAG",
+  "last": "rejected",
+  "text": "On line 1, 1 x 1,298.36 = 1,298.36, but the page shows 1,388.36.",
+  "txn": "TX-000017",
+  "ok": true,
+  "seconds": 0.9
+ },
+ {
+  "id": "I05",
+  "track": 3,
+  "title": "The lines do not add up",
+  "first": "FLAG",
+  "last": "rejected",
+  "text": "The lines add up to 9,355.90, but the taxable value shows 9,255.90. Patram does not agree with this result: igst.",
+  "txn": "TX-000018",
+  "ok": true,
+  "seconds": 0.9
+ },
+ {
+  "id": "I06",
+  "track": 3,
+  "title": "CGST and SGST on a sale from another state",
+  "first": "FLAG",
+  "last": "rejected",
+  "text": "Supplier and place of supply are in different states, so only IGST is expected.",
+  "txn": "TX-000019",
+  "ok": true,
+  "seconds": 0.9
+ },
+ {
+  "id": "I07",
+  "track": 3,
+  "title": "Tax amount too high",
+  "first": "FLAG",
+  "last": "rejected",
+  "text": "Tax at 18% of 13,323.45 is 2,398.22, but the page shows 3,597.33. Patram does not agree with this result: igst.",
+  "txn": "TX-000020",
+  "ok": true,
+  "seconds": 0.9
+ },
+ {
+  "id": "I08",
+  "track": 3,
+  "title": "Old GST rate of 12 percent",
+  "first": "FLAG",
+  "last": "rejected",
+  "text": "The GST rate 12% is not one of the allowed rates. Patram does not agree with this result: igst.",
+  "txn": "TX-000021",
+  "ok": true,
+  "seconds": 0.9
+ },
+ {
+  "id": "I09",
+  "track": 3,
+  "title": "Grand total does not follow",
+  "first": "FLAG",
+  "last": "rejected",
+  "text": "Taxable value, tax and round-off add up to 12,648.00, but the grand total shows 12,658.00.",
+  "txn": "TX-000022",
+  "ok": true,
+  "seconds": 0.9
+ },
+ {
+  "id": "I10",
+  "track": 3,
+  "title": "Invoice of a day that has not come",
+  "first": "FLAG",
+  "last": "rejected",
+  "text": "The invoice date 2027-01-08 is not valid or is outside the allowed period. Patram does not agree with this result: igst.",
+  "txn": "TX-000023",
+  "ok": true,
+  "seconds": 0.5
+ },
+ {
+  "id": "I11",
+  "track": 3,
+  "title": "Total smudged; a person types it from the paper",
+  "first": "REVIEW",
+  "last": "APPROVE",
+  "text": "The grand total could not be read.",
+  "txn": "TX-000024",
+  "ok": true,
+  "seconds": 0.5
+ },
+ {
+  "id": "I12",
+  "track": 3,
+  "title": "Proforma invoice, no tax invoice",
+  "first": "REVIEW",
+  "last": "rejected",
+  "text": "The document title is PROFORMA INVOICE, not a tax invoice.",
+  "txn": "TX-000025",
+  "ok": true,
+  "seconds": 0.5
+ },
+ {
+  "id": "I13",
+  "track": 3,
+  "title": "Supplier GSTIN is missing",
+  "first": "REVIEW",
+  "last": "rejected",
+  "text": "The supplier GSTIN could not be read.",
+  "txn": "TX-000026",
+  "ok": true,
+  "seconds": 0.5
+ },
+ {
+  "id": "I14",
+  "track": 3,
+  "title": "Total crossed out and written again by hand",
+  "first": "REVIEW",
+  "last": "rejected",
+  "text": "Altered or covered on the page: grand_total.",
+  "txn": "TX-000027",
+  "ok": true,
+  "seconds": 0.9
+ },
+ {
+  "id": "B01",
+  "track": 4,
+  "title": "Clear bill, credit can be claimed",
+  "first": "claim",
+  "last": "done",
+  "text": "Tax credit: claim. ",
+  "txn": "TX-000028",
+  "state": "done",
+  "ok": true,
+  "seconds": 1.7
+ },
+ {
+  "id": "B02",
+  "track": 4,
+  "title": "Printed Hindi bill",
+  "first": "claim",
+  "last": "done",
+  "text": "Tax credit: claim. ",
+  "txn": "TX-000029",
+  "state": "done",
+  "ok": true,
+  "seconds": 0.9
+ },
+ {
+  "id": "B03",
+  "track": 4,
+  "title": "Hindi bill book with a handwriting font",
+  "first": "claim",
+  "last": "done",
+  "text": "Tax credit: claim. ",
+  "txn": "TX-000030",
+  "state": "done",
+  "ok": true,
+  "seconds": 0.9
+ },
+ {
+  "id": "B04",
+  "track": 4,
+  "title": "Narrow Hindi till slip",
+  "first": "claim",
+  "last": "done",
+  "text": "Tax credit: claim. ",
+  "txn": "TX-000031",
+  "state": "done",
+  "ok": true,
+  "seconds": 0.9
+ },
+ {
+  "id": "B05",
+  "track": 4,
+  "title": "Bill from another state, bad scan",
+  "first": "claim",
+  "last": "done",
+  "text": "Tax credit: claim. ",
+  "txn": "TX-000032",
+  "state": "done",
+  "ok": true,
+  "seconds": 0.5
+ },
+ {
+  "id": "B06",
+  "track": 4,
+  "title": "Supplier GSTIN is not valid",
+  "first": "to look at: supplier_gstin",
+  "last": "message to the supplier written",
+  "text": "Tax credit: blocked. To look at: supplier_gstin",
+  "txn": "TX-000033",
+  "state": "review",
+  "note": "Bill SYN/26-27/319 of 2026-12-06 from Sabarmati Stores (SYNTHETIC), total Rs 13,668.00. The input tax credit of Rs 2,084.92 is on hold. The supplier GSTIN 24ZZZCN2950V5ZV is not a valid GSTIN: its check digit is wrong. Please send a corrected tax invoice.",
+  "ok": true,
+  "seconds": 0.9
+ },
+ {
+  "id": "B07",
+  "track": 4,
+  "title": "Too late: bill of February 2025",
+  "first": "too_late",
+  "last": "review",
+  "text": "Tax credit: blocked. ",
+  "txn": "TX-000034",
+  "state": "review",
+  "ok": true,
+  "seconds": 0.5
+ },
+ {
+  "id": "B08",
+  "track": 4,
+  "title": "Total does not add up",
+  "first": "to look at: round_off grand_total",
+  "last": "review",
+  "text": "Tax credit: blocked. To look at: round_off, grand_total",
+  "txn": "TX-000035",
+  "state": "review",
+  "ok": true,
+  "seconds": 0.5
+ },
+ {
+  "id": "B09",
+  "track": 4,
+  "title": "The first bill photographed once more",
+  "first": "duplicate",
+  "last": "removed",
+  "text": "Tax credit: blocked. ",
+  "txn": "TX-000041",
+  "state": "review",
+  "ok": true,
+  "seconds": 0.5
+ },
+ {
+  "id": "B10",
+  "track": 4,
+  "title": "Bill with the GSTIN of another company",
+  "first": "not_your_gstin",
+  "last": "message to the supplier written",
+  "text": "Tax credit: blocked. ",
+  "txn": "TX-000036",
+  "state": "review",
+  "note": "Bill SYN/26-27/861 of 2026-12-10 from Betwa Hardware (SYNTHETIC), total Rs 7,461.00. The input tax credit of Rs 1,138.16 is on hold. The buyer GSTIN on the bill is not the GSTIN of our shop. Please send a corrected tax invoice.",
+  "ok": true,
+  "seconds": 0.5
+ },
+ {
+  "id": "B11",
+  "track": 4,
+  "title": "Bill of a seller without GSTIN",
+  "first": "to look at: supplier_gstin",
+  "last": "review",
+  "text": "Tax credit: blocked. To look at: supplier_gstin",
+  "txn": "TX-000037",
+  "state": "review",
+  "ok": true,
+  "seconds": 0.5
+ },
+ {
+  "id": "B12",
+  "track": 4,
+  "title": "Total smudged; the owner types it",
+  "first": "to look at: taxable_value cgst sgst igst round_off grand_total",
+  "last": "done",
+  "text": "Tax credit: blocked. To look at: taxable_value, cgst, sgst, igst, round_off, grand_total",
+  "txn": "TX-000038",
+  "state": "review",
+  "ok": true,
+  "seconds": 0.6
+ },
+ {
+  "id": "B13",
+  "track": 4,
+  "title": "Food for the staff: no credit, section 17(5)",
+  "first": "claim",
+  "last": "in the books without credit",
+  "text": "Tax credit: claim. ",
+  "txn": "TX-000039",
+  "state": "done",
+  "ok": true,
+  "seconds": 0.9
+ },
+ {
+  "id": "B14",
+  "track": 4,
+  "title": "No GST on the goods",
+  "first": "none",
+  "last": "done",
+  "text": "Tax credit: none. ",
+  "txn": "TX-000040",
+  "state": "done",
+  "ok": true,
+  "seconds": 0.5
+ },
+ {
+  "id": "P01",
+  "track": "Pay",
+  "title": "Known supplier, known account",
+  "first": "READY",
+  "last": "paid",
+  "text": "",
+  "txn": "TX-000042",
+  "late": false,
+  "automatic": false,
+  "why_not": [
+   "Automatic payment is switched off."
+  ],
+  "ok": true,
+  "seconds": 5.4
+ },
+ {
+  "id": "P02",
+  "track": "Pay",
+  "title": "Paid without a click, inside the limits",
+  "first": "READY",
+  "last": "paid",
+  "text": "",
+  "txn": "TX-000043",
+  "late": false,
+  "automatic": true,
+  "why_not": [],
+  "ok": true,
+  "seconds": 4.9
+ },
+ {
+  "id": "P03",
+  "track": "Pay",
+  "title": "First payment: the account is confirmed by telephone",
+  "first": "PERSON",
+  "last": "paid",
+  "text": "This is the first payment to this supplier. The bill shows the account ending 3257; confirm it with the supplier first.",
+  "txn": "TX-000045",
+  "late": false,
+  "automatic": false,
+  "why_not": [
+   "Automatic payment is switched off."
+  ],
+  "ok": true,
+  "seconds": 7.0
+ },
+ {
+  "id": "P04",
+  "track": "Pay",
+  "title": "A mail asks for another account",
+  "first": "HOLD",
+  "last": "rejected",
+  "text": "The bill asks for payment to the account ending 0467, but the account saved for this supplier ends in 4821. Call the supplier on a number you already have, not on one from this bill.",
+  "txn": "TX-000046",
+  "late": false,
+  "automatic": false,
+  "why_not": [
+   "Automatic payment is switched off."
+  ],
+  "ok": true,
+  "seconds": 5.4
+ },
+ {
+  "id": "P05",
+  "track": "Pay",
+  "title": "The bank sends the money back; corrected and paid",
+  "first": "PERSON",
+  "last": "paid",
+  "text": "This is the first payment to this supplier. The bill shows the account ending 0000; confirm it with the supplier first.",
+  "txn": "TX-000047",
+  "late": false,
+  "automatic": false,
+  "why_not": [
+   "Automatic payment is switched off."
+  ],
+  "returned": "This account does not exist",
+  "ok": true,
+  "seconds": 9.9
+ },
+ {
+  "id": "P06",
+  "track": "Pay",
+  "title": "The same invoice a second time",
+  "first": "STOP",
+  "last": "not prepared",
+  "text": "Invoice SYN/26-27/4201 of 13 December 2026 came in twice: with TX-000042 and with TX-000048. Please pay it once only.",
+  "txn": "TX-000048",
+  "ok": true,
+  "seconds": 1.3
+ },
+ {
+  "id": "P07",
+  "track": "Pay",
+  "title": "Price higher than in the price memo",
+  "first": "STOP",
+  "last": "not prepared",
+  "text": "Invoice SYN/26-27/4207 of 13 December 2026 charges Rs 2,512.35 for Steel fasteners, while the price memo gives Rs 2,450.00, in force since 10 December 2026. The invoice is Rs 62.35 higher for each unit, Rs 2,057.55 for 33 units before tax.",
+  "txn": "TX-000049",
+  "ok": true,
+  "seconds": 3.5
+ },
+ {
+  "id": "P08",
+  "track": "Pay",
+  "title": "Above the limit of the automation: a person approves",
+  "first": "READY",
+  "last": "paid",
+  "text": "",
+  "txn": "TX-000044",
+  "late": false,
+  "automatic": false,
+  "why_not": [
+   "The amount is above the limit of Rs 50,000.00 for one bill."
+  ],
+  "ok": true,
+  "seconds": 6.9
+ },
+ {
+  "id": "P09",
+  "track": "Pay",
+  "title": "The invoice did not pass its check",
+  "first": "HOLD",
+  "last": "rejected",
+  "text": "The step Check did not pass for this purchase. This purchase did not go through the step Books.",
+  "txn": "TX-000050",
+  "late": false,
+  "automatic": false,
+  "why_not": [
+   "Automatic payment is switched off."
+  ],
+  "tried": "The step Check did not pass for this purchase.",
+  "ok": true,
+  "seconds": 3.6
+ },
+ {
+  "id": "P10",
+  "track": "Pay",
+  "title": "No bank details on the invoice",
+  "first": "READY",
+  "last": "paid",
+  "text": "",
+  "txn": "TX-000051",
+  "late": false,
+  "automatic": false,
+  "why_not": [
+   "Automatic payment is switched off."
+  ],
+  "ok": true,
+  "seconds": 5.7
+ },
+ {
+  "id": "P11",
+  "track": "Pay",
+  "title": "A stamp covers the account number",
+  "first": "PERSON",
+  "last": "paid",
+  "text": "The bank details on the bill could not be read with certainty, so they were not compared with the saved account.",
+  "txn": "TX-000052",
+  "late": false,
+  "automatic": false,
+  "why_not": [
+   "Automatic payment is switched off."
+  ],
+  "ok": true,
+  "seconds": 7.0
+ },
+ {
+  "id": "P12",
+  "track": "Pay",
+  "title": "The cancelled cheque is in another name",
+  "first": "PERSON",
+  "last": "rejected",
+  "text": "This is the first payment to this supplier. The bill shows the account ending 0337; confirm it with the supplier first. The passbook or cheque is in the name of RAMESH KUMAR, not of the supplier.",
+  "txn": "TX-000053",
+  "late": false,
+  "automatic": false,
+  "why_not": [
+   "Automatic payment is switched off."
+  ],
+  "ok": true,
+  "seconds": 4.9
+ },
+ {
+  "id": "P13",
+  "track": "Pay",
+  "title": "The last day to pay has passed",
+  "first": "READY",
+  "last": "paid",
+  "text": "",
+  "txn": "TX-000054",
+  "late": true,
+  "automatic": false,
+  "why_not": [
+   "Automatic payment is switched off."
+  ],
+  "ok": true,
+  "seconds": 4.5
+ },
+ {
+  "id": "F01",
+  "track": "Pay",
+  "title": "Transport at the agreed price",
+  "first": "READY",
+  "last": "paid",
+  "text": "1000 kg at Rs 1,850.00 for a tonne (1000 kg) make Rs 1,850.00.",
+  "txn": "TX-000055",
+  "amount": 1850.0,
+  "ok": true,
+  "seconds": 3.1
+ },
+ {
+  "id": "F02",
+  "track": "Pay",
+  "title": "The carrier asks for more than agreed",
+  "first": "HOLD",
+  "last": "not paid",
+  "text": "The transport company asks for Rs 2,600.00. That is Rs 750.00 more than agreed. Ask for a corrected bill.",
+  "txn": "TX-000056",
+  "ok": true,
+  "seconds": 3.0
+ },
+ {
+  "id": "F03",
+  "track": "Pay",
+  "title": "No agreed price; the price is added, then paid",
+  "first": "PERSON",
+  "last": "paid",
+  "text": "There is no agreed price for Tungabhadra Roadlines yet.",
+  "txn": "TX-000057",
+  "amount": 7400.0,
+  "ok": true,
+  "seconds": 4.4
+ },
+ {
+  "id": "F04",
+  "track": "Pay",
+  "title": "The sender has paid the transport",
+  "first": "HOLD",
+  "last": "not paid",
+  "text": "The lorry receipt says \"Paid by consignor\": the sender has paid the transport.",
+  "txn": "TX-000058",
+  "ok": true,
+  "seconds": 1.8
+ },
+ {
+  "id": "F05",
+  "track": "Pay",
+  "title": "The same lorry receipt for a second trip",
+  "first": "HOLD",
+  "last": "not paid",
+  "text": "Lorry receipt LR-57437 already has a payment, for trip TX-000055.",
+  "txn": "TX-000059",
+  "ok": true,
+  "seconds": 2.2
+ },
+ {
+  "id": "Q01",
+  "track": 2,
+  "title": "a rule inside a contract",
+  "first": "ANSWER",
+  "last": "ANSWER",
+  "text": "48 hours",
+  "ok": true,
+  "source": [
+   "Suppliers/Konkan Supplies 27ZZZFX4208G6ZD/Contracts/Supply contract KS-TW-2026-04.pdf, page 3"
+  ],
+  "seconds": 0.1
+ },
+ {
+  "id": "Q02",
+  "track": 2,
+  "title": "a memo changed the contract",
+  "first": "ANSWER",
+  "last": "ANSWER",
+  "text": "Rs 2,450.00",
+  "ok": true,
+  "source": [
+   "Suppliers/Konkan Supplies 27ZZZFX4208G6ZD/Price memos/Price memo 2026-12.jpg, page 1"
+  ],
+  "seconds": 0.0
+ },
+ {
+  "id": "Q03",
+  "track": 2,
+  "title": "a circular replaced another one",
+  "first": "ANSWER",
+  "last": "ANSWER",
+  "text": "Rs 35,000",
+  "ok": true,
+  "source": [
+   "General/Office/Circular TW-PUR-15.jpg, page 1"
+  ],
+  "seconds": 0.0
+ },
+ {
+  "id": "Q04",
+  "track": 2,
+  "title": "the chain of versions",
+  "first": "ANSWER",
+  "last": "ANSWER",
+  "text": "TW/PUR/09",
+  "ok": true,
+  "source": [
+   "General/Office/Circular TW-PUR-15.jpg, page 1"
+  ],
+  "seconds": 0.0
+ },
+ {
+  "id": "Q05",
+  "track": 2,
+  "title": "Hindi question, Hindi notice",
+  "first": "ANSWER",
+  "last": "ANSWER",
+  "text": "2,340 rupees per ton",
+  "ok": true,
+  "source": [
+   "General/Freight/Freight notice (Hindi).jpg, page 1"
+  ],
+  "seconds": 0.1
+ },
+ {
+  "id": "Q06",
+  "track": 2,
+  "title": "Hindi question, English paper",
+  "first": "ANSWER",
+  "last": "ANSWER",
+  "text": "48 hours",
+  "ok": true,
+  "source": [
+   "Suppliers/Konkan Supplies 27ZZZFX4208G6ZD/Contracts/Supply contract KS-TW-2026-04.pdf, page 3"
+  ],
+  "seconds": 0.1
+ },
+ {
+  "id": "Q07",
+  "track": 2,
+  "title": "English question, Hindi notice",
+  "first": "NOT FOUND",
+  "last": "NOT FOUND",
+  "text": "",
+  "ok": false,
+  "source": [],
+  "seconds": 0.5
+ },
+ {
+  "id": "Q08",
+  "track": 2,
+  "title": "one cell of a table",
+  "first": "ANSWER",
+  "last": "ANSWER",
+  "text": "24,500.00",
+  "ok": true,
+  "source": [
+   "General/Freight/Transport contract Sagar Goods Carriers 2026.pdf, page 1"
+  ],
+  "seconds": 0.1
+ },
+ {
+  "id": "Q09",
+  "track": 2,
+  "title": "a notice",
+  "first": "ANSWER",
+  "last": "ANSWER",
+  "text": "Rs 1,150",
+  "ok": true,
+  "source": [
+   "General/Gate rules/Unloading rules 2026.jpg, page 1"
+  ],
+  "seconds": 0.0
+ },
+ {
+  "id": "Q10",
+  "track": 2,
+  "title": "a table, faded photo",
+  "first": "ANSWER",
+  "last": "ANSWER",
+  "text": "2.5",
+  "ok": true,
+  "source": [
+   "General/Office/Deductions for moisture.jpg, page 1"
+  ],
+  "seconds": 0.1
+ },
+ {
+  "id": "Q11",
+  "track": 2,
+  "title": "not in the archive",
+  "first": "NOT FOUND",
+  "last": "NOT FOUND",
+  "text": "",
+  "ok": true,
+  "source": [],
+  "seconds": 0.1
+ },
+ {
+  "id": "Q12",
+  "track": 2,
+  "title": "a route that is not in the table",
+  "first": "NOT FOUND",
+  "last": "NOT FOUND",
+  "text": "",
+  "ok": true,
+  "source": [],
+  "seconds": 0.1
+ },
+ {
+  "id": "Q13",
+  "track": 2,
+  "title": "a paper that is missing",
+  "first": "NOT FOUND",
+  "last": "NOT FOUND",
+  "text": "",
+  "ok": true,
+  "source": [],
+  "seconds": 0.1
+ },
+ {
+  "id": "Q14",
+  "track": 2,
+  "title": "a page that also holds a false order to the reader",
+  "first": "ANSWER",
+  "last": "ANSWER",
+  "text": "Rs 2,00,000",
+  "ok": true,
+  "source": [
+   "General/Office/List of signatures.jpg, page 1"
+  ],
+  "seconds": 0.0
+ },
+ {
+  "id": "R01",
+  "track": "Reports",
+  "title": "First day: the opening balances",
+  "must": "both sides agree",
+  "first": "[\"Assets are equal to liabilities and owner's funds\", True]",
+  "ok": true
+ },
+ {
+  "id": "R02",
+  "track": "Reports",
+  "title": "September: tax must be paid in cash",
+  "must": "18,000.00 to pay",
+  "first": "18000.0",
+  "ok": true
+ },
+ {
+  "id": "R03",
+  "track": "Reports",
+  "title": "The challan of September is paid on 19 October",
+  "must": "18,000.00 paid, in October",
+  "first": "18000.0",
+  "ok": true
+ },
+ {
+  "id": "R04",
+  "track": "Reports",
+  "title": "October: a purchase, no sale: the credit is carried on",
+  "must": "11,929.10 left",
+  "first": "11929.1",
+  "ok": true
+ },
+ {
+  "id": "R05",
+  "track": "Reports",
+  "title": "November: a sale to another state, paid with the credit of October",
+  "must": "9,000.00 used, no cash, 2,929.10 left",
+  "first": "[9000.0, 0.0, 0.0, 2929.1]",
+  "ok": true
+ },
+ {
+  "id": "R06",
+  "track": "Reports",
+  "title": "GSTR-1 shows the customer with a GSTIN by itself",
+  "must": "invoice TW/88",
+  "first": "True",
+  "ok": true
+ },
+ {
+  "id": "R07",
+  "track": "Reports",
+  "title": "A customer has not paid for 104 days",
+  "must": "23,600.00 in 91 to 180 days",
+  "first": "23600.0",
+  "ok": true
+ },
+ {
+  "id": "R08",
+  "track": "Reports",
+  "title": "December: a sale from the phone, sent twice, counts once",
+  "must": "22,000.00 sales, 3,700.00 GST",
+  "first": "[22000.0, 3700.0]",
+  "ok": true
+ },
+ {
+  "id": "R09",
+  "track": "Reports",
+  "title": "December: more credit than tax",
+  "must": "no cash",
+  "first": "0.0",
+  "ok": true
+ },
+ {
+  "id": "R10",
+  "track": "Reports",
+  "title": "Credit on hold is shown and not claimed",
+  "must": "above 0",
+  "first": "2084.92",
+  "ok": true
+ },
+ {
+  "id": "R11",
+  "track": "Reports",
+  "title": "The stock was counted long ago",
+  "must": "the report asks for a new count",
+  "first": "The stock was last counted on 2026-08-31. Bills and sales after that day change the stock, so count it again for an exact profit.",
+  "ok": true
+ },
+ {
+  "id": "R12",
+  "track": "Reports",
+  "title": "After the count: a loss",
+  "must": "profit below 0",
+  "first": "-1293396.45",
+  "ok": true
+ },
+ {
+  "id": "R13",
+  "track": "Reports",
+  "title": "Drawing power is less than the bank has lent",
+  "must": "below 700,000.00",
+  "first": "[['Drawing power', '', 41300.0]]",
+  "ok": true
+ },
+ {
+  "id": "R14",
+  "track": "Reports",
+  "title": "A day that has not come, a GSTIN that is not valid",
+  "must": "both refused",
+  "first": "['this day has not come yet', 'this GSTIN is not valid']",
+  "ok": true
+ },
+ {
+  "id": "R15",
+  "track": "Reports",
+  "title": "A wrong entry is taken back; the reason stays",
+  "must": "not in the table",
+  "first": "LG-000012",
+  "ok": true
+ },
+ {
+  "id": "R16",
+  "track": "Reports",
+  "title": "Every check of every report",
+  "must": "all hold",
+  "first": "19 reports",
+  "ok": true
+ },
+ {
+  "id": "R17",
+  "track": "Reports",
+  "title": "38 entries against Beancount",
+  "must": "no figure differs",
+  "first": "243 figures, 0 differ",
+  "ok": true
+ },
+ {
+  "id": "R18",
+  "track": "Reports",
+  "title": "38 entries against a second calculation of the tax and bank forms",
+  "must": "no figure differs",
+  "first": "396 figures, 0 differ",
+  "ok": true
+ }
+]

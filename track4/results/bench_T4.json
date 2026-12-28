@@ -1,0 +1,325 @@
+{
+ "pages_from": "public",
+ "prices_checked": "2026-12-23",
+ "runs": {
+  "fp16/single": {
+   "precision": "fp16",
+   "load_seconds": 113.1,
+   "linear_layers": {
+    "Linear": 287
+   },
+   "weights_gb": 15.52,
+   "gpu": "Tesla T4",
+   "gpus_used": 2,
+   "peak_allocated_gib": [
+    9.26,
+    12.98
+   ],
+   "peak_reserved_gib": [
+    10.0,
+    14.21
+   ],
+   "mode": "single",
+   "pages": 36,
+   "seconds_per_page": 36.239422222222224,
+   "pages_per_minute": 1.6556555353470193,
+   "tokens_per_page": 306.5,
+   "calls_per_page": 2.9444444444444446,
+   "answers_cut_off": 0,
+   "right": 0.9791666666666666,
+   "accepted": 0.9560185185185185,
+   "silent": 0.0,
+   "silent_count": 0,
+   "silent_95": [
+    0.0,
+    0.0
+   ],
+   "touch": 0.5277777777777778,
+   "cost": [
+    {
+     "provider": "E2E Networks, India",
+     "price_per_gpu_hour": 30.0,
+     "currency": "INR",
+     "source": "https://www.e2enetworks.com/pricing.md",
+     "per_1000_pages_busy_100": 603.99,
+     "per_1000_pages_busy_25": 2415.96
+    }
+   ],
+   "p50": 30.6996,
+   "p95": 68.9192
+  },
+  "fp16/batch4": {
+   "precision": "fp16",
+   "load_seconds": 113.1,
+   "linear_layers": {
+    "Linear": 287
+   },
+   "weights_gb": 15.52,
+   "gpu": "Tesla T4",
+   "gpus_used": 2,
+   "peak_allocated_gib": [
+    9.26,
+    12.98
+   ],
+   "peak_reserved_gib": [
+    10.0,
+    14.21
+   ],
+   "mode": "batch4",
+   "pages": 28,
+   "seconds_per_page": 32.58426428571429,
+   "pages_per_minute": 1.8413796142178178,
+   "tokens_per_page": 309.2857142857143,
+   "calls_per_page": 3.0357142857142856,
+   "answers_cut_off": 0,
+   "right": 0.9732142857142857,
+   "accepted": 0.9464285714285714,
+   "silent": 0.0,
+   "silent_count": 0,
+   "silent_95": [
+    0.0,
+    0.0
+   ],
+   "touch": 0.6428571428571429,
+   "cost": [
+    {
+     "provider": "E2E Networks, India",
+     "price_per_gpu_hour": 30.0,
+     "currency": "INR",
+     "source": "https://www.e2enetworks.com/pricing.md",
+     "per_1000_pages_busy_100": 543.07,
+     "per_1000_pages_busy_25": 2172.28
+    }
+   ],
+   "right_minus_fp16": 0.0,
+   "right_minus_fp16_95": [
+    0.0,
+    0.0
+   ]
+  },
+  "int8/single": {
+   "precision": "int8",
+   "kept_in_fp16": [
+    "lm_head",
+    "projector",
+    "vision_tower"
+   ],
+   "load_seconds": 23.3,
+   "linear_layers": {
+    "Linear8bitLt": 132,
+    "Linear": 155
+   },
+   "weights_gb": 9.04,
+   "gpu": "Tesla T4",
+   "gpus_used": 1,
+   "peak_allocated_gib": [
+    13.55,
+    0.0
+   ],
+   "peak_reserved_gib": [
+    14.35,
+    0.0
+   ],
+   "mode": "single",
+   "pages": 36,
+   "seconds_per_page": 47.74459722222222,
+   "pages_per_minute": 1.256686693171508,
+   "tokens_per_page": 311.1111111111111,
+   "calls_per_page": 3.0277777777777777,
+   "answers_cut_off": 0,
+   "right": 0.9768518518518519,
+   "accepted": 0.9537037037037037,
+   "silent": 0.0,
+   "silent_count": 0,
+   "silent_95": [
+    0.0,
+    0.0
+   ],
+   "touch": 0.5555555555555556,
+   "cost": [
+    {
+     "provider": "E2E Networks, India",
+     "price_per_gpu_hour": 30.0,
+     "currency": "INR",
+     "source": "https://www.e2enetworks.com/pricing.md",
+     "per_1000_pages_busy_100": 397.87,
+     "per_1000_pages_busy_25": 1591.49
+    }
+   ],
+   "p50": 40.5519,
+   "p95": 87.7285,
+   "right_minus_fp16": -0.0023148148148148147,
+   "right_minus_fp16_95": [
+    -0.006944444444444444,
+    0.0
+   ]
+  },
+  "int8/batch4": {
+   "precision": "int8",
+   "kept_in_fp16": [
+    "lm_head",
+    "projector",
+    "vision_tower"
+   ],
+   "load_seconds": 23.3,
+   "linear_layers": {
+    "Linear8bitLt": 132,
+    "Linear": 155
+   },
+   "weights_gb": 9.04,
+   "gpu": "Tesla T4",
+   "gpus_used": 1,
+   "peak_allocated_gib": [
+    13.55,
+    0.0
+   ],
+   "peak_reserved_gib": [
+    14.35,
+    0.0
+   ],
+   "mode": "batch4",
+   "pages": 14,
+   "seconds_per_page": 42.76507142857143,
+   "pages_per_minute": 1.4030141420485007,
+   "tokens_per_page": 321.42857142857144,
+   "calls_per_page": 3.2857142857142856,
+   "answers_cut_off": 0,
+   "right": 0.9583333333333334,
+   "accepted": 0.9166666666666666,
+   "silent": 0.0,
+   "silent_count": 0,
+   "silent_95": [
+    0.0,
+    0.0
+   ],
+   "touch": 1.0,
+   "cost": [
+    {
+     "provider": "E2E Networks, India",
+     "price_per_gpu_hour": 30.0,
+     "currency": "INR",
+     "source": "https://www.e2enetworks.com/pricing.md",
+     "per_1000_pages_busy_100": 356.38,
+     "per_1000_pages_busy_25": 1425.5
+    }
+   ],
+   "right_minus_fp16": 0.0,
+   "right_minus_fp16_95": [
+    0.0,
+    0.0
+   ]
+  },
+  "nf4/single": {
+   "precision": "nf4",
+   "kept_in_fp16": [
+    "lm_head",
+    "projector",
+    "vision_tower"
+   ],
+   "load_seconds": 20.8,
+   "linear_layers": {
+    "Linear4bit": 132,
+    "Linear": 155
+   },
+   "weights_gb": 5.79,
+   "gpu": "Tesla T4",
+   "gpus_used": 1,
+   "peak_allocated_gib": [
+    13.1,
+    0.0
+   ],
+   "peak_reserved_gib": [
+    14.38,
+    0.0
+   ],
+   "mode": "single",
+   "pages": 36,
+   "seconds_per_page": 33.659283333333335,
+   "pages_per_minute": 1.7825691475902883,
+   "tokens_per_page": 308.47222222222223,
+   "calls_per_page": 2.9166666666666665,
+   "answers_cut_off": 0,
+   "right": 0.9814814814814815,
+   "accepted": 0.9560185185185185,
+   "silent": 0.0,
+   "silent_count": 0,
+   "silent_95": [
+    0.0,
+    0.0
+   ],
+   "touch": 0.5277777777777778,
+   "cost": [
+    {
+     "provider": "E2E Networks, India",
+     "price_per_gpu_hour": 30.0,
+     "currency": "INR",
+     "source": "https://www.e2enetworks.com/pricing.md",
+     "per_1000_pages_busy_100": 280.49,
+     "per_1000_pages_busy_25": 1121.98
+    }
+   ],
+   "p50": 27.9513,
+   "p95": 61.9283,
+   "right_minus_fp16": 0.0023148148148148147,
+   "right_minus_fp16_95": [
+    0.0,
+    0.006944444444444444
+   ]
+  },
+  "nf4/batch4": {
+   "precision": "nf4",
+   "kept_in_fp16": [
+    "lm_head",
+    "projector",
+    "vision_tower"
+   ],
+   "load_seconds": 20.8,
+   "linear_layers": {
+    "Linear4bit": 132,
+    "Linear": 155
+   },
+   "weights_gb": 5.79,
+   "gpu": "Tesla T4",
+   "gpus_used": 1,
+   "peak_allocated_gib": [
+    13.1,
+    0.0
+   ],
+   "peak_reserved_gib": [
+    14.38,
+    0.0
+   ],
+   "mode": "batch4",
+   "pages": 32,
+   "seconds_per_page": 34.09504375,
+   "pages_per_minute": 1.7597865672191724,
+   "tokens_per_page": 315.8125,
+   "calls_per_page": 3.0,
+   "answers_cut_off": 0,
+   "right": 0.9791666666666666,
+   "accepted": 0.9505208333333334,
+   "silent": 0.0,
+   "silent_count": 0,
+   "silent_95": [
+    0.0,
+    0.0
+   ],
+   "touch": 0.59375,
+   "cost": [
+    {
+     "provider": "E2E Networks, India",
+     "price_per_gpu_hour": 30.0,
+     "currency": "INR",
+     "source": "https://www.e2enetworks.com/pricing.md",
+     "per_1000_pages_busy_100": 284.13,
+     "per_1000_pages_busy_25": 1136.5
+    }
+   ],
+   "right_minus_fp16": 0.0026041666666666665,
+   "right_minus_fp16_95": [
+    0.0,
+    0.0078125
+   ]
+  }
+ }
+}

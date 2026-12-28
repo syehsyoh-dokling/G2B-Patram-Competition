@@ -1,0 +1,4 @@
+case_id,expected,what,invoice_scan,eway_bill_scan,lorry_receipt_scan,handwritten_receipt
+demo_01,GO,clean papers,clean,clean,clean,False
+demo_02,HOLD,vehicle_digit,clean,clean,clean,False
+demo_03,PERSON,altered_vehicle,clean,clean,clean,False

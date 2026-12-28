@@ -1,0 +1,1891 @@
+{
+ "Patram alone (reads the text it made)": [
+  {
+   "id": "tabtest01",
+   "ok": false,
+   "cite_ok": false,
+   "answer": "2,100 Rs",
+   "cited": [
+    "T01-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest02",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "150 Rs",
+   "cited": [
+    "T01-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest03",
+   "ok": false,
+   "cite_ok": false,
+   "answer": "170 Rs",
+   "cited": [
+    "T01-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest04",
+   "ok": false,
+   "cite_ok": false,
+   "answer": "Solvency certificate, 21 days",
+   "cited": [
+    "T04-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest05",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "45 Rs",
+   "cited": [
+    "T05-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest06",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "0 Rs",
+   "cited": [
+    "T05-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest07",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest08",
+   "ok": true,
+   "cite_ok": false,
+   "answer": "{\"answer\": \"3,500 Rs\", \"pages\": [1], \"evidence\": \"Table 1: Rent and deposit | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |",
+   "cited": [],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest09",
+   "ok": true,
+   "cite_ok": false,
+   "answer": "820 persons",
+   "cited": [
+    "T06-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest10",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "5,300 Rs",
+   "cited": [
+    "T06-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest11",
+   "ok": false,
+   "cite_ok": false,
+   "answer": "25.50 Rs per kl",
+   "cited": [
+    "T08-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest12",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "3,300 Rs",
+   "cited": [
+    "T09-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest13",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "500 Rs",
+   "cited": [
+    "T09-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest14",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "14,000 Rs",
+   "cited": [
+    "T10-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest15",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Goat or sheep, 4,000 Rs",
+   "cited": [
+    "T10-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest16",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "285 places",
+   "cited": [
+    "T11-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest17",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "680 Rs",
+   "cited": [
+    "T11-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest18",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "380 Rs",
+   "cited": [
+    "T11-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest19",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "74.8 thousand",
+   "cited": [
+    "T12-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest20",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "88%",
+   "cited": [
+    "T12-4"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest21",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest22",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "0.5 days",
+   "cited": [
+    "T12-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest23",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "20.1 lakh",
+   "cited": [
+    "T12-5"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest24",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "694.7 lakh",
+   "cited": [
+    "T12-5"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest25",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "3 quarters",
+   "cited": [
+    "T12-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest26",
+   "ok": false,
+   "cite_ok": false,
+   "answer": "250 marks",
+   "cited": [
+    "T13-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest27",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "30 minutes",
+   "cited": [
+    "T13-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest28",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "450 Rs",
+   "cited": [
+    "T14-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest29",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rod and line, 5 kg",
+   "cited": [
+    "T14-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest30",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "18,000 Rs",
+   "cited": [
+    "T15-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest31",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "1,000 Rs",
+   "cited": [
+    "T16-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest32",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "500 Rs",
+   "cited": [
+    "T16-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest33",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "190 Rs",
+   "cited": [
+    "T18-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest34",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "820",
+   "cited": [
+    "T20-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest35",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "395",
+   "cited": [
+    "T20-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest36",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "125",
+   "cited": [
+    "T20-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest37",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "124",
+   "cited": [
+    "T20-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest38",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "17.5",
+   "cited": [
+    "T20-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest39",
+   "ok": false,
+   "cite_ok": false,
+   "answer": "104 + 624 + 130 + 26 = 904 pieces",
+   "cited": [
+    "T21-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest40",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "6 chairs per reading table",
+   "cited": [
+    "T21-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest41",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "8.6 times",
+   "cited": [
+    "T22-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest42",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Gravel",
+   "cited": [
+    "T22-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest43",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest44",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest45",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "3,800 Rs per sq m",
+   "cited": [
+    "T22-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest46",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "125",
+   "cited": [
+    "T20-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest47",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest48",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest49",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest50",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest51",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": ""
+  }
+ ],
+ "K. checks in code, no table engine": [
+  {
+   "id": "tabtest01",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 2,050",
+   "cited": [
+    "T03-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest02",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "Rs 50",
+   "cited": [
+    "T01-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest03",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 225",
+   "cited": [
+    "T03-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest04",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "looking at the page itself, Patram says: Legal heir certificate"
+  },
+  {
+   "id": "tabtest05",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 90",
+   "cited": [
+    "T05-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest06",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "Rs 0",
+   "cited": [
+    "T05-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest07",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "tabtest08",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "tabtest09",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "tabtest10",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "tabtest11",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 27.75",
+   "cited": [
+    "T09-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest12",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 3,300",
+   "cited": [
+    "T09-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest13",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "tabtest14",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 14,000",
+   "cited": [
+    "T10-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest15",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Goat or sheep, 4,000",
+   "cited": [
+    "T10-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest16",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "300",
+   "cited": [
+    "T11-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest17",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "looking at the page itself, Patram says: Clock Tower market"
+  },
+  {
+   "id": "tabtest18",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 380",
+   "cited": [
+    "T11-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest19",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "74.80",
+   "cited": [
+    "T12-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest20",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "the number 1473 in the calculation is not on the page"
+  },
+  {
+   "id": "tabtest21",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "880",
+   "cited": [
+    "T12-4"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest22",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "-4.20",
+   "cited": [
+    "T12-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest23",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 20.10",
+   "cited": [
+    "T12-5"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest24",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "693.50",
+   "cited": [
+    "T12-5"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest25",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "looking at the page itself, Patram says: 2"
+  },
+  {
+   "id": "tabtest26",
+   "ok": true,
+   "cite_ok": false,
+   "answer": "300",
+   "cited": [
+    "T13-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest27",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "30",
+   "cited": [
+    "T13-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest28",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 450",
+   "cited": [
+    "T14-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest29",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rod and line, 5 kg",
+   "cited": [
+    "T14-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest30",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 18,000",
+   "cited": [
+    "T15-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest31",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 900",
+   "cited": [
+    "T16-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest32",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "looking at the page itself, Patram says: Level 1 to 4"
+  },
+  {
+   "id": "tabtest33",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 200",
+   "cited": [
+    "T18-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest34",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "750",
+   "cited": [
+    "T20-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest35",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "565",
+   "cited": [
+    "T20-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest36",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "125",
+   "cited": [
+    "T20-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest37",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 93",
+   "cited": [
+    "T20-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest38",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "15.50",
+   "cited": [
+    "T20-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest39",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "884",
+   "cited": [
+    "T21-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest40",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "6",
+   "cited": [
+    "T21-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest41",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "8.65",
+   "cited": [
+    "T22-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest42",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Gravel",
+   "cited": [
+    "T22-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest43",
+   "ok": false,
+   "cite_ok": false,
+   "answer": "10,495",
+   "cited": [
+    "V04-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest44",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "tabtest45",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "the quoted words are not on the cited page"
+  },
+  {
+   "id": "tabtest46",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "125",
+   "cited": [
+    "T20-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest47",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "tabtest48",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "tabtest49",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "tabtest50",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "tabtest51",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  }
+ ],
+ "L. K + table engine": [
+  {
+   "id": "tabtest01",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "A Group I student gets Rs 2,050 more book grant per year than a Group IV student.",
+   "cited": [
+    "T03-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "difference",
+    "rows": [
+     "Group I",
+     "Group IV"
+    ],
+    "columns": [
+     "Book grant per year (Rs)"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest02",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "Rs 50",
+   "cited": [
+    "T01-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest03",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 225",
+   "cited": [
+    "T03-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest04",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Legal heir certificate takes the longest at present, with a time limit of 25 working days.",
+   "cited": [
+    "T05-1"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "max",
+    "rows": [],
+    "columns": [
+     "Time limit (working days)"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest05",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Together: 90.",
+   "cited": [
+    "T05-1"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "sum",
+    "rows": [
+     "Residence certificate",
+     "Income certificate"
+    ],
+    "columns": [
+     "Fee (Rs)"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest06",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "The fee was raised by 70 Rs.",
+   "cited": [
+    "T05-1",
+    "T04-1"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "difference",
+    "rows": [
+     "Solvency certificate"
+    ],
+    "columns": [
+     "Fee (Rs)"
+    ],
+    "minus_table": 3
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest07",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "tabtest08",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "tabtest09",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "tabtest10",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "tabtest11",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 27.75",
+   "cited": [
+    "T09-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest12",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 3,300",
+   "cited": [
+    "T09-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest13",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "The connection fee for a 25 mm pipe went up by 500 Rs.",
+   "cited": [
+    "T09-2",
+    "T08-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "difference",
+    "rows": [
+     "25 mm"
+    ],
+    "columns": [
+     "Connection fee"
+    ],
+    "minus_table": 4
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest14",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "14,000 Rs per hectare more for an orchard than for a rain-fed crop.",
+   "cited": [
+    "T10-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "difference",
+    "rows": [
+     "Orchard or perennial crop",
+     "Rain-fed crop"
+    ],
+    "columns": [
+     "Relief (Rs)"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest15",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Goat or sheep, 4,000",
+   "cited": [
+    "T10-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest16",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "300 vending places in total.",
+   "cited": [
+    "T11-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "sum",
+    "rows": [],
+    "columns": [
+     "Places available"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest17",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "The monthly charge for a moving cart is highest at Clock Tower market.",
+   "cited": [
+    "T11-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "max",
+    "rows": [],
+    "columns": [
+     "Moving cart (Rs)"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest18",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "A moving cart is 380 cheaper than a fixed stall on Bus stand road.",
+   "cited": [
+    "T11-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "difference",
+    "rows": [
+     "Bus stand road"
+    ],
+    "columns": [
+     "Moving cart (Rs)",
+     "Fixed stall (Rs)"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest19",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "74.8 thousand applications came in for income and residence together in 2025-26.",
+   "cited": [
+    "T12-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "sum",
+    "rows": [
+     "Income",
+     "Residence"
+    ],
+    "columns": [
+     "Thousand"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest20",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "35.2 per cent of all complaints at the counters was about delay.",
+   "cited": [
+    "T12-4"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "share",
+    "rows": [
+     "Delay"
+    ],
+    "columns": [
+     "Complaints"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest21",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "The service counters received 880 complaints in total.",
+   "cited": [
+    "T12-4"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "sum",
+    "rows": [],
+    "columns": [
+     "Complaints"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest22",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "-4.20",
+   "cited": [
+    "T12-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest23",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "The fees collected grew by 20.1 Rs lakh from 2023-24 to 2025-26.",
+   "cited": [
+    "T12-5"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "difference",
+    "rows": [
+     "2023-24",
+     "2025-26"
+    ],
+    "columns": [
+     "Fees collected"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest24",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "693.50",
+   "cited": [
+    "T12-5"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest25",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "3 quarters.",
+   "cited": [
+    "T12-3"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "count",
+    "rows": [],
+    "columns": [
+     "Time taken",
+     "Village counters"
+    ],
+    "if": ">10"
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest26",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "All papers carry together 300 marks.",
+   "cited": [
+    "T13-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "sum",
+    "rows": [],
+    "columns": [
+     "Marks"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest27",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "The general knowledge paper is 30 minutes longer than the English paper.",
+   "cited": [
+    "T13-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "difference",
+    "rows": [
+     "General knowledge",
+     "English"
+    ],
+    "columns": [
+     "Length"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest28",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 450",
+   "cited": [
+    "T14-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest29",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rod and line has the smallest daily limit of 5 kg.",
+   "cited": [
+    "T14-1"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "min",
+    "rows": [],
+    "columns": [
+     "Daily limit (kg)"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest30",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "The 3 kW plant gets 18,000 more district support than the 1 kW plant.",
+   "cited": [
+    "T15-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "difference",
+    "rows": [
+     "3",
+     "1"
+    ],
+    "columns": [
+     "District support (Rs)"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest31",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "The difference is 900 Rs.",
+   "cited": [
+    "T16-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "difference",
+    "rows": [
+     "Level 9 and above"
+    ],
+    "columns": [
+     "Hotel limit per night (Rs) Capital city",
+     "Hotel limit per night (Rs) Other places"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest32",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "looking at the page itself, Patram says: Level 1 to 4"
+  },
+  {
+   "id": "tabtest33",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "200 Rs.",
+   "cited": [
+    "T18-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "sum",
+    "rows": [
+     "House above 50 square metres",
+     "Shop or office"
+    ],
+    "columns": [
+     "Charge (Rs)"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest34",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "750 boys trained in all sports together in 2025-26.",
+   "cited": [
+    "T20-1"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "sum",
+    "rows": [],
+    "columns": [
+     "Boys"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest35",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "565 girls.",
+   "cited": [
+    "T20-1"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "sum",
+    "rows": [
+     "Girls"
+    ],
+    "columns": [
+     "Girls"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest36",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "125 more boys than girls trained in football.",
+   "cited": [
+    "T20-1"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "difference",
+    "rows": [
+     "Boys",
+     "Girls"
+    ],
+    "columns": [
+     "Football"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest37",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "93 state medals were won in all the years shown together.",
+   "cited": [
+    "T20-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "sum",
+    "rows": [],
+    "columns": [
+     "medals"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest38",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "The average number of state medals per year was 15.5.",
+   "cited": [
+    "T20-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "average",
+    "rows": [],
+    "columns": [
+     "year",
+     "medals"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest39",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "884 pieces of furniture are to be supplied to the reading rooms in all.",
+   "cited": [
+    "T21-2"
+   ],
+   "engine": {
+    "table": 2,
+    "op": "sum",
+    "rows": [],
+    "columns": [
+     "Quantity"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest40",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "6 times as many chairs as reading tables are to be supplied.",
+   "cited": [
+    "T21-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "ratio",
+    "rows": [
+     "Chair without arms",
+     "Reading table"
+    ],
+    "columns": [
+     "Quantity"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest41",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "The repair charge for concrete is 8.65 times as high as for gravel.",
+   "cited": [
+    "T22-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "ratio",
+    "rows": [
+     "Concrete",
+     "Gravel"
+    ],
+    "columns": [
+     "Charge (Rs per sq m)"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest42",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Gravel is the cheapest road surface to repair at Rs 480 per sq m.",
+   "cited": [
+    "T22-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "min",
+    "rows": [
+     "Surface"
+    ],
+    "columns": [
+     "Charge (Rs per sq m)"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest43",
+   "ok": false,
+   "cite_ok": false,
+   "answer": "10,495",
+   "cited": [
+    "V04-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabtest44",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "880 complaints in total on counters.",
+   "cited": [
+    "T12-4"
+   ],
+   "engine": {
+    "table": 2,
+    "op": "sum",
+    "rows": [],
+    "columns": [
+     "Complaints"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest45",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "the quoted words are not on the cited page"
+  },
+  {
+   "id": "tabtest46",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "125 more boys than girls.",
+   "cited": [
+    "T20-1"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "difference",
+    "rows": [
+     "Boys",
+     "Girls"
+    ],
+    "columns": [
+     "Football"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabtest47",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "tabtest48",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "tabtest49",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "tabtest50",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "tabtest51",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  }
+ ]
+}

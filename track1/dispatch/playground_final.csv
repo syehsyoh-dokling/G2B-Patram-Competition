@@ -1,0 +1,43 @@
+case_id,decision,why
+final_01,Passes every check,
+final_02,Does not pass,Same buyer GSTIN on invoice and e-way bill · Buyer GSTIN has a right check digit
+final_03,Marked for human review,All 12 digits of the e-way bill number were read on the e-way bill
+final_04,Passes every check,
+final_05,Passes every check,
+final_06,Passes every check,
+final_07,Marked for human review,Two looks agree: buyer gstin on the e-way bill
+final_08,Passes every check,
+final_09,Passes every check,
+final_10,Passes every check,
+final_11,Passes every check,
+final_12,Passes every check,
+final_13,Passes every check,
+final_14,Passes every check,
+final_15,Passes every check,
+final_16,Passes every check,
+final_17,Does not pass,Same vehicle on e-way bill and lorry receipt
+final_18,Marked for human review,Two looks agree: buyer gstin on the invoice · The vehicle number on the lorry receipt has its 6 digits
+final_19,Does not pass,Same vehicle on e-way bill and lorry receipt
+final_20,Does not pass,Dispatched on or before the last valid day
+final_21,Does not pass,Dispatched on or before the last valid day
+final_22,Does not pass,Validity fits the distance
+final_23,Does not pass,Two looks agree: bill number on the e-way bill · Dispatched before the e-way bill was made
+final_24,Does not pass,Same value on invoice and e-way bill
+final_25,Does not pass,Same value on invoice and e-way bill
+final_26,Does not pass,Same invoice number on invoice and e-way bill
+final_27,Does not pass,Same invoice number on invoice and lorry receipt
+final_28,Does not pass,Same e-way bill number on the lorry receipt
+final_29,Does not pass,E-way bill number has 12 digits
+final_30,Does not pass,Same seller GSTIN on invoice and e-way bill
+final_31,Does not pass,Seller GSTIN has a right check digit
+final_32,Does not pass,All 15 characters of the seller GSTIN were read on the invoice · Same buyer GSTIN on invoice and e-way bill
+final_33,Does not pass,Same number of packages on invoice and lorry receipt
+final_34,Does not pass,Dispatched on or before the last valid day · Buyer GSTIN has a right check digit +1
+final_35,Does not pass,Invoice not older than 180 days when the bill was made
+final_36,Marked for human review,"A value on the lorry receipt is struck out, smudged or covered"
+final_37,Marked for human review,"A value on the e-way bill is struck out, smudged or covered · Two looks agree: invoice value on the e-way bill missing"
+final_38,Marked for human review,Two looks agree: valid until on the e-way bill missing · Dispatched on or before the last valid day missing +1
+final_39,Marked for human review,Two looks agree: packages on the lorry receipt missing · All 12 digits of the e-way bill number were read on the lorry receipt missing +6
+final_40,Marked for human review,This paper is the e-way bill · The vehicle number on the e-way bill has its 6 digits missing +15
+final_41,Marked for human review,This paper is the lorry receipt · Two looks agree: packages on the lorry receipt missing +11
+final_42,Marked for human review,All 12 digits of the e-way bill number were read on the lorry receipt missing · Two looks agree: bill number on the lorry receipt missing +3

@@ -1,0 +1,983 @@
+[
+ {
+  "id": "fresh01",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a grown-up pay for the museum at 5 pm?",
+  "must": [
+   [
+    "35"
+   ]
+  ],
+  "pages": [
+   "W01-1",
+   "W01-2"
+  ],
+  "family": "W01"
+ },
+ {
+  "id": "fresh02",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a teacher pay for the yearly card of the museum?",
+  "must": [
+   [
+    "300"
+   ]
+  ],
+  "pages": [
+   "W01-1",
+   "W01-2"
+  ],
+  "family": "W01"
+ },
+ {
+  "id": "fresh03",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does each pupil pay when a class of 36 pupils visits the museum?",
+  "must": [
+   [
+    "15"
+   ]
+  ],
+  "pages": [
+   "W01-1",
+   "W01-2"
+  ],
+  "family": "W01"
+ },
+ {
+  "id": "fresh04",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a blind man pay to enter the museum?",
+  "must": [
+   [
+    "0",
+    "free",
+    "nothing"
+   ]
+  ],
+  "pages": [
+   "W01-2"
+  ],
+  "family": "W01"
+ },
+ {
+  "id": "fresh05",
+  "lang": "en",
+  "type": "table",
+  "question": "What does a grown-up pay for the museum at 11 am?",
+  "must": [
+   [
+    "70"
+   ]
+  ],
+  "pages": [
+   "W01-1"
+  ],
+  "family": "W01"
+ },
+ {
+  "id": "fresh06",
+  "lang": "en",
+  "type": "table",
+  "question": "What does each pupil pay when a class of 18 pupils visits the museum?",
+  "must": [
+   [
+    "25"
+   ]
+  ],
+  "pages": [
+   "W01-1"
+  ],
+  "family": "W01"
+ },
+ {
+  "id": "fresh07",
+  "lang": "en",
+  "type": "table",
+  "question": "What does a nurse pay for the yearly card of the museum?",
+  "must": [
+   [
+    "420"
+   ]
+  ],
+  "pages": [
+   "W01-1"
+  ],
+  "family": "W01"
+ },
+ {
+  "id": "fresh08",
+  "lang": "en",
+  "type": "text",
+  "question": "What does it cost to leave a bag at the entrance of the museum?",
+  "must": [
+   [
+    "8"
+   ]
+  ],
+  "pages": [
+   "W01-2"
+  ],
+  "family": "W01"
+ },
+ {
+  "id": "fresh09",
+  "lang": "en",
+  "type": "none",
+  "question": "What does a boat trip of the museum cost?",
+  "must": [],
+  "pages": [],
+  "family": "fresh09"
+ },
+ {
+  "id": "fresh10",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a farmer with 2 acres pay for one hour with the tractor in April?",
+  "must": [
+   [
+    "448"
+   ]
+  ],
+  "pages": [
+   "W02-1",
+   "W02-2"
+  ],
+  "family": "W02"
+ },
+ {
+  "id": "fresh11",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does the seed drill cost per hour in October?",
+  "must": [
+   [
+    "348"
+   ]
+  ],
+  "pages": [
+   "W02-1",
+   "W02-2"
+  ],
+  "family": "W02"
+ },
+ {
+  "id": "fresh12",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does one hour with the rotavator cost with a driver?",
+  "must": [
+   [
+    "465"
+   ]
+  ],
+  "pages": [
+   "W02-1",
+   "W02-2"
+  ],
+  "family": "W02"
+ },
+ {
+  "id": "fresh13",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a farmer group pay for one hour with the harvester in May?",
+  "must": [
+   [
+    "1425"
+   ]
+  ],
+  "pages": [
+   "W02-1",
+   "W02-2"
+  ],
+  "family": "W02"
+ },
+ {
+  "id": "fresh14",
+  "lang": "en",
+  "type": "table",
+  "question": "What does a farmer with 12 acres pay for one hour with the tractor in April?",
+  "must": [
+   [
+    "640"
+   ]
+  ],
+  "pages": [
+   "W02-1"
+  ],
+  "family": "W02"
+ },
+ {
+  "id": "fresh15",
+  "lang": "en",
+  "type": "table",
+  "question": "How much deposit is paid for the water pump?",
+  "must": [
+   [
+    "500"
+   ]
+  ],
+  "pages": [
+   "W02-1"
+  ],
+  "family": "W02"
+ },
+ {
+  "id": "fresh16",
+  "lang": "en",
+  "type": "text",
+  "question": "Within how many hours must damage be reported?",
+  "must": [
+   [
+    "24"
+   ]
+  ],
+  "pages": [
+   "W02-2"
+  ],
+  "family": "W02"
+ },
+ {
+  "id": "fresh17",
+  "lang": "en",
+  "type": "none",
+  "question": "What does it cost to hire a plough?",
+  "must": [],
+  "pages": [],
+  "family": "fresh17"
+ },
+ {
+  "id": "fresh18",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does the small ambulance cost for 8 km at 11 pm?",
+  "must": [
+   [
+    "500"
+   ]
+  ],
+  "pages": [
+   "W03-1",
+   "W03-2"
+  ],
+  "family": "W03"
+ },
+ {
+  "id": "fresh19",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a pregnant woman pay for the large ambulance?",
+  "must": [
+   [
+    "0",
+    "free",
+    "nothing"
+   ]
+  ],
+  "pages": [
+   "W03-2"
+  ],
+  "family": "W03"
+ },
+ {
+  "id": "fresh20",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a family with a ration card pay for a trip of 40 km in the small ambulance?",
+  "must": [
+   [
+    "310"
+   ]
+  ],
+  "pages": [
+   "W03-1",
+   "W03-2"
+  ],
+  "family": "W03"
+ },
+ {
+  "id": "fresh21",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a trip of 20 km in the large ambulance cost if it waits 3 hours?",
+  "must": [
+   [
+    "1350"
+   ]
+  ],
+  "pages": [
+   "W03-1",
+   "W03-2"
+  ],
+  "family": "W03"
+ },
+ {
+  "id": "fresh22",
+  "lang": "en",
+  "type": "table",
+  "question": "What does the small ambulance cost for 8 km at 3 pm?",
+  "must": [
+   [
+    "350"
+   ]
+  ],
+  "pages": [
+   "W03-1"
+  ],
+  "family": "W03"
+ },
+ {
+  "id": "fresh23",
+  "lang": "en",
+  "type": "table",
+  "question": "What does a trip of 50 km in the large ambulance cost?",
+  "must": [
+   [
+    "2300"
+   ]
+  ],
+  "pages": [
+   "W03-1"
+  ],
+  "family": "W03"
+ },
+ {
+  "id": "fresh24",
+  "lang": "en",
+  "type": "text",
+  "question": "How many ambulances does the service have?",
+  "must": [
+   [
+    "14",
+    "fourteen"
+   ]
+  ],
+  "pages": [
+   "W03-2"
+  ],
+  "family": "W03"
+ },
+ {
+  "id": "fresh25",
+  "lang": "en",
+  "type": "none",
+  "question": "What does a trip by helicopter cost?",
+  "must": [],
+  "pages": [],
+  "family": "fresh25"
+ },
+ {
+  "id": "fresh26",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a woman pay for the scooter course?",
+  "must": [
+   [
+    "1190"
+   ]
+  ],
+  "pages": [
+   "W04-1",
+   "W04-2"
+  ],
+  "family": "W04"
+ },
+ {
+  "id": "fresh27",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does an unemployed man of 21 years pay for the truck course?",
+  "must": [
+   [
+    "3750"
+   ]
+  ],
+  "pages": [
+   "W04-1",
+   "W04-2"
+  ],
+  "family": "W04"
+ },
+ {
+  "id": "fresh28",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does an extra lesson cost on a Sunday?",
+  "must": [
+   [
+    "330"
+   ]
+  ],
+  "pages": [
+   "W04-1",
+   "W04-2"
+  ],
+  "family": "W04"
+ },
+ {
+  "id": "fresh29",
+  "lang": "en",
+  "type": "table",
+  "question": "What does an extra lesson cost on a Thursday?",
+  "must": [
+   [
+    "260"
+   ]
+  ],
+  "pages": [
+   "W04-1"
+  ],
+  "family": "W04"
+ },
+ {
+  "id": "fresh30",
+  "lang": "en",
+  "type": "table",
+  "question": "What does an unemployed man of 41 years pay for the truck course?",
+  "must": [
+   [
+    "7500"
+   ]
+  ],
+  "pages": [
+   "W04-1"
+  ],
+  "family": "W04"
+ },
+ {
+  "id": "fresh31",
+  "lang": "en",
+  "type": "table",
+  "question": "How many lessons does the car course have?",
+  "must": [
+   [
+    "24"
+   ]
+  ],
+  "pages": [
+   "W04-1"
+  ],
+  "family": "W04"
+ },
+ {
+  "id": "fresh32",
+  "lang": "en",
+  "type": "text",
+  "question": "How old must a pupil of the driving school be at least?",
+  "must": [
+   [
+    "18"
+   ]
+  ],
+  "pages": [
+   "W04-2"
+  ],
+  "family": "W04"
+ },
+ {
+  "id": "fresh33",
+  "lang": "en",
+  "type": "none",
+  "question": "What does the course for a bus driver cost?",
+  "must": [],
+  "pages": [],
+  "family": "fresh33"
+ },
+ {
+  "id": "fresh34",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a member of the fishermen's society pay for a stall inside the hall in March?",
+  "must": [
+   [
+    "135"
+   ]
+  ],
+  "pages": [
+   "W05-1",
+   "W05-2"
+  ],
+  "family": "W05"
+ },
+ {
+  "id": "fresh35",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a stall outside cost per day in July?",
+  "must": [
+   [
+    "47.5"
+   ]
+  ],
+  "pages": [
+   "W05-1",
+   "W05-2"
+  ],
+  "family": "W05"
+ },
+ {
+  "id": "fresh36",
+  "lang": "en",
+  "type": "table",
+  "question": "What does a stall outside cost per day in January?",
+  "must": [
+   [
+    "95"
+   ]
+  ],
+  "pages": [
+   "W05-2"
+  ],
+  "family": "W05"
+ },
+ {
+  "id": "fresh37",
+  "lang": "en",
+  "type": "table",
+  "question": "What does a restaurant pay for one kg of ice?",
+  "must": [
+   [
+    "6"
+   ]
+  ],
+  "pages": [
+   "W05-2"
+  ],
+  "family": "W05"
+ },
+ {
+  "id": "fresh38",
+  "lang": "en",
+  "type": "table",
+  "question": "What does it cost to have one kg of fish cleaned?",
+  "must": [
+   [
+    "24"
+   ]
+  ],
+  "pages": [
+   "W05-2"
+  ],
+  "family": "W05"
+ },
+ {
+  "id": "fresh39",
+  "lang": "en",
+  "type": "text",
+  "question": "What must be paid by a person who leaves waste behind in the fish market?",
+  "must": [
+   [
+    "380"
+   ]
+  ],
+  "pages": [
+   "W05-2"
+  ],
+  "family": "W05"
+ },
+ {
+  "id": "fresh40",
+  "lang": "en",
+  "type": "text",
+  "question": "At what time does the fish market open?",
+  "must": [
+   [
+    "4.20",
+    "4:20"
+   ]
+  ],
+  "pages": [
+   "W05-1"
+  ],
+  "family": "W05"
+ },
+ {
+  "id": "fresh41",
+  "lang": "hi",
+  "type": "multi",
+  "question": "शाम 5 बजे संग्रहालय में एक वयस्क का टिकट कितने का है?",
+  "must": [
+   [
+    "35"
+   ]
+  ],
+  "pages": [
+   "W01-1",
+   "W01-2"
+  ],
+  "family": "W01"
+ },
+ {
+  "id": "fresh42",
+  "lang": "hi",
+  "type": "multi",
+  "question": "शिक्षक को संग्रहालय का सालाना कार्ड कितने में मिलता है?",
+  "must": [
+   [
+    "300"
+   ]
+  ],
+  "pages": [
+   "W01-1",
+   "W01-2"
+  ],
+  "family": "W01"
+ },
+ {
+  "id": "fresh43",
+  "lang": "hi",
+  "type": "multi",
+  "question": "अक्टूबर में ट्रैक्टर का एक घंटे का किराया कितना है?",
+  "must": [
+   [
+    "768"
+   ]
+  ],
+  "pages": [
+   "W02-1",
+   "W02-2"
+  ],
+  "family": "W02"
+ },
+ {
+  "id": "fresh44",
+  "lang": "hi",
+  "type": "multi",
+  "question": "2 एकड़ ज़मीन वाले किसान को पानी के पंप का एक घंटे का किराया कितना देना होता है?",
+  "must": [
+   [
+    "77"
+   ]
+  ],
+  "pages": [
+   "W02-1",
+   "W02-2"
+  ],
+  "family": "W02"
+ },
+ {
+  "id": "fresh45",
+  "lang": "hi",
+  "type": "multi",
+  "question": "रात 10 बजे छोटी एम्बुलेंस का 5 किलोमीटर का शुल्क कितना है?",
+  "must": [
+   [
+    "500"
+   ]
+  ],
+  "pages": [
+   "W03-1",
+   "W03-2"
+  ],
+  "family": "W03"
+ },
+ {
+  "id": "fresh46",
+  "lang": "hi",
+  "type": "multi",
+  "question": "गर्भवती महिला को एम्बुलेंस के लिए कितने पैसे देने होते हैं?",
+  "must": [
+   [
+    "0",
+    "free",
+    "nothing",
+    "मुफ़्त"
+   ]
+  ],
+  "pages": [
+   "W03-2"
+  ],
+  "family": "W03"
+ },
+ {
+  "id": "fresh47",
+  "lang": "hi",
+  "type": "multi",
+  "question": "महिलाओं के लिए स्कूटर के कोर्स की फीस कितनी है?",
+  "must": [
+   [
+    "1190"
+   ]
+  ],
+  "pages": [
+   "W04-1",
+   "W04-2"
+  ],
+  "family": "W04"
+ },
+ {
+  "id": "fresh48",
+  "lang": "hi",
+  "type": "multi",
+  "question": "जून में हॉल के अंदर मछली की दुकान का एक दिन का किराया कितना है?",
+  "must": [
+   [
+    "90"
+   ]
+  ],
+  "pages": [
+   "W05-1",
+   "W05-2"
+  ],
+  "family": "W05"
+ },
+ {
+  "id": "fresh49",
+  "lang": "hi",
+  "type": "multi",
+  "question": "रविवार को ड्राइविंग स्कूल में एक अतिरिक्त पाठ कितने का है?",
+  "must": [
+   [
+    "330"
+   ]
+  ],
+  "pages": [
+   "W04-1",
+   "W04-2"
+  ],
+  "family": "W04"
+ },
+ {
+  "id": "fresh50",
+  "lang": "hi",
+  "type": "table",
+  "question": "संग्रहालय में ऑडियो गाइड कितने का है?",
+  "must": [
+   [
+    "55"
+   ]
+  ],
+  "pages": [
+   "W01-1"
+  ],
+  "family": "W01"
+ },
+ {
+  "id": "fresh51",
+  "lang": "hi",
+  "type": "table",
+  "question": "मार्च में बीज बोने की मशीन का एक घंटे का किराया कितना है?",
+  "must": [
+   [
+    "290"
+   ]
+  ],
+  "pages": [
+   "W02-1"
+  ],
+  "family": "W02"
+ },
+ {
+  "id": "fresh52",
+  "lang": "hi",
+  "type": "table",
+  "question": "सुबह 10 बजे बड़ी एम्बुलेंस का 15 किलोमीटर का शुल्क कितना है?",
+  "must": [
+   [
+    "1150"
+   ]
+  ],
+  "pages": [
+   "W03-1"
+  ],
+  "family": "W03"
+ },
+ {
+  "id": "fresh53",
+  "lang": "hi",
+  "type": "table",
+  "question": "कार चलाने के कोर्स की फीस कितनी है?",
+  "must": [
+   [
+    "4800"
+   ]
+  ],
+  "pages": [
+   "W04-1"
+  ],
+  "family": "W04"
+ },
+ {
+  "id": "fresh54",
+  "lang": "hi",
+  "type": "table",
+  "question": "मछली बाज़ार में एक किलो बर्फ़ कितने की है?",
+  "must": [
+   [
+    "6"
+   ]
+  ],
+  "pages": [
+   "W05-2"
+  ],
+  "family": "W05"
+ },
+ {
+  "id": "fresh55",
+  "lang": "hi",
+  "type": "table",
+  "question": "ट्रक के कोर्स में कितने पाठ होते हैं?",
+  "must": [
+   [
+    "32"
+   ]
+  ],
+  "pages": [
+   "W04-1"
+  ],
+  "family": "W04"
+ },
+ {
+  "id": "fresh56",
+  "lang": "hi",
+  "type": "text",
+  "question": "संग्रहालय किस दिन बंद रहता है?",
+  "must": [
+   [
+    "Monday",
+    "Mondays",
+    "सोमवार"
+   ]
+  ],
+  "pages": [
+   "W01-1"
+  ],
+  "family": "W01"
+ },
+ {
+  "id": "fresh57",
+  "lang": "hi",
+  "type": "text",
+  "question": "संग्रहालय शाम को कितने बजे बंद होता है?",
+  "must": [
+   [
+    "6.15",
+    "6:15"
+   ]
+  ],
+  "pages": [
+   "W01-1"
+  ],
+  "family": "W01"
+ },
+ {
+  "id": "fresh58",
+  "lang": "hi",
+  "type": "text",
+  "question": "मशीन देर से लौटाने पर हर दिन कितने रुपये लगते हैं?",
+  "must": [
+   [
+    "260"
+   ]
+  ],
+  "pages": [
+   "W02-2"
+  ],
+  "family": "W02"
+ },
+ {
+  "id": "fresh59",
+  "lang": "hi",
+  "type": "text",
+  "question": "मछली बाज़ार दोपहर को कितने बजे बंद होता है?",
+  "must": [
+   [
+    "1 pm",
+    "1:00",
+    "1.00",
+    "1 बजे"
+   ]
+  ],
+  "pages": [
+   "W05-1"
+  ],
+  "family": "W05"
+ },
+ {
+  "id": "fresh60",
+  "lang": "hi",
+  "type": "text",
+  "question": "पशु मेले में बकरी का पंजीकरण शुल्क कितना है?",
+  "must": [
+   [
+    "30"
+   ]
+  ],
+  "pages": [
+   "W06-1"
+  ],
+  "family": "W06"
+ },
+ {
+  "id": "fresh61",
+  "lang": "hi",
+  "type": "text",
+  "question": "पशु मेला किस तारीख को शुरू होता है?",
+  "must": [
+   [
+    "14 November",
+    "14 नवंबर"
+   ]
+  ],
+  "pages": [
+   "W06-1"
+  ],
+  "family": "W06"
+ },
+ {
+  "id": "fresh62",
+  "lang": "hi",
+  "type": "text",
+  "question": "टीके के प्रमाण पत्र के बिना कितना जुर्माना लगता है?",
+  "must": [
+   [
+    "900"
+   ]
+  ],
+  "pages": [
+   "W06-2"
+  ],
+  "family": "W06"
+ },
+ {
+  "id": "fresh63",
+  "lang": "hi",
+  "type": "none",
+  "question": "संग्रहालय में चाय कितने की है?",
+  "must": [],
+  "pages": [],
+  "family": "fresh63"
+ },
+ {
+  "id": "fresh64",
+  "lang": "hi",
+  "type": "none",
+  "question": "पशु मेले में घोड़े का पंजीकरण शुल्क कितना है?",
+  "must": [],
+  "pages": [],
+  "family": "fresh64"
+ },
+ {
+  "id": "fresh65",
+  "lang": "hi",
+  "type": "none",
+  "question": "मछली बाज़ार में झींगा एक किलो कितने का है?",
+  "must": [],
+  "pages": [],
+  "family": "fresh65"
+ },
+ {
+  "id": "fresh66",
+  "lang": "hi",
+  "type": "none",
+  "question": "ड्राइविंग स्कूल में नाव चलाने के कोर्स की फीस कितनी है?",
+  "must": [],
+  "pages": [],
+  "family": "fresh66"
+ }
+]

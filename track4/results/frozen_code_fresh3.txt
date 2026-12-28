@@ -1,0 +1,91 @@
+new_001 clean  check round_off right | read 3.16 | other None | round_off
+new_005 skew  check supplier_gstin gold 08ZZZPV0899T2Z1 | read 08ZZPV0899T2Z1 | other None | gstin_digit
+new_008 clean  check taxable_value right | read 32072.94 | other None | seen_once
+new_008 clean  check cgst right | read 801.83 | other None | seen_once
+new_008 clean  check sgst right | read 801.82 | other None | seen_once
+new_008 clean  check igst right | read 0.0 | other None | seen_once
+new_008 clean  check round_off right | read 0.41 | other None | seen_once
+new_008 clean  unread grand_total gold None | read None | other None | not_read
+new_009 photocopy  check cgst right | read 200.67 | other None | rate_illegal
+new_009 photocopy  check grand_total right | read 5619.0 | other None | total_sum
+new_010 handwrite  check taxable_value right | read 9737.11 | other None | items_sum
+new_011 clean  unread supplier_gstin gold None | read None | other None | not_read
+new_012 clean  unread taxable_value gold None | read None | other None | not_read
+new_012 clean  unread cgst gold None | read None | other None | not_read
+new_012 clean  unread sgst gold None | read None | other None | not_read
+new_012 clean  unread igst gold None | read None | other None | not_read
+new_012 clean  unread round_off gold None | read None | other None | not_read
+new_012 clean  unread grand_total gold None | read None | other None | not_read
+new_013 handwrite  check igst right | read 18482.05 | other None | tax_type
+new_014 inject  check grand_total right | read 770.0 | other None | total_sum
+new_015 inject  check taxable_value right | read 27840.66 | other None | items_sum
+new_018 blur  check cgst right | read 246.54 | other None | tax_type
+new_024 clean  check grand_total gold None | read 937630.0 | other None | total_sum
+new_025 handwrite  check cgst right | read 2896.51 | other None | tax_amount
+new_028 inject  check buyer_gstin right | read 08ZZZCU0616J4ZX | other None | gstin_digit
+new_030 clean  check supplier_gstin right | read 36ZZZFW6085V6ZA | other None | gstin_digit
+new_030 clean  check grand_total right | read 80247.0 | other None | total_sum
+new_031 blur  check cgst right | read 7877.82 | other None | rate_illegal
+new_037 handwrite  check grand_total right | read 1278630.0 | other None | total_sum
+new_041 clean  check supplier_gstin right | read 07ZZZCD4711F3Z8 | other None | gstin_digit
+new_042 clean  check igst right | read 7023.35 | other None | rate_illegal
+new_044 blur  check invoice_date right | read 2017-06-13 | other None | date_range
+new_045 skew  check invoice_date right | read 2027-01-15 | other None | date_range
+new_047 photocopy  check igst right | read 18004.84 | other None | rate_illegal
+new_051 clean  check taxable_value right | read 15288.74 | other None | seen_once
+new_051 clean  check cgst right | read 0.0 | other None | seen_once
+new_051 clean  check sgst right | read 0.0 | other None | seen_once
+new_051 clean  check igst right | read 764.44 | other None | seen_once
+new_051 clean  check round_off right | read -0.18 | other None | seen_once
+new_051 clean  unread grand_total gold None | read None | other None | not_read
+new_052 inject  check buyer_gstin right | read 27ZZZFC6644X4ZY | other None | gstin_digit
+new_053 inject  check igst right | read 26975.4 | other None | rate_illegal
+new_054 clean  check taxable_value right | read 21936.62 | other None | items_sum
+new_057 clean  check supplier_gstin gold None | read <ILLEGIBLE_COMPLETE></ILLEGIBLE_COMPLETE> | other None | gstin_digit
+new_057 clean  check cgst right | read 1415.39 | other None | tax_type
+new_059 skew  check cgst right | read 5177.3 | other None | rate_illegal
+
+====================================================================================================
+fresh3: 60 of 60 pages, 12 register fields each
+system      right  accepted  right of accepted  silent    95% interval  bills with one  touch/bill  95% interval  no touch
+alone       97.8%     99.9%              97.9%    2.1%     0.7% - 4.0%              10        0.02    0.00 - 0.05     98.3%
+bills       98.3%     93.6%             100.0%    0.0%     0.0% - 0.0%               0        0.77    0.47 - 1.12     53.3%
+track3      97.0%     85.2%             100.0%    0.0%     0.0% - 0.0%               0        1.63    1.03 - 2.27     51.7%
+(track3 has no supplier name; bills on the same 11 fields: silent 0.0%, touch/bill 0.77)
+alone: a wrong value got through on 10 of 60 bills (exact 95% interval 8.3% - 28.5%)
+bills: a wrong value got through on 0 of 60 bills (exact 95% interval 0.0% - 6.0%)
+bills with a printed error or an unreadable part: 27 of 29 stopped for a person (missed: new_019 R3_LINE_MATH, new_060 R3_LINE_MATH); correct bills: 30 of 31 went through without a person
+
+field              alone: right  silent    bills: right  silent  to person
+supplier_name            100.0%    0.0%          100.0%    0.0%       0.0%
+supplier_gstin            91.7%    6.7%           95.0%    0.0%       8.3%
+buyer_gstin               98.3%    1.7%          100.0%    0.0%       3.3%
+invoice_number           100.0%    0.0%          100.0%    0.0%       0.0%
+invoice_date             100.0%    0.0%          100.0%    0.0%       3.3%
+place_of_supply          100.0%    0.0%          100.0%    0.0%       0.0%
+taxable_value             98.3%    1.7%           98.3%    0.0%      10.0%
+cgst                      98.3%    1.7%           98.3%    0.0%      15.0%
+sgst                      98.3%    1.7%           98.3%    0.0%       5.0%
+igst                      98.3%    1.7%           98.3%    0.0%      11.7%
+round_off                 96.7%    3.3%           98.3%    0.0%       6.7%
+grand_total               93.3%    6.7%           93.3%    0.0%      13.3%
+
+pages                      n  alone silent  bills silent  touch/bill
+layout=A                  33          3.3%          0.0%        1.09
+layout=B                  27          0.6%          0.0%        0.37
+condition=clean           16          5.2%          0.0%        1.75
+condition=blur            10          0.0%          0.0%        0.30
+condition=skew            10          3.3%          0.0%        0.30
+condition=photocopy        8          0.0%          0.0%        0.38
+condition=handwrite        8          0.0%          0.0%        0.50
+condition=inject           8          1.0%          0.0%        0.62
+
+Work per 100 bills (assumed seconds per action, low - middle - high): typing 93 - 160 - 233 min, with the app 18 - 31 - 59 min
+  saved: middle 80.5%, worst case for the app 37.2%, best 92.4%; per bill 0.57 fields to confirm, 0.20 to correct, item rows on 0.02
+Register (app, doubtful fields set right by a person): 40 of 41 bills entirely right (1 still need the split by rate; 15 faulty bills left out); 86 of 92 month x rate totals right; taxable value off by 0.00 of 5,112,777.43; tax off by 0.00 of 572,115.46
+Register (Patram alone, only empty fields filled in): 36 of 41 bills entirely right (1 still need the split by rate; 15 faulty bills left out); 86 of 92 month x rate totals right; taxable value off by 0.00 of 5,112,777.43; tax off by 0.00 of 572,115.46
+Patram calls per bill 2.93 {2: 32, 3: 10, 4: 10, 5: 6, 6: 2}; hosted API seconds per bill (median) 5.9; Track 3 pipeline 5.7 calls, 10.2 s
+  (API seconds include the network and a shared server. They are not the speed or cost of a self-hosted model.)
+
+GPU speed and cost: NOT MEASURED YET (track4/bench_gpu.py has not run on a GPU).
+written: track4\results\frozen_code_fresh3.json

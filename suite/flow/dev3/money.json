@@ -1,0 +1,29 @@
+{
+ "totals": {
+  "count": 9,
+  "amount": 797893.59,
+  "paid": 679634.71,
+  "transport": 137031.39,
+  "transport_paid": 54388.28,
+  "states": {
+   "you": 1,
+   "next": 0,
+   "running": 0,
+   "held": 1,
+   "transport": 4,
+   "done": 3
+  }
+ },
+ "checks": [
+  {
+   "text": "Goods: 7 payments, 679,634.71 rupees, the same in Pay, in the journal and in this report",
+   "ok": true,
+   "wrong": []
+  },
+  {
+   "text": "Transport: 3 payments, 54,388.28 rupees, the same in Pay, in the journal and in this report",
+   "ok": true,
+   "wrong": []
+  }
+ ]
+}

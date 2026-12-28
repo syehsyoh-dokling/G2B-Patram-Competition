@@ -1,0 +1,1621 @@
+{
+ "id": "dispatch5",
+ "name": "Truck dispatch check, for papers of any layout",
+ "blocks": [
+  {
+   "id": "d1",
+   "title": "Papers of one truck",
+   "type": "document",
+   "expected": "tax invoice, e-way bill and lorry receipt, in this order",
+   "verify": false,
+   "onMismatch": "stop",
+   "sample": null,
+   "fileName": null,
+   "slot": "Papers of one truck",
+   "after": [],
+   "batch": true
+  },
+  {
+   "id": "e1",
+   "title": "Invoice, first look",
+   "after": [
+    "d1"
+   ],
+   "type": "extract",
+   "doc": "d1",
+   "pages": {
+    "mode": "choose",
+    "list": "1"
+   },
+   "fields": [
+    {
+     "key": "document_title",
+     "kind": "str",
+     "hint": "the words that name the kind of paper, such as its heading; not the name of a company"
+    },
+    {
+     "key": "invoice_number",
+     "kind": "code",
+     "hint": "as printed, with its slashes"
+    },
+    {
+     "key": "invoice_date",
+     "kind": "date",
+     "hint": "copied exactly as printed, do not reorder it: in India the day comes first"
+    },
+    {
+     "key": "seller_gstin",
+     "kind": "code",
+     "hint": "GSTIN of the seller at the top"
+    },
+    {
+     "key": "buyer_gstin",
+     "kind": "code",
+     "hint": "GSTIN of the consignee or buyer"
+    },
+    {
+     "key": "packages",
+     "kind": "num",
+     "hint": "total packages"
+    },
+    {
+     "key": "grand_total",
+     "kind": "money",
+     "hint": "the invoice total with tax"
+    },
+    {
+     "key": "invoice_date_iso",
+     "kind": "str",
+     "hint": "the invoice date once more, as year-month-day with four digits for the year"
+    }
+   ],
+   "tables": [],
+   "when": null,
+   "onError": {
+    "mode": "stop",
+    "retries": 5
+   }
+  },
+  {
+   "id": "e2",
+   "title": "E-way bill, first look",
+   "after": [
+    "d1"
+   ],
+   "type": "extract",
+   "doc": "d1",
+   "pages": {
+    "mode": "choose",
+    "list": "2"
+   },
+   "fields": [
+    {
+     "key": "document_title",
+     "kind": "str",
+     "hint": "the words that name the kind of paper, such as its heading; not the name of a company"
+    },
+    {
+     "key": "bill_number",
+     "kind": "code",
+     "hint": "the e-way bill number, without spaces"
+    },
+    {
+     "key": "generated_date",
+     "kind": "date",
+     "hint": "copied exactly as printed, do not reorder it: in India the day comes first, without the time"
+    },
+    {
+     "key": "valid_until",
+     "kind": "date",
+     "hint": "copied exactly as printed, do not reorder it: in India the day comes first"
+    },
+    {
+     "key": "distance_km",
+     "kind": "num",
+     "hint": ""
+    },
+    {
+     "key": "invoice_number",
+     "kind": "code",
+     "hint": "the document number in Part A, with its slashes"
+    },
+    {
+     "key": "invoice_date",
+     "kind": "date",
+     "hint": "the document date in Part A; copied exactly as printed, do not reorder it: in India the day comes first"
+    },
+    {
+     "key": "seller_gstin",
+     "kind": "code",
+     "hint": "GSTIN of supplier"
+    },
+    {
+     "key": "buyer_gstin",
+     "kind": "code",
+     "hint": "GSTIN of recipient"
+    },
+    {
+     "key": "invoice_value",
+     "kind": "money",
+     "hint": "value of goods"
+    },
+    {
+     "key": "vehicle_number",
+     "kind": "code",
+     "hint": "the vehicle number in Part B, without spaces or dashes; if other numbers follow in the same box after a & sign, leave them out"
+    }
+   ],
+   "tables": [],
+   "when": null,
+   "onError": {
+    "mode": "stop",
+    "retries": 5
+   }
+  },
+  {
+   "id": "e3",
+   "title": "Lorry receipt, first look",
+   "after": [
+    "d1"
+   ],
+   "type": "extract",
+   "doc": "d1",
+   "pages": {
+    "mode": "choose",
+    "list": "3"
+   },
+   "fields": [
+    {
+     "key": "document_title",
+     "kind": "str",
+     "hint": "the words that name the kind of paper, such as its heading; not the name of a company"
+    },
+    {
+     "key": "dispatch_date",
+     "kind": "date",
+     "hint": "copied exactly as printed, do not reorder it: in India the day comes first"
+    },
+    {
+     "key": "vehicle_number",
+     "kind": "code",
+     "hint": "without spaces"
+    },
+    {
+     "key": "invoice_number",
+     "kind": "code",
+     "hint": "with its slashes"
+    },
+    {
+     "key": "bill_number",
+     "kind": "code",
+     "hint": "the e-way bill number, without spaces; empty if none is written"
+    },
+    {
+     "key": "packages",
+     "kind": "num",
+     "hint": "number of packages"
+    },
+    {
+     "key": "dispatch_date_iso",
+     "kind": "str",
+     "hint": "the dispatch date once more, as year-month-day with four digits for the year"
+    }
+   ],
+   "tables": [],
+   "when": null,
+   "onError": {
+    "mode": "stop",
+    "retries": 5
+   }
+  },
+  {
+   "id": "e4",
+   "title": "Invoice, second look",
+   "after": [
+    "d1"
+   ],
+   "type": "extract",
+   "doc": "d1",
+   "pages": {
+    "mode": "choose",
+    "list": "1"
+   },
+   "fields": [
+    {
+     "key": "grand_total",
+     "kind": "money",
+     "hint": "the last amount at the bottom, after tax"
+    },
+    {
+     "key": "packages",
+     "kind": "num",
+     "hint": ""
+    },
+    {
+     "key": "buyer_gstin",
+     "kind": "code",
+     "hint": "15 characters, under the buyer's name"
+    },
+    {
+     "key": "seller_gstin",
+     "kind": "code",
+     "hint": "15 characters, under the seller's name"
+    },
+    {
+     "key": "invoice_date",
+     "kind": "date",
+     "hint": "copied exactly as printed, do not reorder it: in India the day comes first"
+    },
+    {
+     "key": "invoice_number",
+     "kind": "code",
+     "hint": "every character, with its slashes"
+    },
+    {
+     "key": "altered",
+     "kind": "bool",
+     "hint": "true if any typed or written value on the page is struck out, rewritten, smudged or hidden under a stamp; false if every value can be read"
+    }
+   ],
+   "tables": [],
+   "when": null,
+   "onError": {
+    "mode": "stop",
+    "retries": 5
+   }
+  },
+  {
+   "id": "e5",
+   "title": "E-way bill, second look",
+   "after": [
+    "d1"
+   ],
+   "type": "extract",
+   "doc": "d1",
+   "pages": {
+    "mode": "choose",
+    "list": "2"
+   },
+   "fields": [
+    {
+     "key": "vehicle_number",
+     "kind": "code",
+     "hint": "Part B; without spaces: 2 letters, 2 digits, 1 to 3 letters, 4 digits"
+    },
+    {
+     "key": "invoice_value",
+     "kind": "money",
+     "hint": ""
+    },
+    {
+     "key": "buyer_gstin",
+     "kind": "code",
+     "hint": "15 characters"
+    },
+    {
+     "key": "seller_gstin",
+     "kind": "code",
+     "hint": "15 characters"
+    },
+    {
+     "key": "invoice_date",
+     "kind": "date",
+     "hint": "document date; copied exactly as printed, do not reorder it: in India the day comes first"
+    },
+    {
+     "key": "invoice_number",
+     "kind": "code",
+     "hint": "document no., every character"
+    },
+    {
+     "key": "distance_km",
+     "kind": "num",
+     "hint": ""
+    },
+    {
+     "key": "valid_until",
+     "kind": "date",
+     "hint": "copied exactly as printed, do not reorder it: in India the day comes first"
+    },
+    {
+     "key": "generated_date",
+     "kind": "date",
+     "hint": "copied exactly as printed, do not reorder it: in India the day comes first, without the time"
+    },
+    {
+     "key": "bill_number",
+     "kind": "code",
+     "hint": "every digit of the e-way bill number, without spaces"
+    },
+    {
+     "key": "altered",
+     "kind": "bool",
+     "hint": "true if any typed or written value on the page is struck out, rewritten, smudged or hidden under a stamp; false if every value can be read"
+    }
+   ],
+   "tables": [],
+   "when": null,
+   "onError": {
+    "mode": "stop",
+    "retries": 5
+   }
+  },
+  {
+   "id": "e6",
+   "title": "Lorry receipt, second look",
+   "after": [
+    "d1"
+   ],
+   "type": "extract",
+   "doc": "d1",
+   "pages": {
+    "mode": "choose",
+    "list": "3"
+   },
+   "fields": [
+    {
+     "key": "packages",
+     "kind": "num",
+     "hint": ""
+    },
+    {
+     "key": "bill_number",
+     "kind": "code",
+     "hint": "every digit of the e-way bill number, without spaces; empty if none is written"
+    },
+    {
+     "key": "invoice_number",
+     "kind": "code",
+     "hint": "every character, with its slashes"
+    },
+    {
+     "key": "vehicle_number",
+     "kind": "code",
+     "hint": "without spaces: 2 letters, 2 digits, 1 to 3 letters, 4 digits"
+    },
+    {
+     "key": "dispatch_date",
+     "kind": "date",
+     "hint": "copied exactly as printed, do not reorder it: in India the day comes first"
+    },
+    {
+     "key": "altered",
+     "kind": "bool",
+     "hint": "true if any typed or written value on the page is struck out, rewritten, smudged or hidden under a stamp; false if every value can be read"
+    }
+   ],
+   "tables": [],
+   "when": null,
+   "onError": {
+    "mode": "stop",
+    "retries": 5
+   }
+  },
+  {
+   "id": "e7",
+   "title": "Invoice, third look",
+   "after": [
+    "d1"
+   ],
+   "type": "extract",
+   "doc": "d1",
+   "pages": {
+    "mode": "choose",
+    "list": "1"
+   },
+   "fields": [
+    {
+     "key": "buyer_gstin",
+     "kind": "code",
+     "hint": "the tax number printed in the box of the buyer"
+    },
+    {
+     "key": "invoice_number",
+     "kind": "code",
+     "hint": "the number of this invoice"
+    },
+    {
+     "key": "packages",
+     "kind": "num",
+     "hint": "how many packages"
+    },
+    {
+     "key": "invoice_date",
+     "kind": "date",
+     "hint": "copied exactly as printed, do not reorder it: in India the day comes first"
+    },
+    {
+     "key": "seller_gstin",
+     "kind": "code",
+     "hint": "the tax number printed with the name of the seller"
+    },
+    {
+     "key": "grand_total",
+     "kind": "money",
+     "hint": "the amount to pay, with tax"
+    }
+   ],
+   "tables": [],
+   "when": null,
+   "onError": {
+    "mode": "stop",
+    "retries": 5
+   }
+  },
+  {
+   "id": "e8",
+   "title": "E-way bill, third look",
+   "after": [
+    "d1"
+   ],
+   "type": "extract",
+   "doc": "d1",
+   "pages": {
+    "mode": "choose",
+    "list": "2"
+   },
+   "fields": [
+    {
+     "key": "vehicle_number",
+     "kind": "code",
+     "hint": "the registration number of the truck, without spaces or dashes; if other numbers follow in the same box after a & sign, leave them out"
+    },
+    {
+     "key": "valid_until",
+     "kind": "date",
+     "hint": "copied exactly as printed, do not reorder it: in India the day comes first"
+    },
+    {
+     "key": "buyer_gstin",
+     "kind": "code",
+     "hint": "the tax number of the recipient; the GSTIN only, without the name printed behind it"
+    },
+    {
+     "key": "invoice_number",
+     "kind": "code",
+     "hint": "the number of the invoice named on this bill"
+    },
+    {
+     "key": "invoice_value",
+     "kind": "money",
+     "hint": "value of goods"
+    },
+    {
+     "key": "distance_km",
+     "kind": "num",
+     "hint": "distance in km"
+    },
+    {
+     "key": "seller_gstin",
+     "kind": "code",
+     "hint": "the tax number of the supplier; the GSTIN only, without the name printed behind it"
+    },
+    {
+     "key": "bill_number",
+     "kind": "code",
+     "hint": "the number of this e-way bill"
+    },
+    {
+     "key": "generated_date",
+     "kind": "date",
+     "hint": "copied exactly as printed, do not reorder it: in India the day comes first, without the time"
+    },
+    {
+     "key": "invoice_date",
+     "kind": "date",
+     "hint": "date of the invoice named on this bill; copied exactly as printed, do not reorder it: in India the day comes first"
+    }
+   ],
+   "tables": [],
+   "when": null,
+   "onError": {
+    "mode": "stop",
+    "retries": 5
+   }
+  },
+  {
+   "id": "e9",
+   "title": "Lorry receipt, third look",
+   "after": [
+    "d1"
+   ],
+   "type": "extract",
+   "doc": "d1",
+   "pages": {
+    "mode": "choose",
+    "list": "3"
+   },
+   "fields": [
+    {
+     "key": "invoice_number",
+     "kind": "code",
+     "hint": "the number of the invoice or party bill written on this receipt"
+    },
+    {
+     "key": "dispatch_date",
+     "kind": "date",
+     "hint": "copied exactly as printed, do not reorder it: in India the day comes first"
+    },
+    {
+     "key": "packages",
+     "kind": "num",
+     "hint": "how many packages"
+    },
+    {
+     "key": "vehicle_number",
+     "kind": "code",
+     "hint": "the number of the lorry or truck, without spaces or dashes"
+    },
+    {
+     "key": "bill_number",
+     "kind": "code",
+     "hint": "the number of the e-way bill; empty if none is written"
+    }
+   ],
+   "tables": [],
+   "when": null,
+   "onError": {
+    "mode": "stop",
+    "retries": 5
+   }
+  },
+  {
+   "id": "e10",
+   "title": "Invoice, codes only",
+   "after": [
+    "d1"
+   ],
+   "type": "extract",
+   "doc": "d1",
+   "pages": {
+    "mode": "choose",
+    "list": "1"
+   },
+   "fields": [
+    {
+     "key": "seller_gstin",
+     "kind": "code",
+     "hint": "GSTIN of the seller; every character, also when the same one stands there twice or three times in a row"
+    },
+    {
+     "key": "buyer_gstin",
+     "kind": "code",
+     "hint": "GSTIN of the buyer; every character, also when the same one stands there twice or three times in a row"
+    }
+   ],
+   "tables": [],
+   "when": null,
+   "onError": {
+    "mode": "stop",
+    "retries": 5
+   }
+  },
+  {
+   "id": "e11",
+   "title": "E-way bill, codes only",
+   "after": [
+    "d1"
+   ],
+   "type": "extract",
+   "doc": "d1",
+   "pages": {
+    "mode": "choose",
+    "list": "2"
+   },
+   "fields": [
+    {
+     "key": "bill_number",
+     "kind": "code",
+     "hint": "e-way bill number; every character, also when the same one stands there twice or three times in a row"
+    },
+    {
+     "key": "seller_gstin",
+     "kind": "code",
+     "hint": "GSTIN of the supplier; every character, also when the same one stands there twice or three times in a row"
+    },
+    {
+     "key": "buyer_gstin",
+     "kind": "code",
+     "hint": "GSTIN of the recipient; every character, also when the same one stands there twice or three times in a row"
+    }
+   ],
+   "tables": [],
+   "when": null,
+   "onError": {
+    "mode": "stop",
+    "retries": 5
+   }
+  },
+  {
+   "id": "e12",
+   "title": "Lorry receipt, numbers only",
+   "after": [
+    "d1"
+   ],
+   "type": "extract",
+   "doc": "d1",
+   "pages": {
+    "mode": "choose",
+    "list": "3"
+   },
+   "fields": [
+    {
+     "key": "bill_number",
+     "kind": "code",
+     "hint": "e-way bill number (EWB); every character, also when the same one stands there twice or three times in a row"
+    },
+    {
+     "key": "invoice_number",
+     "kind": "code",
+     "hint": "invoice number"
+    }
+   ],
+   "tables": [],
+   "when": null,
+   "onError": {
+    "mode": "stop",
+    "retries": 5
+   }
+  },
+  {
+   "id": "c0",
+   "title": "Which reading counts (two of three)",
+   "after": [
+    "e1",
+    "e2",
+    "e3",
+    "e4",
+    "e5",
+    "e6",
+    "e7",
+    "e8",
+    "e9",
+    "e10",
+    "e11",
+    "e12"
+   ],
+   "type": "check",
+   "when": null,
+   "rules": [
+    {
+     "id": "r100",
+     "field": "",
+     "op": "present",
+     "value": "",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "if(e1.grand_total == e4.grand_total || e1.grand_total == e7.grand_total, e1.grand_total, if(e4.grand_total == e7.grand_total, e4.grand_total, e1.grand_total))",
+     "label": "Reading that counts: grand total on the invoice",
+     "key": "e1_grand_total"
+    },
+    {
+     "id": "r101",
+     "field": "",
+     "op": "present",
+     "value": "",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "if(e1.packages == e4.packages || e1.packages == e7.packages, e1.packages, if(e4.packages == e7.packages, e4.packages, e1.packages))",
+     "label": "Reading that counts: packages on the invoice",
+     "key": "e1_packages"
+    },
+    {
+     "id": "r102",
+     "field": "",
+     "op": "present",
+     "value": "",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "if(e1.buyer_gstin == e4.buyer_gstin && valid(e1.buyer_gstin, \"gstin\"), e1.buyer_gstin, if(e1.buyer_gstin == e7.buyer_gstin && valid(e1.buyer_gstin, \"gstin\"), e1.buyer_gstin, if(e1.buyer_gstin == e10.buyer_gstin && valid(e1.buyer_gstin, \"gstin\"), e1.buyer_gstin, if(e4.buyer_gstin == e7.buyer_gstin && valid(e4.buyer_gstin, \"gstin\"), e4.buyer_gstin, if(e4.buyer_gstin == e10.buyer_gstin && valid(e4.buyer_gstin, \"gstin\"), e4.buyer_gstin, if(e7.buyer_gstin == e10.buyer_gstin && valid(e7.buyer_gstin, \"gstin\"), e7.buyer_gstin, if(valid(e7.buyer_gstin, \"gstin\") && (e7.buyer_gstin == e2.buyer_gstin && (e2.buyer_gstin == e5.buyer_gstin || e2.buyer_gstin == e8.buyer_gstin) || e7.buyer_gstin == e5.buyer_gstin && (e5.buyer_gstin == e8.buyer_gstin)), e7.buyer_gstin, if(valid(e10.buyer_gstin, \"gstin\") && (e10.buyer_gstin == e2.buyer_gstin && (e2.buyer_gstin == e5.buyer_gstin || e2.buyer_gstin == e8.buyer_gstin) || e10.buyer_gstin == e5.buyer_gstin && (e5.buyer_gstin == e8.buyer_gstin)), e10.buyer_gstin, if(valid(e7.buyer_gstin, \"gstin\") && (e7.buyer_gstin == e2.buyer_gstin || e7.buyer_gstin == e5.buyer_gstin || e7.buyer_gstin == e8.buyer_gstin), e7.buyer_gstin, if(valid(e10.buyer_gstin, \"gstin\") && (e10.buyer_gstin == e2.buyer_gstin || e10.buyer_gstin == e5.buyer_gstin || e10.buyer_gstin == e8.buyer_gstin), e10.buyer_gstin, if(valid(e4.buyer_gstin, \"gstin\") && (e4.buyer_gstin == e2.buyer_gstin || e4.buyer_gstin == e5.buyer_gstin || e4.buyer_gstin == e8.buyer_gstin), e4.buyer_gstin, if(e1.buyer_gstin == e4.buyer_gstin && mid(e1.buyer_gstin, 15, 1) != \"\", e1.buyer_gstin, if(e1.buyer_gstin == e7.buyer_gstin && mid(e1.buyer_gstin, 15, 1) != \"\", e1.buyer_gstin, if(e1.buyer_gstin == e10.buyer_gstin && mid(e1.buyer_gstin, 15, 1) != \"\", e1.buyer_gstin, if(e4.buyer_gstin == e7.buyer_gstin && mid(e4.buyer_gstin, 15, 1) != \"\", e4.buyer_gstin, if(e4.buyer_gstin == e10.buyer_gstin && mid(e4.buyer_gstin, 15, 1) != \"\", e4.buyer_gstin, if(e7.buyer_gstin == e10.buyer_gstin && mid(e7.buyer_gstin, 15, 1) != \"\", e7.buyer_gstin, if(e1.buyer_gstin == e4.buyer_gstin, e1.buyer_gstin, if(e1.buyer_gstin == e7.buyer_gstin, e1.buyer_gstin, if(e1.buyer_gstin == e10.buyer_gstin, e1.buyer_gstin, if(e4.buyer_gstin == e7.buyer_gstin, e4.buyer_gstin, if(e4.buyer_gstin == e10.buyer_gstin, e4.buyer_gstin, if(e7.buyer_gstin == e10.buyer_gstin, e7.buyer_gstin, e1.buyer_gstin)))))))))))))))))))))))",
+     "label": "Reading that counts: buyer gstin on the invoice",
+     "key": "e1_buyer_gstin"
+    },
+    {
+     "id": "r103",
+     "field": "",
+     "op": "present",
+     "value": "",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "if(e1.seller_gstin == e4.seller_gstin && valid(e1.seller_gstin, \"gstin\"), e1.seller_gstin, if(e1.seller_gstin == e7.seller_gstin && valid(e1.seller_gstin, \"gstin\"), e1.seller_gstin, if(e1.seller_gstin == e10.seller_gstin && valid(e1.seller_gstin, \"gstin\"), e1.seller_gstin, if(e4.seller_gstin == e7.seller_gstin && valid(e4.seller_gstin, \"gstin\"), e4.seller_gstin, if(e4.seller_gstin == e10.seller_gstin && valid(e4.seller_gstin, \"gstin\"), e4.seller_gstin, if(e7.seller_gstin == e10.seller_gstin && valid(e7.seller_gstin, \"gstin\"), e7.seller_gstin, if(valid(e7.seller_gstin, \"gstin\") && (e7.seller_gstin == e2.seller_gstin && (e2.seller_gstin == e5.seller_gstin || e2.seller_gstin == e8.seller_gstin) || e7.seller_gstin == e5.seller_gstin && (e5.seller_gstin == e8.seller_gstin)), e7.seller_gstin, if(valid(e10.seller_gstin, \"gstin\") && (e10.seller_gstin == e2.seller_gstin && (e2.seller_gstin == e5.seller_gstin || e2.seller_gstin == e8.seller_gstin) || e10.seller_gstin == e5.seller_gstin && (e5.seller_gstin == e8.seller_gstin)), e10.seller_gstin, if(valid(e7.seller_gstin, \"gstin\") && (e7.seller_gstin == e2.seller_gstin || e7.seller_gstin == e5.seller_gstin || e7.seller_gstin == e8.seller_gstin), e7.seller_gstin, if(valid(e10.seller_gstin, \"gstin\") && (e10.seller_gstin == e2.seller_gstin || e10.seller_gstin == e5.seller_gstin || e10.seller_gstin == e8.seller_gstin), e10.seller_gstin, if(valid(e4.seller_gstin, \"gstin\") && (e4.seller_gstin == e2.seller_gstin || e4.seller_gstin == e5.seller_gstin || e4.seller_gstin == e8.seller_gstin), e4.seller_gstin, if(e1.seller_gstin == e4.seller_gstin && mid(e1.seller_gstin, 15, 1) != \"\", e1.seller_gstin, if(e1.seller_gstin == e7.seller_gstin && mid(e1.seller_gstin, 15, 1) != \"\", e1.seller_gstin, if(e1.seller_gstin == e10.seller_gstin && mid(e1.seller_gstin, 15, 1) != \"\", e1.seller_gstin, if(e4.seller_gstin == e7.seller_gstin && mid(e4.seller_gstin, 15, 1) != \"\", e4.seller_gstin, if(e4.seller_gstin == e10.seller_gstin && mid(e4.seller_gstin, 15, 1) != \"\", e4.seller_gstin, if(e7.seller_gstin == e10.seller_gstin && mid(e7.seller_gstin, 15, 1) != \"\", e7.seller_gstin, if(e1.seller_gstin == e4.seller_gstin, e1.seller_gstin, if(e1.seller_gstin == e7.seller_gstin, e1.seller_gstin, if(e1.seller_gstin == e10.seller_gstin, e1.seller_gstin, if(e4.seller_gstin == e7.seller_gstin, e4.seller_gstin, if(e4.seller_gstin == e10.seller_gstin, e4.seller_gstin, if(e7.seller_gstin == e10.seller_gstin, e7.seller_gstin, e1.seller_gstin)))))))))))))))))))))))",
+     "label": "Reading that counts: seller gstin on the invoice",
+     "key": "e1_seller_gstin"
+    },
+    {
+     "id": "r104",
+     "field": "",
+     "op": "present",
+     "value": "",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "if((mid(if(e1.invoice_date == e4.invoice_date || e1.invoice_date == e7.invoice_date, e1.invoice_date, if(e4.invoice_date == e7.invoice_date, e4.invoice_date, e1.invoice_date)), 9, 1) != \"\" && mid(if(e1.invoice_date == e4.invoice_date || e1.invoice_date == e7.invoice_date, e1.invoice_date, if(e4.invoice_date == e7.invoice_date, e4.invoice_date, e1.invoice_date)), 10, 1) == \"\" && mid(e1.invoice_date_iso, 1, 2) == \"20\" && mid(e1.invoice_date_iso, 9, 2) == mid(if(e1.invoice_date == e4.invoice_date || e1.invoice_date == e7.invoice_date, e1.invoice_date, if(e4.invoice_date == e7.invoice_date, e4.invoice_date, e1.invoice_date)), 1, 2) && mid(e1.invoice_date_iso, 6, 2) == if(upper(mid(if(e1.invoice_date == e4.invoice_date || e1.invoice_date == e7.invoice_date, e1.invoice_date, if(e4.invoice_date == e7.invoice_date, e4.invoice_date, e1.invoice_date)), 4, 3)) == \"DEC\", \"12\", if(upper(mid(if(e1.invoice_date == e4.invoice_date || e1.invoice_date == e7.invoice_date, e1.invoice_date, if(e4.invoice_date == e7.invoice_date, e4.invoice_date, e1.invoice_date)), 4, 3)) == \"NOV\", \"11\", if(upper(mid(if(e1.invoice_date == e4.invoice_date || e1.invoice_date == e7.invoice_date, e1.invoice_date, if(e4.invoice_date == e7.invoice_date, e4.invoice_date, e1.invoice_date)), 4, 3)) == \"OCT\", \"10\", if(upper(mid(if(e1.invoice_date == e4.invoice_date || e1.invoice_date == e7.invoice_date, e1.invoice_date, if(e4.invoice_date == e7.invoice_date, e4.invoice_date, e1.invoice_date)), 4, 3)) == \"SEP\", \"09\", if(upper(mid(if(e1.invoice_date == e4.invoice_date || e1.invoice_date == e7.invoice_date, e1.invoice_date, if(e4.invoice_date == e7.invoice_date, e4.invoice_date, e1.invoice_date)), 4, 3)) == \"AUG\", \"08\", if(upper(mid(if(e1.invoice_date == e4.invoice_date || e1.invoice_date == e7.invoice_date, e1.invoice_date, if(e4.invoice_date == e7.invoice_date, e4.invoice_date, e1.invoice_date)), 4, 3)) == \"JUL\", \"07\", if(upper(mid(if(e1.invoice_date == e4.invoice_date || e1.invoice_date == e7.invoice_date, e1.invoice_date, if(e4.invoice_date == e7.invoice_date, e4.invoice_date, e1.invoice_date)), 4, 3)) == \"JUN\", \"06\", if(upper(mid(if(e1.invoice_date == e4.invoice_date || e1.invoice_date == e7.invoice_date, e1.invoice_date, if(e4.invoice_date == e7.invoice_date, e4.invoice_date, e1.invoice_date)), 4, 3)) == \"MAY\", \"05\", if(upper(mid(if(e1.invoice_date == e4.invoice_date || e1.invoice_date == e7.invoice_date, e1.invoice_date, if(e4.invoice_date == e7.invoice_date, e4.invoice_date, e1.invoice_date)), 4, 3)) == \"APR\", \"04\", if(upper(mid(if(e1.invoice_date == e4.invoice_date || e1.invoice_date == e7.invoice_date, e1.invoice_date, if(e4.invoice_date == e7.invoice_date, e4.invoice_date, e1.invoice_date)), 4, 3)) == \"MAR\", \"03\", if(upper(mid(if(e1.invoice_date == e4.invoice_date || e1.invoice_date == e7.invoice_date, e1.invoice_date, if(e4.invoice_date == e7.invoice_date, e4.invoice_date, e1.invoice_date)), 4, 3)) == \"FEB\", \"02\", if(upper(mid(if(e1.invoice_date == e4.invoice_date || e1.invoice_date == e7.invoice_date, e1.invoice_date, if(e4.invoice_date == e7.invoice_date, e4.invoice_date, e1.invoice_date)), 4, 3)) == \"JAN\", \"01\", \"\")))))))))))) && mid(e1.invoice_date_iso, 3, 2) == mid(if(e1.invoice_date == e4.invoice_date || e1.invoice_date == e7.invoice_date, e1.invoice_date, if(e4.invoice_date == e7.invoice_date, e4.invoice_date, e1.invoice_date)), 8, 2)) || (mid(if(e1.invoice_date == e4.invoice_date || e1.invoice_date == e7.invoice_date, e1.invoice_date, if(e4.invoice_date == e7.invoice_date, e4.invoice_date, e1.invoice_date)), 8, 1) != \"\" && mid(if(e1.invoice_date == e4.invoice_date || e1.invoice_date == e7.invoice_date, e1.invoice_date, if(e4.invoice_date == e7.invoice_date, e4.invoice_date, e1.invoice_date)), 9, 1) == \"\" && mid(if(e1.invoice_date == e4.invoice_date || e1.invoice_date == e7.invoice_date, e1.invoice_date, if(e4.invoice_date == e7.invoice_date, e4.invoice_date, e1.invoice_date)), 3, 1) == mid(if(e1.invoice_date == e4.invoice_date || e1.invoice_date == e7.invoice_date, e1.invoice_date, if(e4.invoice_date == e7.invoice_date, e4.invoice_date, e1.invoice_date)), 6, 1) && mid(e1.invoice_date_iso, 1, 2) == \"20\" && mid(e1.invoice_date_iso, 9, 2) == mid(if(e1.invoice_date == e4.invoice_date || e1.invoice_date == e7.invoice_date, e1.invoice_date, if(e4.invoice_date == e7.invoice_date, e4.invoice_date, e1.invoice_date)), 1, 2) && mid(e1.invoice_date_iso, 6, 2) == mid(if(e1.invoice_date == e4.invoice_date || e1.invoice_date == e7.invoice_date, e1.invoice_date, if(e4.invoice_date == e7.invoice_date, e4.invoice_date, e1.invoice_date)), 4, 2) && mid(e1.invoice_date_iso, 3, 2) == mid(if(e1.invoice_date == e4.invoice_date || e1.invoice_date == e7.invoice_date, e1.invoice_date, if(e4.invoice_date == e7.invoice_date, e4.invoice_date, e1.invoice_date)), 7, 2)), e1.invoice_date_iso, if(e1.invoice_date == e4.invoice_date || e1.invoice_date == e7.invoice_date, e1.invoice_date, if(e4.invoice_date == e7.invoice_date, e4.invoice_date, e1.invoice_date)))",
+     "label": "Reading that counts: invoice date on the invoice",
+     "key": "e1_invoice_date"
+    },
+    {
+     "id": "r105",
+     "field": "",
+     "op": "present",
+     "value": "",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "if(e1.invoice_number == e4.invoice_number || e1.invoice_number == e7.invoice_number, e1.invoice_number, if(e4.invoice_number == e7.invoice_number, e4.invoice_number, e1.invoice_number))",
+     "label": "Reading that counts: invoice number on the invoice",
+     "key": "e1_invoice_number"
+    },
+    {
+     "id": "r106",
+     "field": "",
+     "op": "present",
+     "value": "",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "if((mid(digits(e8.vehicle_number), 6, 1) != \"\" && mid(digits(e8.vehicle_number), 7, 1) == \"\") && (e8.vehicle_number == e3.vehicle_number && e8.vehicle_number == e6.vehicle_number || e8.vehicle_number == e3.vehicle_number && e8.vehicle_number == e9.vehicle_number || e8.vehicle_number == e6.vehicle_number && e8.vehicle_number == e9.vehicle_number), e8.vehicle_number, if(not((e2.vehicle_number == e5.vehicle_number || e2.vehicle_number == e8.vehicle_number) && mid(digits(e2.vehicle_number), 6, 1) != \"\" && mid(digits(e2.vehicle_number), 7, 1) == \"\") && not(e5.vehicle_number == e8.vehicle_number && mid(digits(e5.vehicle_number), 6, 1) != \"\" && mid(digits(e5.vehicle_number), 7, 1) == \"\"), if(mid(digits(e8.vehicle_number), 6, 1) != \"\" && mid(digits(e8.vehicle_number), 7, 1) == \"\" && (e8.vehicle_number == e3.vehicle_number || e8.vehicle_number == e6.vehicle_number || e8.vehicle_number == e9.vehicle_number), e8.vehicle_number, if(mid(digits(e5.vehicle_number), 6, 1) != \"\" && mid(digits(e5.vehicle_number), 7, 1) == \"\" && (e5.vehicle_number == e3.vehicle_number || e5.vehicle_number == e6.vehicle_number || e5.vehicle_number == e9.vehicle_number), e5.vehicle_number, if(mid(digits(e9.vehicle_number), 6, 1) != \"\" && mid(digits(e9.vehicle_number), 7, 1) == \"\" && mid(e2.vehicle_number, 1, 2) == mid(e9.vehicle_number, 1, 2) && mid(e2.vehicle_number, 5, 9) == mid(e9.vehicle_number, 5, 9) && (mid(e2.vehicle_number, 3, 1) == mid(e9.vehicle_number, 3, 1) || mid(e2.vehicle_number, 3, 1) == \"O\" && mid(e9.vehicle_number, 3, 1) == \"0\") && (mid(e2.vehicle_number, 4, 1) == mid(e9.vehicle_number, 4, 1) || mid(e2.vehicle_number, 4, 1) == \"O\" && mid(e9.vehicle_number, 4, 1) == \"0\"), e9.vehicle_number, if(mid(digits(e6.vehicle_number), 6, 1) != \"\" && mid(digits(e6.vehicle_number), 7, 1) == \"\" && mid(e2.vehicle_number, 1, 2) == mid(e6.vehicle_number, 1, 2) && mid(e2.vehicle_number, 5, 9) == mid(e6.vehicle_number, 5, 9) && (mid(e2.vehicle_number, 3, 1) == mid(e6.vehicle_number, 3, 1) || mid(e2.vehicle_number, 3, 1) == \"O\" && mid(e6.vehicle_number, 3, 1) == \"0\") && (mid(e2.vehicle_number, 4, 1) == mid(e6.vehicle_number, 4, 1) || mid(e2.vehicle_number, 4, 1) == \"O\" && mid(e6.vehicle_number, 4, 1) == \"0\"), e6.vehicle_number, if(mid(digits(e3.vehicle_number), 6, 1) != \"\" && mid(digits(e3.vehicle_number), 7, 1) == \"\" && mid(e2.vehicle_number, 1, 2) == mid(e3.vehicle_number, 1, 2) && mid(e2.vehicle_number, 5, 9) == mid(e3.vehicle_number, 5, 9) && (mid(e2.vehicle_number, 3, 1) == mid(e3.vehicle_number, 3, 1) || mid(e2.vehicle_number, 3, 1) == \"O\" && mid(e3.vehicle_number, 3, 1) == \"0\") && (mid(e2.vehicle_number, 4, 1) == mid(e3.vehicle_number, 4, 1) || mid(e2.vehicle_number, 4, 1) == \"O\" && mid(e3.vehicle_number, 4, 1) == \"0\"), e3.vehicle_number, e2.vehicle_number))))), if(e2.vehicle_number == e5.vehicle_number || e2.vehicle_number == e8.vehicle_number, e2.vehicle_number, if(e5.vehicle_number == e8.vehicle_number, e5.vehicle_number, e2.vehicle_number))))",
+     "label": "Reading that counts: vehicle number on the e-way bill",
+     "key": "e2_vehicle_number"
+    },
+    {
+     "id": "r107",
+     "field": "",
+     "op": "present",
+     "value": "",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "if(e2.invoice_value == e5.invoice_value || e2.invoice_value == e8.invoice_value, e2.invoice_value, if(e5.invoice_value == e8.invoice_value, e5.invoice_value, e2.invoice_value))",
+     "label": "Reading that counts: invoice value on the e-way bill",
+     "key": "e2_invoice_value"
+    },
+    {
+     "id": "r108",
+     "field": "",
+     "op": "present",
+     "value": "",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "if(e2.buyer_gstin == e5.buyer_gstin && valid(e2.buyer_gstin, \"gstin\"), e2.buyer_gstin, if(e2.buyer_gstin == e8.buyer_gstin && valid(e2.buyer_gstin, \"gstin\"), e2.buyer_gstin, if(e2.buyer_gstin == e11.buyer_gstin && valid(e2.buyer_gstin, \"gstin\"), e2.buyer_gstin, if(e5.buyer_gstin == e8.buyer_gstin && valid(e5.buyer_gstin, \"gstin\"), e5.buyer_gstin, if(e5.buyer_gstin == e11.buyer_gstin && valid(e5.buyer_gstin, \"gstin\"), e5.buyer_gstin, if(e8.buyer_gstin == e11.buyer_gstin && valid(e8.buyer_gstin, \"gstin\"), e8.buyer_gstin, if(valid(e8.buyer_gstin, \"gstin\") && (e8.buyer_gstin == e1.buyer_gstin && (e1.buyer_gstin == e4.buyer_gstin || e1.buyer_gstin == e7.buyer_gstin) || e8.buyer_gstin == e4.buyer_gstin && (e4.buyer_gstin == e7.buyer_gstin)), e8.buyer_gstin, if(valid(e11.buyer_gstin, \"gstin\") && (e11.buyer_gstin == e1.buyer_gstin && (e1.buyer_gstin == e4.buyer_gstin || e1.buyer_gstin == e7.buyer_gstin) || e11.buyer_gstin == e4.buyer_gstin && (e4.buyer_gstin == e7.buyer_gstin)), e11.buyer_gstin, if(valid(e8.buyer_gstin, \"gstin\") && (e8.buyer_gstin == e1.buyer_gstin || e8.buyer_gstin == e4.buyer_gstin || e8.buyer_gstin == e7.buyer_gstin), e8.buyer_gstin, if(valid(e11.buyer_gstin, \"gstin\") && (e11.buyer_gstin == e1.buyer_gstin || e11.buyer_gstin == e4.buyer_gstin || e11.buyer_gstin == e7.buyer_gstin), e11.buyer_gstin, if(valid(e5.buyer_gstin, \"gstin\") && (e5.buyer_gstin == e1.buyer_gstin || e5.buyer_gstin == e4.buyer_gstin || e5.buyer_gstin == e7.buyer_gstin), e5.buyer_gstin, if(e2.buyer_gstin == e5.buyer_gstin && mid(e2.buyer_gstin, 15, 1) != \"\", e2.buyer_gstin, if(e2.buyer_gstin == e8.buyer_gstin && mid(e2.buyer_gstin, 15, 1) != \"\", e2.buyer_gstin, if(e2.buyer_gstin == e11.buyer_gstin && mid(e2.buyer_gstin, 15, 1) != \"\", e2.buyer_gstin, if(e5.buyer_gstin == e8.buyer_gstin && mid(e5.buyer_gstin, 15, 1) != \"\", e5.buyer_gstin, if(e5.buyer_gstin == e11.buyer_gstin && mid(e5.buyer_gstin, 15, 1) != \"\", e5.buyer_gstin, if(e8.buyer_gstin == e11.buyer_gstin && mid(e8.buyer_gstin, 15, 1) != \"\", e8.buyer_gstin, if(e2.buyer_gstin == e5.buyer_gstin, e2.buyer_gstin, if(e2.buyer_gstin == e8.buyer_gstin, e2.buyer_gstin, if(e2.buyer_gstin == e11.buyer_gstin, e2.buyer_gstin, if(e5.buyer_gstin == e8.buyer_gstin, e5.buyer_gstin, if(e5.buyer_gstin == e11.buyer_gstin, e5.buyer_gstin, if(e8.buyer_gstin == e11.buyer_gstin, e8.buyer_gstin, e2.buyer_gstin)))))))))))))))))))))))",
+     "label": "Reading that counts: buyer gstin on the e-way bill",
+     "key": "e2_buyer_gstin"
+    },
+    {
+     "id": "r109",
+     "field": "",
+     "op": "present",
+     "value": "",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "if(e2.seller_gstin == e5.seller_gstin && valid(e2.seller_gstin, \"gstin\"), e2.seller_gstin, if(e2.seller_gstin == e8.seller_gstin && valid(e2.seller_gstin, \"gstin\"), e2.seller_gstin, if(e2.seller_gstin == e11.seller_gstin && valid(e2.seller_gstin, \"gstin\"), e2.seller_gstin, if(e5.seller_gstin == e8.seller_gstin && valid(e5.seller_gstin, \"gstin\"), e5.seller_gstin, if(e5.seller_gstin == e11.seller_gstin && valid(e5.seller_gstin, \"gstin\"), e5.seller_gstin, if(e8.seller_gstin == e11.seller_gstin && valid(e8.seller_gstin, \"gstin\"), e8.seller_gstin, if(valid(e8.seller_gstin, \"gstin\") && (e8.seller_gstin == e1.seller_gstin && (e1.seller_gstin == e4.seller_gstin || e1.seller_gstin == e7.seller_gstin) || e8.seller_gstin == e4.seller_gstin && (e4.seller_gstin == e7.seller_gstin)), e8.seller_gstin, if(valid(e11.seller_gstin, \"gstin\") && (e11.seller_gstin == e1.seller_gstin && (e1.seller_gstin == e4.seller_gstin || e1.seller_gstin == e7.seller_gstin) || e11.seller_gstin == e4.seller_gstin && (e4.seller_gstin == e7.seller_gstin)), e11.seller_gstin, if(valid(e8.seller_gstin, \"gstin\") && (e8.seller_gstin == e1.seller_gstin || e8.seller_gstin == e4.seller_gstin || e8.seller_gstin == e7.seller_gstin), e8.seller_gstin, if(valid(e11.seller_gstin, \"gstin\") && (e11.seller_gstin == e1.seller_gstin || e11.seller_gstin == e4.seller_gstin || e11.seller_gstin == e7.seller_gstin), e11.seller_gstin, if(valid(e5.seller_gstin, \"gstin\") && (e5.seller_gstin == e1.seller_gstin || e5.seller_gstin == e4.seller_gstin || e5.seller_gstin == e7.seller_gstin), e5.seller_gstin, if(e2.seller_gstin == e5.seller_gstin && mid(e2.seller_gstin, 15, 1) != \"\", e2.seller_gstin, if(e2.seller_gstin == e8.seller_gstin && mid(e2.seller_gstin, 15, 1) != \"\", e2.seller_gstin, if(e2.seller_gstin == e11.seller_gstin && mid(e2.seller_gstin, 15, 1) != \"\", e2.seller_gstin, if(e5.seller_gstin == e8.seller_gstin && mid(e5.seller_gstin, 15, 1) != \"\", e5.seller_gstin, if(e5.seller_gstin == e11.seller_gstin && mid(e5.seller_gstin, 15, 1) != \"\", e5.seller_gstin, if(e8.seller_gstin == e11.seller_gstin && mid(e8.seller_gstin, 15, 1) != \"\", e8.seller_gstin, if(e2.seller_gstin == e5.seller_gstin, e2.seller_gstin, if(e2.seller_gstin == e8.seller_gstin, e2.seller_gstin, if(e2.seller_gstin == e11.seller_gstin, e2.seller_gstin, if(e5.seller_gstin == e8.seller_gstin, e5.seller_gstin, if(e5.seller_gstin == e11.seller_gstin, e5.seller_gstin, if(e8.seller_gstin == e11.seller_gstin, e8.seller_gstin, e2.seller_gstin)))))))))))))))))))))))",
+     "label": "Reading that counts: seller gstin on the e-way bill",
+     "key": "e2_seller_gstin"
+    },
+    {
+     "id": "r110",
+     "field": "",
+     "op": "present",
+     "value": "",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "if(e2.invoice_date == e5.invoice_date || e2.invoice_date == e8.invoice_date, e2.invoice_date, if(e5.invoice_date == e8.invoice_date, e5.invoice_date, e2.invoice_date))",
+     "label": "Reading that counts: invoice date on the e-way bill",
+     "key": "e2_invoice_date"
+    },
+    {
+     "id": "r111",
+     "field": "",
+     "op": "present",
+     "value": "",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "if(e2.invoice_number == e5.invoice_number || e2.invoice_number == e8.invoice_number, e2.invoice_number, if(e5.invoice_number == e8.invoice_number, e5.invoice_number, e2.invoice_number))",
+     "label": "Reading that counts: invoice number on the e-way bill",
+     "key": "e2_invoice_number"
+    },
+    {
+     "id": "r112",
+     "field": "",
+     "op": "present",
+     "value": "",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "if(e2.distance_km == e5.distance_km || e2.distance_km == e8.distance_km, e2.distance_km, if(e5.distance_km == e8.distance_km, e5.distance_km, e2.distance_km))",
+     "label": "Reading that counts: distance km on the e-way bill",
+     "key": "e2_distance_km"
+    },
+    {
+     "id": "r113",
+     "field": "",
+     "op": "present",
+     "value": "",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "if(e2.valid_until == e5.valid_until || e2.valid_until == e8.valid_until, e2.valid_until, if(e5.valid_until == e8.valid_until, e5.valid_until, e2.valid_until))",
+     "label": "Reading that counts: valid until on the e-way bill",
+     "key": "e2_valid_until"
+    },
+    {
+     "id": "r114",
+     "field": "",
+     "op": "present",
+     "value": "",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "if(e2.generated_date == e5.generated_date || e2.generated_date == e8.generated_date, e2.generated_date, if(e5.generated_date == e8.generated_date, e5.generated_date, e2.generated_date))",
+     "label": "Reading that counts: generated date on the e-way bill",
+     "key": "e2_generated_date"
+    },
+    {
+     "id": "r115",
+     "field": "",
+     "op": "present",
+     "value": "",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "if(mid(digits(e8.bill_number), 12, 1) != \"\" && mid(digits(e8.bill_number), 13, 1) == \"\" && (e8.bill_number == e3.bill_number && (e3.bill_number == e6.bill_number || e3.bill_number == e9.bill_number) || e8.bill_number == e6.bill_number && (e6.bill_number == e9.bill_number)), e8.bill_number, if(mid(digits(e11.bill_number), 12, 1) != \"\" && mid(digits(e11.bill_number), 13, 1) == \"\" && (e11.bill_number == e3.bill_number && (e3.bill_number == e6.bill_number || e3.bill_number == e9.bill_number) || e11.bill_number == e6.bill_number && (e6.bill_number == e9.bill_number)), e11.bill_number, if(e2.bill_number == e5.bill_number && mid(digits(e2.bill_number), 12, 1) != \"\" && mid(digits(e2.bill_number), 13, 1) == \"\", e2.bill_number, if(e2.bill_number == e8.bill_number && mid(digits(e2.bill_number), 12, 1) != \"\" && mid(digits(e2.bill_number), 13, 1) == \"\", e2.bill_number, if(e2.bill_number == e11.bill_number && mid(digits(e2.bill_number), 12, 1) != \"\" && mid(digits(e2.bill_number), 13, 1) == \"\", e2.bill_number, if(e5.bill_number == e8.bill_number && mid(digits(e5.bill_number), 12, 1) != \"\" && mid(digits(e5.bill_number), 13, 1) == \"\", e5.bill_number, if(e5.bill_number == e11.bill_number && mid(digits(e5.bill_number), 12, 1) != \"\" && mid(digits(e5.bill_number), 13, 1) == \"\", e5.bill_number, if(e8.bill_number == e11.bill_number && mid(digits(e8.bill_number), 12, 1) != \"\" && mid(digits(e8.bill_number), 13, 1) == \"\", e8.bill_number, if(mid(digits(e8.bill_number), 12, 1) != \"\" && mid(digits(e8.bill_number), 13, 1) == \"\" && (e8.bill_number == e3.bill_number || e8.bill_number == e6.bill_number || e8.bill_number == e9.bill_number), e8.bill_number, if(mid(digits(e11.bill_number), 12, 1) != \"\" && mid(digits(e11.bill_number), 13, 1) == \"\" && (e11.bill_number == e3.bill_number || e11.bill_number == e6.bill_number || e11.bill_number == e9.bill_number), e11.bill_number, if(mid(digits(e5.bill_number), 12, 1) != \"\" && mid(digits(e5.bill_number), 13, 1) == \"\" && (e5.bill_number == e3.bill_number || e5.bill_number == e6.bill_number || e5.bill_number == e9.bill_number), e5.bill_number, if(e2.bill_number == e5.bill_number, e2.bill_number, if(e2.bill_number == e8.bill_number, e2.bill_number, if(e2.bill_number == e11.bill_number, e2.bill_number, if(e5.bill_number == e8.bill_number, e5.bill_number, if(e5.bill_number == e11.bill_number, e5.bill_number, if(e8.bill_number == e11.bill_number, e8.bill_number, e2.bill_number)))))))))))))))))",
+     "label": "Reading that counts: bill number on the e-way bill",
+     "key": "e2_bill_number"
+    },
+    {
+     "id": "r116",
+     "field": "",
+     "op": "present",
+     "value": "",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "if(e3.packages == e6.packages || e3.packages == e9.packages, e3.packages, if(e6.packages == e9.packages, e6.packages, e3.packages))",
+     "label": "Reading that counts: packages on the lorry receipt",
+     "key": "e3_packages"
+    },
+    {
+     "id": "r117",
+     "field": "",
+     "op": "present",
+     "value": "",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "if(mid(digits(e9.bill_number), 12, 1) != \"\" && mid(digits(e9.bill_number), 13, 1) == \"\" && (e9.bill_number == e2.bill_number && (e2.bill_number == e5.bill_number || e2.bill_number == e8.bill_number) || e9.bill_number == e5.bill_number && (e5.bill_number == e8.bill_number)), e9.bill_number, if(mid(digits(e12.bill_number), 12, 1) != \"\" && mid(digits(e12.bill_number), 13, 1) == \"\" && (e12.bill_number == e2.bill_number && (e2.bill_number == e5.bill_number || e2.bill_number == e8.bill_number) || e12.bill_number == e5.bill_number && (e5.bill_number == e8.bill_number)), e12.bill_number, if(e3.bill_number == e6.bill_number && mid(digits(e3.bill_number), 12, 1) != \"\" && mid(digits(e3.bill_number), 13, 1) == \"\", e3.bill_number, if(e3.bill_number == e9.bill_number && mid(digits(e3.bill_number), 12, 1) != \"\" && mid(digits(e3.bill_number), 13, 1) == \"\", e3.bill_number, if(e3.bill_number == e12.bill_number && mid(digits(e3.bill_number), 12, 1) != \"\" && mid(digits(e3.bill_number), 13, 1) == \"\", e3.bill_number, if(e6.bill_number == e9.bill_number && mid(digits(e6.bill_number), 12, 1) != \"\" && mid(digits(e6.bill_number), 13, 1) == \"\", e6.bill_number, if(e6.bill_number == e12.bill_number && mid(digits(e6.bill_number), 12, 1) != \"\" && mid(digits(e6.bill_number), 13, 1) == \"\", e6.bill_number, if(e9.bill_number == e12.bill_number && mid(digits(e9.bill_number), 12, 1) != \"\" && mid(digits(e9.bill_number), 13, 1) == \"\", e9.bill_number, if(mid(digits(e9.bill_number), 12, 1) != \"\" && mid(digits(e9.bill_number), 13, 1) == \"\" && (e9.bill_number == e2.bill_number || e9.bill_number == e5.bill_number || e9.bill_number == e8.bill_number), e9.bill_number, if(mid(digits(e12.bill_number), 12, 1) != \"\" && mid(digits(e12.bill_number), 13, 1) == \"\" && (e12.bill_number == e2.bill_number || e12.bill_number == e5.bill_number || e12.bill_number == e8.bill_number), e12.bill_number, if(mid(digits(e6.bill_number), 12, 1) != \"\" && mid(digits(e6.bill_number), 13, 1) == \"\" && (e6.bill_number == e2.bill_number || e6.bill_number == e5.bill_number || e6.bill_number == e8.bill_number), e6.bill_number, if(e3.bill_number == e6.bill_number, e3.bill_number, if(e3.bill_number == e9.bill_number, e3.bill_number, if(e3.bill_number == e12.bill_number, e3.bill_number, if(e6.bill_number == e9.bill_number, e6.bill_number, if(e6.bill_number == e12.bill_number, e6.bill_number, if(e9.bill_number == e12.bill_number, e9.bill_number, e3.bill_number)))))))))))))))))",
+     "label": "Reading that counts: bill number on the lorry receipt",
+     "key": "e3_bill_number"
+    },
+    {
+     "id": "r118",
+     "field": "",
+     "op": "present",
+     "value": "",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "if(e3.invoice_number == e6.invoice_number || e3.invoice_number == e9.invoice_number, e3.invoice_number, if(e6.invoice_number == e9.invoice_number, e6.invoice_number, e3.invoice_number))",
+     "label": "Reading that counts: invoice number on the lorry receipt",
+     "key": "e3_invoice_number"
+    },
+    {
+     "id": "r119",
+     "field": "",
+     "op": "present",
+     "value": "",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "if((mid(digits(e9.vehicle_number), 6, 1) != \"\" && mid(digits(e9.vehicle_number), 7, 1) == \"\") && (e9.vehicle_number == e2.vehicle_number && e9.vehicle_number == e5.vehicle_number || e9.vehicle_number == e2.vehicle_number && e9.vehicle_number == e8.vehicle_number || e9.vehicle_number == e5.vehicle_number && e9.vehicle_number == e8.vehicle_number), e9.vehicle_number, if(not((e3.vehicle_number == e6.vehicle_number || e3.vehicle_number == e9.vehicle_number) && mid(digits(e3.vehicle_number), 6, 1) != \"\" && mid(digits(e3.vehicle_number), 7, 1) == \"\") && not(e6.vehicle_number == e9.vehicle_number && mid(digits(e6.vehicle_number), 6, 1) != \"\" && mid(digits(e6.vehicle_number), 7, 1) == \"\"), if(mid(digits(e9.vehicle_number), 6, 1) != \"\" && mid(digits(e9.vehicle_number), 7, 1) == \"\" && (e9.vehicle_number == e2.vehicle_number || e9.vehicle_number == e5.vehicle_number || e9.vehicle_number == e8.vehicle_number), e9.vehicle_number, if(mid(digits(e6.vehicle_number), 6, 1) != \"\" && mid(digits(e6.vehicle_number), 7, 1) == \"\" && (e6.vehicle_number == e2.vehicle_number || e6.vehicle_number == e5.vehicle_number || e6.vehicle_number == e8.vehicle_number), e6.vehicle_number, if(mid(digits(e8.vehicle_number), 6, 1) != \"\" && mid(digits(e8.vehicle_number), 7, 1) == \"\" && mid(e3.vehicle_number, 1, 2) == mid(e8.vehicle_number, 1, 2) && mid(e3.vehicle_number, 5, 9) == mid(e8.vehicle_number, 5, 9) && (mid(e3.vehicle_number, 3, 1) == mid(e8.vehicle_number, 3, 1) || mid(e3.vehicle_number, 3, 1) == \"O\" && mid(e8.vehicle_number, 3, 1) == \"0\") && (mid(e3.vehicle_number, 4, 1) == mid(e8.vehicle_number, 4, 1) || mid(e3.vehicle_number, 4, 1) == \"O\" && mid(e8.vehicle_number, 4, 1) == \"0\"), e8.vehicle_number, if(mid(digits(e5.vehicle_number), 6, 1) != \"\" && mid(digits(e5.vehicle_number), 7, 1) == \"\" && mid(e3.vehicle_number, 1, 2) == mid(e5.vehicle_number, 1, 2) && mid(e3.vehicle_number, 5, 9) == mid(e5.vehicle_number, 5, 9) && (mid(e3.vehicle_number, 3, 1) == mid(e5.vehicle_number, 3, 1) || mid(e3.vehicle_number, 3, 1) == \"O\" && mid(e5.vehicle_number, 3, 1) == \"0\") && (mid(e3.vehicle_number, 4, 1) == mid(e5.vehicle_number, 4, 1) || mid(e3.vehicle_number, 4, 1) == \"O\" && mid(e5.vehicle_number, 4, 1) == \"0\"), e5.vehicle_number, if(mid(digits(e2.vehicle_number), 6, 1) != \"\" && mid(digits(e2.vehicle_number), 7, 1) == \"\" && mid(e3.vehicle_number, 1, 2) == mid(e2.vehicle_number, 1, 2) && mid(e3.vehicle_number, 5, 9) == mid(e2.vehicle_number, 5, 9) && (mid(e3.vehicle_number, 3, 1) == mid(e2.vehicle_number, 3, 1) || mid(e3.vehicle_number, 3, 1) == \"O\" && mid(e2.vehicle_number, 3, 1) == \"0\") && (mid(e3.vehicle_number, 4, 1) == mid(e2.vehicle_number, 4, 1) || mid(e3.vehicle_number, 4, 1) == \"O\" && mid(e2.vehicle_number, 4, 1) == \"0\"), e2.vehicle_number, e3.vehicle_number))))), if(e3.vehicle_number == e6.vehicle_number || e3.vehicle_number == e9.vehicle_number, e3.vehicle_number, if(e6.vehicle_number == e9.vehicle_number, e6.vehicle_number, e3.vehicle_number))))",
+     "label": "Reading that counts: vehicle number on the lorry receipt",
+     "key": "e3_vehicle_number"
+    },
+    {
+     "id": "r120",
+     "field": "",
+     "op": "present",
+     "value": "",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "if((mid(if(e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date, e3.dispatch_date, if(e6.dispatch_date == e9.dispatch_date, e6.dispatch_date, e3.dispatch_date)), 9, 1) != \"\" && mid(if(e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date, e3.dispatch_date, if(e6.dispatch_date == e9.dispatch_date, e6.dispatch_date, e3.dispatch_date)), 10, 1) == \"\" && mid(e3.dispatch_date_iso, 1, 2) == \"20\" && mid(e3.dispatch_date_iso, 9, 2) == mid(if(e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date, e3.dispatch_date, if(e6.dispatch_date == e9.dispatch_date, e6.dispatch_date, e3.dispatch_date)), 1, 2) && mid(e3.dispatch_date_iso, 6, 2) == if(upper(mid(if(e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date, e3.dispatch_date, if(e6.dispatch_date == e9.dispatch_date, e6.dispatch_date, e3.dispatch_date)), 4, 3)) == \"DEC\", \"12\", if(upper(mid(if(e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date, e3.dispatch_date, if(e6.dispatch_date == e9.dispatch_date, e6.dispatch_date, e3.dispatch_date)), 4, 3)) == \"NOV\", \"11\", if(upper(mid(if(e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date, e3.dispatch_date, if(e6.dispatch_date == e9.dispatch_date, e6.dispatch_date, e3.dispatch_date)), 4, 3)) == \"OCT\", \"10\", if(upper(mid(if(e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date, e3.dispatch_date, if(e6.dispatch_date == e9.dispatch_date, e6.dispatch_date, e3.dispatch_date)), 4, 3)) == \"SEP\", \"09\", if(upper(mid(if(e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date, e3.dispatch_date, if(e6.dispatch_date == e9.dispatch_date, e6.dispatch_date, e3.dispatch_date)), 4, 3)) == \"AUG\", \"08\", if(upper(mid(if(e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date, e3.dispatch_date, if(e6.dispatch_date == e9.dispatch_date, e6.dispatch_date, e3.dispatch_date)), 4, 3)) == \"JUL\", \"07\", if(upper(mid(if(e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date, e3.dispatch_date, if(e6.dispatch_date == e9.dispatch_date, e6.dispatch_date, e3.dispatch_date)), 4, 3)) == \"JUN\", \"06\", if(upper(mid(if(e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date, e3.dispatch_date, if(e6.dispatch_date == e9.dispatch_date, e6.dispatch_date, e3.dispatch_date)), 4, 3)) == \"MAY\", \"05\", if(upper(mid(if(e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date, e3.dispatch_date, if(e6.dispatch_date == e9.dispatch_date, e6.dispatch_date, e3.dispatch_date)), 4, 3)) == \"APR\", \"04\", if(upper(mid(if(e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date, e3.dispatch_date, if(e6.dispatch_date == e9.dispatch_date, e6.dispatch_date, e3.dispatch_date)), 4, 3)) == \"MAR\", \"03\", if(upper(mid(if(e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date, e3.dispatch_date, if(e6.dispatch_date == e9.dispatch_date, e6.dispatch_date, e3.dispatch_date)), 4, 3)) == \"FEB\", \"02\", if(upper(mid(if(e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date, e3.dispatch_date, if(e6.dispatch_date == e9.dispatch_date, e6.dispatch_date, e3.dispatch_date)), 4, 3)) == \"JAN\", \"01\", \"\")))))))))))) && mid(e3.dispatch_date_iso, 3, 2) == mid(if(e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date, e3.dispatch_date, if(e6.dispatch_date == e9.dispatch_date, e6.dispatch_date, e3.dispatch_date)), 8, 2)) || (mid(if(e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date, e3.dispatch_date, if(e6.dispatch_date == e9.dispatch_date, e6.dispatch_date, e3.dispatch_date)), 8, 1) != \"\" && mid(if(e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date, e3.dispatch_date, if(e6.dispatch_date == e9.dispatch_date, e6.dispatch_date, e3.dispatch_date)), 9, 1) == \"\" && mid(if(e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date, e3.dispatch_date, if(e6.dispatch_date == e9.dispatch_date, e6.dispatch_date, e3.dispatch_date)), 3, 1) == mid(if(e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date, e3.dispatch_date, if(e6.dispatch_date == e9.dispatch_date, e6.dispatch_date, e3.dispatch_date)), 6, 1) && mid(e3.dispatch_date_iso, 1, 2) == \"20\" && mid(e3.dispatch_date_iso, 9, 2) == mid(if(e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date, e3.dispatch_date, if(e6.dispatch_date == e9.dispatch_date, e6.dispatch_date, e3.dispatch_date)), 1, 2) && mid(e3.dispatch_date_iso, 6, 2) == mid(if(e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date, e3.dispatch_date, if(e6.dispatch_date == e9.dispatch_date, e6.dispatch_date, e3.dispatch_date)), 4, 2) && mid(e3.dispatch_date_iso, 3, 2) == mid(if(e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date, e3.dispatch_date, if(e6.dispatch_date == e9.dispatch_date, e6.dispatch_date, e3.dispatch_date)), 7, 2)), e3.dispatch_date_iso, if(e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date, e3.dispatch_date, if(e6.dispatch_date == e9.dispatch_date, e6.dispatch_date, e3.dispatch_date)))",
+     "label": "Reading that counts: dispatch date on the lorry receipt",
+     "key": "e3_dispatch_date"
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "title": "Can the reading be trusted?",
+   "after": [
+    "c0"
+   ],
+   "type": "check",
+   "rules": [
+    {
+     "id": "r01",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "has(e1.document_title, \"invoice\")",
+     "label": "This paper is the invoice"
+    },
+    {
+     "id": "r02",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "has(e2.document_title, \"way\")",
+     "label": "This paper is the e-way bill"
+    },
+    {
+     "id": "r03",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "has(e3.document_title, \"lorry\", \"consignment\", \"goods receipt\", \"bilty\")",
+     "label": "This paper is the lorry receipt"
+    },
+    {
+     "id": "r04",
+     "field": "",
+     "op": "equals",
+     "value": "false",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e4.altered",
+     "label": "A value on the invoice is struck out, smudged or covered"
+    },
+    {
+     "id": "r05",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "(e1.grand_total == e4.grand_total || e1.grand_total == e7.grand_total || e4.grand_total == e7.grand_total)",
+     "label": "Two of three looks agree: grand total on the invoice"
+    },
+    {
+     "id": "r06",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "(e1.packages == e4.packages || e1.packages == e7.packages || e4.packages == e7.packages)",
+     "label": "Two of three looks agree: packages on the invoice"
+    },
+    {
+     "id": "r07",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "mid(c0.e1_buyer_gstin, 15, 1) != \"\"",
+     "label": "All 15 characters of the buyer GSTIN were read on the invoice"
+    },
+    {
+     "id": "r08",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "(e1.buyer_gstin == e4.buyer_gstin || e1.buyer_gstin == e7.buyer_gstin || e4.buyer_gstin == e7.buyer_gstin || (valid(e1.buyer_gstin, \"gstin\") && (e1.buyer_gstin == e2.buyer_gstin || e1.buyer_gstin == e5.buyer_gstin || e1.buyer_gstin == e8.buyer_gstin)) || (valid(e4.buyer_gstin, \"gstin\") && (e4.buyer_gstin == e2.buyer_gstin || e4.buyer_gstin == e5.buyer_gstin || e4.buyer_gstin == e8.buyer_gstin)) || (valid(e7.buyer_gstin, \"gstin\") && (e7.buyer_gstin == e2.buyer_gstin || e7.buyer_gstin == e5.buyer_gstin || e7.buyer_gstin == e8.buyer_gstin)) || e1.buyer_gstin == e10.buyer_gstin || e4.buyer_gstin == e10.buyer_gstin || e7.buyer_gstin == e10.buyer_gstin || (valid(e10.buyer_gstin, \"gstin\") && (e10.buyer_gstin == e2.buyer_gstin || e10.buyer_gstin == e5.buyer_gstin || e10.buyer_gstin == e8.buyer_gstin)))",
+     "label": "Two of three looks agree: buyer gstin on the invoice"
+    },
+    {
+     "id": "r09",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "mid(c0.e1_seller_gstin, 15, 1) != \"\"",
+     "label": "All 15 characters of the seller GSTIN were read on the invoice"
+    },
+    {
+     "id": "r10",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "(e1.seller_gstin == e4.seller_gstin || e1.seller_gstin == e7.seller_gstin || e4.seller_gstin == e7.seller_gstin || (valid(e1.seller_gstin, \"gstin\") && (e1.seller_gstin == e2.seller_gstin || e1.seller_gstin == e5.seller_gstin || e1.seller_gstin == e8.seller_gstin)) || (valid(e4.seller_gstin, \"gstin\") && (e4.seller_gstin == e2.seller_gstin || e4.seller_gstin == e5.seller_gstin || e4.seller_gstin == e8.seller_gstin)) || (valid(e7.seller_gstin, \"gstin\") && (e7.seller_gstin == e2.seller_gstin || e7.seller_gstin == e5.seller_gstin || e7.seller_gstin == e8.seller_gstin)) || e1.seller_gstin == e10.seller_gstin || e4.seller_gstin == e10.seller_gstin || e7.seller_gstin == e10.seller_gstin || (valid(e10.seller_gstin, \"gstin\") && (e10.seller_gstin == e2.seller_gstin || e10.seller_gstin == e5.seller_gstin || e10.seller_gstin == e8.seller_gstin)))",
+     "label": "Two of three looks agree: seller gstin on the invoice"
+    },
+    {
+     "id": "r11",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "(e1.invoice_date == e4.invoice_date || e1.invoice_date == e7.invoice_date || e4.invoice_date == e7.invoice_date)",
+     "label": "Two of three looks agree: invoice date on the invoice"
+    },
+    {
+     "id": "r12",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "(e1.invoice_number == e4.invoice_number || e1.invoice_number == e7.invoice_number || e4.invoice_number == e7.invoice_number)",
+     "label": "Two of three looks agree: invoice number on the invoice"
+    },
+    {
+     "id": "r13",
+     "field": "",
+     "op": "equals",
+     "value": "false",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e5.altered",
+     "label": "A value on the e-way bill is struck out, smudged or covered"
+    },
+    {
+     "id": "r14",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "mid(digits(c0.e2_vehicle_number), 6, 1) != \"\"",
+     "label": "The vehicle number on the e-way bill has its 6 digits"
+    },
+    {
+     "id": "r15",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "(e2.vehicle_number == e5.vehicle_number || e2.vehicle_number == e8.vehicle_number || e5.vehicle_number == e8.vehicle_number || (mid(digits(e2.vehicle_number), 6, 1) != \"\" && mid(digits(e2.vehicle_number), 7, 1) == \"\" && (e2.vehicle_number == e3.vehicle_number || e2.vehicle_number == e6.vehicle_number || e2.vehicle_number == e9.vehicle_number)) || (mid(digits(e5.vehicle_number), 6, 1) != \"\" && mid(digits(e5.vehicle_number), 7, 1) == \"\" && (e5.vehicle_number == e3.vehicle_number || e5.vehicle_number == e6.vehicle_number || e5.vehicle_number == e9.vehicle_number)) || (mid(digits(e8.vehicle_number), 6, 1) != \"\" && mid(digits(e8.vehicle_number), 7, 1) == \"\" && (e8.vehicle_number == e3.vehicle_number || e8.vehicle_number == e6.vehicle_number || e8.vehicle_number == e9.vehicle_number)))",
+     "label": "Two of three looks agree: vehicle number on the e-way bill"
+    },
+    {
+     "id": "r16",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "(e2.invoice_value == e5.invoice_value || e2.invoice_value == e8.invoice_value || e5.invoice_value == e8.invoice_value)",
+     "label": "Two of three looks agree: invoice value on the e-way bill"
+    },
+    {
+     "id": "r17",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "mid(c0.e2_buyer_gstin, 15, 1) != \"\" || valid(c0.e1_buyer_gstin, \"gstin\") && mid(c0.e2_buyer_gstin, 14, 1) != \"\" && mid(c0.e2_buyer_gstin, 15, 1) == \"\" && ((mid(c0.e2_buyer_gstin, 1, 2) == mid(c0.e1_buyer_gstin, 1, 2) && mid(c0.e2_buyer_gstin, 3, 15) == mid(c0.e1_buyer_gstin, 4, 15)) || (mid(c0.e2_buyer_gstin, 1, 3) == mid(c0.e1_buyer_gstin, 1, 3) && mid(c0.e2_buyer_gstin, 4, 15) == mid(c0.e1_buyer_gstin, 5, 15)) || (mid(c0.e2_buyer_gstin, 1, 4) == mid(c0.e1_buyer_gstin, 1, 4) && mid(c0.e2_buyer_gstin, 5, 15) == mid(c0.e1_buyer_gstin, 6, 15)) || (mid(c0.e2_buyer_gstin, 1, 5) == mid(c0.e1_buyer_gstin, 1, 5) && mid(c0.e2_buyer_gstin, 6, 15) == mid(c0.e1_buyer_gstin, 7, 15)) || (mid(c0.e2_buyer_gstin, 1, 6) == mid(c0.e1_buyer_gstin, 1, 6) && mid(c0.e2_buyer_gstin, 7, 15) == mid(c0.e1_buyer_gstin, 8, 15)) || (mid(c0.e2_buyer_gstin, 1, 7) == mid(c0.e1_buyer_gstin, 1, 7) && mid(c0.e2_buyer_gstin, 8, 15) == mid(c0.e1_buyer_gstin, 9, 15)) || (mid(c0.e2_buyer_gstin, 1, 8) == mid(c0.e1_buyer_gstin, 1, 8) && mid(c0.e2_buyer_gstin, 9, 15) == mid(c0.e1_buyer_gstin, 10, 15)) || (mid(c0.e2_buyer_gstin, 1, 9) == mid(c0.e1_buyer_gstin, 1, 9) && mid(c0.e2_buyer_gstin, 10, 15) == mid(c0.e1_buyer_gstin, 11, 15)) || (mid(c0.e2_buyer_gstin, 1, 10) == mid(c0.e1_buyer_gstin, 1, 10) && mid(c0.e2_buyer_gstin, 11, 15) == mid(c0.e1_buyer_gstin, 12, 15)) || (mid(c0.e2_buyer_gstin, 1, 11) == mid(c0.e1_buyer_gstin, 1, 11) && mid(c0.e2_buyer_gstin, 12, 15) == mid(c0.e1_buyer_gstin, 13, 15)) || (mid(c0.e2_buyer_gstin, 1, 12) == mid(c0.e1_buyer_gstin, 1, 12) && mid(c0.e2_buyer_gstin, 13, 15) == mid(c0.e1_buyer_gstin, 14, 15)) || (mid(c0.e2_buyer_gstin, 1, 13) == mid(c0.e1_buyer_gstin, 1, 13) && mid(c0.e2_buyer_gstin, 14, 15) == mid(c0.e1_buyer_gstin, 15, 15)) || (mid(c0.e2_buyer_gstin, 1, 14) == mid(c0.e1_buyer_gstin, 1, 14) && mid(c0.e2_buyer_gstin, 15, 15) == mid(c0.e1_buyer_gstin, 16, 15)))",
+     "label": "All 15 characters of the buyer GSTIN were read on the e-way bill"
+    },
+    {
+     "id": "r18",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "(e2.buyer_gstin == e5.buyer_gstin || e2.buyer_gstin == e8.buyer_gstin || e5.buyer_gstin == e8.buyer_gstin || (valid(e2.buyer_gstin, \"gstin\") && (e2.buyer_gstin == e1.buyer_gstin || e2.buyer_gstin == e4.buyer_gstin || e2.buyer_gstin == e7.buyer_gstin)) || (valid(e5.buyer_gstin, \"gstin\") && (e5.buyer_gstin == e1.buyer_gstin || e5.buyer_gstin == e4.buyer_gstin || e5.buyer_gstin == e7.buyer_gstin)) || (valid(e8.buyer_gstin, \"gstin\") && (e8.buyer_gstin == e1.buyer_gstin || e8.buyer_gstin == e4.buyer_gstin || e8.buyer_gstin == e7.buyer_gstin)) || e2.buyer_gstin == e11.buyer_gstin || e5.buyer_gstin == e11.buyer_gstin || e8.buyer_gstin == e11.buyer_gstin || (valid(e11.buyer_gstin, \"gstin\") && (e11.buyer_gstin == e1.buyer_gstin || e11.buyer_gstin == e4.buyer_gstin || e11.buyer_gstin == e7.buyer_gstin)))",
+     "label": "Two of three looks agree: buyer gstin on the e-way bill"
+    },
+    {
+     "id": "r19",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "mid(c0.e2_seller_gstin, 15, 1) != \"\" || valid(c0.e1_seller_gstin, \"gstin\") && mid(c0.e2_seller_gstin, 14, 1) != \"\" && mid(c0.e2_seller_gstin, 15, 1) == \"\" && ((mid(c0.e2_seller_gstin, 1, 2) == mid(c0.e1_seller_gstin, 1, 2) && mid(c0.e2_seller_gstin, 3, 15) == mid(c0.e1_seller_gstin, 4, 15)) || (mid(c0.e2_seller_gstin, 1, 3) == mid(c0.e1_seller_gstin, 1, 3) && mid(c0.e2_seller_gstin, 4, 15) == mid(c0.e1_seller_gstin, 5, 15)) || (mid(c0.e2_seller_gstin, 1, 4) == mid(c0.e1_seller_gstin, 1, 4) && mid(c0.e2_seller_gstin, 5, 15) == mid(c0.e1_seller_gstin, 6, 15)) || (mid(c0.e2_seller_gstin, 1, 5) == mid(c0.e1_seller_gstin, 1, 5) && mid(c0.e2_seller_gstin, 6, 15) == mid(c0.e1_seller_gstin, 7, 15)) || (mid(c0.e2_seller_gstin, 1, 6) == mid(c0.e1_seller_gstin, 1, 6) && mid(c0.e2_seller_gstin, 7, 15) == mid(c0.e1_seller_gstin, 8, 15)) || (mid(c0.e2_seller_gstin, 1, 7) == mid(c0.e1_seller_gstin, 1, 7) && mid(c0.e2_seller_gstin, 8, 15) == mid(c0.e1_seller_gstin, 9, 15)) || (mid(c0.e2_seller_gstin, 1, 8) == mid(c0.e1_seller_gstin, 1, 8) && mid(c0.e2_seller_gstin, 9, 15) == mid(c0.e1_seller_gstin, 10, 15)) || (mid(c0.e2_seller_gstin, 1, 9) == mid(c0.e1_seller_gstin, 1, 9) && mid(c0.e2_seller_gstin, 10, 15) == mid(c0.e1_seller_gstin, 11, 15)) || (mid(c0.e2_seller_gstin, 1, 10) == mid(c0.e1_seller_gstin, 1, 10) && mid(c0.e2_seller_gstin, 11, 15) == mid(c0.e1_seller_gstin, 12, 15)) || (mid(c0.e2_seller_gstin, 1, 11) == mid(c0.e1_seller_gstin, 1, 11) && mid(c0.e2_seller_gstin, 12, 15) == mid(c0.e1_seller_gstin, 13, 15)) || (mid(c0.e2_seller_gstin, 1, 12) == mid(c0.e1_seller_gstin, 1, 12) && mid(c0.e2_seller_gstin, 13, 15) == mid(c0.e1_seller_gstin, 14, 15)) || (mid(c0.e2_seller_gstin, 1, 13) == mid(c0.e1_seller_gstin, 1, 13) && mid(c0.e2_seller_gstin, 14, 15) == mid(c0.e1_seller_gstin, 15, 15)) || (mid(c0.e2_seller_gstin, 1, 14) == mid(c0.e1_seller_gstin, 1, 14) && mid(c0.e2_seller_gstin, 15, 15) == mid(c0.e1_seller_gstin, 16, 15)))",
+     "label": "All 15 characters of the seller GSTIN were read on the e-way bill"
+    },
+    {
+     "id": "r20",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "(e2.seller_gstin == e5.seller_gstin || e2.seller_gstin == e8.seller_gstin || e5.seller_gstin == e8.seller_gstin || (valid(e2.seller_gstin, \"gstin\") && (e2.seller_gstin == e1.seller_gstin || e2.seller_gstin == e4.seller_gstin || e2.seller_gstin == e7.seller_gstin)) || (valid(e5.seller_gstin, \"gstin\") && (e5.seller_gstin == e1.seller_gstin || e5.seller_gstin == e4.seller_gstin || e5.seller_gstin == e7.seller_gstin)) || (valid(e8.seller_gstin, \"gstin\") && (e8.seller_gstin == e1.seller_gstin || e8.seller_gstin == e4.seller_gstin || e8.seller_gstin == e7.seller_gstin)) || e2.seller_gstin == e11.seller_gstin || e5.seller_gstin == e11.seller_gstin || e8.seller_gstin == e11.seller_gstin || (valid(e11.seller_gstin, \"gstin\") && (e11.seller_gstin == e1.seller_gstin || e11.seller_gstin == e4.seller_gstin || e11.seller_gstin == e7.seller_gstin)))",
+     "label": "Two of three looks agree: seller gstin on the e-way bill"
+    },
+    {
+     "id": "r21",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "(e2.invoice_date == e5.invoice_date || e2.invoice_date == e8.invoice_date || e5.invoice_date == e8.invoice_date)",
+     "label": "Two of three looks agree: invoice date on the e-way bill"
+    },
+    {
+     "id": "r22",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "(e2.invoice_number == e5.invoice_number || e2.invoice_number == e8.invoice_number || e5.invoice_number == e8.invoice_number)",
+     "label": "Two of three looks agree: invoice number on the e-way bill"
+    },
+    {
+     "id": "r23",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "(e2.distance_km == e5.distance_km || e2.distance_km == e8.distance_km || e5.distance_km == e8.distance_km)",
+     "label": "Two of three looks agree: distance km on the e-way bill"
+    },
+    {
+     "id": "r24",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "(e2.valid_until == e5.valid_until || e2.valid_until == e8.valid_until || e5.valid_until == e8.valid_until)",
+     "label": "Two of three looks agree: valid until on the e-way bill"
+    },
+    {
+     "id": "r25",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "(e2.generated_date == e5.generated_date || e2.generated_date == e8.generated_date || e5.generated_date == e8.generated_date)",
+     "label": "Two of three looks agree: generated date on the e-way bill"
+    },
+    {
+     "id": "r26",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "mid(digits(c0.e2_bill_number), 12, 1) != \"\" || c0.e2_bill_number == c0.e3_bill_number",
+     "label": "All 12 digits of the e-way bill number were read on the e-way bill"
+    },
+    {
+     "id": "r27",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "(e2.bill_number == e5.bill_number || e2.bill_number == e8.bill_number || e5.bill_number == e8.bill_number || (mid(digits(e2.bill_number), 12, 1) != \"\" && mid(digits(e2.bill_number), 13, 1) == \"\" && (e2.bill_number == e3.bill_number || e2.bill_number == e6.bill_number || e2.bill_number == e9.bill_number)) || (mid(digits(e5.bill_number), 12, 1) != \"\" && mid(digits(e5.bill_number), 13, 1) == \"\" && (e5.bill_number == e3.bill_number || e5.bill_number == e6.bill_number || e5.bill_number == e9.bill_number)) || (mid(digits(e8.bill_number), 12, 1) != \"\" && mid(digits(e8.bill_number), 13, 1) == \"\" && (e8.bill_number == e3.bill_number || e8.bill_number == e6.bill_number || e8.bill_number == e9.bill_number)) || e2.bill_number == e11.bill_number || e5.bill_number == e11.bill_number || e8.bill_number == e11.bill_number || (mid(digits(e11.bill_number), 12, 1) != \"\" && mid(digits(e11.bill_number), 13, 1) == \"\" && (e11.bill_number == e3.bill_number || e11.bill_number == e6.bill_number || e11.bill_number == e9.bill_number)))",
+     "label": "Two of three looks agree: bill number on the e-way bill"
+    },
+    {
+     "id": "r28",
+     "field": "",
+     "op": "equals",
+     "value": "false",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e6.altered",
+     "label": "A value on the lorry receipt is struck out, smudged or covered"
+    },
+    {
+     "id": "r29",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "(e3.packages == e6.packages || e3.packages == e9.packages || e6.packages == e9.packages)",
+     "label": "Two of three looks agree: packages on the lorry receipt"
+    },
+    {
+     "id": "r30",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "mid(digits(c0.e3_bill_number), 12, 1) != \"\" || c0.e2_bill_number == c0.e3_bill_number",
+     "label": "All 12 digits of the e-way bill number were read on the lorry receipt"
+    },
+    {
+     "id": "r31",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "(e3.bill_number == e6.bill_number || e3.bill_number == e9.bill_number || e6.bill_number == e9.bill_number || (mid(digits(e3.bill_number), 12, 1) != \"\" && mid(digits(e3.bill_number), 13, 1) == \"\" && (e3.bill_number == e2.bill_number || e3.bill_number == e5.bill_number || e3.bill_number == e8.bill_number)) || (mid(digits(e6.bill_number), 12, 1) != \"\" && mid(digits(e6.bill_number), 13, 1) == \"\" && (e6.bill_number == e2.bill_number || e6.bill_number == e5.bill_number || e6.bill_number == e8.bill_number)) || (mid(digits(e9.bill_number), 12, 1) != \"\" && mid(digits(e9.bill_number), 13, 1) == \"\" && (e9.bill_number == e2.bill_number || e9.bill_number == e5.bill_number || e9.bill_number == e8.bill_number)) || e3.bill_number == e12.bill_number || e6.bill_number == e12.bill_number || e9.bill_number == e12.bill_number || (mid(digits(e12.bill_number), 12, 1) != \"\" && mid(digits(e12.bill_number), 13, 1) == \"\" && (e12.bill_number == e2.bill_number || e12.bill_number == e5.bill_number || e12.bill_number == e8.bill_number)))",
+     "label": "Two of three looks agree: bill number on the lorry receipt"
+    },
+    {
+     "id": "r32",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "(e3.invoice_number == e6.invoice_number || e3.invoice_number == e9.invoice_number || e6.invoice_number == e9.invoice_number)",
+     "label": "Two of three looks agree: invoice number on the lorry receipt"
+    },
+    {
+     "id": "r33",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "mid(digits(c0.e3_vehicle_number), 6, 1) != \"\"",
+     "label": "The vehicle number on the lorry receipt has its 6 digits"
+    },
+    {
+     "id": "r34",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "(e3.vehicle_number == e6.vehicle_number || e3.vehicle_number == e9.vehicle_number || e6.vehicle_number == e9.vehicle_number || (mid(digits(e3.vehicle_number), 6, 1) != \"\" && mid(digits(e3.vehicle_number), 7, 1) == \"\" && (e3.vehicle_number == e2.vehicle_number || e3.vehicle_number == e5.vehicle_number || e3.vehicle_number == e8.vehicle_number)) || (mid(digits(e6.vehicle_number), 6, 1) != \"\" && mid(digits(e6.vehicle_number), 7, 1) == \"\" && (e6.vehicle_number == e2.vehicle_number || e6.vehicle_number == e5.vehicle_number || e6.vehicle_number == e8.vehicle_number)) || (mid(digits(e9.vehicle_number), 6, 1) != \"\" && mid(digits(e9.vehicle_number), 7, 1) == \"\" && (e9.vehicle_number == e2.vehicle_number || e9.vehicle_number == e5.vehicle_number || e9.vehicle_number == e8.vehicle_number)))",
+     "label": "Two of three looks agree: vehicle number on the lorry receipt"
+    },
+    {
+     "id": "r35",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "(e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date || e6.dispatch_date == e9.dispatch_date)",
+     "label": "Two of three looks agree: dispatch date on the lorry receipt"
+    },
+    {
+     "id": "r201",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "c0.e1_seller_gstin == c0.e2_seller_gstin || valid(c0.e1_seller_gstin, \"gstin\") && valid(c0.e2_seller_gstin, \"gstin\") || valid(c0.e1_seller_gstin, \"gstin\") && mid(c0.e2_seller_gstin, 14, 1) != \"\" && mid(c0.e2_seller_gstin, 15, 1) == \"\" && ((mid(c0.e2_seller_gstin, 1, 2) == mid(c0.e1_seller_gstin, 1, 2) && mid(c0.e2_seller_gstin, 3, 15) == mid(c0.e1_seller_gstin, 4, 15)) || (mid(c0.e2_seller_gstin, 1, 3) == mid(c0.e1_seller_gstin, 1, 3) && mid(c0.e2_seller_gstin, 4, 15) == mid(c0.e1_seller_gstin, 5, 15)) || (mid(c0.e2_seller_gstin, 1, 4) == mid(c0.e1_seller_gstin, 1, 4) && mid(c0.e2_seller_gstin, 5, 15) == mid(c0.e1_seller_gstin, 6, 15)) || (mid(c0.e2_seller_gstin, 1, 5) == mid(c0.e1_seller_gstin, 1, 5) && mid(c0.e2_seller_gstin, 6, 15) == mid(c0.e1_seller_gstin, 7, 15)) || (mid(c0.e2_seller_gstin, 1, 6) == mid(c0.e1_seller_gstin, 1, 6) && mid(c0.e2_seller_gstin, 7, 15) == mid(c0.e1_seller_gstin, 8, 15)) || (mid(c0.e2_seller_gstin, 1, 7) == mid(c0.e1_seller_gstin, 1, 7) && mid(c0.e2_seller_gstin, 8, 15) == mid(c0.e1_seller_gstin, 9, 15)) || (mid(c0.e2_seller_gstin, 1, 8) == mid(c0.e1_seller_gstin, 1, 8) && mid(c0.e2_seller_gstin, 9, 15) == mid(c0.e1_seller_gstin, 10, 15)) || (mid(c0.e2_seller_gstin, 1, 9) == mid(c0.e1_seller_gstin, 1, 9) && mid(c0.e2_seller_gstin, 10, 15) == mid(c0.e1_seller_gstin, 11, 15)) || (mid(c0.e2_seller_gstin, 1, 10) == mid(c0.e1_seller_gstin, 1, 10) && mid(c0.e2_seller_gstin, 11, 15) == mid(c0.e1_seller_gstin, 12, 15)) || (mid(c0.e2_seller_gstin, 1, 11) == mid(c0.e1_seller_gstin, 1, 11) && mid(c0.e2_seller_gstin, 12, 15) == mid(c0.e1_seller_gstin, 13, 15)) || (mid(c0.e2_seller_gstin, 1, 12) == mid(c0.e1_seller_gstin, 1, 12) && mid(c0.e2_seller_gstin, 13, 15) == mid(c0.e1_seller_gstin, 14, 15)) || (mid(c0.e2_seller_gstin, 1, 13) == mid(c0.e1_seller_gstin, 1, 13) && mid(c0.e2_seller_gstin, 14, 15) == mid(c0.e1_seller_gstin, 15, 15)) || (mid(c0.e2_seller_gstin, 1, 14) == mid(c0.e1_seller_gstin, 1, 14) && mid(c0.e2_seller_gstin, 15, 15) == mid(c0.e1_seller_gstin, 16, 15)))",
+     "label": "The seller GSTIN is the same on both papers, or valid on both"
+    },
+    {
+     "id": "r202",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "c0.e1_buyer_gstin == c0.e2_buyer_gstin || valid(c0.e1_buyer_gstin, \"gstin\") && valid(c0.e2_buyer_gstin, \"gstin\") || valid(c0.e1_buyer_gstin, \"gstin\") && mid(c0.e2_buyer_gstin, 14, 1) != \"\" && mid(c0.e2_buyer_gstin, 15, 1) == \"\" && ((mid(c0.e2_buyer_gstin, 1, 2) == mid(c0.e1_buyer_gstin, 1, 2) && mid(c0.e2_buyer_gstin, 3, 15) == mid(c0.e1_buyer_gstin, 4, 15)) || (mid(c0.e2_buyer_gstin, 1, 3) == mid(c0.e1_buyer_gstin, 1, 3) && mid(c0.e2_buyer_gstin, 4, 15) == mid(c0.e1_buyer_gstin, 5, 15)) || (mid(c0.e2_buyer_gstin, 1, 4) == mid(c0.e1_buyer_gstin, 1, 4) && mid(c0.e2_buyer_gstin, 5, 15) == mid(c0.e1_buyer_gstin, 6, 15)) || (mid(c0.e2_buyer_gstin, 1, 5) == mid(c0.e1_buyer_gstin, 1, 5) && mid(c0.e2_buyer_gstin, 6, 15) == mid(c0.e1_buyer_gstin, 7, 15)) || (mid(c0.e2_buyer_gstin, 1, 6) == mid(c0.e1_buyer_gstin, 1, 6) && mid(c0.e2_buyer_gstin, 7, 15) == mid(c0.e1_buyer_gstin, 8, 15)) || (mid(c0.e2_buyer_gstin, 1, 7) == mid(c0.e1_buyer_gstin, 1, 7) && mid(c0.e2_buyer_gstin, 8, 15) == mid(c0.e1_buyer_gstin, 9, 15)) || (mid(c0.e2_buyer_gstin, 1, 8) == mid(c0.e1_buyer_gstin, 1, 8) && mid(c0.e2_buyer_gstin, 9, 15) == mid(c0.e1_buyer_gstin, 10, 15)) || (mid(c0.e2_buyer_gstin, 1, 9) == mid(c0.e1_buyer_gstin, 1, 9) && mid(c0.e2_buyer_gstin, 10, 15) == mid(c0.e1_buyer_gstin, 11, 15)) || (mid(c0.e2_buyer_gstin, 1, 10) == mid(c0.e1_buyer_gstin, 1, 10) && mid(c0.e2_buyer_gstin, 11, 15) == mid(c0.e1_buyer_gstin, 12, 15)) || (mid(c0.e2_buyer_gstin, 1, 11) == mid(c0.e1_buyer_gstin, 1, 11) && mid(c0.e2_buyer_gstin, 12, 15) == mid(c0.e1_buyer_gstin, 13, 15)) || (mid(c0.e2_buyer_gstin, 1, 12) == mid(c0.e1_buyer_gstin, 1, 12) && mid(c0.e2_buyer_gstin, 13, 15) == mid(c0.e1_buyer_gstin, 14, 15)) || (mid(c0.e2_buyer_gstin, 1, 13) == mid(c0.e1_buyer_gstin, 1, 13) && mid(c0.e2_buyer_gstin, 14, 15) == mid(c0.e1_buyer_gstin, 15, 15)) || (mid(c0.e2_buyer_gstin, 1, 14) == mid(c0.e1_buyer_gstin, 1, 14) && mid(c0.e2_buyer_gstin, 15, 15) == mid(c0.e1_buyer_gstin, 16, 15)))",
+     "label": "The buyer GSTIN is the same on both papers, or valid on both"
+    },
+    {
+     "id": "r36",
+     "field": "",
+     "op": "present",
+     "value": "",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "if((c0.e1_seller_gstin == c0.e2_seller_gstin || valid(c0.e1_seller_gstin, \"gstin\") && valid(c0.e2_seller_gstin, \"gstin\") || valid(c0.e1_seller_gstin, \"gstin\") && mid(c0.e2_seller_gstin, 14, 1) != \"\" && mid(c0.e2_seller_gstin, 15, 1) == \"\" && ((mid(c0.e2_seller_gstin, 1, 2) == mid(c0.e1_seller_gstin, 1, 2) && mid(c0.e2_seller_gstin, 3, 15) == mid(c0.e1_seller_gstin, 4, 15)) || (mid(c0.e2_seller_gstin, 1, 3) == mid(c0.e1_seller_gstin, 1, 3) && mid(c0.e2_seller_gstin, 4, 15) == mid(c0.e1_seller_gstin, 5, 15)) || (mid(c0.e2_seller_gstin, 1, 4) == mid(c0.e1_seller_gstin, 1, 4) && mid(c0.e2_seller_gstin, 5, 15) == mid(c0.e1_seller_gstin, 6, 15)) || (mid(c0.e2_seller_gstin, 1, 5) == mid(c0.e1_seller_gstin, 1, 5) && mid(c0.e2_seller_gstin, 6, 15) == mid(c0.e1_seller_gstin, 7, 15)) || (mid(c0.e2_seller_gstin, 1, 6) == mid(c0.e1_seller_gstin, 1, 6) && mid(c0.e2_seller_gstin, 7, 15) == mid(c0.e1_seller_gstin, 8, 15)) || (mid(c0.e2_seller_gstin, 1, 7) == mid(c0.e1_seller_gstin, 1, 7) && mid(c0.e2_seller_gstin, 8, 15) == mid(c0.e1_seller_gstin, 9, 15)) || (mid(c0.e2_seller_gstin, 1, 8) == mid(c0.e1_seller_gstin, 1, 8) && mid(c0.e2_seller_gstin, 9, 15) == mid(c0.e1_seller_gstin, 10, 15)) || (mid(c0.e2_seller_gstin, 1, 9) == mid(c0.e1_seller_gstin, 1, 9) && mid(c0.e2_seller_gstin, 10, 15) == mid(c0.e1_seller_gstin, 11, 15)) || (mid(c0.e2_seller_gstin, 1, 10) == mid(c0.e1_seller_gstin, 1, 10) && mid(c0.e2_seller_gstin, 11, 15) == mid(c0.e1_seller_gstin, 12, 15)) || (mid(c0.e2_seller_gstin, 1, 11) == mid(c0.e1_seller_gstin, 1, 11) && mid(c0.e2_seller_gstin, 12, 15) == mid(c0.e1_seller_gstin, 13, 15)) || (mid(c0.e2_seller_gstin, 1, 12) == mid(c0.e1_seller_gstin, 1, 12) && mid(c0.e2_seller_gstin, 13, 15) == mid(c0.e1_seller_gstin, 14, 15)) || (mid(c0.e2_seller_gstin, 1, 13) == mid(c0.e1_seller_gstin, 1, 13) && mid(c0.e2_seller_gstin, 14, 15) == mid(c0.e1_seller_gstin, 15, 15)) || (mid(c0.e2_seller_gstin, 1, 14) == mid(c0.e1_seller_gstin, 1, 14) && mid(c0.e2_seller_gstin, 15, 15) == mid(c0.e1_seller_gstin, 16, 15)))) && (c0.e1_buyer_gstin == c0.e2_buyer_gstin || valid(c0.e1_buyer_gstin, \"gstin\") && valid(c0.e2_buyer_gstin, \"gstin\") || valid(c0.e1_buyer_gstin, \"gstin\") && mid(c0.e2_buyer_gstin, 14, 1) != \"\" && mid(c0.e2_buyer_gstin, 15, 1) == \"\" && ((mid(c0.e2_buyer_gstin, 1, 2) == mid(c0.e1_buyer_gstin, 1, 2) && mid(c0.e2_buyer_gstin, 3, 15) == mid(c0.e1_buyer_gstin, 4, 15)) || (mid(c0.e2_buyer_gstin, 1, 3) == mid(c0.e1_buyer_gstin, 1, 3) && mid(c0.e2_buyer_gstin, 4, 15) == mid(c0.e1_buyer_gstin, 5, 15)) || (mid(c0.e2_buyer_gstin, 1, 4) == mid(c0.e1_buyer_gstin, 1, 4) && mid(c0.e2_buyer_gstin, 5, 15) == mid(c0.e1_buyer_gstin, 6, 15)) || (mid(c0.e2_buyer_gstin, 1, 5) == mid(c0.e1_buyer_gstin, 1, 5) && mid(c0.e2_buyer_gstin, 6, 15) == mid(c0.e1_buyer_gstin, 7, 15)) || (mid(c0.e2_buyer_gstin, 1, 6) == mid(c0.e1_buyer_gstin, 1, 6) && mid(c0.e2_buyer_gstin, 7, 15) == mid(c0.e1_buyer_gstin, 8, 15)) || (mid(c0.e2_buyer_gstin, 1, 7) == mid(c0.e1_buyer_gstin, 1, 7) && mid(c0.e2_buyer_gstin, 8, 15) == mid(c0.e1_buyer_gstin, 9, 15)) || (mid(c0.e2_buyer_gstin, 1, 8) == mid(c0.e1_buyer_gstin, 1, 8) && mid(c0.e2_buyer_gstin, 9, 15) == mid(c0.e1_buyer_gstin, 10, 15)) || (mid(c0.e2_buyer_gstin, 1, 9) == mid(c0.e1_buyer_gstin, 1, 9) && mid(c0.e2_buyer_gstin, 10, 15) == mid(c0.e1_buyer_gstin, 11, 15)) || (mid(c0.e2_buyer_gstin, 1, 10) == mid(c0.e1_buyer_gstin, 1, 10) && mid(c0.e2_buyer_gstin, 11, 15) == mid(c0.e1_buyer_gstin, 12, 15)) || (mid(c0.e2_buyer_gstin, 1, 11) == mid(c0.e1_buyer_gstin, 1, 11) && mid(c0.e2_buyer_gstin, 12, 15) == mid(c0.e1_buyer_gstin, 13, 15)) || (mid(c0.e2_buyer_gstin, 1, 12) == mid(c0.e1_buyer_gstin, 1, 12) && mid(c0.e2_buyer_gstin, 13, 15) == mid(c0.e1_buyer_gstin, 14, 15)) || (mid(c0.e2_buyer_gstin, 1, 13) == mid(c0.e1_buyer_gstin, 1, 13) && mid(c0.e2_buyer_gstin, 14, 15) == mid(c0.e1_buyer_gstin, 15, 15)) || (mid(c0.e2_buyer_gstin, 1, 14) == mid(c0.e1_buyer_gstin, 1, 14) && mid(c0.e2_buyer_gstin, 15, 15) == mid(c0.e1_buyer_gstin, 16, 15)))) && (has(e1.document_title, \"invoice\")) && (has(e2.document_title, \"way\")) && (has(e3.document_title, \"lorry\", \"consignment\", \"goods receipt\", \"bilty\")) && not(e4.altered) && ((e1.grand_total == e4.grand_total || e1.grand_total == e7.grand_total || e4.grand_total == e7.grand_total)) && ((e1.packages == e4.packages || e1.packages == e7.packages || e4.packages == e7.packages)) && (mid(c0.e1_buyer_gstin, 15, 1) != \"\") && ((e1.buyer_gstin == e4.buyer_gstin || e1.buyer_gstin == e7.buyer_gstin || e4.buyer_gstin == e7.buyer_gstin || (valid(e1.buyer_gstin, \"gstin\") && (e1.buyer_gstin == e2.buyer_gstin || e1.buyer_gstin == e5.buyer_gstin || e1.buyer_gstin == e8.buyer_gstin)) || (valid(e4.buyer_gstin, \"gstin\") && (e4.buyer_gstin == e2.buyer_gstin || e4.buyer_gstin == e5.buyer_gstin || e4.buyer_gstin == e8.buyer_gstin)) || (valid(e7.buyer_gstin, \"gstin\") && (e7.buyer_gstin == e2.buyer_gstin || e7.buyer_gstin == e5.buyer_gstin || e7.buyer_gstin == e8.buyer_gstin)) || e1.buyer_gstin == e10.buyer_gstin || e4.buyer_gstin == e10.buyer_gstin || e7.buyer_gstin == e10.buyer_gstin || (valid(e10.buyer_gstin, \"gstin\") && (e10.buyer_gstin == e2.buyer_gstin || e10.buyer_gstin == e5.buyer_gstin || e10.buyer_gstin == e8.buyer_gstin)))) && (mid(c0.e1_seller_gstin, 15, 1) != \"\") && ((e1.seller_gstin == e4.seller_gstin || e1.seller_gstin == e7.seller_gstin || e4.seller_gstin == e7.seller_gstin || (valid(e1.seller_gstin, \"gstin\") && (e1.seller_gstin == e2.seller_gstin || e1.seller_gstin == e5.seller_gstin || e1.seller_gstin == e8.seller_gstin)) || (valid(e4.seller_gstin, \"gstin\") && (e4.seller_gstin == e2.seller_gstin || e4.seller_gstin == e5.seller_gstin || e4.seller_gstin == e8.seller_gstin)) || (valid(e7.seller_gstin, \"gstin\") && (e7.seller_gstin == e2.seller_gstin || e7.seller_gstin == e5.seller_gstin || e7.seller_gstin == e8.seller_gstin)) || e1.seller_gstin == e10.seller_gstin || e4.seller_gstin == e10.seller_gstin || e7.seller_gstin == e10.seller_gstin || (valid(e10.seller_gstin, \"gstin\") && (e10.seller_gstin == e2.seller_gstin || e10.seller_gstin == e5.seller_gstin || e10.seller_gstin == e8.seller_gstin)))) && ((e1.invoice_date == e4.invoice_date || e1.invoice_date == e7.invoice_date || e4.invoice_date == e7.invoice_date)) && ((e1.invoice_number == e4.invoice_number || e1.invoice_number == e7.invoice_number || e4.invoice_number == e7.invoice_number)) && not(e5.altered) && (mid(digits(c0.e2_vehicle_number), 6, 1) != \"\") && ((e2.vehicle_number == e5.vehicle_number || e2.vehicle_number == e8.vehicle_number || e5.vehicle_number == e8.vehicle_number || (mid(digits(e2.vehicle_number), 6, 1) != \"\" && mid(digits(e2.vehicle_number), 7, 1) == \"\" && (e2.vehicle_number == e3.vehicle_number || e2.vehicle_number == e6.vehicle_number || e2.vehicle_number == e9.vehicle_number)) || (mid(digits(e5.vehicle_number), 6, 1) != \"\" && mid(digits(e5.vehicle_number), 7, 1) == \"\" && (e5.vehicle_number == e3.vehicle_number || e5.vehicle_number == e6.vehicle_number || e5.vehicle_number == e9.vehicle_number)) || (mid(digits(e8.vehicle_number), 6, 1) != \"\" && mid(digits(e8.vehicle_number), 7, 1) == \"\" && (e8.vehicle_number == e3.vehicle_number || e8.vehicle_number == e6.vehicle_number || e8.vehicle_number == e9.vehicle_number)))) && ((e2.invoice_value == e5.invoice_value || e2.invoice_value == e8.invoice_value || e5.invoice_value == e8.invoice_value)) && (mid(c0.e2_buyer_gstin, 15, 1) != \"\" || valid(c0.e1_buyer_gstin, \"gstin\") && mid(c0.e2_buyer_gstin, 14, 1) != \"\" && mid(c0.e2_buyer_gstin, 15, 1) == \"\" && ((mid(c0.e2_buyer_gstin, 1, 2) == mid(c0.e1_buyer_gstin, 1, 2) && mid(c0.e2_buyer_gstin, 3, 15) == mid(c0.e1_buyer_gstin, 4, 15)) || (mid(c0.e2_buyer_gstin, 1, 3) == mid(c0.e1_buyer_gstin, 1, 3) && mid(c0.e2_buyer_gstin, 4, 15) == mid(c0.e1_buyer_gstin, 5, 15)) || (mid(c0.e2_buyer_gstin, 1, 4) == mid(c0.e1_buyer_gstin, 1, 4) && mid(c0.e2_buyer_gstin, 5, 15) == mid(c0.e1_buyer_gstin, 6, 15)) || (mid(c0.e2_buyer_gstin, 1, 5) == mid(c0.e1_buyer_gstin, 1, 5) && mid(c0.e2_buyer_gstin, 6, 15) == mid(c0.e1_buyer_gstin, 7, 15)) || (mid(c0.e2_buyer_gstin, 1, 6) == mid(c0.e1_buyer_gstin, 1, 6) && mid(c0.e2_buyer_gstin, 7, 15) == mid(c0.e1_buyer_gstin, 8, 15)) || (mid(c0.e2_buyer_gstin, 1, 7) == mid(c0.e1_buyer_gstin, 1, 7) && mid(c0.e2_buyer_gstin, 8, 15) == mid(c0.e1_buyer_gstin, 9, 15)) || (mid(c0.e2_buyer_gstin, 1, 8) == mid(c0.e1_buyer_gstin, 1, 8) && mid(c0.e2_buyer_gstin, 9, 15) == mid(c0.e1_buyer_gstin, 10, 15)) || (mid(c0.e2_buyer_gstin, 1, 9) == mid(c0.e1_buyer_gstin, 1, 9) && mid(c0.e2_buyer_gstin, 10, 15) == mid(c0.e1_buyer_gstin, 11, 15)) || (mid(c0.e2_buyer_gstin, 1, 10) == mid(c0.e1_buyer_gstin, 1, 10) && mid(c0.e2_buyer_gstin, 11, 15) == mid(c0.e1_buyer_gstin, 12, 15)) || (mid(c0.e2_buyer_gstin, 1, 11) == mid(c0.e1_buyer_gstin, 1, 11) && mid(c0.e2_buyer_gstin, 12, 15) == mid(c0.e1_buyer_gstin, 13, 15)) || (mid(c0.e2_buyer_gstin, 1, 12) == mid(c0.e1_buyer_gstin, 1, 12) && mid(c0.e2_buyer_gstin, 13, 15) == mid(c0.e1_buyer_gstin, 14, 15)) || (mid(c0.e2_buyer_gstin, 1, 13) == mid(c0.e1_buyer_gstin, 1, 13) && mid(c0.e2_buyer_gstin, 14, 15) == mid(c0.e1_buyer_gstin, 15, 15)) || (mid(c0.e2_buyer_gstin, 1, 14) == mid(c0.e1_buyer_gstin, 1, 14) && mid(c0.e2_buyer_gstin, 15, 15) == mid(c0.e1_buyer_gstin, 16, 15)))) && ((e2.buyer_gstin == e5.buyer_gstin || e2.buyer_gstin == e8.buyer_gstin || e5.buyer_gstin == e8.buyer_gstin || (valid(e2.buyer_gstin, \"gstin\") && (e2.buyer_gstin == e1.buyer_gstin || e2.buyer_gstin == e4.buyer_gstin || e2.buyer_gstin == e7.buyer_gstin)) || (valid(e5.buyer_gstin, \"gstin\") && (e5.buyer_gstin == e1.buyer_gstin || e5.buyer_gstin == e4.buyer_gstin || e5.buyer_gstin == e7.buyer_gstin)) || (valid(e8.buyer_gstin, \"gstin\") && (e8.buyer_gstin == e1.buyer_gstin || e8.buyer_gstin == e4.buyer_gstin || e8.buyer_gstin == e7.buyer_gstin)) || e2.buyer_gstin == e11.buyer_gstin || e5.buyer_gstin == e11.buyer_gstin || e8.buyer_gstin == e11.buyer_gstin || (valid(e11.buyer_gstin, \"gstin\") && (e11.buyer_gstin == e1.buyer_gstin || e11.buyer_gstin == e4.buyer_gstin || e11.buyer_gstin == e7.buyer_gstin)))) && (mid(c0.e2_seller_gstin, 15, 1) != \"\" || valid(c0.e1_seller_gstin, \"gstin\") && mid(c0.e2_seller_gstin, 14, 1) != \"\" && mid(c0.e2_seller_gstin, 15, 1) == \"\" && ((mid(c0.e2_seller_gstin, 1, 2) == mid(c0.e1_seller_gstin, 1, 2) && mid(c0.e2_seller_gstin, 3, 15) == mid(c0.e1_seller_gstin, 4, 15)) || (mid(c0.e2_seller_gstin, 1, 3) == mid(c0.e1_seller_gstin, 1, 3) && mid(c0.e2_seller_gstin, 4, 15) == mid(c0.e1_seller_gstin, 5, 15)) || (mid(c0.e2_seller_gstin, 1, 4) == mid(c0.e1_seller_gstin, 1, 4) && mid(c0.e2_seller_gstin, 5, 15) == mid(c0.e1_seller_gstin, 6, 15)) || (mid(c0.e2_seller_gstin, 1, 5) == mid(c0.e1_seller_gstin, 1, 5) && mid(c0.e2_seller_gstin, 6, 15) == mid(c0.e1_seller_gstin, 7, 15)) || (mid(c0.e2_seller_gstin, 1, 6) == mid(c0.e1_seller_gstin, 1, 6) && mid(c0.e2_seller_gstin, 7, 15) == mid(c0.e1_seller_gstin, 8, 15)) || (mid(c0.e2_seller_gstin, 1, 7) == mid(c0.e1_seller_gstin, 1, 7) && mid(c0.e2_seller_gstin, 8, 15) == mid(c0.e1_seller_gstin, 9, 15)) || (mid(c0.e2_seller_gstin, 1, 8) == mid(c0.e1_seller_gstin, 1, 8) && mid(c0.e2_seller_gstin, 9, 15) == mid(c0.e1_seller_gstin, 10, 15)) || (mid(c0.e2_seller_gstin, 1, 9) == mid(c0.e1_seller_gstin, 1, 9) && mid(c0.e2_seller_gstin, 10, 15) == mid(c0.e1_seller_gstin, 11, 15)) || (mid(c0.e2_seller_gstin, 1, 10) == mid(c0.e1_seller_gstin, 1, 10) && mid(c0.e2_seller_gstin, 11, 15) == mid(c0.e1_seller_gstin, 12, 15)) || (mid(c0.e2_seller_gstin, 1, 11) == mid(c0.e1_seller_gstin, 1, 11) && mid(c0.e2_seller_gstin, 12, 15) == mid(c0.e1_seller_gstin, 13, 15)) || (mid(c0.e2_seller_gstin, 1, 12) == mid(c0.e1_seller_gstin, 1, 12) && mid(c0.e2_seller_gstin, 13, 15) == mid(c0.e1_seller_gstin, 14, 15)) || (mid(c0.e2_seller_gstin, 1, 13) == mid(c0.e1_seller_gstin, 1, 13) && mid(c0.e2_seller_gstin, 14, 15) == mid(c0.e1_seller_gstin, 15, 15)) || (mid(c0.e2_seller_gstin, 1, 14) == mid(c0.e1_seller_gstin, 1, 14) && mid(c0.e2_seller_gstin, 15, 15) == mid(c0.e1_seller_gstin, 16, 15)))) && ((e2.seller_gstin == e5.seller_gstin || e2.seller_gstin == e8.seller_gstin || e5.seller_gstin == e8.seller_gstin || (valid(e2.seller_gstin, \"gstin\") && (e2.seller_gstin == e1.seller_gstin || e2.seller_gstin == e4.seller_gstin || e2.seller_gstin == e7.seller_gstin)) || (valid(e5.seller_gstin, \"gstin\") && (e5.seller_gstin == e1.seller_gstin || e5.seller_gstin == e4.seller_gstin || e5.seller_gstin == e7.seller_gstin)) || (valid(e8.seller_gstin, \"gstin\") && (e8.seller_gstin == e1.seller_gstin || e8.seller_gstin == e4.seller_gstin || e8.seller_gstin == e7.seller_gstin)) || e2.seller_gstin == e11.seller_gstin || e5.seller_gstin == e11.seller_gstin || e8.seller_gstin == e11.seller_gstin || (valid(e11.seller_gstin, \"gstin\") && (e11.seller_gstin == e1.seller_gstin || e11.seller_gstin == e4.seller_gstin || e11.seller_gstin == e7.seller_gstin)))) && ((e2.invoice_date == e5.invoice_date || e2.invoice_date == e8.invoice_date || e5.invoice_date == e8.invoice_date)) && ((e2.invoice_number == e5.invoice_number || e2.invoice_number == e8.invoice_number || e5.invoice_number == e8.invoice_number)) && ((e2.distance_km == e5.distance_km || e2.distance_km == e8.distance_km || e5.distance_km == e8.distance_km)) && ((e2.valid_until == e5.valid_until || e2.valid_until == e8.valid_until || e5.valid_until == e8.valid_until)) && ((e2.generated_date == e5.generated_date || e2.generated_date == e8.generated_date || e5.generated_date == e8.generated_date)) && (mid(digits(c0.e2_bill_number), 12, 1) != \"\" || c0.e2_bill_number == c0.e3_bill_number) && ((e2.bill_number == e5.bill_number || e2.bill_number == e8.bill_number || e5.bill_number == e8.bill_number || (mid(digits(e2.bill_number), 12, 1) != \"\" && mid(digits(e2.bill_number), 13, 1) == \"\" && (e2.bill_number == e3.bill_number || e2.bill_number == e6.bill_number || e2.bill_number == e9.bill_number)) || (mid(digits(e5.bill_number), 12, 1) != \"\" && mid(digits(e5.bill_number), 13, 1) == \"\" && (e5.bill_number == e3.bill_number || e5.bill_number == e6.bill_number || e5.bill_number == e9.bill_number)) || (mid(digits(e8.bill_number), 12, 1) != \"\" && mid(digits(e8.bill_number), 13, 1) == \"\" && (e8.bill_number == e3.bill_number || e8.bill_number == e6.bill_number || e8.bill_number == e9.bill_number)) || e2.bill_number == e11.bill_number || e5.bill_number == e11.bill_number || e8.bill_number == e11.bill_number || (mid(digits(e11.bill_number), 12, 1) != \"\" && mid(digits(e11.bill_number), 13, 1) == \"\" && (e11.bill_number == e3.bill_number || e11.bill_number == e6.bill_number || e11.bill_number == e9.bill_number)))) && not(e6.altered) && ((e3.packages == e6.packages || e3.packages == e9.packages || e6.packages == e9.packages)) && (mid(digits(c0.e3_bill_number), 12, 1) != \"\" || c0.e2_bill_number == c0.e3_bill_number) && ((e3.bill_number == e6.bill_number || e3.bill_number == e9.bill_number || e6.bill_number == e9.bill_number || (mid(digits(e3.bill_number), 12, 1) != \"\" && mid(digits(e3.bill_number), 13, 1) == \"\" && (e3.bill_number == e2.bill_number || e3.bill_number == e5.bill_number || e3.bill_number == e8.bill_number)) || (mid(digits(e6.bill_number), 12, 1) != \"\" && mid(digits(e6.bill_number), 13, 1) == \"\" && (e6.bill_number == e2.bill_number || e6.bill_number == e5.bill_number || e6.bill_number == e8.bill_number)) || (mid(digits(e9.bill_number), 12, 1) != \"\" && mid(digits(e9.bill_number), 13, 1) == \"\" && (e9.bill_number == e2.bill_number || e9.bill_number == e5.bill_number || e9.bill_number == e8.bill_number)) || e3.bill_number == e12.bill_number || e6.bill_number == e12.bill_number || e9.bill_number == e12.bill_number || (mid(digits(e12.bill_number), 12, 1) != \"\" && mid(digits(e12.bill_number), 13, 1) == \"\" && (e12.bill_number == e2.bill_number || e12.bill_number == e5.bill_number || e12.bill_number == e8.bill_number)))) && ((e3.invoice_number == e6.invoice_number || e3.invoice_number == e9.invoice_number || e6.invoice_number == e9.invoice_number)) && (mid(digits(c0.e3_vehicle_number), 6, 1) != \"\") && ((e3.vehicle_number == e6.vehicle_number || e3.vehicle_number == e9.vehicle_number || e6.vehicle_number == e9.vehicle_number || (mid(digits(e3.vehicle_number), 6, 1) != \"\" && mid(digits(e3.vehicle_number), 7, 1) == \"\" && (e3.vehicle_number == e2.vehicle_number || e3.vehicle_number == e5.vehicle_number || e3.vehicle_number == e8.vehicle_number)) || (mid(digits(e6.vehicle_number), 6, 1) != \"\" && mid(digits(e6.vehicle_number), 7, 1) == \"\" && (e6.vehicle_number == e2.vehicle_number || e6.vehicle_number == e5.vehicle_number || e6.vehicle_number == e8.vehicle_number)) || (mid(digits(e9.vehicle_number), 6, 1) != \"\" && mid(digits(e9.vehicle_number), 7, 1) == \"\" && (e9.vehicle_number == e2.vehicle_number || e9.vehicle_number == e5.vehicle_number || e9.vehicle_number == e8.vehicle_number)))) && ((e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date || e6.dispatch_date == e9.dispatch_date)), \"yes\", \"no\")",
+     "label": "Every value was read with certainty",
+     "key": "sure"
+    }
+   ],
+   "when": null
+  },
+  {
+   "id": "c2",
+   "title": "Do the papers agree?",
+   "after": [
+    "c1"
+   ],
+   "type": "check",
+   "rules": [
+    {
+     "id": "r37",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(has(e2.document_title, \"way\") && has(e3.document_title, \"lorry\", \"consignment\", \"goods receipt\", \"bilty\"), if((e2.vehicle_number == e5.vehicle_number || e2.vehicle_number == e8.vehicle_number || e5.vehicle_number == e8.vehicle_number || (mid(digits(e2.vehicle_number), 6, 1) != \"\" && mid(digits(e2.vehicle_number), 7, 1) == \"\" && (e2.vehicle_number == e3.vehicle_number || e2.vehicle_number == e6.vehicle_number || e2.vehicle_number == e9.vehicle_number)) || (mid(digits(e5.vehicle_number), 6, 1) != \"\" && mid(digits(e5.vehicle_number), 7, 1) == \"\" && (e5.vehicle_number == e3.vehicle_number || e5.vehicle_number == e6.vehicle_number || e5.vehicle_number == e9.vehicle_number)) || (mid(digits(e8.vehicle_number), 6, 1) != \"\" && mid(digits(e8.vehicle_number), 7, 1) == \"\" && (e8.vehicle_number == e3.vehicle_number || e8.vehicle_number == e6.vehicle_number || e8.vehicle_number == e9.vehicle_number))) && (e3.vehicle_number == e6.vehicle_number || e3.vehicle_number == e9.vehicle_number || e6.vehicle_number == e9.vehicle_number || (mid(digits(e3.vehicle_number), 6, 1) != \"\" && mid(digits(e3.vehicle_number), 7, 1) == \"\" && (e3.vehicle_number == e2.vehicle_number || e3.vehicle_number == e5.vehicle_number || e3.vehicle_number == e8.vehicle_number)) || (mid(digits(e6.vehicle_number), 6, 1) != \"\" && mid(digits(e6.vehicle_number), 7, 1) == \"\" && (e6.vehicle_number == e2.vehicle_number || e6.vehicle_number == e5.vehicle_number || e6.vehicle_number == e8.vehicle_number)) || (mid(digits(e9.vehicle_number), 6, 1) != \"\" && mid(digits(e9.vehicle_number), 7, 1) == \"\" && (e9.vehicle_number == e2.vehicle_number || e9.vehicle_number == e5.vehicle_number || e9.vehicle_number == e8.vehicle_number))) && not(e5.altered) && not(e6.altered), c0.e2_vehicle_number == c0.e3_vehicle_number || mid(digits(c0.e2_vehicle_number), 6, 1) == \"\" || mid(digits(c0.e3_vehicle_number), 6, 1) == \"\", true), true)",
+     "label": "Same vehicle on e-way bill and lorry receipt"
+    },
+    {
+     "id": "r38",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(has(e2.document_title, \"way\") && has(e3.document_title, \"lorry\", \"consignment\", \"goods receipt\", \"bilty\"), if((e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date || e6.dispatch_date == e9.dispatch_date) && (e2.valid_until == e5.valid_until || e2.valid_until == e8.valid_until || e5.valid_until == e8.valid_until) && not(e5.altered) && not(e6.altered), days(c0.e3_dispatch_date, c0.e2_valid_until) >= 0, true), true)",
+     "label": "Dispatched on or before the last valid day"
+    },
+    {
+     "id": "r39",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(has(e2.document_title, \"way\") && has(e3.document_title, \"lorry\", \"consignment\", \"goods receipt\", \"bilty\"), if((e2.generated_date == e5.generated_date || e2.generated_date == e8.generated_date || e5.generated_date == e8.generated_date) && (e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date || e6.dispatch_date == e9.dispatch_date) && not(e5.altered) && not(e6.altered), days(c0.e2_generated_date, c0.e3_dispatch_date) >= 0, true), true)",
+     "label": "Not dispatched before the e-way bill was made"
+    },
+    {
+     "id": "r40",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(has(e2.document_title, \"way\"), if((e2.generated_date == e5.generated_date || e2.generated_date == e8.generated_date || e5.generated_date == e8.generated_date) && (e2.valid_until == e5.valid_until || e2.valid_until == e8.valid_until || e5.valid_until == e8.valid_until) && (e2.distance_km == e5.distance_km || e2.distance_km == e8.distance_km || e5.distance_km == e8.distance_km) && not(e5.altered), days(c0.e2_generated_date, c0.e2_valid_until) <= ceil(c0.e2_distance_km / 200), true), true)",
+     "label": "Validity fits the distance (1 day for each 200 km)"
+    },
+    {
+     "id": "r41",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(has(e2.document_title, \"way\"), if((e2.invoice_date == e5.invoice_date || e2.invoice_date == e8.invoice_date || e5.invoice_date == e8.invoice_date) && (e2.generated_date == e5.generated_date || e2.generated_date == e8.generated_date || e5.generated_date == e8.generated_date) && not(e5.altered), days(c0.e2_invoice_date, c0.e2_generated_date) <= 180, true), true)",
+     "label": "Invoice not older than 180 days when the bill was made"
+    },
+    {
+     "id": "r42",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(has(e1.document_title, \"invoice\") && has(e2.document_title, \"way\"), if((e1.grand_total == e4.grand_total || e1.grand_total == e7.grand_total || e4.grand_total == e7.grand_total) && (e2.invoice_value == e5.invoice_value || e2.invoice_value == e8.invoice_value || e5.invoice_value == e8.invoice_value) && not(e4.altered) && not(e5.altered), abs(c0.e1_grand_total - c0.e2_invoice_value) <= 1, true), true)",
+     "label": "Same value on invoice and e-way bill"
+    },
+    {
+     "id": "r43",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(has(e1.document_title, \"invoice\") && has(e2.document_title, \"way\"), if((e1.invoice_number == e4.invoice_number || e1.invoice_number == e7.invoice_number || e4.invoice_number == e7.invoice_number) && (e2.invoice_number == e5.invoice_number || e2.invoice_number == e8.invoice_number || e5.invoice_number == e8.invoice_number) && not(e4.altered) && not(e5.altered), c0.e1_invoice_number == c0.e2_invoice_number, true), true)",
+     "label": "Same invoice number on invoice and e-way bill"
+    },
+    {
+     "id": "r44",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(has(e1.document_title, \"invoice\") && has(e3.document_title, \"lorry\", \"consignment\", \"goods receipt\", \"bilty\"), if((e1.invoice_number == e4.invoice_number || e1.invoice_number == e7.invoice_number || e4.invoice_number == e7.invoice_number) && (e3.invoice_number == e6.invoice_number || e3.invoice_number == e9.invoice_number || e6.invoice_number == e9.invoice_number) && not(e4.altered) && not(e6.altered), c0.e1_invoice_number == c0.e3_invoice_number, true), true)",
+     "label": "Same invoice number on invoice and lorry receipt"
+    },
+    {
+     "id": "r45",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(has(e1.document_title, \"invoice\") && has(e2.document_title, \"way\"), if((e1.invoice_date == e4.invoice_date || e1.invoice_date == e7.invoice_date || e4.invoice_date == e7.invoice_date) && (e2.invoice_date == e5.invoice_date || e2.invoice_date == e8.invoice_date || e5.invoice_date == e8.invoice_date) && not(e4.altered) && not(e5.altered), c0.e1_invoice_date == c0.e2_invoice_date, true), true)",
+     "label": "Same invoice date on invoice and e-way bill"
+    },
+    {
+     "id": "r46",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(has(e2.document_title, \"way\") && has(e3.document_title, \"lorry\", \"consignment\", \"goods receipt\", \"bilty\"), if((e2.bill_number == e5.bill_number || e2.bill_number == e8.bill_number || e5.bill_number == e8.bill_number || (mid(digits(e2.bill_number), 12, 1) != \"\" && mid(digits(e2.bill_number), 13, 1) == \"\" && (e2.bill_number == e3.bill_number || e2.bill_number == e6.bill_number || e2.bill_number == e9.bill_number)) || (mid(digits(e5.bill_number), 12, 1) != \"\" && mid(digits(e5.bill_number), 13, 1) == \"\" && (e5.bill_number == e3.bill_number || e5.bill_number == e6.bill_number || e5.bill_number == e9.bill_number)) || (mid(digits(e8.bill_number), 12, 1) != \"\" && mid(digits(e8.bill_number), 13, 1) == \"\" && (e8.bill_number == e3.bill_number || e8.bill_number == e6.bill_number || e8.bill_number == e9.bill_number)) || e2.bill_number == e11.bill_number || e5.bill_number == e11.bill_number || e8.bill_number == e11.bill_number || (mid(digits(e11.bill_number), 12, 1) != \"\" && mid(digits(e11.bill_number), 13, 1) == \"\" && (e11.bill_number == e3.bill_number || e11.bill_number == e6.bill_number || e11.bill_number == e9.bill_number))) && (e3.bill_number == e6.bill_number || e3.bill_number == e9.bill_number || e6.bill_number == e9.bill_number || (mid(digits(e3.bill_number), 12, 1) != \"\" && mid(digits(e3.bill_number), 13, 1) == \"\" && (e3.bill_number == e2.bill_number || e3.bill_number == e5.bill_number || e3.bill_number == e8.bill_number)) || (mid(digits(e6.bill_number), 12, 1) != \"\" && mid(digits(e6.bill_number), 13, 1) == \"\" && (e6.bill_number == e2.bill_number || e6.bill_number == e5.bill_number || e6.bill_number == e8.bill_number)) || (mid(digits(e9.bill_number), 12, 1) != \"\" && mid(digits(e9.bill_number), 13, 1) == \"\" && (e9.bill_number == e2.bill_number || e9.bill_number == e5.bill_number || e9.bill_number == e8.bill_number)) || e3.bill_number == e12.bill_number || e6.bill_number == e12.bill_number || e9.bill_number == e12.bill_number || (mid(digits(e12.bill_number), 12, 1) != \"\" && mid(digits(e12.bill_number), 13, 1) == \"\" && (e12.bill_number == e2.bill_number || e12.bill_number == e5.bill_number || e12.bill_number == e8.bill_number))) && not(e5.altered) && not(e6.altered), c0.e2_bill_number == c0.e3_bill_number || not(mid(digits(c0.e2_bill_number), 12, 1) != \"\" && mid(digits(c0.e3_bill_number), 12, 1) != \"\"), true), true)",
+     "label": "Same e-way bill number on the lorry receipt"
+    },
+    {
+     "id": "r47",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(has(e2.document_title, \"way\") && has(e3.document_title, \"lorry\", \"consignment\", \"goods receipt\", \"bilty\"), if((e2.bill_number == e5.bill_number || e2.bill_number == e8.bill_number || e5.bill_number == e8.bill_number || (mid(digits(e2.bill_number), 12, 1) != \"\" && mid(digits(e2.bill_number), 13, 1) == \"\" && (e2.bill_number == e3.bill_number || e2.bill_number == e6.bill_number || e2.bill_number == e9.bill_number)) || (mid(digits(e5.bill_number), 12, 1) != \"\" && mid(digits(e5.bill_number), 13, 1) == \"\" && (e5.bill_number == e3.bill_number || e5.bill_number == e6.bill_number || e5.bill_number == e9.bill_number)) || (mid(digits(e8.bill_number), 12, 1) != \"\" && mid(digits(e8.bill_number), 13, 1) == \"\" && (e8.bill_number == e3.bill_number || e8.bill_number == e6.bill_number || e8.bill_number == e9.bill_number)) || e2.bill_number == e11.bill_number || e5.bill_number == e11.bill_number || e8.bill_number == e11.bill_number || (mid(digits(e11.bill_number), 12, 1) != \"\" && mid(digits(e11.bill_number), 13, 1) == \"\" && (e11.bill_number == e3.bill_number || e11.bill_number == e6.bill_number || e11.bill_number == e9.bill_number))) && (e3.bill_number == e6.bill_number || e3.bill_number == e9.bill_number || e6.bill_number == e9.bill_number || (mid(digits(e3.bill_number), 12, 1) != \"\" && mid(digits(e3.bill_number), 13, 1) == \"\" && (e3.bill_number == e2.bill_number || e3.bill_number == e5.bill_number || e3.bill_number == e8.bill_number)) || (mid(digits(e6.bill_number), 12, 1) != \"\" && mid(digits(e6.bill_number), 13, 1) == \"\" && (e6.bill_number == e2.bill_number || e6.bill_number == e5.bill_number || e6.bill_number == e8.bill_number)) || (mid(digits(e9.bill_number), 12, 1) != \"\" && mid(digits(e9.bill_number), 13, 1) == \"\" && (e9.bill_number == e2.bill_number || e9.bill_number == e5.bill_number || e9.bill_number == e8.bill_number)) || e3.bill_number == e12.bill_number || e6.bill_number == e12.bill_number || e9.bill_number == e12.bill_number || (mid(digits(e12.bill_number), 12, 1) != \"\" && mid(digits(e12.bill_number), 13, 1) == \"\" && (e12.bill_number == e2.bill_number || e12.bill_number == e5.bill_number || e12.bill_number == e8.bill_number))) && not(e5.altered) && not(e6.altered), digits(c0.e2_bill_number) == mid(digits(c0.e2_bill_number), 1, 12) && mid(digits(c0.e2_bill_number), 12, 1) != \"\" || c0.e2_bill_number != c0.e3_bill_number, true), true)",
+     "label": "E-way bill number has 12 digits"
+    },
+    {
+     "id": "r48",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(not(valid(c0.e1_seller_gstin, \"gstin\") && valid(c0.e2_seller_gstin, \"gstin\")), true, if(has(e1.document_title, \"invoice\") && has(e2.document_title, \"way\"), if((e1.seller_gstin == e4.seller_gstin || e1.seller_gstin == e7.seller_gstin || e4.seller_gstin == e7.seller_gstin || (valid(e1.seller_gstin, \"gstin\") && (e1.seller_gstin == e2.seller_gstin || e1.seller_gstin == e5.seller_gstin || e1.seller_gstin == e8.seller_gstin)) || (valid(e4.seller_gstin, \"gstin\") && (e4.seller_gstin == e2.seller_gstin || e4.seller_gstin == e5.seller_gstin || e4.seller_gstin == e8.seller_gstin)) || (valid(e7.seller_gstin, \"gstin\") && (e7.seller_gstin == e2.seller_gstin || e7.seller_gstin == e5.seller_gstin || e7.seller_gstin == e8.seller_gstin)) || e1.seller_gstin == e10.seller_gstin || e4.seller_gstin == e10.seller_gstin || e7.seller_gstin == e10.seller_gstin || (valid(e10.seller_gstin, \"gstin\") && (e10.seller_gstin == e2.seller_gstin || e10.seller_gstin == e5.seller_gstin || e10.seller_gstin == e8.seller_gstin))) && (e2.seller_gstin == e5.seller_gstin || e2.seller_gstin == e8.seller_gstin || e5.seller_gstin == e8.seller_gstin || (valid(e2.seller_gstin, \"gstin\") && (e2.seller_gstin == e1.seller_gstin || e2.seller_gstin == e4.seller_gstin || e2.seller_gstin == e7.seller_gstin)) || (valid(e5.seller_gstin, \"gstin\") && (e5.seller_gstin == e1.seller_gstin || e5.seller_gstin == e4.seller_gstin || e5.seller_gstin == e7.seller_gstin)) || (valid(e8.seller_gstin, \"gstin\") && (e8.seller_gstin == e1.seller_gstin || e8.seller_gstin == e4.seller_gstin || e8.seller_gstin == e7.seller_gstin)) || e2.seller_gstin == e11.seller_gstin || e5.seller_gstin == e11.seller_gstin || e8.seller_gstin == e11.seller_gstin || (valid(e11.seller_gstin, \"gstin\") && (e11.seller_gstin == e1.seller_gstin || e11.seller_gstin == e4.seller_gstin || e11.seller_gstin == e7.seller_gstin))) && not(e4.altered) && not(e5.altered), c0.e1_seller_gstin == c0.e2_seller_gstin || not(mid(c0.e1_seller_gstin, 15, 1) != \"\" && mid(c0.e2_seller_gstin, 15, 1) != \"\"), true), true))",
+     "label": "Same seller GSTIN on invoice and e-way bill"
+    },
+    {
+     "id": "r49",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(not(valid(c0.e1_buyer_gstin, \"gstin\") && valid(c0.e2_buyer_gstin, \"gstin\")), true, if(has(e1.document_title, \"invoice\") && has(e2.document_title, \"way\"), if((e1.buyer_gstin == e4.buyer_gstin || e1.buyer_gstin == e7.buyer_gstin || e4.buyer_gstin == e7.buyer_gstin || (valid(e1.buyer_gstin, \"gstin\") && (e1.buyer_gstin == e2.buyer_gstin || e1.buyer_gstin == e5.buyer_gstin || e1.buyer_gstin == e8.buyer_gstin)) || (valid(e4.buyer_gstin, \"gstin\") && (e4.buyer_gstin == e2.buyer_gstin || e4.buyer_gstin == e5.buyer_gstin || e4.buyer_gstin == e8.buyer_gstin)) || (valid(e7.buyer_gstin, \"gstin\") && (e7.buyer_gstin == e2.buyer_gstin || e7.buyer_gstin == e5.buyer_gstin || e7.buyer_gstin == e8.buyer_gstin)) || e1.buyer_gstin == e10.buyer_gstin || e4.buyer_gstin == e10.buyer_gstin || e7.buyer_gstin == e10.buyer_gstin || (valid(e10.buyer_gstin, \"gstin\") && (e10.buyer_gstin == e2.buyer_gstin || e10.buyer_gstin == e5.buyer_gstin || e10.buyer_gstin == e8.buyer_gstin))) && (e2.buyer_gstin == e5.buyer_gstin || e2.buyer_gstin == e8.buyer_gstin || e5.buyer_gstin == e8.buyer_gstin || (valid(e2.buyer_gstin, \"gstin\") && (e2.buyer_gstin == e1.buyer_gstin || e2.buyer_gstin == e4.buyer_gstin || e2.buyer_gstin == e7.buyer_gstin)) || (valid(e5.buyer_gstin, \"gstin\") && (e5.buyer_gstin == e1.buyer_gstin || e5.buyer_gstin == e4.buyer_gstin || e5.buyer_gstin == e7.buyer_gstin)) || (valid(e8.buyer_gstin, \"gstin\") && (e8.buyer_gstin == e1.buyer_gstin || e8.buyer_gstin == e4.buyer_gstin || e8.buyer_gstin == e7.buyer_gstin)) || e2.buyer_gstin == e11.buyer_gstin || e5.buyer_gstin == e11.buyer_gstin || e8.buyer_gstin == e11.buyer_gstin || (valid(e11.buyer_gstin, \"gstin\") && (e11.buyer_gstin == e1.buyer_gstin || e11.buyer_gstin == e4.buyer_gstin || e11.buyer_gstin == e7.buyer_gstin))) && not(e4.altered) && not(e5.altered), c0.e1_buyer_gstin == c0.e2_buyer_gstin || not(mid(c0.e1_buyer_gstin, 15, 1) != \"\" && mid(c0.e2_buyer_gstin, 15, 1) != \"\"), true), true))",
+     "label": "Same buyer GSTIN on invoice and e-way bill"
+    },
+    {
+     "id": "r50",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(c0.e1_seller_gstin != c0.e2_seller_gstin, true, if(has(e1.document_title, \"invoice\"), if((e1.seller_gstin == e4.seller_gstin || e1.seller_gstin == e7.seller_gstin || e4.seller_gstin == e7.seller_gstin || (valid(e1.seller_gstin, \"gstin\") && (e1.seller_gstin == e2.seller_gstin || e1.seller_gstin == e5.seller_gstin || e1.seller_gstin == e8.seller_gstin)) || (valid(e4.seller_gstin, \"gstin\") && (e4.seller_gstin == e2.seller_gstin || e4.seller_gstin == e5.seller_gstin || e4.seller_gstin == e8.seller_gstin)) || (valid(e7.seller_gstin, \"gstin\") && (e7.seller_gstin == e2.seller_gstin || e7.seller_gstin == e5.seller_gstin || e7.seller_gstin == e8.seller_gstin)) || e1.seller_gstin == e10.seller_gstin || e4.seller_gstin == e10.seller_gstin || e7.seller_gstin == e10.seller_gstin || (valid(e10.seller_gstin, \"gstin\") && (e10.seller_gstin == e2.seller_gstin || e10.seller_gstin == e5.seller_gstin || e10.seller_gstin == e8.seller_gstin))) && not(e4.altered), valid(c0.e1_seller_gstin, \"gstin\") || mid(c0.e1_seller_gstin, 15, 1) == \"\", true), true))",
+     "label": "Seller GSTIN has a right check digit"
+    },
+    {
+     "id": "r51",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(c0.e1_buyer_gstin != c0.e2_buyer_gstin, true, if(has(e1.document_title, \"invoice\"), if((e1.buyer_gstin == e4.buyer_gstin || e1.buyer_gstin == e7.buyer_gstin || e4.buyer_gstin == e7.buyer_gstin || (valid(e1.buyer_gstin, \"gstin\") && (e1.buyer_gstin == e2.buyer_gstin || e1.buyer_gstin == e5.buyer_gstin || e1.buyer_gstin == e8.buyer_gstin)) || (valid(e4.buyer_gstin, \"gstin\") && (e4.buyer_gstin == e2.buyer_gstin || e4.buyer_gstin == e5.buyer_gstin || e4.buyer_gstin == e8.buyer_gstin)) || (valid(e7.buyer_gstin, \"gstin\") && (e7.buyer_gstin == e2.buyer_gstin || e7.buyer_gstin == e5.buyer_gstin || e7.buyer_gstin == e8.buyer_gstin)) || e1.buyer_gstin == e10.buyer_gstin || e4.buyer_gstin == e10.buyer_gstin || e7.buyer_gstin == e10.buyer_gstin || (valid(e10.buyer_gstin, \"gstin\") && (e10.buyer_gstin == e2.buyer_gstin || e10.buyer_gstin == e5.buyer_gstin || e10.buyer_gstin == e8.buyer_gstin))) && not(e4.altered), valid(c0.e1_buyer_gstin, \"gstin\") || mid(c0.e1_buyer_gstin, 15, 1) == \"\", true), true))",
+     "label": "Buyer GSTIN has a right check digit"
+    },
+    {
+     "id": "r52",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(has(e1.document_title, \"invoice\") && has(e3.document_title, \"lorry\", \"consignment\", \"goods receipt\", \"bilty\"), if((e1.packages == e4.packages || e1.packages == e7.packages || e4.packages == e7.packages) && (e3.packages == e6.packages || e3.packages == e9.packages || e6.packages == e9.packages) && not(e4.altered) && not(e6.altered), c0.e1_packages == c0.e3_packages, true), true)",
+     "label": "Same number of packages on invoice and lorry receipt"
+    },
+    {
+     "id": "r53",
+     "field": "",
+     "op": "present",
+     "value": "",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "if((if(has(e2.document_title, \"way\") && has(e3.document_title, \"lorry\", \"consignment\", \"goods receipt\", \"bilty\"), if((e2.vehicle_number == e5.vehicle_number || e2.vehicle_number == e8.vehicle_number || e5.vehicle_number == e8.vehicle_number || (mid(digits(e2.vehicle_number), 6, 1) != \"\" && mid(digits(e2.vehicle_number), 7, 1) == \"\" && (e2.vehicle_number == e3.vehicle_number || e2.vehicle_number == e6.vehicle_number || e2.vehicle_number == e9.vehicle_number)) || (mid(digits(e5.vehicle_number), 6, 1) != \"\" && mid(digits(e5.vehicle_number), 7, 1) == \"\" && (e5.vehicle_number == e3.vehicle_number || e5.vehicle_number == e6.vehicle_number || e5.vehicle_number == e9.vehicle_number)) || (mid(digits(e8.vehicle_number), 6, 1) != \"\" && mid(digits(e8.vehicle_number), 7, 1) == \"\" && (e8.vehicle_number == e3.vehicle_number || e8.vehicle_number == e6.vehicle_number || e8.vehicle_number == e9.vehicle_number))) && (e3.vehicle_number == e6.vehicle_number || e3.vehicle_number == e9.vehicle_number || e6.vehicle_number == e9.vehicle_number || (mid(digits(e3.vehicle_number), 6, 1) != \"\" && mid(digits(e3.vehicle_number), 7, 1) == \"\" && (e3.vehicle_number == e2.vehicle_number || e3.vehicle_number == e5.vehicle_number || e3.vehicle_number == e8.vehicle_number)) || (mid(digits(e6.vehicle_number), 6, 1) != \"\" && mid(digits(e6.vehicle_number), 7, 1) == \"\" && (e6.vehicle_number == e2.vehicle_number || e6.vehicle_number == e5.vehicle_number || e6.vehicle_number == e8.vehicle_number)) || (mid(digits(e9.vehicle_number), 6, 1) != \"\" && mid(digits(e9.vehicle_number), 7, 1) == \"\" && (e9.vehicle_number == e2.vehicle_number || e9.vehicle_number == e5.vehicle_number || e9.vehicle_number == e8.vehicle_number))) && not(e5.altered) && not(e6.altered), c0.e2_vehicle_number == c0.e3_vehicle_number || mid(digits(c0.e2_vehicle_number), 6, 1) == \"\" || mid(digits(c0.e3_vehicle_number), 6, 1) == \"\", true), true)) && (if(has(e2.document_title, \"way\") && has(e3.document_title, \"lorry\", \"consignment\", \"goods receipt\", \"bilty\"), if((e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date || e6.dispatch_date == e9.dispatch_date) && (e2.valid_until == e5.valid_until || e2.valid_until == e8.valid_until || e5.valid_until == e8.valid_until) && not(e5.altered) && not(e6.altered), days(c0.e3_dispatch_date, c0.e2_valid_until) >= 0, true), true)) && (if(has(e2.document_title, \"way\") && has(e3.document_title, \"lorry\", \"consignment\", \"goods receipt\", \"bilty\"), if((e2.generated_date == e5.generated_date || e2.generated_date == e8.generated_date || e5.generated_date == e8.generated_date) && (e3.dispatch_date == e6.dispatch_date || e3.dispatch_date == e9.dispatch_date || e6.dispatch_date == e9.dispatch_date) && not(e5.altered) && not(e6.altered), days(c0.e2_generated_date, c0.e3_dispatch_date) >= 0, true), true)) && (if(has(e2.document_title, \"way\"), if((e2.generated_date == e5.generated_date || e2.generated_date == e8.generated_date || e5.generated_date == e8.generated_date) && (e2.valid_until == e5.valid_until || e2.valid_until == e8.valid_until || e5.valid_until == e8.valid_until) && (e2.distance_km == e5.distance_km || e2.distance_km == e8.distance_km || e5.distance_km == e8.distance_km) && not(e5.altered), days(c0.e2_generated_date, c0.e2_valid_until) <= ceil(c0.e2_distance_km / 200), true), true)) && (if(has(e2.document_title, \"way\"), if((e2.invoice_date == e5.invoice_date || e2.invoice_date == e8.invoice_date || e5.invoice_date == e8.invoice_date) && (e2.generated_date == e5.generated_date || e2.generated_date == e8.generated_date || e5.generated_date == e8.generated_date) && not(e5.altered), days(c0.e2_invoice_date, c0.e2_generated_date) <= 180, true), true)) && (if(has(e1.document_title, \"invoice\") && has(e2.document_title, \"way\"), if((e1.grand_total == e4.grand_total || e1.grand_total == e7.grand_total || e4.grand_total == e7.grand_total) && (e2.invoice_value == e5.invoice_value || e2.invoice_value == e8.invoice_value || e5.invoice_value == e8.invoice_value) && not(e4.altered) && not(e5.altered), abs(c0.e1_grand_total - c0.e2_invoice_value) <= 1, true), true)) && (if(has(e1.document_title, \"invoice\") && has(e2.document_title, \"way\"), if((e1.invoice_number == e4.invoice_number || e1.invoice_number == e7.invoice_number || e4.invoice_number == e7.invoice_number) && (e2.invoice_number == e5.invoice_number || e2.invoice_number == e8.invoice_number || e5.invoice_number == e8.invoice_number) && not(e4.altered) && not(e5.altered), c0.e1_invoice_number == c0.e2_invoice_number, true), true)) && (if(has(e1.document_title, \"invoice\") && has(e3.document_title, \"lorry\", \"consignment\", \"goods receipt\", \"bilty\"), if((e1.invoice_number == e4.invoice_number || e1.invoice_number == e7.invoice_number || e4.invoice_number == e7.invoice_number) && (e3.invoice_number == e6.invoice_number || e3.invoice_number == e9.invoice_number || e6.invoice_number == e9.invoice_number) && not(e4.altered) && not(e6.altered), c0.e1_invoice_number == c0.e3_invoice_number, true), true)) && (if(has(e1.document_title, \"invoice\") && has(e2.document_title, \"way\"), if((e1.invoice_date == e4.invoice_date || e1.invoice_date == e7.invoice_date || e4.invoice_date == e7.invoice_date) && (e2.invoice_date == e5.invoice_date || e2.invoice_date == e8.invoice_date || e5.invoice_date == e8.invoice_date) && not(e4.altered) && not(e5.altered), c0.e1_invoice_date == c0.e2_invoice_date, true), true)) && (if(has(e2.document_title, \"way\") && has(e3.document_title, \"lorry\", \"consignment\", \"goods receipt\", \"bilty\"), if((e2.bill_number == e5.bill_number || e2.bill_number == e8.bill_number || e5.bill_number == e8.bill_number || (mid(digits(e2.bill_number), 12, 1) != \"\" && mid(digits(e2.bill_number), 13, 1) == \"\" && (e2.bill_number == e3.bill_number || e2.bill_number == e6.bill_number || e2.bill_number == e9.bill_number)) || (mid(digits(e5.bill_number), 12, 1) != \"\" && mid(digits(e5.bill_number), 13, 1) == \"\" && (e5.bill_number == e3.bill_number || e5.bill_number == e6.bill_number || e5.bill_number == e9.bill_number)) || (mid(digits(e8.bill_number), 12, 1) != \"\" && mid(digits(e8.bill_number), 13, 1) == \"\" && (e8.bill_number == e3.bill_number || e8.bill_number == e6.bill_number || e8.bill_number == e9.bill_number)) || e2.bill_number == e11.bill_number || e5.bill_number == e11.bill_number || e8.bill_number == e11.bill_number || (mid(digits(e11.bill_number), 12, 1) != \"\" && mid(digits(e11.bill_number), 13, 1) == \"\" && (e11.bill_number == e3.bill_number || e11.bill_number == e6.bill_number || e11.bill_number == e9.bill_number))) && (e3.bill_number == e6.bill_number || e3.bill_number == e9.bill_number || e6.bill_number == e9.bill_number || (mid(digits(e3.bill_number), 12, 1) != \"\" && mid(digits(e3.bill_number), 13, 1) == \"\" && (e3.bill_number == e2.bill_number || e3.bill_number == e5.bill_number || e3.bill_number == e8.bill_number)) || (mid(digits(e6.bill_number), 12, 1) != \"\" && mid(digits(e6.bill_number), 13, 1) == \"\" && (e6.bill_number == e2.bill_number || e6.bill_number == e5.bill_number || e6.bill_number == e8.bill_number)) || (mid(digits(e9.bill_number), 12, 1) != \"\" && mid(digits(e9.bill_number), 13, 1) == \"\" && (e9.bill_number == e2.bill_number || e9.bill_number == e5.bill_number || e9.bill_number == e8.bill_number)) || e3.bill_number == e12.bill_number || e6.bill_number == e12.bill_number || e9.bill_number == e12.bill_number || (mid(digits(e12.bill_number), 12, 1) != \"\" && mid(digits(e12.bill_number), 13, 1) == \"\" && (e12.bill_number == e2.bill_number || e12.bill_number == e5.bill_number || e12.bill_number == e8.bill_number))) && not(e5.altered) && not(e6.altered), c0.e2_bill_number == c0.e3_bill_number || not(mid(digits(c0.e2_bill_number), 12, 1) != \"\" && mid(digits(c0.e3_bill_number), 12, 1) != \"\"), true), true)) && (if(has(e2.document_title, \"way\") && has(e3.document_title, \"lorry\", \"consignment\", \"goods receipt\", \"bilty\"), if((e2.bill_number == e5.bill_number || e2.bill_number == e8.bill_number || e5.bill_number == e8.bill_number || (mid(digits(e2.bill_number), 12, 1) != \"\" && mid(digits(e2.bill_number), 13, 1) == \"\" && (e2.bill_number == e3.bill_number || e2.bill_number == e6.bill_number || e2.bill_number == e9.bill_number)) || (mid(digits(e5.bill_number), 12, 1) != \"\" && mid(digits(e5.bill_number), 13, 1) == \"\" && (e5.bill_number == e3.bill_number || e5.bill_number == e6.bill_number || e5.bill_number == e9.bill_number)) || (mid(digits(e8.bill_number), 12, 1) != \"\" && mid(digits(e8.bill_number), 13, 1) == \"\" && (e8.bill_number == e3.bill_number || e8.bill_number == e6.bill_number || e8.bill_number == e9.bill_number)) || e2.bill_number == e11.bill_number || e5.bill_number == e11.bill_number || e8.bill_number == e11.bill_number || (mid(digits(e11.bill_number), 12, 1) != \"\" && mid(digits(e11.bill_number), 13, 1) == \"\" && (e11.bill_number == e3.bill_number || e11.bill_number == e6.bill_number || e11.bill_number == e9.bill_number))) && (e3.bill_number == e6.bill_number || e3.bill_number == e9.bill_number || e6.bill_number == e9.bill_number || (mid(digits(e3.bill_number), 12, 1) != \"\" && mid(digits(e3.bill_number), 13, 1) == \"\" && (e3.bill_number == e2.bill_number || e3.bill_number == e5.bill_number || e3.bill_number == e8.bill_number)) || (mid(digits(e6.bill_number), 12, 1) != \"\" && mid(digits(e6.bill_number), 13, 1) == \"\" && (e6.bill_number == e2.bill_number || e6.bill_number == e5.bill_number || e6.bill_number == e8.bill_number)) || (mid(digits(e9.bill_number), 12, 1) != \"\" && mid(digits(e9.bill_number), 13, 1) == \"\" && (e9.bill_number == e2.bill_number || e9.bill_number == e5.bill_number || e9.bill_number == e8.bill_number)) || e3.bill_number == e12.bill_number || e6.bill_number == e12.bill_number || e9.bill_number == e12.bill_number || (mid(digits(e12.bill_number), 12, 1) != \"\" && mid(digits(e12.bill_number), 13, 1) == \"\" && (e12.bill_number == e2.bill_number || e12.bill_number == e5.bill_number || e12.bill_number == e8.bill_number))) && not(e5.altered) && not(e6.altered), digits(c0.e2_bill_number) == mid(digits(c0.e2_bill_number), 1, 12) && mid(digits(c0.e2_bill_number), 12, 1) != \"\" || c0.e2_bill_number != c0.e3_bill_number, true), true)) && (if(not(valid(c0.e1_seller_gstin, \"gstin\") && valid(c0.e2_seller_gstin, \"gstin\")), true, if(has(e1.document_title, \"invoice\") && has(e2.document_title, \"way\"), if((e1.seller_gstin == e4.seller_gstin || e1.seller_gstin == e7.seller_gstin || e4.seller_gstin == e7.seller_gstin || (valid(e1.seller_gstin, \"gstin\") && (e1.seller_gstin == e2.seller_gstin || e1.seller_gstin == e5.seller_gstin || e1.seller_gstin == e8.seller_gstin)) || (valid(e4.seller_gstin, \"gstin\") && (e4.seller_gstin == e2.seller_gstin || e4.seller_gstin == e5.seller_gstin || e4.seller_gstin == e8.seller_gstin)) || (valid(e7.seller_gstin, \"gstin\") && (e7.seller_gstin == e2.seller_gstin || e7.seller_gstin == e5.seller_gstin || e7.seller_gstin == e8.seller_gstin)) || e1.seller_gstin == e10.seller_gstin || e4.seller_gstin == e10.seller_gstin || e7.seller_gstin == e10.seller_gstin || (valid(e10.seller_gstin, \"gstin\") && (e10.seller_gstin == e2.seller_gstin || e10.seller_gstin == e5.seller_gstin || e10.seller_gstin == e8.seller_gstin))) && (e2.seller_gstin == e5.seller_gstin || e2.seller_gstin == e8.seller_gstin || e5.seller_gstin == e8.seller_gstin || (valid(e2.seller_gstin, \"gstin\") && (e2.seller_gstin == e1.seller_gstin || e2.seller_gstin == e4.seller_gstin || e2.seller_gstin == e7.seller_gstin)) || (valid(e5.seller_gstin, \"gstin\") && (e5.seller_gstin == e1.seller_gstin || e5.seller_gstin == e4.seller_gstin || e5.seller_gstin == e7.seller_gstin)) || (valid(e8.seller_gstin, \"gstin\") && (e8.seller_gstin == e1.seller_gstin || e8.seller_gstin == e4.seller_gstin || e8.seller_gstin == e7.seller_gstin)) || e2.seller_gstin == e11.seller_gstin || e5.seller_gstin == e11.seller_gstin || e8.seller_gstin == e11.seller_gstin || (valid(e11.seller_gstin, \"gstin\") && (e11.seller_gstin == e1.seller_gstin || e11.seller_gstin == e4.seller_gstin || e11.seller_gstin == e7.seller_gstin))) && not(e4.altered) && not(e5.altered), c0.e1_seller_gstin == c0.e2_seller_gstin || not(mid(c0.e1_seller_gstin, 15, 1) != \"\" && mid(c0.e2_seller_gstin, 15, 1) != \"\"), true), true))) && (if(not(valid(c0.e1_buyer_gstin, \"gstin\") && valid(c0.e2_buyer_gstin, \"gstin\")), true, if(has(e1.document_title, \"invoice\") && has(e2.document_title, \"way\"), if((e1.buyer_gstin == e4.buyer_gstin || e1.buyer_gstin == e7.buyer_gstin || e4.buyer_gstin == e7.buyer_gstin || (valid(e1.buyer_gstin, \"gstin\") && (e1.buyer_gstin == e2.buyer_gstin || e1.buyer_gstin == e5.buyer_gstin || e1.buyer_gstin == e8.buyer_gstin)) || (valid(e4.buyer_gstin, \"gstin\") && (e4.buyer_gstin == e2.buyer_gstin || e4.buyer_gstin == e5.buyer_gstin || e4.buyer_gstin == e8.buyer_gstin)) || (valid(e7.buyer_gstin, \"gstin\") && (e7.buyer_gstin == e2.buyer_gstin || e7.buyer_gstin == e5.buyer_gstin || e7.buyer_gstin == e8.buyer_gstin)) || e1.buyer_gstin == e10.buyer_gstin || e4.buyer_gstin == e10.buyer_gstin || e7.buyer_gstin == e10.buyer_gstin || (valid(e10.buyer_gstin, \"gstin\") && (e10.buyer_gstin == e2.buyer_gstin || e10.buyer_gstin == e5.buyer_gstin || e10.buyer_gstin == e8.buyer_gstin))) && (e2.buyer_gstin == e5.buyer_gstin || e2.buyer_gstin == e8.buyer_gstin || e5.buyer_gstin == e8.buyer_gstin || (valid(e2.buyer_gstin, \"gstin\") && (e2.buyer_gstin == e1.buyer_gstin || e2.buyer_gstin == e4.buyer_gstin || e2.buyer_gstin == e7.buyer_gstin)) || (valid(e5.buyer_gstin, \"gstin\") && (e5.buyer_gstin == e1.buyer_gstin || e5.buyer_gstin == e4.buyer_gstin || e5.buyer_gstin == e7.buyer_gstin)) || (valid(e8.buyer_gstin, \"gstin\") && (e8.buyer_gstin == e1.buyer_gstin || e8.buyer_gstin == e4.buyer_gstin || e8.buyer_gstin == e7.buyer_gstin)) || e2.buyer_gstin == e11.buyer_gstin || e5.buyer_gstin == e11.buyer_gstin || e8.buyer_gstin == e11.buyer_gstin || (valid(e11.buyer_gstin, \"gstin\") && (e11.buyer_gstin == e1.buyer_gstin || e11.buyer_gstin == e4.buyer_gstin || e11.buyer_gstin == e7.buyer_gstin))) && not(e4.altered) && not(e5.altered), c0.e1_buyer_gstin == c0.e2_buyer_gstin || not(mid(c0.e1_buyer_gstin, 15, 1) != \"\" && mid(c0.e2_buyer_gstin, 15, 1) != \"\"), true), true))) && (if(c0.e1_seller_gstin != c0.e2_seller_gstin, true, if(has(e1.document_title, \"invoice\"), if((e1.seller_gstin == e4.seller_gstin || e1.seller_gstin == e7.seller_gstin || e4.seller_gstin == e7.seller_gstin || (valid(e1.seller_gstin, \"gstin\") && (e1.seller_gstin == e2.seller_gstin || e1.seller_gstin == e5.seller_gstin || e1.seller_gstin == e8.seller_gstin)) || (valid(e4.seller_gstin, \"gstin\") && (e4.seller_gstin == e2.seller_gstin || e4.seller_gstin == e5.seller_gstin || e4.seller_gstin == e8.seller_gstin)) || (valid(e7.seller_gstin, \"gstin\") && (e7.seller_gstin == e2.seller_gstin || e7.seller_gstin == e5.seller_gstin || e7.seller_gstin == e8.seller_gstin)) || e1.seller_gstin == e10.seller_gstin || e4.seller_gstin == e10.seller_gstin || e7.seller_gstin == e10.seller_gstin || (valid(e10.seller_gstin, \"gstin\") && (e10.seller_gstin == e2.seller_gstin || e10.seller_gstin == e5.seller_gstin || e10.seller_gstin == e8.seller_gstin))) && not(e4.altered), valid(c0.e1_seller_gstin, \"gstin\") || mid(c0.e1_seller_gstin, 15, 1) == \"\", true), true))) && (if(c0.e1_buyer_gstin != c0.e2_buyer_gstin, true, if(has(e1.document_title, \"invoice\"), if((e1.buyer_gstin == e4.buyer_gstin || e1.buyer_gstin == e7.buyer_gstin || e4.buyer_gstin == e7.buyer_gstin || (valid(e1.buyer_gstin, \"gstin\") && (e1.buyer_gstin == e2.buyer_gstin || e1.buyer_gstin == e5.buyer_gstin || e1.buyer_gstin == e8.buyer_gstin)) || (valid(e4.buyer_gstin, \"gstin\") && (e4.buyer_gstin == e2.buyer_gstin || e4.buyer_gstin == e5.buyer_gstin || e4.buyer_gstin == e8.buyer_gstin)) || (valid(e7.buyer_gstin, \"gstin\") && (e7.buyer_gstin == e2.buyer_gstin || e7.buyer_gstin == e5.buyer_gstin || e7.buyer_gstin == e8.buyer_gstin)) || e1.buyer_gstin == e10.buyer_gstin || e4.buyer_gstin == e10.buyer_gstin || e7.buyer_gstin == e10.buyer_gstin || (valid(e10.buyer_gstin, \"gstin\") && (e10.buyer_gstin == e2.buyer_gstin || e10.buyer_gstin == e5.buyer_gstin || e10.buyer_gstin == e8.buyer_gstin))) && not(e4.altered), valid(c0.e1_buyer_gstin, \"gstin\") || mid(c0.e1_buyer_gstin, 15, 1) == \"\", true), true))) && (if(has(e1.document_title, \"invoice\") && has(e3.document_title, \"lorry\", \"consignment\", \"goods receipt\", \"bilty\"), if((e1.packages == e4.packages || e1.packages == e7.packages || e4.packages == e7.packages) && (e3.packages == e6.packages || e3.packages == e9.packages || e6.packages == e9.packages) && not(e4.altered) && not(e6.altered), c0.e1_packages == c0.e3_packages, true), true)), \"yes\", \"no\")",
+     "label": "The papers agree",
+     "key": "agree"
+    }
+   ],
+   "when": null
+  },
+  {
+   "id": "p1",
+   "title": "Dispatch clerk: fix the papers",
+   "after": [
+    "c2"
+   ],
+   "type": "review",
+   "editable": true,
+   "instruction": "HOLD the truck. The red checks name the papers that disagree. Get the paper corrected, then run again.",
+   "when": {
+    "block": "",
+    "mode": "all",
+    "items": [
+     {
+      "block": "c2",
+      "field": "agree",
+      "op": "equals",
+      "value": "no"
+     }
+    ]
+   }
+  },
+  {
+   "id": "p2",
+   "title": "Supervisor: look at the value",
+   "after": [
+    "c2"
+   ],
+   "type": "review",
+   "editable": true,
+   "instruction": "Patram could not read a value the same way twice, or it is altered, covered or on the wrong paper. Compare the marked value with the page, correct it, and approve or reject.",
+   "when": {
+    "block": "",
+    "mode": "all",
+    "items": [
+     {
+      "block": "c1",
+      "field": "sure",
+      "op": "not_equals",
+      "value": "yes"
+     },
+     {
+      "block": "c2",
+      "field": "agree",
+      "op": "not_equals",
+      "value": "no"
+     }
+    ]
+   }
+  }
+ ],
+ "version": 2,
+ "real": [
+  "Check the e-way bill number and its status on the e-way bill portal",
+  "Correct Part B or extend the validity on the portal",
+  "Compare the number plate of the truck with the papers",
+  "Give the driver the invoice and the e-way bill before leaving"
+ ]
+}

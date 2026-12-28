@@ -1,0 +1,9 @@
+Set seven, for the Playground run of workflow4.json. Written on 25 December 2026, 18:50 WIB, before any truck of it was read.
+Before it, two old trucks (six_12, six_18) were run in the Playground to see that the import works: both right.
+The Playground allows 1,000 model calls in 24 hours, so the 42 trucks are run in parts, in their order, each once.
+ff35faa5873638294c82808e0a5dffdf46cfb8be044008533c0e16642aebfb77 *track1/dispatch/workflow4.json
+566bb6000a510eff035f1b837d35f9cd345ca357421cdf7b2d091074c9d8cd09 *track1/dispatch/seven/expected.csv
+cf358385054d1a71120d72fcf1d5b37c7dc2999eef213c316a9fd1a05355a3c0 *track1/dispatch/seven/cases.jsonl
+190f6a36cb35f43ec30461e0e5bdeba840b78523d7bbebd9442006a74cdc1aa7 *all PDFs, in order
+Part 1, 25 December 2026, about 19:00 WIB: seven_01 to seven_12 have an answer. seven_13 to seven_16 stopped at the limit of 1,000 calls and gave no decision; they are run again.
+Part 2, 26 December 2026, 09:36 to 09:41 WIB: seven_13 to seven_42. 42 of 42 right.

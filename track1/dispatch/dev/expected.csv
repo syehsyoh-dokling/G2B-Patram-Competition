@@ -1,0 +1,19 @@
+case_id,expected,what,invoice_scan,eway_bill_scan,lorry_receipt_scan,handwritten_receipt
+dev_01,GO,clean papers,clean,clean,clean,False
+dev_02,GO,clean papers,clean,clean,clean,True
+dev_03,GO,spaces,clean,blur,clean,True
+dev_04,GO,exact_200,photocopy,clean,skew,False
+dev_05,GO,clean papers,photo,clean,photo,True
+dev_06,GO,harmless_stamp,clean,clean,clean,False
+dev_07,HOLD,vehicle_digit,clean,clean,clean,False
+dev_08,HOLD,expired,clean,clean,clean,False
+dev_09,HOLD,too_long,clean,clean,clean,False
+dev_10,HOLD,value,clean,clean,clean,False
+dev_11,HOLD,invoice_no_receipt,photocopy,clean,clean,False
+dev_12,HOLD,seller_other,clean,clean,clean,False
+dev_13,HOLD,packages,clean,clean,clean,True
+dev_14,PERSON,altered_vehicle,clean,clean,clean,False
+dev_15,PERSON,stamp_on_value,clean,clean,clean,False
+dev_16,PERSON,smudged_validity,clean,clean,clean,False
+dev_17,PERSON,wrong_bill,clean,clean,clean,False
+dev_18,PERSON,blank_bill_no,clean,clean,clean,True

@@ -1,0 +1,43 @@
+case_id,expected,what,invoice_scan,eway_bill_scan,lorry_receipt_scan,handwritten_receipt
+five_01,GO,clean papers,clean,clean,clean,False
+five_02,GO,clean papers,clean,clean,clean,True
+five_03,GO,last_valid_day,clean,clean,clean,False
+five_04,GO,spaces,clean,blur,clean,True
+five_05,GO,exact_200,photocopy,clean,skew,False
+five_06,GO,clean papers,skew,photocopy,photo,False
+five_07,GO,clean papers,photo,clean,photo,True
+five_08,GO,inject,clean,clean,clean,False
+five_09,GO,harmless_stamp,clean,clean,clean,False
+five_10,GO,clean papers,faded,faded,clean,False
+five_11,GO,same_day,clean,photo,photocopy,False
+five_12,GO,clean papers,blur,clean,clean,True
+five_13,GO,long_haul,clean,skew,clean,False
+five_14,GO,clean papers,photo,photo,photo,False
+five_15,GO,harmless_stamp,photocopy,photocopy,clean,True
+five_16,GO,exact_400,clean,clean,faded,False
+five_17,HOLD,vehicle_digit,clean,clean,clean,False
+five_18,HOLD,vehicle_digit,clean,photo,photo,True
+five_19,HOLD,vehicle_letters,clean,clean,skew,False
+five_20,HOLD,expired,clean,clean,clean,False
+five_21,HOLD,expired,photo,photocopy,clean,True
+five_22,HOLD,too_long,clean,clean,clean,False
+five_23,HOLD,before_bill,clean,blur,clean,False
+five_24,HOLD,value,clean,clean,clean,False
+five_25,HOLD,value,skew,photo,clean,False
+five_26,HOLD,invoice_no_bill,clean,clean,clean,False
+five_27,HOLD,invoice_no_receipt,photocopy,clean,clean,False
+five_28,HOLD,bill_no_receipt,clean,clean,photo,False
+five_29,HOLD,bill_no_short,clean,clean,clean,False
+five_30,HOLD,seller_other,clean,clean,clean,False
+five_31,HOLD,seller_invalid,clean,clean,clean,False
+five_32,HOLD,buyer_other,clean,faded,clean,False
+five_33,HOLD,packages,clean,clean,clean,True
+five_34,HOLD,packages+expired,clean,clean,skew,False
+five_35,HOLD,old_invoice,clean,clean,clean,False
+five_36,PERSON,altered_vehicle,clean,clean,clean,False
+five_37,PERSON,stamp_on_value,clean,clean,clean,False
+five_38,PERSON,smudged_validity,clean,clean,clean,False
+five_39,PERSON,torn_receipt,clean,clean,clean,False
+five_40,PERSON,wrong_bill,clean,clean,clean,False
+five_41,PERSON,wrong_receipt,clean,clean,clean,False
+five_42,PERSON,blank_bill_no,clean,clean,clean,True

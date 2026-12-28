@@ -1,0 +1,73 @@
+case_id,expected,what,forms,invoice_scan,eway_bill_scan,lorry_receipt_scan,handwritten_receipt
+layouts4_01,GO,clean papers,EAD,clean,clean,clean,False
+layouts4_02,GO,clean papers,EEE,clean,clean,clean,False
+layouts4_03,GO,clean papers,BBA,clean,clean,clean,False
+layouts4_04,GO,last_valid_day,ACE,clean,clean,clean,True
+layouts4_05,GO,clean papers,EDE,photocopy,clean,clean,False
+layouts4_06,GO,spaces,CDA,clean,clean,photo,False
+layouts4_07,GO,exact_400,EBA,clean,skew,clean,False
+layouts4_08,GO,inject,EEC,clean,clean,clean,True
+layouts4_09,GO,harmless_stamp,CEE,clean,faded,clean,False
+layouts4_10,GO,clean papers,ABE,photo,clean,photocopy,False
+layouts4_11,GO,same_day,ACB,clean,clean,skew,False
+layouts4_12,GO,clean papers,ECD,blur,clean,clean,True
+layouts4_13,HOLD,vehicle_digit,AEE,clean,clean,clean,False
+layouts4_14,HOLD,vehicle_digit,EEB,clean,photo,clean,False
+layouts4_15,HOLD,expired,EEC,clean,clean,clean,True
+layouts4_16,HOLD,too_long,EEC,clean,clean,clean,True
+layouts4_17,HOLD,value,CCE,clean,clean,clean,False
+layouts4_18,HOLD,value,CEE,photocopy,clean,clean,False
+layouts4_19,HOLD,invoice_no_bill,EDC,clean,clean,clean,True
+layouts4_20,HOLD,invoice_no_receipt,EEE,clean,clean,clean,True
+layouts4_21,HOLD,bill_no_receipt,CEE,clean,clean,clean,False
+layouts4_22,HOLD,seller_other,DAB,clean,clean,clean,False
+layouts4_23,HOLD,buyer_other,BED,clean,clean,clean,False
+layouts4_24,HOLD,packages,EED,clean,clean,clean,True
+layouts4_25,PERSON,altered_vehicle,EAD,clean,clean,clean,False
+layouts4_26,PERSON,stamp_on_value,DEB,clean,clean,clean,False
+layouts4_27,PERSON,smudged_validity,BAE,clean,clean,clean,False
+layouts4_28,PERSON,torn_receipt,ABE,clean,clean,clean,True
+layouts4_29,PERSON,wrong_bill,DEE,clean,clean,clean,False
+layouts4_30,PERSON,wrong_receipt,DBB,clean,clean,clean,False
+layouts4_31,GO,clean papers,EEB,clean,clean,clean,False
+layouts4_32,GO,clean papers,EEE,clean,clean,clean,True
+layouts4_33,GO,clean papers,BDA,clean,clean,clean,False
+layouts4_34,GO,last_valid_day,CBE,clean,clean,clean,False
+layouts4_35,GO,clean papers,EEE,photocopy,clean,clean,False
+layouts4_36,GO,spaces,BEE,clean,clean,photo,True
+layouts4_37,GO,exact_400,ABC,clean,skew,clean,True
+layouts4_38,GO,inject,EAE,clean,clean,clean,False
+layouts4_39,GO,harmless_stamp,BEE,clean,faded,clean,False
+layouts4_40,GO,clean papers,DCA,photo,clean,photocopy,True
+layouts4_41,GO,same_day,EEE,clean,clean,skew,False
+layouts4_42,GO,clean papers,BAD,blur,clean,clean,False
+layouts4_43,HOLD,vehicle_digit,EEA,clean,clean,clean,False
+layouts4_44,HOLD,vehicle_digit,EEE,clean,photo,clean,True
+layouts4_45,HOLD,expired,EEE,clean,clean,clean,False
+layouts4_46,HOLD,too_long,EBE,clean,clean,clean,False
+layouts4_47,HOLD,value,DEE,clean,clean,clean,False
+layouts4_48,HOLD,value,AEA,photocopy,clean,clean,True
+layouts4_49,HOLD,invoice_no_bill,CDC,clean,clean,clean,True
+layouts4_50,HOLD,invoice_no_receipt,EDB,clean,clean,clean,False
+layouts4_51,HOLD,bill_no_receipt,EDC,clean,clean,clean,True
+layouts4_52,HOLD,seller_other,EAE,clean,clean,clean,True
+layouts4_53,HOLD,buyer_other,ECE,clean,clean,clean,False
+layouts4_54,HOLD,packages,ECE,clean,clean,clean,False
+layouts4_55,PERSON,altered_vehicle,AED,clean,clean,clean,False
+layouts4_56,PERSON,stamp_on_value,EEA,clean,clean,clean,True
+layouts4_57,PERSON,smudged_validity,EEE,clean,clean,clean,False
+layouts4_58,PERSON,torn_receipt,DAB,clean,clean,clean,False
+layouts4_59,PERSON,wrong_bill,EEE,clean,clean,clean,False
+layouts4_60,PERSON,wrong_receipt,BEE,clean,clean,clean,True
+layouts4_61,PERSON,covered_vehicle,ADD,clean,clean,clean,False
+layouts4_62,PERSON,covered_date,BED,clean,clean,clean,False
+layouts4_63,PERSON,struck_vehicle,CDE,clean,clean,clean,False
+layouts4_64,PERSON,struck_date,DEE,clean,clean,clean,True
+layouts4_65,PERSON,empty_vehicle,EDD,clean,clean,clean,False
+layouts4_66,PERSON,empty_date,AED,clean,clean,clean,False
+layouts4_67,PERSON,covered_vehicle,BDE,clean,clean,clean,False
+layouts4_68,PERSON,covered_date,CEE,clean,clean,clean,True
+layouts4_69,PERSON,struck_vehicle,DDD,clean,clean,clean,False
+layouts4_70,PERSON,struck_date,EED,clean,clean,clean,False
+layouts4_71,PERSON,empty_vehicle,ADE,clean,clean,clean,False
+layouts4_72,PERSON,empty_date,BEE,clean,clean,clean,True

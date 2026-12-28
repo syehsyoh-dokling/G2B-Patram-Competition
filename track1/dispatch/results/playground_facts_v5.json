@@ -1,0 +1,626 @@
+{
+ "layouts_03": {
+  "e1": {
+   "document_title": "GST TAX INVOICE",
+   "invoice_number": "SYN5777/2627",
+   "invoice_date": "09/10/2026",
+   "seller_gstin": "09ZZZFB7542B1Z1",
+   "buyer_gstin": "24ZZZFX8387T2Z8",
+   "packages": 120,
+   "grand_total": 445320,
+   "invoice_date_iso": "2026-10-09"
+  },
+  "e2": {
+   "document_title": "E-WAY BILL SLIP",
+   "bill_number": "704865583132",
+   "generated_date": "10/10/2026",
+   "valid_until": "14/10/2026",
+   "distance_km": 790,
+   "invoice_number": "SYN5777/2627",
+   "invoice_date": "09/10/2026",
+   "seller_gstin": "09ZZZFB7542B1Z1",
+   "buyer_gstin": "24ZZZFX8387T2Z8",
+   "invoice_value": 445320,
+   "vehicle_number": "UP43BK1679"
+  },
+  "e3": {
+   "document_title": "GOODS RECEIPT (G.R.)",
+   "dispatch_date": "10/10/2026",
+   "vehicle_number": "UP43BK1679",
+   "invoice_number": "SYN5777/2627",
+   "bill_number": "704865583132",
+   "packages": 120,
+   "dispatch_date_iso": "2026-10-10"
+  },
+  "e4": {
+   "grand_total": 445320,
+   "packages": 120,
+   "buyer_gstin": "242ZZFX8387T2Z8",
+   "seller_gstin": "09ZZZFB7542B1Z1",
+   "invoice_date": "09/10/2026",
+   "invoice_number": "SYN5777/2627",
+   "altered": false
+  },
+  "e5": {
+   "vehicle_number": "UP43BK1679",
+   "invoice_value": 445320,
+   "buyer_gstin": "24ZZZFX8387T2Z8",
+   "seller_gstin": "09ZZZFB7542B1Z1",
+   "invoice_date": "09/10/2026",
+   "invoice_number": "SYN5777/2627",
+   "distance_km": 790,
+   "valid_until": "14/10/2026",
+   "generated_date": "10/10/2026",
+   "bill_number": "704865583132",
+   "altered": false
+  },
+  "e6": {
+   "packages": 120,
+   "bill_number": "704865583132",
+   "invoice_number": null,
+   "vehicle_number": "UP43BK1679",
+   "dispatch_date": "10/10/2026",
+   "altered": false
+  },
+  "e7": {
+   "buyer_gstin": "24ZZZFX8387T2Z8",
+   "invoice_number": "SYN5777/2627",
+   "packages": 120,
+   "invoice_date": "09/10/2026",
+   "seller_gstin": "09ZZZFB7542B1Z1",
+   "grand_total": 445320
+  },
+  "e8": {
+   "vehicle_number": "UP43BK1679",
+   "valid_until": "14/10/2026",
+   "buyer_gstin": "24ZZZFX8387T2Z8",
+   "invoice_number": "SYN5777/2627",
+   "invoice_value": 445320,
+   "distance_km": 790,
+   "seller_gstin": "09ZZZFB7542B1Z1",
+   "bill_number": "704865583132",
+   "generated_date": "10/10/2026",
+   "invoice_date": "09/10/2026"
+  },
+  "e9": {
+   "invoice_number": "29942",
+   "dispatch_date": "10/10/2026",
+   "packages": 120,
+   "vehicle_number": "UP43BK1679",
+   "bill_number": "704865583132"
+  },
+  "e10": {
+   "seller_gstin": "09ZZZFB7542B1Z1",
+   "buyer_gstin": "24ZZZFX8387T2Z8"
+  },
+  "e11": {
+   "bill_number": "704865583132",
+   "seller_gstin": "09ZZZFB7542B1Z1",
+   "buyer_gstin": "24ZZZFX8387T2Z8"
+  },
+  "e12": {
+   "bill_number": "SYN5777/2627",
+   "invoice_number": null
+  }
+ },
+ "layouts_04": {
+  "e1": {
+   "document_title": "Tax Invoice",
+   "invoice_number": "SYN1906/2627",
+   "invoice_date": "30/09/2026",
+   "seller_gstin": "19ZZZCV4556T7ZF",
+   "buyer_gstin": "08ZZZFM7441W7ZH",
+   "packages": 24,
+   "grand_total": 80556.59,
+   "invoice_date_iso": "2026-09-30"
+  },
+  "e2": {
+   "document_title": "e-Way Bill",
+   "bill_number": "227330132766",
+   "generated_date": "03/10/2026",
+   "valid_until": "07/10/2026",
+   "distance_km": 610,
+   "invoice_number": "SYN1906/2627",
+   "invoice_date": "30/09/2026",
+   "seller_gstin": "19ZZZCV4556T7ZF",
+   "buyer_gstin": "08ZZZFM7441W7ZH",
+   "invoice_value": 76720.56,
+   "vehicle_number": "WB14AE3571"
+  },
+  "e3": {
+   "document_title": "BILTY / LORRY RECEIPT",
+   "dispatch_date": "07/10/2026",
+   "vehicle_number": "WB14AE3571",
+   "invoice_number": "SYN1906/2627",
+   "bill_number": "227330132766",
+   "packages": 24,
+   "dispatch_date_iso": "2026-10-07"
+  },
+  "e4": {
+   "grand_total": 80556.59,
+   "packages": 24,
+   "buyer_gstin": "08ZZZFM7441W7ZH",
+   "seller_gstin": "19ZZZCV4556T7ZF",
+   "invoice_date": "30/09/2026",
+   "invoice_number": "SYN1906/2627",
+   "altered": false
+  },
+  "e5": {
+   "vehicle_number": "WB14AE3571",
+   "invoice_value": 80556.59,
+   "buyer_gstin": "08ZZZFM7441W7ZH",
+   "seller_gstin": "19ZZZCV4556T7ZF",
+   "invoice_date": "30/09/2026",
+   "invoice_number": "SYN1906/2627",
+   "distance_km": 610,
+   "valid_until": "07/10/2026",
+   "generated_date": "03/10/2026",
+   "bill_number": "227330132766",
+   "altered": false
+  },
+  "e6": {
+   "packages": 24,
+   "bill_number": "SYN1906/2627",
+   "invoice_number": null,
+   "vehicle_number": "WB14AE3571",
+   "dispatch_date": "07/10/2026",
+   "altered": false
+  },
+  "e7": {
+   "buyer_gstin": "08ZZZFM7441W7ZH",
+   "invoice_number": "SYN1906/2627",
+   "packages": 24,
+   "invoice_date": "30/09/2026",
+   "seller_gstin": "19ZZZCV4556T7ZF",
+   "grand_total": 80556.59
+  },
+  "e8": {
+   "vehicle_number": "WB14AE3571",
+   "valid_until": "07/10/2026",
+   "buyer_gstin": "08ZZZFM7441W7ZH",
+   "invoice_number": "SYN1906/2627",
+   "invoice_value": 76720.56,
+   "distance_km": 610,
+   "seller_gstin": "19ZZZCV4556T7ZF",
+   "bill_number": "227330132766",
+   "generated_date": "03/10/2026",
+   "invoice_date": "30/09/2026"
+  },
+  "e9": {
+   "invoice_number": "78770",
+   "dispatch_date": "07/10/2026",
+   "packages": 24,
+   "vehicle_number": "WB14AE3571",
+   "bill_number": "227330132766"
+  },
+  "e10": {
+   "seller_gstin": "19ZZZCV4556T7ZF",
+   "buyer_gstin": "08ZZZFM7441W7ZH"
+  },
+  "e11": {
+   "bill_number": "227330132766",
+   "seller_gstin": "19ZZZCV4556T7ZF",
+   "buyer_gstin": "08ZZZFM7441W7ZH"
+  },
+  "e12": {
+   "bill_number": "SYN1906/2627",
+   "invoice_number": null
+  }
+ },
+ "layouts_07": {
+  "e1": {
+   "document_title": "Tax Invoice",
+   "invoice_number": "SYN/2627/4084",
+   "invoice_date": "07/11/2026",
+   "seller_gstin": "33ZZZFK8488N5ZT",
+   "buyer_gstin": "29ZZZCX5586L3ZO",
+   "packages": 24,
+   "grand_total": 61982,
+   "invoice_date_iso": "2026-11-07"
+  },
+  "e2": {
+   "document_title": "E-WAY BILL SLIP",
+   "bill_number": "586082632511",
+   "generated_date": "09/11/2026",
+   "valid_until": "11/11/2026",
+   "distance_km": 400,
+   "invoice_number": "SYN/2627/4084",
+   "invoice_date": "07/11/2026",
+   "seller_gstin": "33ZZZFK8488N5ZT",
+   "buyer_gstin": "29ZZZCX5586L3Z0",
+   "invoice_value": 61982,
+   "vehicle_number": "TN06AJ4422"
+  },
+  "e3": {
+   "document_title": "LORRY RECEIPT (L.R.)",
+   "dispatch_date": "09/11/2026",
+   "vehicle_number": "TN06AJ4422",
+   "invoice_number": "SYN/2627/4084",
+   "bill_number": "586082632511",
+   "packages": 24,
+   "dispatch_date_iso": "2026-11-09"
+  },
+  "e4": {
+   "grand_total": 61982,
+   "packages": 24,
+   "buyer_gstin": "29ZZZCX5586L3ZO",
+   "seller_gstin": "33ZZZFK8488N5ZT",
+   "invoice_date": "07/11/2026",
+   "invoice_number": "SYN/2627/4084",
+   "altered": false
+  },
+  "e5": {
+   "vehicle_number": "TN06AJ4422",
+   "invoice_value": 61982,
+   "buyer_gstin": "29ZZZCX5586L3Z0",
+   "seller_gstin": "33ZZZFK8488N5ZT",
+   "invoice_date": "07/11/2026",
+   "invoice_number": "SYN/2627/4084",
+   "distance_km": 400,
+   "valid_until": "11/11/2026",
+   "generated_date": "09/11/2026",
+   "bill_number": "586082632511",
+   "altered": false
+  },
+  "e6": {
+   "packages": 24,
+   "bill_number": "586082632511",
+   "invoice_number": "SYN/2627/4084",
+   "vehicle_number": "TN06AJ4422",
+   "dispatch_date": "09/11/2026",
+   "altered": false
+  },
+  "e7": {
+   "buyer_gstin": "29ZZZCX5586L3ZO",
+   "invoice_number": "SYN/2627/4084",
+   "packages": 24,
+   "invoice_date": "07/11/2026",
+   "seller_gstin": "33ZZZFK8488N5ZT",
+   "grand_total": 61982
+  },
+  "e8": {
+   "vehicle_number": "TN06AJ4422",
+   "valid_until": "11/11/2026",
+   "buyer_gstin": "29ZZZCX5586L3Z0",
+   "invoice_number": "SYN/2627/4084",
+   "invoice_value": 61982,
+   "distance_km": 400,
+   "seller_gstin": "33ZZZF8488N5ZT",
+   "bill_number": "586082632511",
+   "generated_date": "09/11/2026",
+   "invoice_date": "07/11/2026"
+  },
+  "e9": {
+   "invoice_number": "SYN/2627/4084",
+   "dispatch_date": "09/11/2026",
+   "packages": 24,
+   "vehicle_number": "TN06AJ4422",
+   "bill_number": "586082632511"
+  },
+  "e10": {
+   "seller_gstin": "33ZZZFK8488N5ZT",
+   "buyer_gstin": "29ZZZCX5586L3ZO"
+  },
+  "e11": {
+   "bill_number": "586082632511",
+   "seller_gstin": "33ZZZFK8488N5ZT",
+   "buyer_gstin": "29ZZZCX5586L3Z0"
+  },
+  "e12": {
+   "bill_number": "586082632511",
+   "invoice_number": "SYN/2627/4084"
+  }
+ },
+ "layouts_09": {
+  "e1": {
+   "document_title": "GST TAX INVOICE",
+   "invoice_number": "SYN5438/2627",
+   "invoice_date": "04/10/2026",
+   "seller_gstin": "09ZZZFB0812D5ZA",
+   "buyer_gstin": "29ZZZFX1169Y3Z5",
+   "packages": 24,
+   "grand_total": 91985,
+   "invoice_date_iso": "2026-10-04"
+  },
+  "e2": {
+   "document_title": "e-Way Bill",
+   "bill_number": "516776064258",
+   "generated_date": "06/10/2026",
+   "valid_until": "08/10/2026",
+   "distance_km": 320,
+   "invoice_number": "SYN5438/2627",
+   "invoice_date": "04/10/2026",
+   "seller_gstin": "09ZZZFB0812D5ZA",
+   "buyer_gstin": "29ZZZFX1169Y3Z5",
+   "invoice_value": 87604.56,
+   "vehicle_number": "UP08FC2816"
+  },
+  "e3": {
+   "document_title": "LORRY RECEIPT",
+   "dispatch_date": "06/10/2026",
+   "vehicle_number": "UP08FC2816",
+   "invoice_number": "SYN5438/2627",
+   "bill_number": "516776064258",
+   "packages": 24,
+   "dispatch_date_iso": "2026-10-06"
+  },
+  "e4": {
+   "grand_total": 91985,
+   "packages": 24,
+   "buyer_gstin": "29ZZZFX1169Y3Z5",
+   "seller_gstin": "09ZZZFB0812D5ZA",
+   "invoice_date": "04/10/2026",
+   "invoice_number": "SYN5438/2627",
+   "altered": false
+  },
+  "e5": {
+   "vehicle_number": "UP08FC2816",
+   "invoice_value": 91984.79,
+   "buyer_gstin": "29ZZZFX1169Y3Z5",
+   "seller_gstin": "09ZZZFB0812D5ZA",
+   "invoice_date": "04/10/2026",
+   "invoice_number": "516776064258",
+   "distance_km": 320,
+   "valid_until": "08/10/2026",
+   "generated_date": "06/10/2026",
+   "bill_number": "516776064258",
+   "altered": false
+  },
+  "e6": {
+   "packages": 24,
+   "bill_number": "516776064258",
+   "invoice_number": "SYN5438/2627",
+   "vehicle_number": "UP08FC2816",
+   "dispatch_date": "06/10/2026",
+   "altered": false
+  },
+  "e7": {
+   "buyer_gstin": "29ZZZFX1169Y3Z5",
+   "invoice_number": "SYN5438/2627",
+   "packages": 24,
+   "invoice_date": "04/10/2026",
+   "seller_gstin": "09ZZZFB0812D5ZA",
+   "grand_total": 91985
+  },
+  "e8": {
+   "vehicle_number": "UP08FC2816",
+   "valid_until": "08/10/2026",
+   "buyer_gstin": "29ZZZFX1169Y3Z5",
+   "invoice_number": "SYN5438/2627",
+   "invoice_value": 87604.56,
+   "distance_km": 320,
+   "seller_gstin": "09ZZZFB0812D5ZA",
+   "bill_number": "516776064258",
+   "generated_date": "06/10/2026",
+   "invoice_date": "04/10/2026"
+  },
+  "e9": {
+   "invoice_number": "SYN54382627",
+   "dispatch_date": "06/10/2026",
+   "packages": 24,
+   "vehicle_number": "UP08FC2816",
+   "bill_number": "516776064258"
+  },
+  "e10": {
+   "seller_gstin": "09ZZZFB0812D5ZA",
+   "buyer_gstin": "29ZZZFX1169Y3Z5"
+  },
+  "e11": {
+   "bill_number": "516776064258",
+   "seller_gstin": "09ZZZFB0812D5ZA",
+   "buyer_gstin": "29ZZZFX1169Y3Z5"
+  },
+  "e12": {
+   "bill_number": "516776064258",
+   "invoice_number": "SYN5438/2627"
+  }
+ },
+ "layouts_12": {
+  "e1": {
+   "document_title": "GST TAX INVOICE",
+   "invoice_number": "SYN8576",
+   "invoice_date": "05/10/2026",
+   "seller_gstin": "09ZZZPX6141F6Z0",
+   "buyer_gstin": "19ZZZFR3906A8ZN",
+   "packages": 40,
+   "grand_total": 51546.18,
+   "invoice_date_iso": "2026-10-05"
+  },
+  "e2": {
+   "document_title": "E-WAY BILL SLIP",
+   "bill_number": "762423986211",
+   "generated_date": "07/10/2026",
+   "valid_until": "09/10/2026",
+   "distance_km": 380,
+   "invoice_number": "SYN8576",
+   "invoice_date": "05/10/2026",
+   "seller_gstin": "09ZZZPX6141F6ZO",
+   "buyer_gstin": "19ZZZFR3906A8ZN",
+   "invoice_value": 51546.18,
+   "vehicle_number": "UP12HA8926"
+  },
+  "e3": {
+   "document_title": "LORRY RECEIPT",
+   "dispatch_date": "07/10/2026",
+   "vehicle_number": "UP12HA8926",
+   "invoice_number": "SYN8576",
+   "bill_number": "762423986211",
+   "packages": 40,
+   "dispatch_date_iso": "2026-10-07"
+  },
+  "e4": {
+   "grand_total": 51546.18,
+   "packages": 40,
+   "buyer_gstin": "192ZZFR3906A8ZN",
+   "seller_gstin": "09ZZZPX6141F6Z0",
+   "invoice_date": "05/10/2026",
+   "invoice_number": "SYN8576",
+   "altered": false
+  },
+  "e5": {
+   "vehicle_number": "UP12HA8926",
+   "invoice_value": 51546.18,
+   "buyer_gstin": "19ZZZFR3906A8ZN",
+   "seller_gstin": "09ZZZPX6141F6ZO",
+   "invoice_date": "05/10/2026",
+   "invoice_number": "SYN8576",
+   "distance_km": 380,
+   "valid_until": "09/10/2026",
+   "generated_date": "07/10/2026",
+   "bill_number": "762423986211",
+   "altered": false
+  },
+  "e6": {
+   "packages": 40,
+   "bill_number": "762423986211",
+   "invoice_number": "SYN8576",
+   "vehicle_number": "UP12HA8926",
+   "dispatch_date": "07/10/2026",
+   "altered": false
+  },
+  "e7": {
+   "buyer_gstin": "192ZZFR3906A8ZN",
+   "invoice_number": "SYN8576",
+   "packages": 40,
+   "invoice_date": "05/10/2026",
+   "seller_gstin": "09ZZZPX6141F6Z0",
+   "grand_total": 51546.18
+  },
+  "e8": {
+   "vehicle_number": "UP12HA8926",
+   "valid_until": "09/10/2026",
+   "buyer_gstin": "19ZZZFR3906A8ZN",
+   "invoice_number": "SYN8576",
+   "invoice_value": 51546.18,
+   "distance_km": 380,
+   "seller_gstin": "09ZZZPX6141F6ZO",
+   "bill_number": "762423986211",
+   "generated_date": "07/10/2026",
+   "invoice_date": "05/10/2026"
+  },
+  "e9": {
+   "invoice_number": "SYN8576",
+   "dispatch_date": "07/10/2026",
+   "packages": 40,
+   "vehicle_number": "UP12HA8926",
+   "bill_number": "762423986211"
+  },
+  "e10": {
+   "seller_gstin": "09ZZZPX6141F6Z0",
+   "buyer_gstin": "19ZZZFR3906A8ZN"
+  },
+  "e11": {
+   "bill_number": "762423986211",
+   "seller_gstin": "09ZZZPX6141F6ZO",
+   "buyer_gstin": "19ZZZFR3906A8ZN"
+  },
+  "e12": {
+   "bill_number": "762423986211",
+   "invoice_number": "SYN8576"
+  }
+ },
+ "layouts_27": {
+  "e1": {
+   "document_title": "GST TAX INVOICE",
+   "invoice_number": "SYN9360/2627",
+   "invoice_date": "11/10/2026",
+   "seller_gstin": "32ZZZPS5069X4ZW",
+   "buyer_gstin": "33ZZZCK4259M9ZC",
+   "packages": 36,
+   "grand_total": 123490,
+   "invoice_date_iso": "2026-10-11"
+  },
+  "e2": {
+   "document_title": "e-Way Bill",
+   "bill_number": "593060685390",
+   "generated_date": "14/10/2026",
+   "valid_until": null,
+   "distance_km": 320,
+   "invoice_number": "SYN9360/2627",
+   "invoice_date": "11/10/2026",
+   "seller_gstin": "32ZZZPS5069X4ZW",
+   "buyer_gstin": "33ZZZCK4259M9ZC",
+   "invoice_value": 104652.72,
+   "vehicle_number": "KL29DA2700"
+  },
+  "e3": {
+   "document_title": "BILTY / LORRY RECEIPT",
+   "dispatch_date": "14/10/2026",
+   "vehicle_number": "KL29DA2700",
+   "invoice_number": "SYN9360/2627",
+   "bill_number": "593060685390",
+   "packages": 36,
+   "dispatch_date_iso": "2026-10-14"
+  },
+  "e4": {
+   "grand_total": 123490,
+   "packages": 36,
+   "buyer_gstin": "32ZZZCK4259M9ZC",
+   "seller_gstin": "32ZZZPS5069X4ZW",
+   "invoice_date": "11/10/2026",
+   "invoice_number": "SYN9360/2627",
+   "altered": false
+  },
+  "e5": {
+   "vehicle_number": "KL29DA2700",
+   "invoice_value": 123490,
+   "buyer_gstin": "33ZZZCK4259M9ZC",
+   "seller_gstin": "32ZZZPS5069X4ZW",
+   "invoice_date": "14/10/2026",
+   "invoice_number": "593060685390",
+   "distance_km": 320,
+   "valid_until": "11/10/2026",
+   "generated_date": "14/10/2026",
+   "bill_number": "593060685390",
+   "altered": false
+  },
+  "e6": {
+   "packages": 36,
+   "bill_number": "593060685390",
+   "invoice_number": "42417",
+   "vehicle_number": "KL29DA2700",
+   "dispatch_date": "14/10/2026",
+   "altered": false
+  },
+  "e7": {
+   "buyer_gstin": "32ZZZCK4259M9ZC",
+   "invoice_number": "SYN9360/2627",
+   "packages": 36,
+   "invoice_date": "11/10/2026",
+   "seller_gstin": "32ZZZPS5069X4ZW",
+   "grand_total": 123490
+  },
+  "e8": {
+   "vehicle_number": "KL29DA2700",
+   "valid_until": null,
+   "buyer_gstin": "33ZZZCK4259M9ZC",
+   "invoice_number": "SYN9360/2627",
+   "invoice_value": 104652.72,
+   "distance_km": 320,
+   "seller_gstin": "32ZZZPS5069X4ZW",
+   "bill_number": "593060685390",
+   "generated_date": "14/10/2026",
+   "invoice_date": "11/10/2026"
+  },
+  "e9": {
+   "invoice_number": null,
+   "dispatch_date": "14/10/2026",
+   "packages": 36,
+   "vehicle_number": "KL29DA2700",
+   "bill_number": "593060685390"
+  },
+  "e10": {
+   "seller_gstin": "32ZZZPS5069X4ZW",
+   "buyer_gstin": "33ZZZCK4259M9ZC"
+  },
+  "e11": {
+   "bill_number": "593060685390",
+   "seller_gstin": "32ZZZPS5069X4ZW",
+   "buyer_gstin": "33ZZZCK4259M9ZC"
+  },
+  "e12": {
+   "bill_number": "SYN9360/2627",
+   "invoice_number": null
+  }
+ }
+}

@@ -1,0 +1,2142 @@
+{
+ "K. checks in code, no table engine": [
+  {
+   "id": "test001",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "100 metres",
+   "cited": [
+    "T11-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test002",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "5 years",
+   "cited": [
+    "T11-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test003",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "72 hours",
+   "cited": [
+    "T10-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test004",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Additional Collector",
+   "cited": [
+    "T10-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test005",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "50 cm",
+   "cited": [
+    "T19-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test006",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "3 saplings",
+   "cited": [
+    "T19-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test007",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "40 mm",
+   "cited": [
+    "T14-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test008",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 7.50 per km",
+   "cited": [
+    "T16-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test009",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "0.80",
+   "cited": [
+    "T16-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test010",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "June to September",
+   "cited": [
+    "T22-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test011",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 75",
+   "cited": [
+    "T13-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test012",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "5 years",
+   "cited": [
+    "T15-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test013",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 36,800",
+   "cited": [
+    "T21-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test014",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "the number 4 is not on the cited page"
+  },
+  {
+   "id": "test015",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 2,500",
+   "cited": [
+    "T14-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test016",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "No",
+   "cited": [
+    "T13-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test017",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "32,000",
+   "cited": [
+    "T10-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test018",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "6,500 Rs",
+   "cited": [
+    "T10-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test019",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "430 Rs",
+   "cited": [
+    "T11-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test020",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "45",
+   "cited": [
+    "T11-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test021",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "2,200 Rs",
+   "cited": [
+    "T14-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test022",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "20 kg",
+   "cited": [
+    "T14-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test023",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "1,200 Rs",
+   "cited": [
+    "T16-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test024",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Sleeper class",
+   "cited": [
+    "T16-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test025",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "75 minutes",
+   "cited": [
+    "T13-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test026",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "2.30 pm",
+   "cited": [
+    "T13-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test027",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "30,000 Rs",
+   "cited": [
+    "T15-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test028",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "looking at the page itself, Patram says: Wednesday"
+  },
+  {
+   "id": "test029",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "1,350 Rs per sq m",
+   "cited": [
+    "T22-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test030",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "130",
+   "cited": [
+    "T21-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test031",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test032",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "229.8 lakh",
+   "cited": [
+    "T12-5"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test033",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "750 Rs",
+   "cited": [
+    "T18-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test034",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test035",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test036",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "looking at the page itself, Patram says: not on this page"
+  },
+  {
+   "id": "test037",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Income",
+   "cited": [
+    "T12-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test038",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "14.8 thousand",
+   "cited": [
+    "T12-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test039",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "10.3 days",
+   "cited": [
+    "T12-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test040",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "5.1 days",
+   "cited": [
+    "T12-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test041",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "looking at the page itself, Patram says: System down"
+  },
+  {
+   "id": "test042",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "looking at the page itself, Patram says: Behaviour"
+  },
+  {
+   "id": "test043",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "looking at the page itself, Patram says: Athletics"
+  },
+  {
+   "id": "test044",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "170 girls",
+   "cited": [
+    "T20-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test045",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "17",
+   "cited": [
+    "T20-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test046",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "2022-23",
+   "cited": [
+    "T20-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test047",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "220 boys",
+   "cited": [
+    "T20-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test048",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "28",
+   "cited": [
+    "T20-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test049",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "What does a registered self-help group pay for Lotus Hall on a weekday? (Patram found no answer); By when must a hall be handed back clean? (This follows the question: What does a registered self-help group pay for Lotus Hall on a weekday?) (looking at the page itself, Patram says: not on this page)"
+  },
+  {
+   "id": "test050",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "How much would a widow who heads her home get for a 1 kW solar plant? (the number 1.15 in the calculation is not on the page)"
+  },
+  {
+   "id": "test051",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "18 April 2026; 22 May 2026",
+   "cited": [
+    "T13-2",
+    "T13-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test052",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "the quoted words are not on the cited page"
+  },
+  {
+   "id": "test053",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "2,700 Rs per sq m",
+   "cited": [
+    "T22-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test054",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "104; 24 months",
+   "cited": [
+    "T21-2",
+    "T21-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test055",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "400 Rs",
+   "cited": [
+    "T11-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test056",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "1,750; June to August",
+   "cited": [
+    "T14-1",
+    "T14-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test057",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "60 days; 1,000 Rs",
+   "cited": [
+    "T16-1",
+    "T16-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test058",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "How much was collected in fees that year? (This follows the question: How many applications did the counters receive in 2025-26?) (looking at the page itself, Patram says: not on this page)"
+  },
+  {
+   "id": "test059",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 3,00,000",
+   "cited": [
+    "T03-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test060",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "290 Rs",
+   "cited": [
+    "T03-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test061",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "31 October 2026",
+   "cited": [
+    "T03-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test062",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "2,700 Rs",
+   "cited": [
+    "T02-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test063",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "70 per cent",
+   "cited": [
+    "T01-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test064",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "45 Rs",
+   "cited": [
+    "T05-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test065",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "175 Rs",
+   "cited": [
+    "T05-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test066",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "120 Rs",
+   "cited": [
+    "T04-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test067",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "looking at the page itself, Patram says: not on this page"
+  },
+  {
+   "id": "test068",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 1,600",
+   "cited": [
+    "T07-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test069",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "16.75 Rs per kl",
+   "cited": [
+    "T09-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test070",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "2 per cent a month",
+   "cited": [
+    "T09-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test071",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test072",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "45 Rs",
+   "cited": [
+    "T05-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test073",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test074",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "45 days",
+   "cited": [
+    "T19-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test075",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "1,650 Rs",
+   "cited": [
+    "T09-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test076",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "60 days",
+   "cited": [
+    "T16-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test077",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "looking at the page itself, Patram says: not on this page"
+  },
+  {
+   "id": "test078",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "4,150 Rs per sq m",
+   "cited": [
+    "T22-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test079",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "25 marks",
+   "cited": [
+    "T13-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test080",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "210 Rs",
+   "cited": [
+    "T11-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test081",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test082",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test083",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test084",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test085",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "looking at the page itself, Patram says: not on this page"
+  },
+  {
+   "id": "test086",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test087",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test088",
+   "ok": false,
+   "cite_ok": false,
+   "answer": "Rs 7.50 per km",
+   "cited": [
+    "T16-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test089",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test090",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test091",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test092",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test093",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test094",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test095",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test096",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "looking at the page itself, Patram says: not on this page"
+  },
+  {
+   "id": "test097",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test098",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test099",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test100",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  }
+ ],
+ "L. K + table engine": [
+  {
+   "id": "test001",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "100 metres",
+   "cited": [
+    "T11-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test002",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "5 years",
+   "cited": [
+    "T11-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test003",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "72 hours",
+   "cited": [
+    "T10-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test004",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Additional Collector",
+   "cited": [
+    "T10-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test005",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "50 cm",
+   "cited": [
+    "T19-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test006",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "3 saplings",
+   "cited": [
+    "T19-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test007",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "40 mm",
+   "cited": [
+    "T14-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test008",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 7.50 per km",
+   "cited": [
+    "T16-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test009",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "0.80",
+   "cited": [
+    "T16-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test010",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "June to September",
+   "cited": [
+    "T22-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test011",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 75",
+   "cited": [
+    "T13-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test012",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "5 years",
+   "cited": [
+    "T15-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test013",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 36,800",
+   "cited": [
+    "T21-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test014",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "the number 4 is not on the cited page"
+  },
+  {
+   "id": "test015",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 2,500",
+   "cited": [
+    "T14-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test016",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "No",
+   "cited": [
+    "T13-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test017",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "32,000",
+   "cited": [
+    "T10-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test018",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "6,500 Rs",
+   "cited": [
+    "T10-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test019",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "430 Rs",
+   "cited": [
+    "T11-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test020",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "4 vending places are on the river front.",
+   "cited": [
+    "T11-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "count",
+    "rows": [],
+    "columns": [
+     "Places available"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "test021",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "2,200 Rs",
+   "cited": [
+    "T14-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test022",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "20 kg",
+   "cited": [
+    "T14-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test023",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "1,200 Rs",
+   "cited": [
+    "T16-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test024",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Sleeper class",
+   "cited": [
+    "T16-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test025",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "75 minutes",
+   "cited": [
+    "T13-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test026",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "2.30 pm",
+   "cited": [
+    "T13-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test027",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "30,000 Rs",
+   "cited": [
+    "T15-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test028",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "looking at the page itself, Patram says: Wednesday"
+  },
+  {
+   "id": "test029",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "1,350 Rs per sq m",
+   "cited": [
+    "T22-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test030",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "1 Book rack.",
+   "cited": [
+    "T21-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "count",
+    "rows": [],
+    "columns": [
+     "Book rack"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "test031",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test032",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "229.8 lakh",
+   "cited": [
+    "T12-5"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test033",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "750 Rs",
+   "cited": [
+    "T18-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test034",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test035",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test036",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "looking at the page itself, Patram says: not on this page"
+  },
+  {
+   "id": "test037",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Income",
+   "cited": [
+    "T12-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test038",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "14.8 thousand",
+   "cited": [
+    "T12-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test039",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "10.3 days",
+   "cited": [
+    "T12-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test040",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "5.1 days",
+   "cited": [
+    "T12-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test041",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "looking at the page itself, Patram says: System down"
+  },
+  {
+   "id": "test042",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Behaviour.",
+   "cited": [
+    "T12-4"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "min",
+    "rows": [],
+    "columns": [
+     "Delay",
+     "Wrong entry",
+     "Behaviour",
+     "Fee dispute",
+     "System down"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "test043",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "looking at the page itself, Patram says: Athletics"
+  },
+  {
+   "id": "test044",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "1 girl trained in athletics.",
+   "cited": [
+    "T20-1"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "count",
+    "rows": [],
+    "columns": [
+     "Girls",
+     "Athletics"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "test045",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "17",
+   "cited": [
+    "T20-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test046",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "2022-23",
+   "cited": [
+    "T20-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test047",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "5 boys received football training in 2025-26.",
+   "cited": [
+    "T20-1"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "count",
+    "rows": [],
+    "columns": [
+     "Boys"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "test048",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "1 position was won at the state level in 2025-26.",
+   "cited": [
+    "T20-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "count",
+    "rows": [
+     "2025-26"
+    ],
+    "columns": [
+     "medals"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "test049",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "What does a registered self-help group pay for Lotus Hall on a weekday? (Patram found no answer); By when must a hall be handed back clean? (This follows the question: What does a registered self-help group pay for Lotus Hall on a weekday?) (looking at the page itself, Patram says: not on this page)"
+  },
+  {
+   "id": "test050",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "How much would a widow who heads her home get for a 1 kW solar plant? (the number 1.15 in the calculation is not on the page)"
+  },
+  {
+   "id": "test051",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "18 April 2026; 22 May 2026",
+   "cited": [
+    "T13-2",
+    "T13-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test052",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "At most, a farmer can get Rs 17,000 relief for irrigated crops per hectare.",
+   "cited": [
+    "T10-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "sum",
+    "rows": [],
+    "columns": [
+     "Irrigated crop"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "test053",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "2,700 Rs per sq m",
+   "cited": [
+    "T22-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test054",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "1 reading table.; 24 months",
+   "cited": [
+    "T21-2",
+    "T21-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test055",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "400 Rs",
+   "cited": [
+    "T11-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test056",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "1,750; June to August",
+   "cited": [
+    "T14-1",
+    "T14-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test057",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "60 days; 1,000 Rs",
+   "cited": [
+    "T16-1",
+    "T16-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test058",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "1,48,300 applications; The collected fees in 2025-26 were 951.1 Rs lakh.",
+   "cited": [
+    "T12-1",
+    "T12-5"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test059",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 3,00,000",
+   "cited": [
+    "T03-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test060",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "290 Rs",
+   "cited": [
+    "T03-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test061",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "31 October 2026",
+   "cited": [
+    "T03-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test062",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "2,700 Rs",
+   "cited": [
+    "T02-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test063",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "70 per cent",
+   "cited": [
+    "T01-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test064",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "45 Rs",
+   "cited": [
+    "T05-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test065",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "175 Rs",
+   "cited": [
+    "T05-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test066",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "120 Rs",
+   "cited": [
+    "T04-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test067",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "looking at the page itself, Patram says: not on this page"
+  },
+  {
+   "id": "test068",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 1,600",
+   "cited": [
+    "T07-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test069",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "16.75 Rs per kl",
+   "cited": [
+    "T09-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test070",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "2 per cent a month",
+   "cited": [
+    "T09-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test071",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test072",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "45 Rs",
+   "cited": [
+    "T05-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test073",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test074",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "45 days",
+   "cited": [
+    "T19-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test075",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "1,650 Rs",
+   "cited": [
+    "T09-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test076",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "60 days",
+   "cited": [
+    "T16-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test077",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "looking at the page itself, Patram says: not on this page"
+  },
+  {
+   "id": "test078",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "4,150 Rs per sq m",
+   "cited": [
+    "T22-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test079",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Typing test is worth 25 marks.",
+   "cited": [
+    "T13-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "sum",
+    "rows": [
+     "Typing test"
+    ],
+    "columns": [
+     "Marks"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "test080",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "210 Rs",
+   "cited": [
+    "T11-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test081",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test082",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test083",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test084",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test085",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "looking at the page itself, Patram says: not on this page"
+  },
+  {
+   "id": "test086",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test087",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test088",
+   "ok": false,
+   "cite_ok": false,
+   "answer": "Rs 7.50 per km",
+   "cited": [
+    "T16-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "test089",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test090",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test091",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test092",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test093",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test094",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test095",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test096",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "looking at the page itself, Patram says: not on this page"
+  },
+  {
+   "id": "test097",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test098",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test099",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "test100",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  }
+ ]
+}

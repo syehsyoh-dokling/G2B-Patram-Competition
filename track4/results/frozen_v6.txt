@@ -1,0 +1,9 @@
+Frozen 27 December 2026, 08:50 WIB, before any page of track4/hindi3 was read (version 6). Seed 271226, the first draw; shops and buyers that were not used before.
+7993e7007e8cfda7b74e759b8bc9f35c56bebc0334cb173372abc05c8ca2d2f9 *track4/bills.py
+33b0c8606796f9bc0fce18546802af87962aa1219d3ab348d15ce374d3a015dd *track4/engine.py
+04a95409a48d1449e48caf4c90a5080d0c5a94f1b17630e7e4705ae2651bea7a *track4/collect.py
+d4c393620aeee75b3bc7c2abf1b5fe1697164f7a2324ab9eccc2856b7f0773d0 *track4/run_track4.py
+af73fdd5e077ddd9e0f8b220b34351e3e64d42601118ac88fbecc3d955a4892a *track4/make_hindi.py
+00a2c8ec773f61c39238fd899ee39f0ac202ba5a58489439a5d99a947240aece *track1/rules.py
+33594cead7dfd02e7db5a254a2abca0c088fe2dcdb3c9cb4ab68195d33941b16 *track3/review.py
+6cfb8d5de08e37f26d987c5b5d403dd825464475bf1701da489c0a0fd1603ab3 *track4/hindi3/cases.jsonl

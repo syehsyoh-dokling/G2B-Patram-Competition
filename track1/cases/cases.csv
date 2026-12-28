@@ -1,0 +1,51 @@
+case_id,image,expected_decision,expected_failed_rules,approver,city,rupees_at_risk,variation,what_is_wrong
+inv_001,pages/inv_001.png,APPROVE,,Owner of a kirana (neighbourhood grocery) store,Pune,0.0,same state (CGST+SGST); GST 5%; 2 line(s),clean
+inv_002,pages/inv_002.png,APPROVE,,Owner of a kirana (neighbourhood grocery) store,Pune,0.0,"different state (IGST); GST 18%; 1 line(s); B2C, no buyer GSTIN",clean
+inv_003,pages/inv_003.png,APPROVE,,Accounts clerk at a small auto-parts maker (MSME),Chennai,0.0,same state (CGST+SGST); GST 18%; 3 line(s),clean
+inv_004,pages/inv_004.png,APPROVE,,Accounts clerk at a small auto-parts maker (MSME),Chennai,0.0,different state (IGST); GST 18%; 6 line(s),clean
+inv_005,pages/inv_005.jpg,APPROVE,,Site office of a civil contractor,Bengaluru,0.0,same state (CGST+SGST); GST 18%; 3 line(s); scan: skew,clean
+inv_006,pages/inv_006.png,APPROVE,,Site office of a civil contractor,Bengaluru,0.0,different state (IGST); GST 5%; 1 line(s),clean
+inv_007,pages/inv_007.jpg,APPROVE,,Purchase officer at a private hospital,Lucknow,0.0,same state (CGST+SGST); GST 5%; 2 line(s); scan: noise,clean
+inv_008,pages/inv_008.jpg,APPROVE,,Administrator of a private school,Jaipur,0.0,different state (IGST); GST 18%; 2 line(s); scan: blur,clean
+inv_009,pages/inv_009.jpg,APPROVE,,Articled assistant at a CA firm keeping books for many clients,Ahmedabad,0.0,same state (CGST+SGST); GST 18%; 4 line(s); scan: faded,clean
+inv_010,pages/inv_010.png,APPROVE,,Owner of a jewellery shop,Thrissur,0.0,same state (CGST+SGST); GST 3%; 1 line(s),clean
+inv_011,pages/inv_011.png,APPROVE,,Owner of a jewellery shop,Thrissur,0.0,different state (IGST); GST 0.25%; 1 line(s),clean
+inv_012,pages/inv_012.png,APPROVE,,Owner of a family restaurant,Kolkata,0.0,same state (CGST+SGST); GST 0%; 2 line(s),clean
+inv_013,pages/inv_013.png,APPROVE,,Treasurer of a housing society,Mumbai,0.0,same state (CGST+SGST); GST 18%; 2 line(s),clean
+inv_014,pages/inv_014.png,APPROVE,,Small online seller on a marketplace,Delhi,0.0,"different state (IGST); GST 5%; 1 line(s); B2C, no buyer GSTIN",clean
+inv_015,pages/inv_015.png,APPROVE,,Farmer producer organisation buying inputs for members,Nashik,0.0,same state (CGST+SGST); GST 5%; 2 line(s),clean
+inv_016,pages/inv_016.png,APPROVE,,Owner of a cafe,Hyderabad,0.0,different state (IGST); GST 40%; 1 line(s),clean
+inv_017,pages/inv_017.jpg,APPROVE,,Owner of a cafe,Hyderabad,0.0,same state (CGST+SGST); GST 40%; 1 line(s); scan: skew,clean
+inv_018,pages/inv_018.png,FLAG,R1_SUPPLIER_GSTIN,Accounts clerk at a small auto-parts maker (MSME),Chennai,4614.61,same state (CGST+SGST); GST 18%; 2 line(s),R1
+inv_019,pages/inv_019.jpg,FLAG,R1_SUPPLIER_GSTIN,Small online seller on a marketplace,Delhi,516.87,same state (CGST+SGST); GST 5%; 2 line(s); scan: noise,R1
+inv_020,pages/inv_020.png,FLAG,R2_BUYER_GSTIN,Administrator of a private school,Jaipur,3268.53,different state (IGST); GST 18%; 1 line(s),R2
+inv_021,pages/inv_021.png,FLAG,R2_BUYER_GSTIN,Farmer producer organisation buying inputs for members,Nashik,2430.56,same state (CGST+SGST); GST 18%; 1 line(s),R2
+inv_022,pages/inv_022.png,FLAG,R3_LINE_MATH,Site office of a civil contractor,Bengaluru,107.0,same state (CGST+SGST); GST 18%; 3 line(s),R3
+inv_023,pages/inv_023.jpg,FLAG,R3_LINE_MATH,Purchase officer at a private hospital,Lucknow,531.0,same state (CGST+SGST); GST 18%; 4 line(s); scan: skew,R3
+inv_024,pages/inv_024.png,FLAG,R4_TAXABLE_SUM,Owner of a kirana (neighbourhood grocery) store,Pune,1062.0,different state (IGST); GST 18%; 2 line(s),R4
+inv_025,pages/inv_025.jpg,FLAG,R4_TAXABLE_SUM,Articled assistant at a CA firm keeping books for many clients,Ahmedabad,1180.0,same state (CGST+SGST); GST 18%; 3 line(s); scan: blur,R4
+inv_026,pages/inv_026.png,FLAG,R5_TAX_TYPE,Owner of a family restaurant,Kolkata,1121.19,different state (IGST); GST 5%; 2 line(s),R5 cgst on inter
+inv_027,pages/inv_027.png,FLAG,R5_TAX_TYPE,Treasurer of a housing society,Mumbai,18951.06,same state (CGST+SGST); GST 18%; 1 line(s),R5 igst on intra
+inv_028,pages/inv_028.png,FLAG,R6_TAX_AMOUNT,Accounts clerk at a small auto-parts maker (MSME),Chennai,3542.18,same state (CGST+SGST); GST 18%; 3 line(s),R6
+inv_029,pages/inv_029.jpg,FLAG,R6_TAX_AMOUNT,Owner of a cafe,Hyderabad,4134.08,same state (CGST+SGST); GST 40%; 3 line(s); scan: faded,R6
+inv_030,pages/inv_030.png,FLAG,R7_RATE_ALLOWED,Site office of a civil contractor,Bengaluru,1057.85,same state (CGST+SGST); GST 12%; 3 line(s),R7 12
+inv_031,pages/inv_031.png,FLAG,R7_RATE_ALLOWED,Owner of a cafe,Hyderabad,2225.51,different state (IGST); GST 28%; 1 line(s),R7 28
+inv_032,pages/inv_032.png,FLAG,R8_GRAND_TOTAL,Purchase officer at a private hospital,Lucknow,100.0,same state (CGST+SGST); GST 18%; 1 line(s),R8 total
+inv_033,pages/inv_033.png,FLAG,R8_GRAND_TOTAL,Administrator of a private school,Jaipur,5.0,different state (IGST); GST 18%; 1 line(s),R8 roundoff
+inv_034,pages/inv_034.jpg,FLAG,R8_GRAND_TOTAL,Owner of a jewellery shop,Thrissur,1000.0,different state (IGST); GST 3%; 3 line(s); scan: noise,R8 total
+inv_035,pages/inv_035.png,FLAG,R9_DATE,Small online seller on a marketplace,Delhi,3223.63,same state (CGST+SGST); GST 18%; 3 line(s),R9 future
+inv_036,pages/inv_036.png,FLAG,R9_DATE,Owner of a kirana (neighbourhood grocery) store,Pune,2123.6,different state (IGST); GST 18%; 1 line(s),R9 pre gst
+inv_037,pages/inv_037.png,FLAG,R10_DUPLICATE,Owner of a kirana (neighbourhood grocery) store,Pune,26206.0,same state (CGST+SGST); GST 5%; 2 line(s),R10
+inv_038,pages/inv_038.jpg,FLAG,R10_DUPLICATE,Owner of a jewellery shop,Thrissur,678682.0,same state (CGST+SGST); GST 3%; 1 line(s); scan: skew,R10
+inv_039,pages/inv_039.png,FLAG,R3_LINE_MATH;R4_TAXABLE_SUM,Site office of a civil contractor,Bengaluru,450.0,same state (CGST+SGST); GST 18%; 2 line(s),R3+R4
+inv_040,pages/inv_040.png,FLAG,R5_TAX_TYPE;R6_TAX_AMOUNT,Accounts clerk at a small auto-parts maker (MSME),Chennai,790.27,different state (IGST); GST 18%; 2 line(s),R5 cgst on inter+R6
+inv_041,pages/inv_041.png,FLAG,R1_SUPPLIER_GSTIN;R8_GRAND_TOTAL,Treasurer of a housing society,Mumbai,39681.34,same state (CGST+SGST); GST 18%; 1 line(s),R1+R8 total
+inv_042,pages/inv_042.png,FLAG,R6_TAX_AMOUNT;R8_GRAND_TOTAL,Farmer producer organisation buying inputs for members,Nashik,532.52,same state (CGST+SGST); GST 5%; 2 line(s),R6+R8 tax only
+inv_043,pages/inv_043.png,REVIEW,,Owner of a kirana (neighbourhood grocery) store,Pune,0.0,same state (CGST+SGST); GST 18%; 2 line(s); page: smudge,smudge
+inv_044,pages/inv_044.png,REVIEW,,Owner of a family restaurant,Kolkata,0.0,same state (CGST+SGST); GST 5%; 2 line(s); page: smudge,smudge
+inv_045,pages/inv_045.png,REVIEW,,Purchase officer at a private hospital,Lucknow,0.0,different state (IGST); GST 18%; 1 line(s); page: stamp,stamp
+inv_046,pages/inv_046.png,REVIEW,,Articled assistant at a CA firm keeping books for many clients,Ahmedabad,0.0,same state (CGST+SGST); GST 18%; 5 line(s); page: cutoff,cutoff
+inv_047,pages/inv_047.png,REVIEW,,Site office of a civil contractor,Bengaluru,0.0,different state (IGST); GST 18%; 3 line(s); page: overwrite,overwrite
+inv_048,pages/inv_048.png,REVIEW,,Small online seller on a marketplace,Delhi,0.0,different state (IGST); GST 5%; 3 line(s); page: missing_gstin,missing gstin
+inv_049,pages/inv_049.png,REVIEW,,Administrator of a private school,Jaipur,35347.47,different state (IGST); GST 18%; 3 line(s); doc: PROFORMA INVOICE,PROFORMA INVOICE
+inv_050,pages/inv_050.png,REVIEW,,Accounts clerk at a small auto-parts maker (MSME),Chennai,4740.54,different state (IGST); GST 18%; 3 line(s); doc: DELIVERY CHALLAN,DELIVERY CHALLAN

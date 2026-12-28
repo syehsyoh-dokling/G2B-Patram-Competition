@@ -1,0 +1,97 @@
+[
+ {
+  "id": "F01",
+  "family": "F01",
+  "look": "scan",
+  "pages": [
+   "F01-1",
+   "F01-2"
+  ]
+ },
+ {
+  "id": "F02",
+  "family": "F01",
+  "look": "photo",
+  "pages": [
+   "F02-1",
+   "F02-2"
+  ]
+ },
+ {
+  "id": "F03",
+  "family": "F03",
+  "look": "clean",
+  "pages": [
+   "F03-1",
+   "F03-2",
+   "F03-3"
+  ]
+ },
+ {
+  "id": "F04",
+  "family": "F04",
+  "look": "forward",
+  "pages": [
+   "F04-1",
+   "F04-2",
+   "F04-3"
+  ]
+ },
+ {
+  "id": "F05",
+  "family": "F05",
+  "look": "scan",
+  "pages": [
+   "F05-1",
+   "F05-2",
+   "F05-3"
+  ]
+ },
+ {
+  "id": "F06",
+  "family": "F05",
+  "look": "clean",
+  "pages": [
+   "F06-1"
+  ]
+ },
+ {
+  "id": "F07",
+  "family": "F07",
+  "look": "clean",
+  "pages": [
+   "F07-1",
+   "F07-2",
+   "F07-3",
+   "F07-4"
+  ]
+ },
+ {
+  "id": "F08",
+  "family": "F08",
+  "look": "photo",
+  "pages": [
+   "F08-1",
+   "F08-2",
+   "F08-3"
+  ]
+ },
+ {
+  "id": "F09",
+  "family": "F09",
+  "look": "clean",
+  "pages": [
+   "F09-1",
+   "F09-2"
+  ]
+ },
+ {
+  "id": "F10",
+  "family": "F10",
+  "look": "scan",
+  "pages": [
+   "F10-1",
+   "F10-2"
+  ]
+ }
+]

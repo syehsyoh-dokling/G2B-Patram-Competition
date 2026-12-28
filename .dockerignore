@@ -1,0 +1,15 @@
+# no key, no company data and no test pictures in the image
+suite/data/
+track4/data/
+track2/own/
+track3/own/
+build/
+results/
+.venv/
+**/__pycache__/
+**/pdf/
+track1/dispatch/results/
+track1/dispatch/runs/
+track1/dispatch/runs2/
+suite/flow/
+suite/whole/

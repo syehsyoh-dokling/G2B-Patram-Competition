@@ -1,0 +1,101 @@
+# docker compose -f suite/compose.yml up
+# Settings: SUITE_TOKEN (required, any long random text), SUITE_MODE (demo, own, hosted), PATRAM_UPSTREAM, PATRAM_API_KEY (hosted only), AIRWALLEX_... (optional, sandbox only)
+# On a server: --profile online, with G2B_DOMAIN and SUITE_START_CODE (a long random text, asked for the first account or the demo). See suite/deploy/README.md
+name: g2b
+
+x-module: &module
+  image: g2b
+  build: {context: .., dockerfile: suite/Dockerfile}
+  restart: unless-stopped
+  environment: &env
+    SUITE_TOKEN: ${SUITE_TOKEN:?set SUITE_TOKEN to a long random text}
+    SUITE_MODE: ${SUITE_MODE:-demo}
+    SUITE_TODAY: ${SUITE_TODAY-2026-12-18}
+    PATRAM_BASE_URL: http://patram:8000/v1
+    BANK_URL: http://bank:8000
+
+services:
+  patram:
+    <<: *module
+    command: uvicorn suite.modules.patram_gate:app --host 0.0.0.0 --port 8000
+    environment: {<<: *env, PATRAM_UPSTREAM: "${PATRAM_UPSTREAM:-http://host.docker.internal:8000/v1}", PATRAM_API_KEY: "${PATRAM_API_KEY:-}"}
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    volumes: [patram:/data]
+  trucks:
+    <<: *module
+    command: uvicorn suite.modules.trucks:app --host 0.0.0.0 --port 8000
+    volumes: [trucks:/data, archive:/data/archive]
+  invoices:
+    <<: *module
+    command: uvicorn suite.modules.invoices:app --host 0.0.0.0 --port 8000
+    volumes: [invoices:/data, archive:/data/archive]
+  library:
+    <<: *module
+    command: uvicorn suite.modules.library:app --host 0.0.0.0 --port 8000
+    volumes: [library:/data, archive:/data/archive]
+  books:
+    <<: *module
+    command: uvicorn suite.modules.books:app --host 0.0.0.0 --port 8000
+    volumes: [books:/data, archive:/data/archive]
+  ledger:
+    <<: *module
+    command: uvicorn suite.modules.ledger:app --host 0.0.0.0 --port 8000
+    volumes: [ledger:/data]
+  payments:
+    <<: *module
+    command: uvicorn suite.modules.payments:app --host 0.0.0.0 --port 8000
+    environment: {<<: *env, AIRWALLEX_CLIENT_ID: "${AIRWALLEX_CLIENT_ID:-}", AIRWALLEX_API_KEY: "${AIRWALLEX_API_KEY:-}", AIRWALLEX_BASE_URL: "${AIRWALLEX_BASE_URL:-}"}
+    volumes: [payments:/data]
+  freight:
+    <<: *module
+    command: uvicorn suite.modules.freight:app --host 0.0.0.0 --port 8000
+    volumes: [freight:/data]
+  billing:
+    <<: *module
+    command: uvicorn suite.modules.billing:app --host 0.0.0.0 --port 8000
+    volumes: [billing:/data]
+  orders:
+    <<: *module
+    command: uvicorn suite.modules.orders:app --host 0.0.0.0 --port 8000
+    volumes: [orders:/data]
+  bank:
+    <<: *module
+    command: uvicorn suite.modules.bank:app --host 0.0.0.0 --port 8000
+    volumes: [bank:/data]
+  inbox:
+    <<: *module
+    command: uvicorn suite.modules.inbox:app --host 0.0.0.0 --port 8000
+    volumes: [inbox:/data]
+  camera:
+    <<: *module
+    command: uvicorn suite.modules.camera:app --host 0.0.0.0 --port 8000
+    volumes: [camera:/data]
+  passes:
+    <<: *module
+    command: uvicorn suite.modules.passes:app --host 0.0.0.0 --port 8000
+    volumes: [passes:/data]
+  transactions:
+    <<: *module
+    command: uvicorn suite.modules.transactions:app --host 0.0.0.0 --port 8000
+    volumes: [transactions:/data]
+  ui:
+    <<: *module
+    command: uvicorn suite.modules.ui:app --host 0.0.0.0 --port 8000
+    environment:
+      <<: *env
+      SUITE_MODULES: '{"trucks":"http://trucks:8000","invoices":"http://invoices:8000","library":"http://library:8000","books":"http://books:8000","ledger":"http://ledger:8000","payments":"http://payments:8000","freight":"http://freight:8000","billing":"http://billing:8000","orders":"http://orders:8000","bank":"http://bank:8000","inbox":"http://inbox:8000","camera":"http://camera:8000","passes":"http://passes:8000","transactions":"http://transactions:8000","patram":"http://patram:8000"}'
+      SUITE_PUBLIC: "${G2B_DOMAIN:+https://${G2B_DOMAIN}}"
+      SUITE_PHONE: "${G2B_DOMAIN:+https://${G2B_DOMAIN}}"
+      SUITE_HOSTS: "${G2B_DOMAIN:-127.0.0.1,localhost}"
+      SUITE_START_CODE: "${SUITE_START_CODE:-}"
+    ports: ["127.0.0.1:8100:8000"]
+    volumes: [ui:/data]
+  web:
+    image: caddy:2
+    profiles: [online]
+    restart: unless-stopped
+    command: caddy reverse-proxy --from ${G2B_DOMAIN:-localhost} --to ui:8000
+    ports: ["80:80", "443:443"]
+    volumes: [caddy:/data]
+
+volumes: {archive: , orders: , patram: , trucks: , invoices: , library: , books: , ledger: , payments: , freight: , billing: , bank: , inbox: , camera: , passes: , transactions: , ui: , caddy: }

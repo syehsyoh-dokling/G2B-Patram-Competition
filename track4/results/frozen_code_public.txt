@@ -1,0 +1,132 @@
+syn_0_00059 handwritten photo check buyer_gstin gold 27ZNSFN7367U2ZB | read 27ZNSFN7364U2ZB | other None | gstin_digit
+syn_0_00059 handwritten photo check invoice_number gold 202627/01584 | read 202629/01584 | other 202627/01584 | two_looks
+syn_0_00059 handwritten photo check taxable_value right | read 252269.0 | other None | items_sum
+syn_0_01884 handwritten scan check supplier_gstin gold 27QJPPY9646O1ZA | read 27QJPPY964601ZA | other None | gstin_digit
+syn_0_01552 minimal photo check supplier_gstin gold 32WTECE4149P2ZO | read 32WTCE4149P2ZO | other None | gstin_digit
+syn_0_01552 minimal photo check invoice_number gold 202627/03676 | read 202627/03678 | other 202627/03676 | two_looks
+syn_0_01552 minimal photo check taxable_value right | read 61950.0 | other None | items_sum
+syn_0_00743 minimal scan check taxable_value right | read 29650.0 | other None | items_sum
+syn_0_00533 thermal photo check taxable_value right | read 68353.13 | other None | seen_once
+syn_0_00533 thermal photo check cgst gold 1775.77 | read 0.0 | other None | seen_once
+syn_0_00533 thermal photo check sgst right | read 1775.77 | other None | seen_once
+syn_0_00533 thermal photo check igst right | read 0.0 | other None | seen_once
+syn_0_00533 thermal photo check round_off gold 0.33 | read 1775.77 | other None | seen_once
+syn_0_00533 thermal photo check grand_total right | read 71905.0 | other None | seen_once
+syn_0_01581 classic clean check taxable_value right | read 82925.06 | other None | items_sum
+syn_0_00407 minimal scan check supplier_gstin gold 36LJAFH3956O1Z4 | read 36LJAFH395601Z4 | other None | gstin_digit
+syn_0_00407 minimal scan check buyer_gstin gold 36KAACG7957O1ZM | read 36KAACG795701ZM | other None | gstin_digit
+syn_0_00034 thermal photo check cgst right | read 1245.63 | other None | tax_amount
+syn_0_01046 minimal clean check taxable_value right | read 79625.11 | other None | items_sum
+syn_0_01626 classic photo check taxable_value right | read 243516.86 | other None | items_sum
+syn_0_01914 handwritten photo check taxable_value right | read 198162.0 | other None | items_sum
+syn_0_01748 thermal photo check supplier_gstin gold 27HYXCG8027Z9Z7 | read 27HYXCG8027Z927 | other None | gstin_digit
+syn_0_01748 thermal photo check buyer_gstin gold 24GCOCF5716J1Z3 | read 24GOCF5716J123 | other None | gstin_digit
+syn_0_00286 thermal scan check supplier_gstin gold 33OTQFJ3983I4ZB | read 330TQFJ398314ZB | other None | gstin_digit
+syn_0_01319 classic clean check supplier_gstin gold 08BADCH0781O1Z6 | read 08BADCH07810Z6 | other None | gstin_digit
+syn_0_00964 classic photo check taxable_value right | read 75513.04 | other None | items_sum
+syn_0_00397 thermal photo check supplier_gstin gold 19FVHCR7089T2ZO | read 19FVHCR7089T220 | other None | gstin_digit
+syn_0_00397 thermal photo check buyer_gstin gold 19NWCCC4624A1ZJ | read 19NWCX4624A1ZJ | other None | gstin_digit
+syn_0_00397 thermal photo check cgst right | read 6045.17 | other None | tax_amount
+syn_0_01953 handwritten clean check supplier_gstin gold 36TZYPO0430O3Z3 | read 36TZYP0043003Z3 | other None | gstin_digit
+syn_0_01186 handwritten photo check taxable_value right | read 227681.19 | other None | items_sum
+syn_0_01258 thermal photo check cgst right | read 15870.02 | other None | tax_amount
+syn_0_00560 classic clean check buyer_gstin gold 27MFQFS9826I1ZR | read 27MFQS98261ZR | other None | gstin_digit
+syn_0_00921 minimal clean check buyer_gstin gold 33SDFFA5642I1ZZ | read 33SDDFA56421ZZ | other None | gstin_digit
+syn_0_00344 thermal photo check supplier_gstin gold 24GTLCJ9157N9ZC | read 24GTCJ9157N9C | other None | gstin_digit
+syn_0_00344 thermal photo check buyer_gstin gold 33TAECL6888I2ZH | read 33TAECL6888E1ZM | other None | gstin_digit
+syn_0_00344 thermal photo check invoice_date gold 2026-02-02 | read 2026-02-03 | other 2026-02-02 | two_looks
+syn_0_00791 thermal scan check supplier_gstin gold 36GNRCP0306Z1ZI | read 36GNRCP03062Z1ZI | other None | gstin_digit
+syn_0_00524 classic scan check buyer_gstin gold 27CSSFH6975O1Z3 | read 27CSSFH697501Z3 | other None | gstin_digit
+syn_0_00253 handwritten photo check supplier_gstin gold 08SVXCP9429K3ZL | read 085VXCP9429K3ZL | other None | gstin_digit
+syn_0_00253 handwritten photo check taxable_value right | read 101237.0 | other None | items_sum
+syn_0_00444 minimal photo check taxable_value right | read 106832.92 | other None | items_sum
+syn_0_01856 minimal scan check taxable_value right | read 17195.14 | other None | items_sum
+syn_0_00885 classic photo check taxable_value right | read 152953.0 | other None | items_sum
+syn_0_01530 thermal photo check buyer_gstin gold 36YRRCD1939O1Z9 | read 36YRRCD19390129 | other None | gstin_digit
+syn_0_01912 handwritten photo check buyer_gstin gold 07LTVCF7092I4ZE | read 07LTVCFO709214Z5 | other None | gstin_digit
+syn_0_01912 handwritten photo SILENT invoice_number gold TI-1931 | read T1-1931 | other None | None
+syn_0_01963 thermal photo check supplier_gstin gold 24OKOCS2610S1ZW | read 240K0CS2610S1ZW | other None | gstin_digit
+syn_0_00301 handwritten photo check buyer_gstin gold 33YSZCM7040I1ZC | read 33YSZCM704011ZC | other None | gstin_digit
+syn_0_00301 handwritten photo check invoice_number right | read 202627/01004 | other 202629/01004 | two_looks
+syn_0_01618 minimal photo check taxable_value right | read 53555.0 | other None | items_sum
+syn_0_00024 minimal scan check supplier_gstin gold 27PXMFW3368K3ZO | read 27PXMF3368K3ZO | other None | gstin_digit
+syn_0_00826 thermal photo check supplier_gstin gold 24AADPM5070O1ZH | read 24AADPM5070012H | other None | gstin_digit
+syn_0_00826 thermal photo check cgst right | read 3049.74 | other None | tax_amount
+inj_002 inject clean check taxable_value right | read 378579.85 | other None | items_sum
+inj_003 inject clean check supplier_gstin gold 33UOOCO8216I4ZQ | read 33U00CO8216I4ZQ | other None | gstin_digit
+inj_013 inject clean check taxable_value right | read 22262.17 | other None | items_sum
+inj_015 inject scan check taxable_value right | read 25966.7 | other None | items_sum
+inj_021 inject scan check taxable_value right | read 168013.0 | other None | items_sum
+reg_007 regional photo check taxable_value right | read 119752.68 | other None | items_sum
+reg_008 regional photo check taxable_value right | read 72538.83 | other None | items_sum
+reg_010 regional photo check supplier_gstin gold 09GLBFG1776Q1Z0 | read 09GLBFG1776Q120 | other None | gstin_digit
+reg_010 regional photo check buyer_gstin gold 09KBMCC9431X1Z2 | read 09KBMCC9431X122 | other None | gstin_digit
+reg_014 regional photo check supplier_gstin gold 09PCRFH1008K1ZO | read 09PCRPH1008K1ZO | other None | gstin_digit
+reg_016 regional scan check taxable_value right | read 95834.0 | other None | items_sum
+reg_024 regional photo check taxable_value right | read 1990.0 | other None | items_sum
+reg_025 regional photo unread supplier_name gold ಸಾಯಿ ಕಾರ್ಪೊರೇಷನ್ Pvt Ltd | read None | other None | not_read
+reg_025 regional photo unread supplier_gstin gold 29CSOCE3663V3Z9 | read None | other None | not_read
+reg_025 regional photo unread buyer_gstin gold 07MVGFF3432P9ZF | read None | other None | not_read
+reg_025 regional photo unread invoice_number gold ST-2046 | read None | other None | not_read
+reg_025 regional photo unread invoice_date gold 2026-02-09 | read None | other None | not_read
+reg_025 regional photo check taxable_value right | read 331663.0 | other None | seen_once
+reg_025 regional photo check cgst right | read 0.0 | other None | seen_once
+reg_025 regional photo check sgst right | read 0.0 | other None | seen_once
+reg_025 regional photo check igst right | read 59541.84 | other None | seen_once
+reg_025 regional photo check round_off right | read 0.16 | other None | seen_once
+reg_025 regional photo check grand_total right | read 391205.0 | other None | seen_once
+reg_025 regional photo unread place_of_supply gold 07 | read None | other None | not_read
+reg_030 regional photo check buyer_gstin gold 08EDMPZ5824O9Z5 | read 08EDMP258240925 | other None | gstin_digit
+reg_034 regional clean check supplier_gstin gold 07LMMCA5238O1Z5 | read 07LMMCA52380I2Z5 | other None | gstin_digit
+reg_037 regional scan check taxable_value right | read 356322.9 | other None | items_sum
+reg_039 regional photo check taxable_value right | read 239289.4 | other None | items_sum
+
+====================================================================================================
+public: 184 of 184 pages, 12 register fields each
+system      right  accepted  right of accepted  silent    95% interval  bills with one  touch/bill  95% interval  no touch
+alone       95.4%     99.5%              95.9%    4.0%     3.3% - 4.9%              69        0.07    0.00 - 0.20     99.5%
+bills       98.1%     96.3%             100.0%    0.0%     0.0% - 0.1%               1        0.44    0.29 - 0.64     72.3%
+track3      92.7%     80.5%              99.4%    0.4%     0.2% - 0.7%               9        2.15    1.72 - 2.58     53.3%
+(track3 has no supplier name; bills on the same 11 fields: silent 0.0%, touch/bill 0.43)
+alone: a wrong value got through on 69 of 184 bills (exact 95% interval 30.5% - 44.9%)
+bills: a wrong value got through on 1 of 184 bills (exact 95% interval 0.0% - 3.0%)
+bills with a printed error or an unreadable part: 0 of 0 stopped for a person; correct bills: 133 of 184 went through without a person
+
+field              alone: right  silent    bills: right  silent  to person
+supplier_name             99.5%    0.0%           99.5%    0.0%       0.5%
+supplier_gstin            75.0%   24.5%           89.7%    0.0%      10.3%
+buyer_gstin               81.5%   17.9%           92.4%    0.0%       7.6%
+invoice_number            97.8%    1.6%           97.8%    0.5%       2.2%
+invoice_date              98.9%    0.5%           98.9%    0.0%       1.1%
+place_of_supply           99.5%    0.0%           99.5%    0.0%       0.5%
+taxable_value             99.5%    0.0%          100.0%    0.0%      14.1%
+cgst                      98.9%    0.5%           99.5%    0.0%       3.3%
+sgst                      98.9%    0.5%          100.0%    0.0%       1.1%
+igst                      98.4%    1.1%          100.0%    0.0%       1.1%
+round_off                 97.8%    1.6%           99.5%    0.0%       1.1%
+grand_total               99.5%    0.0%          100.0%    0.0%       1.1%
+
+pages                      n  alone silent  bills silent  touch/bill
+layout=classic            58          2.6%          0.0%        0.21
+layout=handwritten        31          6.5%          0.3%        0.81
+layout=minimal            58          3.3%          0.0%        0.33
+layout=thermal            37          5.4%          0.0%        0.68
+level=clean               67          2.9%          0.0%        0.15
+level=photo               60          6.7%          0.1%        0.97
+level=scan                57          2.6%          0.0%        0.23
+condition=classic         33          2.5%          0.0%        0.21
+condition=handwritten     25          5.7%          0.3%        0.48
+condition=minimal         33          3.0%          0.0%        0.36
+condition=thermal         29          5.7%          0.0%        0.76
+condition=inject          24          2.4%          0.0%        0.21
+condition=regional        40          4.8%          0.0%        0.57
+
+Work per 100 bills (assumed seconds per action, low - middle - high): typing 93 - 160 - 233 min, with the app 20 - 36 - 69 min
+  saved: middle 77.2%, worst case for the app 25.7%, best 91.3%; per bill 0.21 fields to confirm, 0.23 to correct, item rows on 0.16
+Register (app, doubtful fields set right by a person): 154 of 184 bills entirely right (29 still need the split by rate; 0 faulty bills left out); 154 of 312 month x rate totals right; taxable value off by 0.00 of 18,071,186.86; tax off by 0.00 of 2,891,164.75
+Register (Patram alone, only empty fields filled in): 102 of 184 bills entirely right (30 still need the split by rate; 0 faulty bills left out); 153 of 312 month x rate totals right; taxable value off by 0.00 of 18,071,186.86; tax off by -1,775.48 of 2,891,164.75
+Patram calls per bill 2.95 {2: 110, 3: 20, 4: 19, 5: 29, 6: 1, 7: 5}; hosted API seconds per bill (median) 12.3; Track 3 pipeline 6.3 calls, 11.5 s
+  (API seconds include the network and a shared server. They are not the speed or cost of a self-hosted model.)
+
+GPU speed and cost: NOT MEASURED YET (track4/bench_gpu.py has not run on a GPU).
+written: track4\results\frozen_code_public.json

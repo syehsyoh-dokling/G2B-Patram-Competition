@@ -1,0 +1,10 @@
+case_id,what,picture of the truck,must end,number plate,transport,transport must be,amount
+dev3_01,valid,day,paid,GJ01HB2417,in order,paid,26550.00
+dev3_02,valid,tilt,paid,TN40CD9145,in order,paid,26550.00
+dev3_03,valid,night,paid,KL05GH8144,sender paid,not paid,26550.00
+dev3_04,valid,moved,paid,UP49AB2513,asks for more,not paid,2993.11
+dev3_05,valid,day,paid,WB19AD1118,no agreed price,not paid,1090.69
+dev3_06,valid,tilt,paid,UP05DJ9157,weight covered,paid,1288.28
+dev3_07,valid,far,paid,RJ36HA9288,same receipt,not paid,26550.00
+dev3_08,another truck,day,stopped at Gate,TS45BD5923,held at the gate,not paid,35935.00
+dev3_09,same papers again,day,stopped at Books,GJ01HB2417,same papers again,not paid,26550.00

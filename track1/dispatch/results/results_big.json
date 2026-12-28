@@ -1,0 +1,192 @@
+{
+ "summary": {
+  "two_looks": {
+   "right": 456,
+   "cases": 504,
+   "let_go": 0,
+   "problem_cases": 312,
+   "clean_stopped": 42,
+   "clean_cases": 192
+  },
+  "third_look": {
+   "right": 492,
+   "cases": 504,
+   "let_go": 0,
+   "problem_cases": 312,
+   "clean_stopped": 9,
+   "clean_cases": 192
+  }
+ },
+ "asked_alone": 672,
+ "wrong": [
+  {
+   "case_id": "big_004",
+   "what": "spaces",
+   "scans": [
+    "clean",
+    "blur",
+    "clean"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: buyer gstin on the invoice"
+   ]
+  },
+  {
+   "case_id": "big_011",
+   "what": "same_day",
+   "scans": [
+    "clean",
+    "photo",
+    "photocopy"
+   ],
+   "expected": "GO",
+   "got": "HOLD",
+   "why": [
+    "Same e-way bill number on the lorry receipt"
+   ]
+  },
+  {
+   "case_id": "big_029",
+   "what": "bill_no_short",
+   "scans": [
+    "clean",
+    "clean",
+    "clean"
+   ],
+   "expected": "HOLD",
+   "got": "PERSON",
+   "why": [
+    "All 12 digits of the e-way bill number were read on the e-way bill"
+   ]
+  },
+  {
+   "case_id": "big_087",
+   "what": "last_valid_day",
+   "scans": [
+    "clean",
+    "clean",
+    "clean"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: bill number on the lorry receipt"
+   ]
+  },
+  {
+   "case_id": "big_108",
+   "what": "value",
+   "scans": [
+    "clean",
+    "clean",
+    "clean"
+   ],
+   "expected": "HOLD",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: grand total on the invoice"
+   ]
+  },
+  {
+   "case_id": "big_137",
+   "what": "same_day",
+   "scans": [
+    "clean",
+    "photo",
+    "photocopy"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: buyer gstin on the invoice"
+   ]
+  },
+  {
+   "case_id": "big_391",
+   "what": "long_haul",
+   "scans": [
+    "clean",
+    "skew",
+    "clean"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: buyer gstin on the invoice"
+   ]
+  },
+  {
+   "case_id": "big_422",
+   "what": "clean papers",
+   "scans": [
+    "clean",
+    "clean",
+    "clean"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: seller gstin on the e-way bill"
+   ]
+  },
+  {
+   "case_id": "big_424",
+   "what": "spaces",
+   "scans": [
+    "clean",
+    "blur",
+    "clean"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "All 15 characters of the buyer GSTIN were read on the e-way bill",
+    "Two looks agree: buyer gstin on the e-way bill"
+   ]
+  },
+  {
+   "case_id": "big_429",
+   "what": "harmless_stamp",
+   "scans": [
+    "clean",
+    "clean",
+    "clean"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: bill number on the e-way bill"
+   ]
+  },
+  {
+   "case_id": "big_444",
+   "what": "value",
+   "scans": [
+    "clean",
+    "clean",
+    "clean"
+   ],
+   "expected": "HOLD",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: grand total on the invoice"
+   ]
+  },
+  {
+   "case_id": "big_467",
+   "what": "exact_200",
+   "scans": [
+    "photocopy",
+    "clean",
+    "skew"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: seller gstin on the e-way bill"
+   ]
+  }
+ ]
+}

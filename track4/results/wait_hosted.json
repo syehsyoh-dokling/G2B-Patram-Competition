@@ -1,0 +1,149 @@
+{
+ "when": "2026-12-26T05:14",
+ "median": {
+  "one by one": {
+   "wait": 6.23,
+   "sum": 6.0,
+   "questions": 4.0,
+   "longest": 10.56
+  },
+  "together": {
+   "wait": 4.75,
+   "sum": 7.31,
+   "questions": 4.0,
+   "longest": 8.52
+  }
+ },
+ "pages": [
+  {
+   "page": "demo/bills/bill_01.jpg",
+   "together": {
+    "wait": 8.11,
+    "sum": 11.17,
+    "questions": 6
+   },
+   "one by one": {
+    "wait": 6.94,
+    "sum": 6.6,
+    "questions": 6
+   }
+  },
+  {
+   "page": "demo/bills/bill_02.png",
+   "one by one": {
+    "wait": 3.22,
+    "sum": 3.15,
+    "questions": 3
+   },
+   "together": {
+    "wait": 1.44,
+    "sum": 3.53,
+    "questions": 3
+   }
+  },
+  {
+   "page": "demo/bills/bill_03.jpg",
+   "together": {
+    "wait": 5.48,
+    "sum": 7.36,
+    "questions": 6
+   },
+   "one by one": {
+    "wait": 7.3,
+    "sum": 6.83,
+    "questions": 6
+   }
+  },
+  {
+   "page": "demo/bills/bill_04.png",
+   "one by one": {
+    "wait": 5.8,
+    "sum": 5.7,
+    "questions": 3
+   },
+   "together": {
+    "wait": 2.32,
+    "sum": 5.79,
+    "questions": 3
+   }
+  },
+  {
+   "page": "demo/bills/bill_05.jpg",
+   "together": {
+    "wait": 2.21,
+    "sum": 4.79,
+    "questions": 3
+   },
+   "one by one": {
+    "wait": 4.98,
+    "sum": 4.76,
+    "questions": 3
+   }
+  },
+  {
+   "page": "demo/bills/bill_06.jpg",
+   "one by one": {
+    "wait": 6.26,
+    "sum": 6.03,
+    "questions": 3
+   },
+   "together": {
+    "wait": 5.69,
+    "sum": 12.48,
+    "questions": 3
+   }
+  },
+  {
+   "page": "hindi/pages/hi_001.jpg",
+   "together": {
+    "wait": 4.01,
+    "sum": 7.26,
+    "questions": 4
+   },
+   "one by one": {
+    "wait": 6.2,
+    "sum": 5.96,
+    "questions": 4
+   }
+  },
+  {
+   "page": "hindi/pages/hi_002.jpg",
+   "one by one": {
+    "wait": 6.18,
+    "sum": 5.82,
+    "questions": 4
+   },
+   "together": {
+    "wait": 3.78,
+    "sum": 5.78,
+    "questions": 4
+   }
+  },
+  {
+   "page": "hindi/pages/hi_005.jpg",
+   "together": {
+    "wait": 8.52,
+    "sum": 10.73,
+    "questions": 5
+   },
+   "one by one": {
+    "wait": 10.56,
+    "sum": 10.09,
+    "questions": 5
+   }
+  },
+  {
+   "page": "hindi/pages/hi_006.jpg",
+   "one by one": {
+    "wait": 9.37,
+    "sum": 8.74,
+    "questions": 4
+   },
+   "together": {
+    "wait": 7.06,
+    "sum": 10.15,
+    "questions": 4
+   }
+  }
+ ]
+}

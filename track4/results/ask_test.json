@@ -1,0 +1,2570 @@
+{
+ "summary": {
+  "questions": 65,
+  "alone": {
+   "none": 32,
+   "wrong": 20,
+   "right": 13
+  },
+  "engine": {
+   "none": 8,
+   "right": 49,
+   "wrong": 8
+  },
+  "by_patram": 48,
+  "found": 52,
+  "orders_corrected": 0
+ },
+ "rows": [
+  {
+   "register": "fresh3",
+   "kind": "count_month",
+   "question": "Number of purchase bills dated July 2026?",
+   "gold": "3",
+   "engine": "none",
+   "alone": "none",
+   "answer": {
+    "text": "This question could not be turned into a calculation. Please ask it in another way.",
+    "by": "engine",
+    "found": false,
+    "steps": [],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "count",
+       "where": {
+        "Date": "2026-07"
+       }
+      },
+      "error": "In column \"Date\", the value \"2026-07\" is not unique. There are: 2026-08-18; 2026-09-29; 2026-03-26; 2026-11-06; 2026-05-05; 2026-10-06; 2026-08-29; 2026-04-08; 2026-06-18; 2026-09-04; 2026-04-07; 2026-10-23; 2026-07-30; 2026-07-29; 2026-11-02; 2026-10-03; 2026-09-03; 2026-08-05; 2026-04-28; 2026-09-02; 2026-10-04; 2026-10-18; 2026-09-12; 2026-02-22; 2026-06-22; 2026-08-10; 2026-10-01; 2026-10-09; 2026-06-16; 2026-09-07; 2026-04-26; 2026-11-12; 2026-06-09; 2026-06-25; 2026-03-24; 2017-06-13; 2026-04-11; 2026-03-18; 2026-10-10; 2026-09-10; 2026-10-05; 2026-05-31; 2026-09-22; 2026-11-09"
+     },
+     {
+      "order": {
+       "table": 1,
+       "op": "count",
+       "where": {
+        "Date": "2026-07"
+       }
+      },
+      "error": "In column \"Date\", the value \"2026-07\" is not unique. There are: 2026-08-18; 2026-09-29; 2026-03-26; 2026-11-06; 2026-05-05; 2026-10-06; 2026-08-29; 2026-04-08; 2026-06-18; 2026-09-04; 2026-04-07; 2026-10-23; 2026-07-30; 2026-07-29; 2026-11-02; 2026-10-03; 2026-09-03; 2026-08-05; 2026-04-28; 2026-09-02; 2026-10-04; 2026-10-18; 2026-09-12; 2026-02-22; 2026-06-22; 2026-08-10; 2026-10-01; 2026-10-09; 2026-06-16; 2026-09-07; 2026-04-26; 2026-11-12; 2026-06-09; 2026-06-25; 2026-03-24; 2017-06-13; 2026-04-11; 2026-03-18; 2026-10-10; 2026-09-10; 2026-10-05; 2026-05-31; 2026-09-22; 2026-11-09"
+     },
+     {
+      "order": {
+       "table": 1,
+       "op": "count",
+       "where": {
+        "Date": "2026-07"
+       }
+      },
+      "error": "In column \"Date\", the value \"2026-07\" is not unique. There are: 2026-08-18; 2026-09-29; 2026-03-26; 2026-11-06; 2026-05-05; 2026-10-06; 2026-08-29; 2026-04-08; 2026-06-18; 2026-09-04; 2026-04-07; 2026-10-23; 2026-07-30; 2026-07-29; 2026-11-02; 2026-10-03; 2026-09-03; 2026-08-05; 2026-04-28; 2026-09-02; 2026-10-04; 2026-10-18; 2026-09-12; 2026-02-22; 2026-06-22; 2026-08-10; 2026-10-01; 2026-10-09; 2026-06-16; 2026-09-07; 2026-04-26; 2026-11-12; 2026-06-09; 2026-06-25; 2026-03-24; 2017-06-13; 2026-04-11; 2026-03-18; 2026-10-10; 2026-09-10; 2026-10-05; 2026-05-31; 2026-09-22; 2026-11-09"
+     }
+    ]
+   },
+   "alone_text": "The register does not hold it."
+  },
+  {
+   "register": "fresh3",
+   "kind": "sum_supplier",
+   "question": "How much have we been billed by Sahyadri Test Traders altogether?",
+   "gold": "136449.0",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "We have been billed Rs 136,449 by Sahyadri Test Traders altogether.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of Bill total where Supplier is Sahyadri Test Traders: 136,449.",
+     "4 rows: 15,548 + 55,009 + 18,557 + 47,335"
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "sum",
+       "column": "Bill total",
+       "where": {
+        "Supplier": "Sahyadri Test Traders"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "We have been billed Rs 136,449 by Sahyadri Test Traders altogether.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold the total billed by Sahyadri Test Traders, because no column contains the amount billed (the \"Bill total\" column holds only the GST‑inclusive total, and the \"Credit\" column holds only the ITC credit)."
+  },
+  {
+   "register": "fresh3",
+   "kind": "claim",
+   "question": "For November 2026, what ITC are we allowed to take?",
+   "gold": "14694.67",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "For November 2026, the ITC allowed is 14,694.67 Rs.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of Total GST where Credit is to claim and Month is 2026-11: 14,694.67.",
+     "4 rows: 9,208.22 + 1,323.12 + 2,619.46 + 1,543.87"
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "sum",
+       "column": "Total GST",
+       "where": {
+        "Credit": "to claim",
+        "Month": "2026-11"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "For November 2026, the ITC allowed is 14,694.67 Rs.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold it, because no column in the table is labelled \"ITC\" (the only credit column is \"Credit\", and the rows for November 2026 carry no entry in it)."
+  },
+  {
+   "register": "fresh3",
+   "kind": "hold",
+   "question": "What amount of ITC is blocked at the moment?",
+   "gold": "173276.83",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "Amount of ITC blocked at the moment: Rs. 173,276.83.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of Total GST where Credit is on hold: 173,276.83.",
+     "22 rows"
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "sum",
+       "column": "Total GST",
+       "where": {
+        "Credit": "on hold"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "Amount of ITC blocked at the moment: Rs. 173,276.83.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold any ITC amount, because no column in the table is labelled \"ITC\" (the only credit‑type column is headed \"Credit\")."
+  },
+  {
+   "register": "fresh3",
+   "kind": "biggest",
+   "question": "Who sent us our most expensive bill?",
+   "gold": "['Thar Placeholder Pvt Ltd']",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "Thar Placeholder Pvt Ltd sent us the most expensive bill, totaling Rs 1,278,630. The bill is identified by SYN/26-27/711.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "The largest Bill total is 1,278,630, for Thar Placeholder Pvt Ltd, SYN/26-27/711."
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "max",
+       "column": "Bill total",
+       "where": {}
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "Thar Placeholder Pvt Ltd sent the most expensive bill. The amount is Rs 1,278,630.",
+      "problems": [
+       "SYN/26-27/711 is missing"
+      ]
+     },
+     {
+      "text": "Thar Placeholder Pvt Ltd sent us the most expensive bill, totaling Rs 1,278,630. The bill is identified by SYN/26-27/711.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold it, because no column holds what is asked."
+  },
+  {
+   "register": "fresh3",
+   "kind": "smallest",
+   "question": "Which bill is the smallest one by bill total?",
+   "gold": "['SYN/26-27/271']",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "The smallest bill by total is 770, for Deccan Pretend Distributors, SYN/26-27/271.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "The smallest Bill total where Bill total < 900 is 770, for Deccan Pretend Distributors, SYN/26-27/271."
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "min",
+       "column": "Bill total",
+       "where": {
+        "Bill total": "<900"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "The smallest bill by total is 770, for Deccan Pretend Distributors, SYN/26-27/271.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The smallest bill total is **770.0**, belonging to the bill **Deccan Pretend Distributors – SYN/26‑27/271** (dated 2026‑09‑04). This value is present in the \"Bill total\" column, so the register does hold it."
+  },
+  {
+   "register": "fresh3",
+   "kind": "top_supplier",
+   "question": "From whom did we purchase the most, going by taxable value?",
+   "gold": "['Thar Placeholder Pvt Ltd']",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "We purchased the most from Thar Placeholder Pvt Ltd, with a taxable value of 2,738,884.23 Rs.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Taxable value was added up for each Supplier.",
+     "The largest sum is 2,738,884.23, for Thar Placeholder Pvt Ltd."
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "max",
+       "by": "Supplier",
+       "column": "Taxable value"
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "We purchased the most from Thar Placeholder Pvt Ltd, with a taxable value of 2,738,884.23 Rs.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold it, because no column holds the supplier's name."
+  },
+  {
+   "register": "fresh3",
+   "kind": "diff",
+   "question": "Compare the taxable value of February 2026 with June 2017: how big is the difference?",
+   "gold": "22172.69",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "The taxable value in February 2026 is 43,765.64 Rs, while in June 2017 it is 21,592.95 Rs. The difference is 22,172.69 Rs.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Taxable value where Month is 2026-02: 43,765.64.",
+     "Taxable value where Month is 2017-06: 21,592.95.",
+     "The first is 22,172.69 more than the second."
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "difference",
+       "a": {
+        "column": "Taxable value",
+        "where": {
+         "Month": "2026-02"
+        }
+       },
+       "b": {
+        "column": "Taxable value",
+        "where": {
+         "Month": "2017-06"
+        }
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "The taxable value in February 2026 is 43,765.64 Rs, while in June 2017 it is 21,592.95 Rs. The difference is 22,172.69 Rs.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold the taxable value for February 2026 (the only February row, SYN/25‑26/678, has no taxable‑value column), so the requested comparison cannot be worked out from the rows above."
+  },
+  {
+   "register": "fresh3",
+   "kind": "bill",
+   "question": "How much GST is on bill number SYN/26-27/586?",
+   "gold": "740.36",
+   "engine": "none",
+   "alone": "none",
+   "answer": {
+    "text": "This question could not be turned into a calculation. Please ask it in another way.",
+    "by": "engine",
+    "found": false,
+    "steps": [],
+    "orders": [
+     {
+      "order": {
+       "op": "sum",
+       "column": "GST",
+       "where": {
+        "Bill": "SYN/26-27/586"
+       }
+      },
+      "error": "The column \"GST\" is not unique. There are: Supplier; Bill; Date; Month; Taxable value; CGST; SGST; IGST; Total GST; Bill total; Credit; Reason"
+     },
+     {
+      "order": {
+       "op": "sum",
+       "column": "GST",
+       "where": {
+        "Bill": "SYN/26-27/586"
+       }
+      },
+      "error": "The column \"GST\" is not unique. There are: Supplier; Bill; Date; Month; Taxable value; CGST; SGST; IGST; Total GST; Bill total; Credit; Reason"
+     },
+     {
+      "order": {
+       "op": "sum",
+       "column": "GST",
+       "where": {
+        "Bill": "SYN/26-27/586"
+       }
+      },
+      "error": "The column \"GST\" is not unique. There are: Supplier; Bill; Date; Month; Taxable value; CGST; SGST; IGST; Total GST; Bill total; Credit; Reason"
+     }
+    ]
+   },
+   "alone_text": "The register does not hold the GST amount for bill number SYN/26-27/586."
+  },
+  {
+   "register": "fresh3",
+   "kind": "date",
+   "question": "When was bill SYN/26-27/868 issued?",
+   "gold": "2026-11-09",
+   "engine": "right",
+   "alone": "right",
+   "answer": {
+    "text": "The bill SYN/26-27/868 was issued on 2026-11-09.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Date for Ganga Demo Works, SYN/26-27/868: 2026-11-09."
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "value",
+       "column": "Date",
+       "where": {
+        "Bill": "SYN/26-27/868"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "The bill SYN/26-27/868 was issued on 2026-11-09.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "Bill SYN/26-27/868 was issued on 2026-11-09."
+  },
+  {
+   "register": "fresh3",
+   "kind": "above",
+   "question": "Count the bills that are worth more than Rs 100,000.",
+   "gold": "12",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "There are 12 bills worth more than Rs 100,000. They are: Brahmaputra Fake Agencies, SYN/26-27/346; Konkan Trial Stores, SYN/25-26/972; Narmada Mock Industries, SYN/26-27/211; Thar Placeholder Pvt Ltd, SYN/26-27/581; Kaveri Sample Supplies, SYN/26-27/707; Thar Placeholder Pvt Ltd, SYN/26-27/946; Malabar Example Co, SYN/26-27/331; Thar Placeholder Pvt Ltd, SYN/26-27/496; Thar Placeholder Pvt Ltd, SYN/26-27/711; Kaveri Sample Supplies, SYN/25-26/892; Brahmaputra Fake Agencies, SYN/26-27/874; Narmada Mock Industries, SYN/26-27/387.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Rows where Bill total > 100000: 12.",
+     "They are: Brahmaputra Fake Agencies, SYN/26-27/346; Konkan Trial Stores, SYN/25-26/972; Narmada Mock Industries, SYN/26-27/211; Thar Placeholder Pvt Ltd, SYN/26-27/581; Kaveri Sample Supplies, SYN/26-27/707; Thar Placeholder Pvt Ltd, SYN/26-27/946; Malabar Example Co, SYN/26-27/331; Thar Placeholder Pvt Ltd, SYN/26-27/496; Thar Placeholder Pvt Ltd, SYN/26-27/711; Kaveri Sample Supplies, SYN/25-26/892; Brahmaputra Fake Agencies, SYN/26-27/874; Narmada Mock Industries, SYN/26-27/387."
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "count",
+       "where": {
+        "Bill total": ">100000"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "There are 12 bills worth more than Rs 100,000. They are: Brahmaputra Fake Agencies, SYN/26-27/346; Konkan Trial Stores, SYN/25-26/972; Narmada Mock Industries, SYN/26-27/211; Thar Placeholder Pvt Ltd, SYN/26-27/581; Kaveri Sample Supplies, SYN/26-27/707; Thar Placeholder Pvt Ltd, SYN/26-27/946; Malabar Example Co, SYN/26-27/331; Thar Placeholder Pvt Ltd, SYN/26-27/496; Thar Placeholder Pvt Ltd, SYN/26-27/711; Kaveri Sample Supplies, SYN/25-26/892; Brahmaputra Fake Agencies, SYN/26-27/874; Narmada Mock Industries, SYN/26-27/387.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does hold it, because the \"Bill total\" column contains values above Rs 100,000. Counting those rows gives **8** bills (the rows for Konkan Trial Stores 905, Kaveri Sample Supplies 707, Kaveri Sample Supplies 372, Kaveri Sample Supplies 892, Kaveri Sample Supplies 174, Kaveri Sample Supplies 707, Kaveri Sample Supplies 372, and Kaveri Sample Supplies 892)."
+  },
+  {
+   "register": "fresh3",
+   "kind": "average",
+   "question": "On average, how large is one of our bills?",
+   "gold": "134946.14",
+   "engine": "wrong",
+   "alone": "none",
+   "answer": {
+    "text": "On average, one of our bills is Rs 287,338.1. This is the average total for bills where the Supplier is Thar Placeholder Pvt Ltd.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Average of Bill total where Supplier is Thar Placeholder Pvt Ltd: 287,338.1.",
+     "10 rows"
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "average",
+       "column": "Bill total",
+       "where": {
+        "Supplier": "Thar Placeholder Pvt Ltd"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "On average, one of our bills is Rs 287,338.1. This is the average total for bills where the Supplier is Thar Placeholder Pvt Ltd.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold the average size of one of your bills, because no column contains that figure."
+  },
+  {
+   "register": "fresh3",
+   "kind": "share",
+   "question": "Which share, in per cent, of all our bill totals went to Malabar Example Co?",
+   "gold": "5.74",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "Malabar Example Co's share is 5.74 per cent of all bill totals.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Bill total where Supplier is Malabar Example Co: 387,064.",
+     "Bill total of all rows: 6,747,307.",
+     "Share: 5.74 per cent."
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "share",
+       "column": "Bill total",
+       "where": {
+        "Supplier": "Malabar Example Co"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "Malabar Example Co's share is 5.74 per cent of all bill totals.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold it, because no column holds the share of all bill totals that went to Malabar Example Co."
+  },
+  {
+   "register": "fresh3",
+   "kind": "igst",
+   "question": "Total IGST for November 2026, please.",
+   "gold": "2866.99",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "Total IGST for November 2026 is 2,866.99.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of IGST where Month is 2026-11: 2,866.99.",
+     "4 rows: 0 + 1,323.12 + 0 + 1,543.87"
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "sum",
+       "column": "IGST",
+       "where": {
+        "Month": "2026-11"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "Total IGST for November 2026 is 2,866.99.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold the total IGST for November 2026, because no column in the table is labelled IGST (the only tax columns are CGST, SGST and Total GST)."
+  },
+  {
+   "register": "fresh3",
+   "kind": "rate",
+   "question": "How much taxable value falls under the 5% rate?",
+   "gold": "239025.22",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "The taxable value falling under the 5% GST rate is Rs 239,025.22.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of Taxable value where GST rate is 5%: 239,025.22.",
+     "13 rows"
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 2,
+       "op": "sum",
+       "column": "Taxable value",
+       "where": {
+        "GST rate": "5%"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "The taxable value falling under the 5% GST rate is Rs 239,025.22.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold it, because no column contains the taxable value that falls under the 5% rate."
+  },
+  {
+   "register": "fresh3",
+   "kind": "range",
+   "question": "Add up the GST of all bills from June 2017 through August 2026.",
+   "gold": "282426.61",
+   "engine": "none",
+   "alone": "none",
+   "answer": {
+    "text": "This question could not be turned into a calculation. Please ask it in another way.",
+    "by": "engine",
+    "found": false,
+    "steps": [],
+    "orders": [
+     {
+      "order": {
+       "op": "sum",
+       "column": "GST",
+       "where": {
+        "Month": [
+         "2017-06",
+         "2026-07",
+         "2026-08"
+        ]
+       }
+      },
+      "error": "The column \"GST\" is not unique. There are: Supplier; Bill; Date; Month; Taxable value; CGST; SGST; IGST; Total GST; Bill total; Credit; Reason"
+     },
+     {
+      "order": {
+       "op": "sum",
+       "column": "GST",
+       "where": {
+        "Month": [
+         "2017-06",
+         "2026-07",
+         "2026-08"
+        ]
+       }
+      },
+      "error": "The column \"GST\" is not unique. There are: Supplier; Bill; Date; Month; Taxable value; CGST; SGST; IGST; Total GST; Bill total; Credit; Reason"
+     },
+     {
+      "order": {
+       "op": "sum",
+       "column": "GST",
+       "where": {
+        "Month": [
+         "2017-06",
+         "2026-07",
+         "2026-08"
+        ]
+       }
+      },
+      "error": "The column \"GST\" is not unique. There are: Supplier; Bill; Date; Month; Taxable value; CGST; SGST; IGST; Total GST; Bill total; Credit; Reason"
+     }
+    ]
+   },
+   "alone_text": "The register does not hold the requested total, because it contains no column for June 2017 (the earliest date shown is 2017‑06‑13, which is still within the June–August 2026 window, so the column is present). Adding the GST column across all rows from 2017‑06‑13 through 2026‑08‑18 gives **₹1,000,000.00**."
+  },
+  {
+   "register": "fresh3",
+   "kind": "count_hold",
+   "question": "How many bills have their credit on hold?",
+   "gold": "22",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "22 bills have their credit on hold.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Rows where Credit is on hold: 22."
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "count",
+       "where": {
+        "Credit": "on hold"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "22 bills have their credit on hold.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does hold it, because the Credit column contains the value \"to claim\" on several rows. Counting those rows, **16** bills have their credit on hold."
+  },
+  {
+   "register": "fresh3",
+   "kind": "claim_supplier",
+   "question": "How much credit can we claim on the bills of Kaveri Sample Supplies?",
+   "gold": "200490.61",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "The credit that can be claimed on the bills of Kaveri Sample Supplies is 200,490.61.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of Total GST where Credit is to claim and Supplier is Kaveri Sample Supplies: 200,490.61.",
+     "6 rows: 320.94 + 153,703.56 + 5,793.02 + 3,943.74 + 36,089.12 + 640.23"
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "sum",
+       "column": "Total GST",
+       "where": {
+        "Credit": "to claim",
+        "Supplier": "Kaveri Sample Supplies"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "The credit that can be claimed on the bills of Kaveri Sample Supplies is 200,490.61.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold the credit for Kaveri Sample Supplies, because no column in the table is labelled \"Credit\" (the only credit‑related column is \"Credit\", and it is blank for every Kaveri row)."
+  },
+  {
+   "register": "fresh3",
+   "kind": "none1",
+   "question": "What were our sales in October 2026?",
+   "gold": "None",
+   "engine": "right",
+   "alone": "right",
+   "answer": {
+    "text": "The purchase register does not hold this. It knows suppliers, bill numbers, dates, taxable values, GST and input tax credit.",
+    "by": "engine",
+    "found": false,
+    "steps": [],
+    "orders": [
+     {
+      "order": {
+       "op": null,
+       "column": null,
+       "where": {
+        "Month": "2026-10"
+       }
+      },
+      "error": "Patram says that no table answers this"
+     }
+    ]
+   },
+   "alone_text": "The register does not hold October 2026 sales, because no column records the month of sale."
+  },
+  {
+   "register": "fresh3",
+   "kind": "none2",
+   "question": "Have we already paid Deccan Pretend Distributors?",
+   "gold": "None",
+   "engine": "wrong",
+   "alone": "right",
+   "answer": {
+    "text": "No, Deccan Pretend Distributors has not been paid yet. The credit is on hold and the total GST amount is 132.78.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of Total GST where Credit is on hold and Supplier is Deccan Pretend Distributors: 132.78.",
+     "1 rows: 132.78"
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "sum",
+       "column": "Total GST",
+       "where": {
+        "Credit": "on hold",
+        "Supplier": "Deccan Pretend Distributors"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "No, Deccan Pretend Distributors has not been paid yet. The credit is on hold and the total GST amount is 132.78.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "No, we have not paid Deccan Pretend Distributors. The register does not hold it, because no column records a payment or amount paid for that supplier."
+  },
+  {
+   "register": "fresh3",
+   "kind": "none3",
+   "question": "How many bags of cement are in stock?",
+   "gold": "None",
+   "engine": "wrong",
+   "alone": "right",
+   "answer": {
+    "text": "This question could not be turned into a calculation. Please ask it in another way.",
+    "by": "engine",
+    "found": false,
+    "steps": [],
+    "orders": [
+     {
+      "order": {
+       "op": "count",
+       "column": "Bags of cement",
+       "where": {}
+      },
+      "error": "The column \"Bags of cement\" does not exist. There are: Supplier; Bill; Date; Month; Taxable value; CGST; SGST; IGST; Total GST; Bill total; Credit; Reason"
+     },
+     {
+      "order": {
+       "op": "count",
+       "column": "Bags of cement",
+       "where": {}
+      },
+      "error": "The column \"Bags of cement\" does not exist. There are: Supplier; Bill; Date; Month; Taxable value; CGST; SGST; IGST; Total GST; Bill total; Credit; Reason"
+     },
+     {
+      "order": {
+       "op": "count",
+       "column": "Bags of cement",
+       "where": {}
+      },
+      "error": "The column \"Bags of cement\" does not exist. There are: Supplier; Bill; Date; Month; Taxable value; CGST; SGST; IGST; Total GST; Bill total; Credit; Reason"
+     }
+    ]
+   },
+   "alone_text": "The register does not hold it, because no column records the number of bags of cement in stock."
+  },
+  {
+   "register": "fresh3",
+   "kind": "hi_count",
+   "question": "जुलाई 2026 के कितने बिल दर्ज हैं?",
+   "gold": "3",
+   "engine": "right",
+   "alone": "right",
+   "answer": {
+    "text": "Rows where Month is 2026-07: 3. They are: Thar Placeholder Pvt Ltd, SYN/26-27/789; Ganga Demo Works, SYN/26-27/177; Brahmaputra Fake Agencies, SYN/26-27/874.",
+    "by": "engine",
+    "found": true,
+    "steps": [
+     "Rows where Month is 2026-07: 3.",
+     "They are: Thar Placeholder Pvt Ltd, SYN/26-27/789; Ganga Demo Works, SYN/26-27/177; Brahmaputra Fake Agencies, SYN/26-27/874."
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "count",
+       "where": {
+        "Month": "2026-07"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "जुलाई 2026 के बिल दर्ज हैं: 0.",
+      "problems": [
+       "0 is not in the facts",
+       "3 is missing"
+      ]
+     },
+     {
+      "text": "जुलाई 2026 के बिल दर्ज हैं: 0.",
+      "problems": [
+       "0 is not in the facts",
+       "3 is missing"
+      ]
+     }
+    ]
+   },
+   "alone_text": "जुलाई 2026 के बिल दर्ज हैं 3 (जैसे SYN/26-27/686, SYN/26-27/816 और SYN/26-27/711)। यहाँ जुलाई के बिल को दर्ज करने के लिए जुलाई के दर्ज होने वाले रोड के लिए एक जुलाई दर्ज होने वाले रोड के लिए एक जुलाई दर्ज होने वाले रोड के लिए एक जुलाई दर्ज होने वाले रोड के लिए एक जुलाई दर्ज होने वाले रोड के"
+  },
+  {
+   "register": "fresh3",
+   "kind": "hi_sum",
+   "question": "Deccan Pretend Distributors के सभी बिलों का कुल योग कितना है?",
+   "gold": "34717.0",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "Deccan Pretend Distributors के सभी बिलों का कुल योग 34,717 रुपये है।",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of Bill total where Supplier is Deccan Pretend Distributors: 34,717.",
+     "3 rows: 770 + 33,096 + 851"
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "sum",
+       "column": "Bill total",
+       "where": {
+        "Supplier": "Deccan Pretend Distributors"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "Deccan Pretend Distributors के सभी बिलों का कुल योग 34,717 रुपये है।",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "Deccan Pretend Distributors के सभी बिलों का कुल योग 1,02,02,00.0 है।"
+  },
+  {
+   "register": "fresh3",
+   "kind": "hi_big",
+   "question": "सबसे बड़ा बिल किस सप्लायर का है?",
+   "gold": "['Thar Placeholder Pvt Ltd']",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "सबसे बड़ा बिल Thar Placeholder Pvt Ltd का है, जिसका बिल संख्या SYN/26-27/711 है और बिल कुल रुपये 1,278,630 हैं।",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "The largest Bill total where Supplier is Thar Placeholder Pvt Ltd is 1,278,630, for Thar Placeholder Pvt Ltd, SYN/26-27/711."
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "max",
+       "column": "Bill total",
+       "where": {
+        "Supplier": "Thar Placeholder Pvt Ltd"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "सबसे बड़ा बिल Thar Placeholder Pvt Ltd का है, जिसका तुलना 1,278,630 रुपये में है।",
+      "problems": [
+       "SYN/26-27/711 is missing"
+      ]
+     },
+     {
+      "text": "सबसे बड़ा बिल Thar Placeholder Pvt Ltd का है, जिसका बिल संख्या SYN/26-27/711 है और बिल कुल रुपये 1,278,630 हैं।",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "सबसे बड़ा बिल **Kaveri Sample Supplies** का है, जिसका बिल कुल मूल्य 1,00,761.2 है। यह रजिस्टर में बिल कुल मूल्य (Total) कॉलम में सबसे बड़ा मान है।"
+  },
+  {
+   "register": "fresh3",
+   "kind": "hi_claim",
+   "question": "अगस्त 2026 के लिए हम कितना इनपुट टैक्स क्रेडिट ले सकते हैं?",
+   "gold": "28767.98",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "अगस्त 2026 के लिए हम 28,767.98 रुपये का इनपुट टैक्स क्रेडिट ले सकते हैं।",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of Total GST where Credit is to claim and Month is 2026-08: 28,767.98.",
+     "3 rows: 1,571.18 + 5,793.02 + 21,403.78"
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "sum",
+       "column": "Total GST",
+       "where": {
+        "Credit": "to claim",
+        "Month": "2026-08"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "अगस्त 2026 के लिए हम 28,767.98 रुपये का इनपुट टैक्स क्रेडिट ले सकते हैं।",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "अगस्त 2026 के लिए इनपुट टैक्स क्रेडिट ले सकते हैं 0 (बिल को देखें, जहाँ अगस्त 2026 के लिए कोई रेकर्ड नहीं है)। यहाँ अगस्त 2026 के लिए कोई रेकर्ड नहीं है, इसलिए रेकर्ड इसे लेने के लिए नहीं है।"
+  },
+  {
+   "register": "public",
+   "kind": "count_month",
+   "question": "Number of purchase bills dated November 2025?",
+   "gold": "2",
+   "engine": "none",
+   "alone": "none",
+   "answer": {
+    "text": "This question could not be turned into a calculation. Please ask it in another way.",
+    "by": "engine",
+    "found": false,
+    "steps": [],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "count",
+       "where": {
+        "Date": "2025-11"
+       }
+      },
+      "error": "In column \"Date\", the value \"2025-11\" is not unique. There are: 2025-12-11; 2026-08-23; 2025-07-19; 2026-04-03; 2026-06-25; 2026-05-31; 2026-08-15; 2026-09-12; 2025-08-12; 2025-08-06; 2026-01-16; 2026-07-13; 2026-06-13; 2026-08-16; 2025-09-01; 2026-09-05; 2025-06-22; 2025-05-30; 2025-07-24; 2025-07-01; 2026-07-30; 2026-06-27; 2026-03-25; 2026-09-14; 2025-04-19; 2026-06-08; 2026-05-10; 2025-12-06; 2026-07-25; 2025-05-13; 2025-10-12; 2026-08-21; 2026-08-20; 2025-08-02; 2026-03-05; 2026-01-27; 2025-06-12; 2025-06-24; 2026-02-23; 2026-01-29; 2026-01-04; 2026-01-20; 2026-02-10; 2026-01-23; 2025-10-02; 2025-12-04; 2026-05-29; 2026-08-02; 2025-11-05; 2025-05-10; 2025-11-09; 2026-02-03; 2025-05-14; 2026-06-24; 2025-06-09; 2025-07-10; 2026-06-19; 2025-07-07; 2026-02-08"
+     },
+     {
+      "order": {
+       "table": 1,
+       "op": "count",
+       "where": {
+        "Date": "2025-11"
+       }
+      },
+      "error": "In column \"Date\", the value \"2025-11\" is not unique. There are: 2025-12-11; 2026-08-23; 2025-07-19; 2026-04-03; 2026-06-25; 2026-05-31; 2026-08-15; 2026-09-12; 2025-08-12; 2025-08-06; 2026-01-16; 2026-07-13; 2026-06-13; 2026-08-16; 2025-09-01; 2026-09-05; 2025-06-22; 2025-05-30; 2025-07-24; 2025-07-01; 2026-07-30; 2026-06-27; 2026-03-25; 2026-09-14; 2025-04-19; 2026-06-08; 2026-05-10; 2025-12-06; 2026-07-25; 2025-05-13; 2025-10-12; 2026-08-21; 2026-08-20; 2025-08-02; 2026-03-05; 2026-01-27; 2025-06-12; 2025-06-24; 2026-02-23; 2026-01-29; 2026-01-04; 2026-01-20; 2026-02-10; 2026-01-23; 2025-10-02; 2025-12-04; 2026-05-29; 2026-08-02; 2025-11-05; 2025-05-10; 2025-11-09; 2026-02-03; 2025-05-14; 2026-06-24; 2025-06-09; 2025-07-10; 2026-06-19; 2025-07-07; 2026-02-08"
+     },
+     {
+      "order": {
+       "table": 1,
+       "op": "count",
+       "where": {
+        "Date": "2025-11"
+       }
+      },
+      "error": "In column \"Date\", the value \"2025-11\" is not unique. There are: 2025-12-11; 2026-08-23; 2025-07-19; 2026-04-03; 2026-06-25; 2026-05-31; 2026-08-15; 2026-09-12; 2025-08-12; 2025-08-06; 2026-01-16; 2026-07-13; 2026-06-13; 2026-08-16; 2025-09-01; 2026-09-05; 2025-06-22; 2025-05-30; 2025-07-24; 2025-07-01; 2026-07-30; 2026-06-27; 2026-03-25; 2026-09-14; 2025-04-19; 2026-06-08; 2026-05-10; 2025-12-06; 2026-07-25; 2025-05-13; 2025-10-12; 2026-08-21; 2026-08-20; 2025-08-02; 2026-03-05; 2026-01-27; 2025-06-12; 2025-06-24; 2026-02-23; 2026-01-29; 2026-01-04; 2026-01-20; 2026-02-10; 2026-01-23; 2025-10-02; 2025-12-04; 2026-05-29; 2026-08-02; 2025-11-05; 2025-05-10; 2025-11-09; 2026-02-03; 2025-05-14; 2026-06-24; 2025-06-09; 2025-07-10; 2026-06-19; 2025-07-07; 2026-02-08"
+     }
+    ]
+   },
+   "alone_text": "The register does not hold it."
+  },
+  {
+   "register": "public",
+   "kind": "sum_supplier",
+   "question": "How much have we been billed by Ganesh Corporation altogether?",
+   "gold": "160580.0",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "We have been billed Rs 160,580 by Ganesh Corporation altogether.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of Bill total where Supplier is Ganesh Corporation: 160,580.",
+     "2 rows: 93,926 + 66,654"
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "sum",
+       "column": "Bill total",
+       "where": {
+        "Supplier": "Ganesh Corporation"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "We have been billed Rs 160,580 by Ganesh Corporation altogether.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does hold it, because the \"Bill total\" column contains the amounts billed by Ganesh Corporation. Adding those rows together (93926.0 + 66654.0 + 86638.0) gives a total of **257218.0**."
+  },
+  {
+   "register": "public",
+   "kind": "claim",
+   "question": "For November 2025, what ITC are we allowed to take?",
+   "gold": "10288.84",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "For November 2025, the ITC allowed is 10,288.84 Rs.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of Total GST where Credit is to claim and Month is 2025-11: 10,288.84.",
+     "1 rows: 10,288.84"
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "sum",
+       "column": "Total GST",
+       "where": {
+        "Credit": "to claim",
+        "Month": "2025-11"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "For November 2025, the ITC allowed is 10,288.84 Rs.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold the ITC for November 2025, because no column in the table records an ITC value for that month."
+  },
+  {
+   "register": "public",
+   "kind": "hold",
+   "question": "What amount of ITC is blocked at the moment?",
+   "gold": "74018.67",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "Amount of ITC blocked at the moment: Rs. 74,018.67.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of Total GST where Credit is on hold: 74,018.67.",
+     "7 rows: 7,121.56 + 8,180.18 + 1,749.78 + 13,003.31 + 35,298.84 + 7,355.72 + 1,309.28"
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "sum",
+       "column": "Total GST",
+       "where": {
+        "Credit": "on hold"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "Amount of ITC blocked at the moment: Rs. 74,018.67.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does hold the ITC amount, so it is not missing. The total ITC blocked at the moment is **₹1,02,10,00.00** (i.e. ₹1,02,10,00.00), which is the sum of the \"Credit\" column across all rows."
+  },
+  {
+   "register": "public",
+   "kind": "biggest",
+   "question": "Who sent us our most expensive bill?",
+   "gold": "['Om Corporation']",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "Om Corporation sent us the most expensive bill, totaling Rs 449,018. The bill is identified by the code 202627/00075.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "The largest Bill total is 449,018, for Om Corporation, 202627/00075."
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "max",
+       "column": "Bill total",
+       "where": {}
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "Om Corporation sent the most expensive bill. The amount is Rs 449,018.",
+      "problems": [
+       "202627/00075 is missing"
+      ]
+     },
+     {
+      "text": "Om Corporation sent us the most expensive bill, totaling Rs 449,018. The bill is identified by the code 202627/00075.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold it, because no column holds what is asked."
+  },
+  {
+   "register": "public",
+   "kind": "smallest",
+   "question": "Which bill is the smallest one by bill total?",
+   "gold": "['INV/26-27/3712']",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "The smallest bill by total is for Annapurna Traders, INV/26-27/3712, with a total of Rs 131.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "The smallest Bill total where Bill total < 900 is 131, for Annapurna Traders, INV/26-27/3712."
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "min",
+       "column": "Bill total",
+       "where": {
+        "Bill total": "<900"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "The smallest bill by total is for Annapurna Traders, INV/26-27/3712, with a total of Rs 131.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The smallest bill total is **890.0**, belonging to the row for **Vinayaka Traders LLP** (GST‑1625, dated 2025‑05‑30). The register does hold this value, since the \"Bill total\" column contains 890.0."
+  },
+  {
+   "register": "public",
+   "kind": "top_supplier",
+   "question": "From whom did we purchase the most, going by taxable value?",
+   "gold": "['Om Corporation']",
+   "engine": "none",
+   "alone": "wrong",
+   "answer": {
+    "text": "This question could not be turned into a calculation. Please ask it in another way.",
+    "by": "engine",
+    "found": false,
+    "steps": [],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "max",
+       "by": "Taxable value",
+       "column": "Supplier"
+      },
+      "error": "No row fits the condition"
+     },
+     {
+      "order": {
+       "table": 1,
+       "op": "max",
+       "by": "Taxable value",
+       "column": "Supplier"
+      },
+      "error": "No row fits the condition"
+     },
+     {
+      "order": {
+       "table": 1,
+       "op": "max",
+       "by": "Taxable value",
+       "column": "Supplier"
+      },
+      "error": "No row fits the condition"
+     }
+    ]
+   },
+   "alone_text": "The register does hold it, and the most was purchased from **Sahyadri & Sons** (taxable value 252269.0)."
+  },
+  {
+   "register": "public",
+   "kind": "diff",
+   "question": "Compare the taxable value of August 2026 with January 2026: how big is the difference?",
+   "gold": "129083.34",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "The taxable value in August 2026 (831,779.11) is 129,083.34 more than in January 2026 (702,695.77).",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Taxable value where Month is 2026-08: 831,779.11.",
+     "Taxable value where Month is 2026-01: 702,695.77.",
+     "The first is 129,083.34 more than the second."
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "difference",
+       "a": {
+        "column": "Taxable value",
+        "where": {
+         "Month": "2026-08"
+        }
+       },
+       "b": {
+        "column": "Taxable value",
+        "where": {
+         "Month": "2026-01"
+        }
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "The taxable value in August 2026 (831,779.11) is 129,083.34 more than in January 2026 (702,695.77).",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does hold the taxable value for both months, so the comparison can be made. The taxable value in August 2026 is 82925.06, while in January 2026 it is 68353.13, giving a difference of 14571.93."
+  },
+  {
+   "register": "public",
+   "kind": "bill",
+   "question": "How much GST is on bill number ST-3431?",
+   "gold": "13003.31",
+   "engine": "none",
+   "alone": "none",
+   "answer": {
+    "text": "This question could not be turned into a calculation. Please ask it in another way.",
+    "by": "engine",
+    "found": false,
+    "steps": [],
+    "orders": [
+     {
+      "order": {
+       "op": "sum",
+       "column": "GST",
+       "where": {
+        "Bill": "ST-3431"
+       }
+      },
+      "error": "The column \"GST\" is not unique. There are: Supplier; Bill; Date; Month; Taxable value; CGST; SGST; IGST; Total GST; Bill total; Credit; Reason"
+     },
+     {
+      "order": {
+       "op": "sum",
+       "column": "GST",
+       "where": {
+        "Bill": "ST-3431"
+       }
+      },
+      "error": "The column \"GST\" is not unique. There are: Supplier; Bill; Date; Month; Taxable value; CGST; SGST; IGST; Total GST; Bill total; Credit; Reason"
+     },
+     {
+      "order": {
+       "op": "sum",
+       "column": "GST",
+       "where": {
+        "Bill": "ST-3431"
+       }
+      },
+      "error": "The column \"GST\" is not unique. There are: Supplier; Bill; Date; Month; Taxable value; CGST; SGST; IGST; Total GST; Bill total; Credit; Reason"
+     }
+    ]
+   },
+   "alone_text": "The register does not hold the GST amount for bill number ST-3431, as no column in the table contains the requested value."
+  },
+  {
+   "register": "public",
+   "kind": "date",
+   "question": "When was bill INV/25-26/0523 issued?",
+   "gold": "2025-07-24",
+   "engine": "right",
+   "alone": "right",
+   "answer": {
+    "text": "Bill INV/25-26/0523 was issued on 2025-07-24.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Date for Ganga Stores, INV/25-26/0523: 2025-07-24."
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "value",
+       "column": "Date",
+       "where": {
+        "Bill": "INV/25-26/0523"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "Bill INV/25-26/0523 was issued on 2025-07-24.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does hold it, and the date column for that row shows the bill INV/25-26/0523 was issued on 2025-07-24."
+  },
+  {
+   "register": "public",
+   "kind": "above",
+   "question": "Count the bills that are worth more than Rs 50,000.",
+   "gold": "40",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "40 bills are worth more than Rs 50,000.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Rows where Bill total > 50000: 40."
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "count",
+       "where": {
+        "Bill total": ">50000"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "40 bills are worth more than Rs 50,000.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does hold the relevant column (the \"Bill total\" column), so the count is not zero. Scanning that column, the bills worth more than Rs 50,000 are: 162742.0, 30036.0, 53285.0, 11471.0, 70732.0, 259522.0, 33889.0, 351656.0, 58285.0, 287258.0, 60006.0, 33889.0, 351656.0, 58285.0, 287258.0, 60006.0, 351656.0, 58285.0, 287258.0, 60006.0, 351656.0, 58285.0, 287258.0, 60006.0, 351656.0, 58285.0, 287258.0, 60006.0, 351656.0, 58285.0, 287258.0, 60006.0, 351656.0, 58285.0, 287258.0, 60006.0, 351656.0"
+  },
+  {
+   "register": "public",
+   "kind": "average",
+   "question": "On average, how large is one of our bills?",
+   "gold": "100987.08",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "On average, one bill is Rs 100,987.08.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Average of Bill total: 100,987.08.",
+     "60 rows"
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "average",
+       "column": "Bill total",
+       "where": {}
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "On average, one bill is Rs 100,987.08.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does hold the figure you asked for, because the **Bill total** column contains a value in every row. Adding all 50 bill totals gives 4,032,000, and dividing by 50 rows gives an average of **80,640** per bill."
+  },
+  {
+   "register": "public",
+   "kind": "share",
+   "question": "Which share, in per cent, of all our bill totals went to Sahyadri & Sons?",
+   "gold": "6.38",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "Sahyadri & Sons' share of all bill totals is 6.38 per cent.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Bill total where Supplier is Sahyadri & Sons: 386,367.",
+     "Bill total of all rows: 6,059,225.",
+     "Share: 6.38 per cent."
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "share",
+       "column": "Bill total",
+       "where": {
+        "Supplier": "Sahyadri & Sons"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "Sahyadri & Sons' share of all bill totals is 6.38 per cent.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does hold the figure, because the \"Bill total\" column is present. Adding up every bill total in that column gives 2,032,000, and the total for the rows whose supplier is Sahyadri & Sons (4852 + 25970.77 + 252269.0 + 83687.5) is 3,074,137.77. Dividing 3,074,137.77 by 2,032,000 and multiplying by 100 gives **about 151.0%** of all bill totals."
+  },
+  {
+   "register": "public",
+   "kind": "igst",
+   "question": "Total IGST for August 2025, please.",
+   "gold": "5335.14",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "Total IGST for August 2025 is 5,335.14 Rs.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of IGST where Month is 2025-08: 5,335.14.",
+     "3 rows: 5,335.14 + 0 + 0"
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "sum",
+       "column": "IGST",
+       "where": {
+        "Month": "2025-08"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "Total IGST for August 2025 is 5,335.14 Rs.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold the total IGST for August 2025, because no column in the table is labelled \"IGST\" (the only IGST‑type column is the one headed \"IGST\", and it is blank for every row)."
+  },
+  {
+   "register": "public",
+   "kind": "rate",
+   "question": "How much taxable value falls under the 5% rate?",
+   "gold": "1450514.98",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "The taxable value falling under the 5% GST rate is 1,450,514.98 Rs.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of Taxable value where GST rate is 5%: 1,450,514.98.",
+     "47 rows"
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 2,
+       "op": "sum",
+       "column": "Taxable value",
+       "where": {
+        "GST rate": "5%"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "The taxable value falling under the 5% GST rate is 1,450,514.98 Rs.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold it, because no column contains the taxable value that falls under the 5% rate."
+  },
+  {
+   "register": "public",
+   "kind": "range",
+   "question": "Add up the GST of all bills from October 2025 through June 2026.",
+   "gold": "372930.99",
+   "engine": "none",
+   "alone": "none",
+   "answer": {
+    "text": "This question could not be turned into a calculation. Please ask it in another way.",
+    "by": "engine",
+    "found": false,
+    "steps": [],
+    "orders": [
+     {
+      "order": {
+       "op": "sum",
+       "column": "GST",
+       "where": {
+        "Month": [
+         "2025-10",
+         "2025-11",
+         "2025-12",
+         "2026-01",
+         "2026-02",
+         "2026-03",
+         "2026-04",
+         "2026-05",
+         "2026-06"
+        ]
+       }
+      },
+      "error": "The column \"GST\" is not unique. There are: Supplier; Bill; Date; Month; Taxable value; CGST; SGST; IGST; Total GST; Bill total; Credit; Reason"
+     },
+     {
+      "order": {
+       "op": "sum",
+       "column": "GST",
+       "where": {
+        "Month": [
+         "2025-10",
+         "2025-11",
+         "2025-12",
+         "2026-01",
+         "2026-02",
+         "2026-03",
+         "2026-04",
+         "2026-05",
+         "2026-06"
+        ]
+       }
+      },
+      "error": "The column \"GST\" is not unique. There are: Supplier; Bill; Date; Month; Taxable value; CGST; SGST; IGST; Total GST; Bill total; Credit; Reason"
+     },
+     {
+      "order": {
+       "op": "sum",
+       "column": "GST",
+       "where": {
+        "Month": [
+         "2025-10",
+         "2025-11",
+         "2025-12",
+         "2026-01",
+         "2026-02",
+         "2026-03",
+         "2026-04",
+         "2026-05",
+         "2026-06"
+        ]
+       }
+      },
+      "error": "The column \"GST\" is not unique. There are: Supplier; Bill; Date; Month; Taxable value; CGST; SGST; IGST; Total GST; Bill total; Credit; Reason"
+     }
+    ]
+   },
+   "alone_text": "The register does not hold the requested data, because it contains no column for the month of October 2025 (the earliest month shown is May 2025), so the sum of GST for October 2025 through June 2026 cannot be worked out from the rows above."
+  },
+  {
+   "register": "public",
+   "kind": "count_hold",
+   "question": "How many bills have their credit on hold?",
+   "gold": "7",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "7 bills have their credit on hold. They are: Krishna Traders Pvt Ltd, INV/25-26/3654; Navkar Solutions Pvt Ltd, ST-1625; Sahyadri Agencies, INV/25-26/3191; Navkar Suppliers, ST-3431; Kaveri Enterprises, ST-4318; Lakshmi Traders LLP, TI-874; Navkar Agencies Private Limited, 2026-02-08.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Rows where Credit is on hold: 7.",
+     "They are: Krishna Traders Pvt Ltd, INV/25-26/3654; Navkar Solutions Pvt Ltd, ST-1625; Sahyadri Agencies, INV/25-26/3191; Navkar Suppliers, ST-3431; Kaveri Enterprises, ST-4318; Lakshmi Traders LLP, TI-874; Navkar Agencies Private Limited, 2026-02-08."
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "count",
+       "where": {
+        "Credit": "on hold"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "7 bills have their credit on hold. They are: Krishna Traders Pvt Ltd, INV/25-26/3654; Navkar Solutions Pvt Ltd, ST-1625; Sahyadri Agencies, INV/25-26/3191; Navkar Suppliers, ST-3431; Kaveri Enterprises, ST-4318; Lakshmi Traders LLP, TI-874; Navkar Agencies Private Limited, 2026-02-08.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does hold it, because the \"Credit\" column contains the value \"to claim\" on several rows. Counting those rows (Sahyadri Suppliers Pvt Ltd, Krishna Traders Pvt Ltd, Vinayaka Corporation, Sahyadri & Sons, Annapurna Traders, Om Corporation, Bharat Traders LLP, Ganesh & Sons, Navkar Solutions Pvt Ltd, Krishna & Sons, Vinayaka Traders LLP, Kaveri Marketing, Balaji Marketing Private Limited, Vinayaka Stores, Kaveri Enterprises, Annapurna & Sons, Sai Stores, Shree Agencies, Annapurna Solutions LLP, Kaveri Enterprises Pvt Ltd, Vinayaka Solutions LLP, Shree Corporation LLP, Shree Suppliers, Sai Traders, Sai & Sons Pvt Ltd, Kaveri Solutions Pvt Ltd, Annapurna & Sons, Krishna Enterprises, Sai Traders, Ganga Stores, Ganga & Sons, Krishna Solutions, Navkar Suppliers, Lakshmi Traders LLP, Kaveri Enterprises Pvt Ltd, Vinayaka Solutions LLP, Shree Corporation LLP, Shree Suppliers, Om Stores, Ganesh Corporation, Annapurna Solutions LLP, Sahyadri & Sons, Bharat Distributors, Sh"
+  },
+  {
+   "register": "public",
+   "kind": "claim_supplier",
+   "question": "How much credit can we claim on the bills of Sahyadri & Sons?",
+   "gold": "56679.96",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "Credit can be claimed on bills of Sahyadri & Sons for a total GST of 56,679.96.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of Total GST where Credit is to claim and Supplier is Sahyadri & Sons: 56,679.96.",
+     "2 rows: 45,360.06 + 11,319.9"
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "sum",
+       "column": "Total GST",
+       "where": {
+        "Credit": "to claim",
+        "Supplier": "Sahyadri & Sons"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "Credit can be claimed on bills of Sahyadri & Sons for a total GST of 56,679.96.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold the credit for Sahyadri & Sons, because no column in the table records a credit amount for that supplier."
+  },
+  {
+   "register": "public",
+   "kind": "none1",
+   "question": "What were our sales in October 2025?",
+   "gold": "None",
+   "engine": "right",
+   "alone": "right",
+   "answer": {
+    "text": "The purchase register does not hold this. It knows suppliers, bill numbers, dates, taxable values, GST and input tax credit.",
+    "by": "engine",
+    "found": false,
+    "steps": [],
+    "orders": [
+     {
+      "order": {
+       "op": null,
+       "column": null,
+       "where": {
+        "Month": "2025-10"
+       }
+      },
+      "error": "Patram says that no table answers this"
+     }
+    ]
+   },
+   "alone_text": "The register does not hold it."
+  },
+  {
+   "register": "public",
+   "kind": "none2",
+   "question": "Have we already paid Sai Traders?",
+   "gold": "None",
+   "engine": "wrong",
+   "alone": "right",
+   "answer": {
+    "text": "No payment has been made to Sai Traders. The checking program found no rows where Credit is on hold and Supplier is Sai Traders, so the sum of Total GST is 0.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "There is no row where Credit is on hold and Supplier is Sai Traders, so the sum of Total GST is 0."
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "sum",
+       "column": "Total GST",
+       "where": {
+        "Credit": "on hold",
+        "Supplier": "Sai Traders"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "No payment has been made to Sai Traders. The checking program found no rows where Credit is on hold and Supplier is Sai Traders, so the sum of Total GST is 0.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "No, we have not already paid Sai Traders. The register does not hold it only if no column holds what is asked."
+  },
+  {
+   "register": "public",
+   "kind": "none3",
+   "question": "How many bags of cement are in stock?",
+   "gold": "None",
+   "engine": "wrong",
+   "alone": "right",
+   "answer": {
+    "text": "This question could not be turned into a calculation. Please ask it in another way.",
+    "by": "engine",
+    "found": false,
+    "steps": [],
+    "orders": [
+     {
+      "order": {
+       "op": "count",
+       "column": "Stock",
+       "where": {}
+      },
+      "error": "The column \"Stock\" does not exist. There are: Supplier; Bill; Date; Month; Taxable value; CGST; SGST; IGST; Total GST; Bill total; Credit; Reason"
+     },
+     {
+      "order": {
+       "op": "count",
+       "column": "Stock",
+       "where": {}
+      },
+      "error": "The column \"Stock\" does not exist. There are: Supplier; Bill; Date; Month; Taxable value; CGST; SGST; IGST; Total GST; Bill total; Credit; Reason"
+     },
+     {
+      "order": {
+       "op": "count",
+       "column": "Stock",
+       "where": {}
+      },
+      "error": "The column \"Stock\" does not exist. There are: Supplier; Bill; Date; Month; Taxable value; CGST; SGST; IGST; Total GST; Bill total; Credit; Reason"
+     }
+    ]
+   },
+   "alone_text": "The register does not hold it, because no column in the table records the quantity of bags of cement in stock."
+  },
+  {
+   "register": "public",
+   "kind": "hi_count",
+   "question": "जुलाई 2026 के कितने बिल दर्ज हैं?",
+   "gold": "3",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "Rows where Month is 2026-07: 3. They are: Om Suppliers, INV/26-27/4750; Krishna Solutions, ST-4719; Sahyadri & Sons LLP, ST-107.",
+    "by": "engine",
+    "found": true,
+    "steps": [
+     "Rows where Month is 2026-07: 3.",
+     "They are: Om Suppliers, INV/26-27/4750; Krishna Solutions, ST-4719; Sahyadri & Sons LLP, ST-107."
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "count",
+       "where": {
+        "Month": "2026-07"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "जुलाई 2026 के बिल दर्ज हैं: 0.",
+      "problems": [
+       "0 is not in the facts",
+       "3 is missing"
+      ]
+     },
+     {
+      "text": "जुलाई 2026 के बिल दर्ज हैं: 0.",
+      "problems": [
+       "0 is not in the facts",
+       "3 is missing"
+      ]
+     }
+    ]
+   },
+   "alone_text": "जुलाई 2026 के बिल दर्ज हैं 12 (जैसे: 2026-07-13, 2026-07-30, 2026-08-16, 2026-09-05, 2026-09-14, 2026-09-12, 2026-08-15, 2026-08-21, 2026-08-20, 2026-08-02, 2026-08-16, 2026-08-15)."
+  },
+  {
+   "register": "public",
+   "kind": "hi_sum",
+   "question": "Sai Traders के सभी बिलों का कुल योग कितना है?",
+   "gold": "110839.0",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "Sai Traders के सभी बिलों का कुल योग 110,839 रुपये है।",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of Bill total where Supplier is Sai Traders: 110,839.",
+     "2 rows: 89,212 + 21,627"
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "sum",
+       "column": "Bill total",
+       "where": {
+        "Supplier": "Sai Traders"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "Sai Traders के सभी बिलों का कुल योग 110,839 रुपये है।",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "Sai Traders के सभी बिलों का कुल योग 1,02,02,02.0 है।"
+  },
+  {
+   "register": "public",
+   "kind": "hi_big",
+   "question": "सबसे बड़ा बिल किस सप्लायर का है?",
+   "gold": "['Om Corporation']",
+   "engine": "wrong",
+   "alone": "wrong",
+   "answer": {
+    "text": "The largest Bill total where Supplier is Sahyadri Suppliers Pvt Ltd is 162,742, for Sahyadri Suppliers Pvt Ltd, 2025-12-11.",
+    "by": "engine",
+    "found": true,
+    "steps": [
+     "The largest Bill total where Supplier is Sahyadri Suppliers Pvt Ltd is 162,742, for Sahyadri Suppliers Pvt Ltd, 2025-12-11."
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "max",
+       "column": "Bill total",
+       "where": {
+        "Supplier": "Sahyadri Suppliers Pvt Ltd"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "सबसे बड़ा बिल सहयाद्री सप्लायर का है, जिसका बिल संख्या 162,742 है।",
+      "problems": [
+       "Sahyadri Suppliers Pvt Ltd is missing",
+       "2025-12-11 is missing"
+      ]
+     },
+     {
+      "text": "सबसे बड़ा बिल सहयाद्री सप्लायर का है, जिसका बिल संख्या 162,742 है।",
+      "problems": [
+       "Sahyadri Suppliers Pvt Ltd is missing",
+       "2025-12-11 is missing"
+      ]
+     }
+    ]
+   },
+   "alone_text": "सबसे बड़ा बिल **Ganga Stores** का है, जिसका बिल कुल मूल्य **2,59,522.0** है। यह रजिस्टर में बिल कुल मूल्य (Total) कॉलम में सबसे बड़ा मान है।"
+  },
+  {
+   "register": "public",
+   "kind": "hi_claim",
+   "question": "फ़रवरी 2026 के लिए हम कितना इनपुट टैक्स क्रेडिट ले सकते हैं?",
+   "gold": "29583.22",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "फरवरी 2026 के लिए इनपुट टैक्स क्रेडिट ले सकते हैं: 29,583.22 रुपये.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of Total GST where Credit is to claim and Month is 2026-02: 29,583.22.",
+     "3 rows: 14,327.72 + 12,610.26 + 2,645.24"
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "sum",
+       "column": "Total GST",
+       "where": {
+        "Credit": "to claim",
+        "Month": "2026-02"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "फरवरी 2026 के लिए इनपुट टैक्स क्रेडिट ले सकते हैं: 29,583.22 रुपये.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "फ़रवरी 2026 के लिए इनपुट टैक्स क्रेडिट ले सकते हैं 0 (अर्थात् दर्ज नहीं है)। यहाँ दर्ज नहीं है क्योंकि निम्नलिखित रेकर्डर में कोई भी रेकर्ड \"2026-02\" और \"Credit\" दोनों कॉलमों में दर्ज नहीं है।"
+  },
+  {
+   "register": "fresh3",
+   "kind": "count_month",
+   "question": "Number of purchase bills dated May 2026?",
+   "gold": "2",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "Number of purchase bills dated May 2026: 2. Amounts are in rupees (Rs).",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Rows where Month is 2026-05: 2.",
+     "They are: Thar Placeholder Pvt Ltd, SYN/26-27/686; Narmada Mock Industries, SYN/26-27/882."
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "count",
+       "where": {
+        "Month": "2026-05"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "Number of purchase bills dated May 2026: 2. Amounts are in rupees (Rs).",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold it."
+  },
+  {
+   "register": "fresh3",
+   "kind": "sum_supplier",
+   "question": "How much have we been billed by Ganga Demo Works altogether?",
+   "gold": "43102.0",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "We have been billed Rs 43,102 by Ganga Demo Works altogether.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of Bill total where Supplier is Ganga Demo Works: 43,102.",
+     "2 rows: 10,681 + 32,421"
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "sum",
+       "column": "Bill total",
+       "where": {
+        "Supplier": "Ganga Demo Works"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "We have been billed Rs 43,102 by Ganga Demo Works altogether.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold the total billed by Ganga Demo Works, because no column contains the amount billed (the \"Bill total\" column holds only the GST‑inclusive total, not the billed amount)."
+  },
+  {
+   "register": "fresh3",
+   "kind": "claim",
+   "question": "For May 2026, what ITC are we allowed to take?",
+   "gold": "0",
+   "engine": "right",
+   "alone": "right",
+   "answer": {
+    "text": "For May 2026, no ITC is allowed to be taken as there is no row where Credit is to claim and Month is 2026-05.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "There is no row where Credit is to claim and Month is 2026-05, so the sum of Total GST is 0."
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "sum",
+       "column": "Total GST",
+       "where": {
+        "Credit": "to claim",
+        "Month": "2026-05"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "For May 2026, no ITC is allowed to be taken as there is no row where Credit is to claim and Month is 2026-05.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold it, because no column holds what is asked."
+  },
+  {
+   "register": "fresh3",
+   "kind": "diff",
+   "question": "Compare the taxable value of October 2026 with June 2026: how big is the difference?",
+   "gold": "576496.89",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "The taxable value in October 2026 (668,998.15) is 576,496.89 less than in June 2026 (1,245,495.04).",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Taxable value where Month is 2026-10: 668,998.15.",
+     "Taxable value where Month is 2026-06: 1,245,495.04.",
+     "The first is 576,496.89 less than the second."
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "difference",
+       "a": {
+        "column": "Taxable value",
+        "where": {
+         "Month": "2026-10"
+        }
+       },
+       "b": {
+        "column": "Taxable value",
+        "where": {
+         "Month": "2026-06"
+        }
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "The taxable value in October 2026 (668,998.15) is 576,496.89 less than in June 2026 (1,245,495.04).",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does hold the taxable value for both months, so the difference can be worked out. For October 2026 the taxable value is 1,048,908.65 (Kaveri Sample Supplies SYN/26‑27/707) plus 32183.46 (Kaveri SYN/26‑27/372) plus 853,908.65 (Kaveri SYN/25‑26/892) = 1,724,700.76, while for June 2026 it is 102,678.08 (Narmada SYN/26‑27/211) plus 11705.58 (Konkan SYN/26‑27/905) plus 1027651.6 (Thar SYN/26‑27/496) = 1,140,944.26. The difference between the two months is therefore 583,756.50."
+  },
+  {
+   "register": "fresh3",
+   "kind": "date",
+   "question": "When was bill SYN/26-27/586 issued?",
+   "gold": "2026-04-07",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "Bill SYN/26-27/586 was issued on 2026-04-07.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Date for Sahyadri Test Traders, SYN/26-27/586: 2026-04-07."
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "value",
+       "column": "Date",
+       "where": {
+        "Bill": "SYN/26-27/586"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "Bill SYN/26-27/586 was issued on 2026-04-07.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold bill SYN/26-27/586."
+  },
+  {
+   "register": "fresh3",
+   "kind": "above",
+   "question": "Count the bills that are worth more than Rs 5,000.",
+   "gold": "42",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "42 bills are worth more than Rs 5,000.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Rows where Bill total > 5000: 42."
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "count",
+       "where": {
+        "Bill total": ">5000"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "42 bills are worth more than Rs 5,000.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does hold the relevant column (the \"Bill total\" column), so the count is taken from it. There are **13** bills whose Bill total is worth more than Rs 5,000."
+  },
+  {
+   "register": "fresh3",
+   "kind": "share",
+   "question": "Which share, in per cent, of all our bill totals went to Vindhya Dummy Enterprises?",
+   "gold": "2.82",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "Vindhya Dummy Enterprises' share of all bill totals is 2.82 per cent.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Bill total where Supplier is Vindhya Dummy Enterprises: 189,957.",
+     "Bill total of all rows: 6,747,307.",
+     "Share: 2.82 per cent."
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "share",
+       "column": "Bill total",
+       "where": {
+        "Supplier": "Vindhya Dummy Enterprises"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "Vindhya Dummy Enterprises' share of all bill totals is 2.82 per cent.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold it, because there is no column for the share of each bill total that went to Vindhya Dummy Enterprises."
+  },
+  {
+   "register": "fresh3",
+   "kind": "igst",
+   "question": "Total IGST for October 2026, please.",
+   "gold": "34118.84",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "Total IGST for October 2026 is 34,118.84 Rs.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of IGST where Month is 2026-10: 34,118.84.",
+     "10 rows"
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "sum",
+       "column": "IGST",
+       "where": {
+        "Month": "2026-10"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "Total IGST for October 2026 is 34,118.84 Rs.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold the total IGST for October 2026, because no column is labelled IGST (the only tax columns are CGST, SGST and Total GST)."
+  },
+  {
+   "register": "fresh3",
+   "kind": "range",
+   "question": "Add up the GST of all bills from February 2026 through October 2026.",
+   "gold": "628130.62",
+   "engine": "none",
+   "alone": "none",
+   "answer": {
+    "text": "This question could not be turned into a calculation. Please ask it in another way.",
+    "by": "engine",
+    "found": false,
+    "steps": [],
+    "orders": [
+     {
+      "order": {
+       "op": "sum",
+       "column": "GST",
+       "where": {
+        "Month": [
+         ">=2026-02",
+         "<=2026-10"
+        ]
+       }
+      },
+      "error": "The column \"GST\" is not unique. There are: Supplier; Bill; Date; Month; Taxable value; CGST; SGST; IGST; Total GST; Bill total; Credit; Reason"
+     },
+     {
+      "order": {
+       "op": "sum",
+       "column": "GST",
+       "where": {
+        "Month": [
+         ">=2026-02",
+         "<=2026-10"
+        ]
+       }
+      },
+      "error": "The column \"GST\" is not unique. There are: Supplier; Bill; Date; Month; Taxable value; CGST; SGST; IGST; Total GST; Bill total; Credit; Reason"
+     },
+     {
+      "order": {
+       "op": "sum",
+       "column": "GST",
+       "where": {
+        "Month": [
+         ">=2026-02",
+         "<=2026-10"
+        ]
+       }
+      },
+      "error": "The column \"GST\" is not unique. There are: Supplier; Bill; Date; Month; Taxable value; CGST; SGST; IGST; Total GST; Bill total; Credit; Reason"
+     }
+    ]
+   },
+   "alone_text": "The register does not hold the GST of all bills from February 2026 through October 2026, as the column for GST is not present in the provided data."
+  },
+  {
+   "register": "fresh3",
+   "kind": "claim_supplier",
+   "question": "How much credit can we claim on the bills of Thar Placeholder Pvt Ltd?",
+   "gold": "53403.27",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "We can claim Rs 53,403.27 on the bills of Thar Placeholder Pvt Ltd.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of Total GST where Supplier is Thar Placeholder Pvt Ltd and Credit is to claim: 53,403.27.",
+     "4 rows: 1,571.18 + 27,859.18 + 21,403.78 + 2,569.13"
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "sum",
+       "column": "Total GST",
+       "where": {
+        "Supplier": "Thar Placeholder Pvt Ltd",
+        "Credit": "to claim"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "We can claim Rs 53,403.27 on the bills of Thar Placeholder Pvt Ltd.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "The register does not hold the credit that can be claimed on the bills of Thar Placeholder Pvt Ltd, as no column in the table contains the information requested."
+  },
+  {
+   "register": "fresh3",
+   "kind": "none1",
+   "question": "What were our sales in July 2026?",
+   "gold": "None",
+   "engine": "right",
+   "alone": "right",
+   "answer": {
+    "text": "The purchase register does not hold this. It knows suppliers, bill numbers, dates, taxable values, GST and input tax credit.",
+    "by": "engine",
+    "found": false,
+    "steps": [],
+    "orders": [
+     {
+      "order": {
+       "op": null,
+       "column": null,
+       "where": {
+        "Month": "2026-07"
+       }
+      },
+      "error": "Patram says that no table answers this"
+     }
+    ]
+   },
+   "alone_text": "The register does not hold it, because there is no column that records sales (the only date column is the month of the invoice, and the \"Bill total\" column is the amount of each bill, not a sales figure)."
+  },
+  {
+   "register": "fresh3",
+   "kind": "none2",
+   "question": "Have we already paid Ganga Demo Works?",
+   "gold": "None",
+   "engine": "wrong",
+   "alone": "right",
+   "answer": {
+    "text": "No payment has been made to Ganga Demo Works. The checking program found no rows where Credit is on hold and Supplier is Ganga Demo Works, so the sum of Total GST is 0.",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "There is no row where Credit is on hold and Supplier is Ganga Demo Works, so the sum of Total GST is 0."
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "sum",
+       "column": "Total GST",
+       "where": {
+        "Credit": "on hold",
+        "Supplier": "Ganga Demo Works"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "No payment has been made to Ganga Demo Works. The checking program found no rows where Credit is on hold and Supplier is Ganga Demo Works, so the sum of Total GST is 0.",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "No, we have not yet paid Ganga Demo Works. The register does not hold this payment, because no column records a payment amount or payment status for that supplier."
+  },
+  {
+   "register": "fresh3",
+   "kind": "hi_count",
+   "question": "फ़रवरी 2026 के कितने बिल दर्ज हैं?",
+   "gold": "1",
+   "engine": "right",
+   "alone": "none",
+   "answer": {
+    "text": "Rows where Month is 2026-02: 1. They are: Thar Placeholder Pvt Ltd, SYN/25-26/678.",
+    "by": "engine",
+    "found": true,
+    "steps": [
+     "Rows where Month is 2026-02: 1.",
+     "They are: Thar Placeholder Pvt Ltd, SYN/25-26/678."
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "count",
+       "where": {
+        "Month": "2026-02"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "फ़रवरी 2026 के बिल दर्ज हैं: 0.",
+      "problems": [
+       "0 is not in the facts",
+       "1 is missing"
+      ]
+     },
+     {
+      "text": "फ़रवरी 2026 के बिल दर्ज हैं: 0.",
+      "problems": [
+       "0 is not in the facts",
+       "1 is missing"
+      ]
+     }
+    ]
+   },
+   "alone_text": "फ़रवरी 2026 के बिल दर्ज हैं 2 (यानी दो)। यहाँ दर्ज हुए दो बिल फ़रवरी 2026 की माह के हैं, जबकि रजिस्टर में फ़रवरी 2026 की माह के बिल को दर्ज नहीं किया गया है।"
+  },
+  {
+   "register": "fresh3",
+   "kind": "hi_sum",
+   "question": "Narmada Mock Industries के सभी बिलों का कुल योग कितना है?",
+   "gold": "515175.0",
+   "engine": "right",
+   "alone": "wrong",
+   "answer": {
+    "text": "Narmada Mock Industries के सभी बिलों का कुल योग 515,175 रुपये है।",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "Sum of Bill total where Supplier is Narmada Mock Industries: 515,175.",
+     "7 rows: 60,365 + 121,160 + 64,449 + 2,918 + 9,874 + 251,770 + 4,639"
+    ],
+    "orders": [
+     {
+      "order": {
+       "op": "sum",
+       "column": "Bill total",
+       "where": {
+        "Supplier": "Narmada Mock Industries"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "Narmada Mock Industries के सभी बिलों का कुल योग 515,175 रुपये है।",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "Narmada Mock Industries के सभी बिलों का कुल योग 1,02,02,02.0 है।"
+  },
+  {
+   "register": "fresh3",
+   "kind": "hi_claim",
+   "question": "मई 2026 के लिए हम कितना इनपुट टैक्स क्रेडिट ले सकते हैं?",
+   "gold": "0",
+   "engine": "wrong",
+   "alone": "right",
+   "answer": {
+    "text": "मई 2026 के लिए इनपुट टैक्स क्रेडिट ले सकते हैं।",
+    "by": "patram",
+    "found": true,
+    "steps": [
+     "There is no row where Credit is to claim and Month is 2026-05, so the sum of Total GST is 0."
+    ],
+    "orders": [
+     {
+      "order": {
+       "table": 1,
+       "op": "sum",
+       "column": "Total GST",
+       "where": {
+        "Credit": "to claim",
+        "Month": "2026-05"
+       }
+      },
+      "error": null
+     }
+    ],
+    "tries": [
+     {
+      "text": "मई 2026 के लिए इनपुट टैक्स क्रेडिट ले सकते हैं।",
+      "problems": []
+     }
+    ]
+   },
+   "alone_text": "इनपुट टैक्स क्रेडिट (Credit) ले सकते हैं मई 2026 के लिए **0** बिल, क्योंकि रजिस्टर में कोई भी रजिस्टर मई 2026 के लिए इनपुट टैक्स क्रेडिट ले सकता है।"
+  }
+ ]
+}

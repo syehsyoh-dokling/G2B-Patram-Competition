@@ -1,0 +1,600 @@
+[
+ {
+  "id": "fresh01",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does the transport of a family's second child in zone A cost per month?",
+  "must": [
+   [
+    "425"
+   ]
+  ],
+  "pages": [
+   "H01-1",
+   "H01-2"
+  ],
+  "family": "H01"
+ },
+ {
+  "id": "fresh02",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a teacher pay for lunch in the canteen?",
+  "must": [
+   [
+    "70"
+   ]
+  ],
+  "pages": [
+   "H01-1",
+   "H01-2"
+  ],
+  "family": "H01"
+ },
+ {
+  "id": "fresh03",
+  "lang": "en",
+  "type": "multi",
+  "question": "How much must be paid for zone C if the money comes on the 20th of the month?",
+  "must": [
+   [
+    "1260"
+   ]
+  ],
+  "pages": [
+   "H01-1",
+   "H01-2"
+  ],
+  "family": "H01"
+ },
+ {
+  "id": "fresh04",
+  "lang": "en",
+  "type": "multi",
+  "question": "What is the monthly transport charge in zone C for the child of a soldier?",
+  "must": [
+   [
+    "600"
+   ]
+  ],
+  "pages": [
+   "H01-1",
+   "H01-2"
+  ],
+  "family": "H01"
+ },
+ {
+  "id": "fresh05",
+  "lang": "en",
+  "type": "table",
+  "question": "What does a pupil pay for lunch?",
+  "must": [
+   [
+    "35"
+   ]
+  ],
+  "pages": [
+   "H01-2"
+  ],
+  "family": "H01"
+ },
+ {
+  "id": "fresh06",
+  "lang": "en",
+  "type": "table",
+  "question": "What is the monthly transport charge for a family's first child in zone B?",
+  "must": [
+   [
+    "850"
+   ]
+  ],
+  "pages": [
+   "H01-2"
+  ],
+  "family": "H01"
+ },
+ {
+  "id": "fresh07",
+  "lang": "en",
+  "type": "table",
+  "question": "At what time does the bus for zone C leave?",
+  "must": [
+   [
+    "6.50",
+    "6:50"
+   ]
+  ],
+  "pages": [
+   "H01-2"
+  ],
+  "family": "H01"
+ },
+ {
+  "id": "fresh08",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a large tent cost for one night in May?",
+  "must": [
+   [
+    "360"
+   ]
+  ],
+  "pages": [
+   "H02-1",
+   "H02-2"
+  ],
+  "family": "H02"
+ },
+ {
+  "id": "fresh09",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a wooden hut cost per night for a group of 22 persons in September?",
+  "must": [
+   [
+    "1050"
+   ]
+  ],
+  "pages": [
+   "H02-1",
+   "H02-2"
+  ],
+  "family": "H02"
+ },
+ {
+  "id": "fresh10",
+  "lang": "en",
+  "type": "multi",
+  "question": "How much deposit must be paid for a wooden hut?",
+  "must": [
+   [
+    "4500"
+   ]
+  ],
+  "pages": [
+   "H02-1",
+   "H02-2"
+  ],
+  "family": "H02"
+ },
+ {
+  "id": "fresh11",
+  "lang": "en",
+  "type": "multi",
+  "question": "What deposit is due when somebody books a caravan for one night by telephone?",
+  "must": [
+   [
+    "112.5"
+   ]
+  ],
+  "pages": [
+   "H02-1",
+   "H02-2"
+  ],
+  "family": "H02"
+ },
+ {
+  "id": "fresh12",
+  "lang": "en",
+  "type": "table",
+  "question": "What does a small tent cost for one night in October?",
+  "must": [
+   [
+    "180"
+   ]
+  ],
+  "pages": [
+   "H02-1"
+  ],
+  "family": "H02"
+ },
+ {
+  "id": "fresh13",
+  "lang": "en",
+  "type": "table",
+  "question": "How many wooden huts are there on the camp site?",
+  "must": [
+   [
+    "12"
+   ]
+  ],
+  "pages": [
+   "H02-1"
+  ],
+  "family": "H02"
+ },
+ {
+  "id": "fresh14",
+  "lang": "en",
+  "type": "text",
+  "question": "From what time at night must it be quiet on the camp site?",
+  "must": [
+   [
+    "10.15",
+    "10:15"
+   ]
+  ],
+  "pages": [
+   "H02-2"
+  ],
+  "family": "H02"
+ },
+ {
+  "id": "fresh15",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a broken bag of grade 43 cement cost?",
+  "must": [
+   [
+    "120"
+   ]
+  ],
+  "pages": [
+   "H03-1",
+   "H03-2"
+  ],
+  "family": "H03"
+ },
+ {
+  "id": "fresh16",
+  "lang": "en",
+  "type": "multi",
+  "question": "What is asked for a load of river sand that is fetched at night?",
+  "must": [
+   [
+    "8400"
+   ]
+  ],
+  "pages": [
+   "H03-1",
+   "H03-2"
+  ],
+  "family": "H03"
+ },
+ {
+  "id": "fresh17",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a registered builder pay for one steel rod?",
+  "must": [
+   [
+    "648"
+   ]
+  ],
+  "pages": [
+   "H03-1",
+   "H03-2"
+  ],
+  "family": "H03"
+ },
+ {
+  "id": "fresh18",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does delivery to a village in the hills cost?",
+  "must": [
+   [
+    "1600"
+   ]
+  ],
+  "pages": [
+   "H03-2"
+  ],
+  "family": "H03"
+ },
+ {
+  "id": "fresh19",
+  "lang": "en",
+  "type": "table",
+  "question": "What does an unbroken bag of grade 53 cement cost?",
+  "must": [
+   [
+    "400"
+   ]
+  ],
+  "pages": [
+   "H03-1"
+  ],
+  "family": "H03"
+ },
+ {
+  "id": "fresh20",
+  "lang": "en",
+  "type": "table",
+  "question": "What is the price of a load of gravel fetched in the morning?",
+  "must": [
+   [
+    "3500"
+   ]
+  ],
+  "pages": [
+   "H03-1"
+  ],
+  "family": "H03"
+ },
+ {
+  "id": "fresh21",
+  "lang": "en",
+  "type": "text",
+  "question": "What does delivery inside the district cost for a place in the plain?",
+  "must": [
+   [
+    "640"
+   ]
+  ],
+  "pages": [
+   "H03-2"
+  ],
+  "family": "H03"
+ },
+ {
+  "id": "fresh22",
+  "lang": "en",
+  "type": "text",
+  "question": "Within how many days can unopened bags be returned?",
+  "must": [
+   [
+    "12"
+   ]
+  ],
+  "pages": [
+   "H03-2"
+  ],
+  "family": "H03"
+ },
+ {
+  "id": "fresh23",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a pregnant woman pay for a blood test?",
+  "must": [
+   [
+    "36"
+   ]
+  ],
+  "pages": [
+   "H04-1",
+   "H04-2"
+  ],
+  "family": "H04"
+ },
+ {
+  "id": "fresh24",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does an X-ray cost on a Sunday?",
+  "must": [
+   [
+    "300"
+   ]
+  ],
+  "pages": [
+   "H04-1",
+   "H04-2"
+  ],
+  "family": "H04"
+ },
+ {
+  "id": "fresh25",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a patient with a health card pay for a plaster?",
+  "must": [
+   [
+    "64"
+   ]
+  ],
+  "pages": [
+   "H04-1",
+   "H04-2"
+  ],
+  "family": "H04"
+ },
+ {
+  "id": "fresh26",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a room cost on the ninth day?",
+  "must": [
+   [
+    "225"
+   ]
+  ],
+  "pages": [
+   "H04-1",
+   "H04-2"
+  ],
+  "family": "H04"
+ },
+ {
+  "id": "fresh27",
+  "lang": "en",
+  "type": "table",
+  "question": "What does an X-ray cost on a Tuesday?",
+  "must": [
+   [
+    "240"
+   ]
+  ],
+  "pages": [
+   "H04-1"
+  ],
+  "family": "H04"
+ },
+ {
+  "id": "fresh28",
+  "lang": "en",
+  "type": "table",
+  "question": "What does a man pay for a blood test?",
+  "must": [
+   [
+    "90"
+   ]
+  ],
+  "pages": [
+   "H04-1"
+  ],
+  "family": "H04"
+ },
+ {
+  "id": "fresh29",
+  "lang": "en",
+  "type": "table",
+  "question": "What is the fee for an eye test?",
+  "must": [
+   [
+    "60"
+   ]
+  ],
+  "pages": [
+   "H04-1"
+  ],
+  "family": "H04"
+ },
+ {
+  "id": "fresh30",
+  "lang": "en",
+  "type": "none",
+  "question": "What does a night in a hammock cost at the camp site?",
+  "must": [],
+  "pages": [],
+  "family": "fresh30"
+ },
+ {
+  "id": "fresh31",
+  "lang": "en",
+  "type": "none",
+  "question": "What is the price of a bag of lime at the depot?",
+  "must": [],
+  "pages": [],
+  "family": "fresh31"
+ },
+ {
+  "id": "fresh32",
+  "lang": "hi",
+  "type": "multi",
+  "question": "रविवार को एक्स-रे की फीस कितनी होती है?",
+  "must": [
+   [
+    "300"
+   ]
+  ],
+  "pages": [
+   "H04-1",
+   "H04-2"
+  ],
+  "family": "H04"
+ },
+ {
+  "id": "fresh33",
+  "lang": "hi",
+  "type": "multi",
+  "question": "सैनिक के बच्चे के लिए ज़ोन A में स्कूल बस का मासिक शुल्क कितना है?",
+  "must": [
+   [
+    "250"
+   ]
+  ],
+  "pages": [
+   "H01-1",
+   "H01-2"
+  ],
+  "family": "H01"
+ },
+ {
+  "id": "fresh34",
+  "lang": "hi",
+  "type": "table",
+  "question": "आँखों की जाँच की फीस कितनी है?",
+  "must": [
+   [
+    "60"
+   ]
+  ],
+  "pages": [
+   "H04-1"
+  ],
+  "family": "H04"
+ },
+ {
+  "id": "fresh35",
+  "lang": "hi",
+  "type": "table",
+  "question": "ज़ोन B की स्कूल बस कितने बजे निकलती है?",
+  "must": [
+   [
+    "7.15",
+    "7:15"
+   ]
+  ],
+  "pages": [
+   "H01-2"
+  ],
+  "family": "H01"
+ },
+ {
+  "id": "fresh36",
+  "lang": "hi",
+  "type": "text",
+  "question": "जाँच की रिपोर्ट कितने दिन बाद मिलती है?",
+  "must": [
+   [
+    "2",
+    "two",
+    "दो"
+   ]
+  ],
+  "pages": [
+   "H04-2"
+  ],
+  "family": "H04"
+ },
+ {
+  "id": "fresh37",
+  "lang": "hi",
+  "type": "table",
+  "question": "अक्टूबर में बड़े तंबू का एक रात का किराया कितना है?",
+  "must": [
+   [
+    "300"
+   ]
+  ],
+  "pages": [
+   "H02-1"
+  ],
+  "family": "H02"
+ },
+ {
+  "id": "fresh38",
+  "lang": "hi",
+  "type": "table",
+  "question": "12 मिमी की लोहे की एक छड़ कितने की है?",
+  "must": [
+   [
+    "720"
+   ]
+  ],
+  "pages": [
+   "H03-1"
+  ],
+  "family": "H03"
+ },
+ {
+  "id": "fresh39",
+  "lang": "hi",
+  "type": "none",
+  "question": "स्वास्थ्य केंद्र में दाँत निकालने की फीस कितनी है?",
+  "must": [],
+  "pages": [],
+  "family": "fresh39"
+ },
+ {
+  "id": "fresh40",
+  "lang": "hi",
+  "type": "none",
+  "question": "डिपो में ईंट का भाव क्या है?",
+  "must": [],
+  "pages": [],
+  "family": "fresh40"
+ }
+]

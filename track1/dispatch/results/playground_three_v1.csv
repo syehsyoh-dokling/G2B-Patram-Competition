@@ -1,0 +1,35 @@
+case_id,decision,why
+three_01,Passes every check,
+three_02,Passes every check,
+three_03,Passes every check,
+three_04,Passes every check,
+three_05,Passes every check,
+three_06,Does not pass,Same e-way bill number on the lorry receipt
+three_07,Passes every check,
+three_08,Does not pass,Same vehicle on e-way bill and lorry receipt
+three_09,Passes every check,
+three_10,Marked for human review,All 15 characters of the buyer GSTIN were read on the e-way bill
+three_11,Passes every check,
+three_12,Does not pass,Same seller GSTIN on invoice and e-way bill · Same buyer GSTIN on invoice and e-way bill
+three_13,Passes every check,
+three_14,Passes every check,
+three_15,Passes every check,
+three_16,Passes every check,
+three_17,Does not pass,Same vehicle on e-way bill and lorry receipt
+three_18,Does not pass,Same vehicle on e-way bill and lorry receipt
+three_19,Does not pass,Same vehicle on e-way bill and lorry receipt
+three_20,Does not pass,Dispatched on or before the last valid day
+three_21,Does not pass,Dispatched on or before the last valid day
+three_22,Does not pass,Validity fits the distance
+three_23,Does not pass,Not dispatched before the e-way bill was made
+three_24,Does not pass,Same value on invoice and e-way bill
+three_25,Does not pass,Same value on invoice and e-way bill
+three_26,Does not pass,Same invoice number on invoice and e-way bill
+three_27,Does not pass,Same invoice number on invoice and lorry receipt
+three_28,Does not pass,Same e-way bill number on the lorry receipt
+three_29,Does not pass,E-way bill number has 12 digits
+three_30,Does not pass,Same seller GSTIN on invoice and e-way bill
+three_31,Does not pass,Seller GSTIN has a right check digit
+three_32,Does not pass,Same buyer GSTIN on invoice and e-way bill
+three_33,Does not pass,Same number of packages on invoice and lorry receipt
+three_34,Does not pass,Dispatched on or before the last valid day · Same number of packages on invoice and lorry receipt

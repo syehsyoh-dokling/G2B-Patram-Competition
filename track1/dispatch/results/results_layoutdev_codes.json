@@ -1,0 +1,181 @@
+{
+ "summary": {
+  "patram_alone": {
+   "right": 6,
+   "cases": 12,
+   "let_go": 6,
+   "problem_cases": 6,
+   "clean_stopped": 0,
+   "clean_cases": 6
+  },
+  "workflow": {
+   "right": 7,
+   "cases": 12,
+   "let_go": 0,
+   "problem_cases": 6,
+   "clean_stopped": 4,
+   "clean_cases": 6
+  },
+  "fields_first_look": [
+   201,
+   210
+  ]
+ },
+ "cases": [
+  {
+   "case_id": "layoutdev_01",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: invoice date on the invoice",
+    "Two of three looks agree: invoice date on the invoice",
+    "Every value was read with certainty",
+    "Same invoice date on invoice and e-way bill",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "layoutdev_02",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "layoutdev_03",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [
+    "This paper is the lorry receipt"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "layoutdev_04",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: invoice date on the invoice",
+    "This paper is the lorry receipt",
+    "Two of three looks agree: invoice date on the invoice",
+    "Every value was read with certainty",
+    "Same invoice date on invoice and e-way bill",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "layoutdev_05",
+   "expected": "GO",
+   "what": "harmless_stamp",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "layoutdev_06",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [
+    "This paper is the invoice"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "layoutdev_07",
+   "expected": "HOLD",
+   "what": "vehicle_digit",
+   "failed": [
+    "Same vehicle on e-way bill and lorry receipt"
+   ],
+   "flagged": [
+    "Reading that counts: invoice date on the invoice",
+    "Two of three looks agree: invoice date on the invoice",
+    "Every value was read with certainty",
+    "Same invoice date on invoice and e-way bill",
+    "The papers agree"
+   ],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layoutdev_08",
+   "expected": "HOLD",
+   "what": "expired",
+   "failed": [],
+   "flagged": [
+    "This paper is the lorry receipt"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "layoutdev_09",
+   "expected": "HOLD",
+   "what": "value",
+   "failed": [
+    "Same value on invoice and e-way bill"
+   ],
+   "flagged": [
+    "Reading that counts: vehicle number on the e-way bill",
+    "Reading that counts: vehicle number on the lorry receipt",
+    "The vehicle number on the e-way bill has its 6 digits",
+    "Two of three looks agree: vehicle number on the e-way bill",
+    "The vehicle number on the lorry receipt has its 6 digits",
+    "Two of three looks agree: vehicle number on the lorry receipt",
+    "The seller GSTIN is the same on both papers, or valid on both",
+    "Every value was read with certainty",
+    "Same vehicle on e-way bill and lorry receipt",
+    "The papers agree"
+   ],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layoutdev_10",
+   "expected": "HOLD",
+   "what": "packages",
+   "failed": [
+    "Same number of packages on invoice and lorry receipt"
+   ],
+   "flagged": [
+    "Reading that counts: invoice date on the invoice",
+    "Two of three looks agree: invoice date on the invoice",
+    "Every value was read with certainty",
+    "Same invoice date on invoice and e-way bill",
+    "The papers agree"
+   ],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layoutdev_11",
+   "expected": "PERSON",
+   "what": "altered_vehicle",
+   "failed": [],
+   "flagged": [
+    "This paper is the lorry receipt",
+    "A value on the lorry receipt is struck out, smudged or covered"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "layoutdev_12",
+   "expected": "PERSON",
+   "what": "smudged_validity",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: valid until on the e-way bill",
+    "This paper is the invoice",
+    "Two of three looks agree: valid until on the e-way bill",
+    "Every value was read with certainty",
+    "Dispatched on or before the last valid day",
+    "Validity fits the distance (1 day for each 200 km)",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  }
+ ]
+}

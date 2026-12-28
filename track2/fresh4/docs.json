@@ -1,0 +1,47 @@
+[
+ {
+  "id": "K01",
+  "family": "K01",
+  "look": "photo",
+  "pages": [
+   "K01-1",
+   "K01-2"
+  ]
+ },
+ {
+  "id": "K02",
+  "family": "K02",
+  "look": "scan",
+  "pages": [
+   "K02-1",
+   "K02-2"
+  ]
+ },
+ {
+  "id": "K03",
+  "family": "K03",
+  "look": "forward",
+  "pages": [
+   "K03-1",
+   "K03-2"
+  ]
+ },
+ {
+  "id": "K04",
+  "family": "K04",
+  "look": "clean",
+  "pages": [
+   "K04-1",
+   "K04-2"
+  ]
+ },
+ {
+  "id": "K05",
+  "family": "K05",
+  "look": "scan",
+  "pages": [
+   "K05-1",
+   "K05-2"
+  ]
+ }
+]

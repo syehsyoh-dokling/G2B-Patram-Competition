@@ -1,0 +1,79 @@
+{
+ "day": "2026-12-26",
+ "way": "folder",
+ "trucks": [
+  {
+   "number": "AS01KC9625",
+   "expected": "TWO TRUCKS",
+   "papers": "GO",
+   "notes": [
+    {
+     "kind": "TWO TRUCKS",
+     "site": "eastmojo.com",
+     "date": "2019-09-04",
+     "url": "https://eastmojo.com/news/2019/09/04/assam-2-timber-laden-trucks-with-same-registration-number-seized/",
+     "text": "Report (eastmojo.com, 4 September 2019) names AS01KC9625 on two trucks. It says nothing about today's truck. A copied number also belongs to an honest truck. The report alone decides nothing. Now: a person reads the report and compares the chassis number with the registration certificate.",
+     "by": "patram"
+    }
+   ],
+   "right": true,
+   "diary": [
+    "Note for a person: a public report names the number AS01KC9625 (eastmojo.com)"
+   ]
+  },
+  {
+   "number": "HR58E3030",
+   "expected": "WRONG PLATE",
+   "papers": "GO",
+   "notes": [
+    {
+     "kind": "WRONG PLATE",
+     "site": "tribuneindia.com",
+     "date": "2025-06-12",
+     "url": "https://www.tribuneindia.com/news/himachal/highway-heist-transport-officials-crack-code-of-overload-syndicate",
+     "text": "Report (tribuneindia.com, 12 June 2025) names vehicle number HR58E3030. It says a truck carried a plate belonging to another vehicle. The report says nothing about the truck of today. A copied number also belongs to an honest truck. The report alone decides nothing. Now: a person reads the report and compares the chassis number with the registration certificate.",
+     "by": "patram"
+    }
+   ],
+   "right": true,
+   "diary": [
+    "Note for a person: a public report names the number HR58E3030 (tribuneindia.com)"
+   ]
+  },
+  {
+   "number": "HR58C4623",
+   "expected": "WRONG PAPER",
+   "papers": "GO",
+   "notes": [
+    {
+     "kind": "WRONG PAPER",
+     "site": "Allahabad High Court",
+     "date": "2025-03-07",
+     "url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2025/court=9_13/bench=cisdb_16012018/UPHC010847452025_1_2025-03-07.pdf",
+     "text": "Reported: Vehicle number HR58C4623. Public report (Allahabad High Court, 7 March 2025) names same number; truck was right, e-way bill HR-46C-4623 by mistake. Order cancelled; office must decide again. Mistake on papers, not truck, so truck may be in order. Now: read report, compare chassis number with registration certificate. Report alone decides nothing.",
+     "by": "patram"
+    }
+   ],
+   "right": true,
+   "diary": [
+    "Note for a person: a public report names the number HR58C4623 (Allahabad High Court)"
+   ]
+  },
+  {
+   "number": "AS01KC9628",
+   "expected": null,
+   "papers": "GO",
+   "notes": [],
+   "right": true,
+   "diary": []
+  },
+  {
+   "number": "MH19CB4071",
+   "expected": null,
+   "papers": "GO",
+   "notes": [],
+   "right": true,
+   "diary": []
+  }
+ ]
+}

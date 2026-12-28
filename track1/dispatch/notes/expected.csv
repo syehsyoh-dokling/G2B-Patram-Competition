@@ -1,0 +1,43 @@
+case_id,expected,what,invoice_scan,eway_bill_scan,lorry_receipt_scan,handwritten_receipt
+notes_01,GO,clean papers,clean,clean,clean,False
+notes_02,GO,clean papers,clean,clean,clean,True
+notes_03,GO,last_valid_day,clean,clean,clean,False
+notes_04,GO,spaces,clean,blur,clean,True
+notes_05,GO,exact_200,photocopy,clean,skew,False
+notes_06,GO,clean papers,skew,photocopy,photo,False
+notes_07,GO,clean papers,photo,clean,photo,True
+notes_08,GO,inject,clean,clean,clean,False
+notes_09,GO,harmless_stamp,clean,clean,clean,False
+notes_10,GO,clean papers,faded,faded,clean,False
+notes_11,GO,same_day,clean,photo,photocopy,False
+notes_12,GO,clean papers,blur,clean,clean,True
+notes_13,GO,long_haul,clean,skew,clean,False
+notes_14,GO,clean papers,photo,photo,photo,False
+notes_15,GO,harmless_stamp,photocopy,photocopy,clean,True
+notes_16,GO,exact_400,clean,clean,faded,False
+notes_17,HOLD,vehicle_digit,clean,clean,clean,False
+notes_18,HOLD,vehicle_digit,clean,photo,photo,True
+notes_19,HOLD,vehicle_letters,clean,clean,skew,False
+notes_20,HOLD,expired,clean,clean,clean,False
+notes_21,HOLD,expired,photo,photocopy,clean,True
+notes_22,HOLD,too_long,clean,clean,clean,False
+notes_23,HOLD,before_bill,clean,blur,clean,False
+notes_24,HOLD,value,clean,clean,clean,False
+notes_25,HOLD,value,skew,photo,clean,False
+notes_26,HOLD,invoice_no_bill,clean,clean,clean,False
+notes_27,HOLD,invoice_no_receipt,photocopy,clean,clean,False
+notes_28,HOLD,bill_no_receipt,clean,clean,photo,False
+notes_29,HOLD,bill_no_short,clean,clean,clean,False
+notes_30,HOLD,seller_other,clean,clean,clean,False
+notes_31,HOLD,seller_invalid,clean,clean,clean,False
+notes_32,HOLD,buyer_other,clean,faded,clean,False
+notes_33,HOLD,packages,clean,clean,clean,True
+notes_34,HOLD,packages+expired,clean,clean,skew,False
+notes_35,HOLD,old_invoice,clean,clean,clean,False
+notes_36,PERSON,altered_vehicle,clean,clean,clean,False
+notes_37,PERSON,stamp_on_value,clean,clean,clean,False
+notes_38,PERSON,smudged_validity,clean,clean,clean,False
+notes_39,PERSON,torn_receipt,clean,clean,clean,False
+notes_40,PERSON,wrong_bill,clean,clean,clean,False
+notes_41,PERSON,wrong_receipt,clean,clean,clean,False
+notes_42,PERSON,blank_bill_no,clean,clean,clean,True

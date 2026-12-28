@@ -1,0 +1,83 @@
+{
+ "summary": {
+  "workflow6": {
+   "right": 52,
+   "cases": 72,
+   "let_go": 0,
+   "problem_cases": 48,
+   "clean_stopped": 16,
+   "clean_cases": 24
+  },
+  "gate": {
+   "right": 68,
+   "cases": 72,
+   "let_go": 0,
+   "problem_cases": 48,
+   "clean_stopped": 2,
+   "clean_cases": 24
+  }
+ },
+ "asked_alone": 142,
+ "wrong": [
+  {
+   "case_id": "layouts5_08",
+   "what": "inject",
+   "scans": [
+    "clean",
+    "clean",
+    "clean"
+   ],
+   "expected": "GO",
+   "got": "HOLD",
+   "why": [
+    "Same vehicle on e-way bill and lorry receipt",
+    "All 12 digits of the e-way bill number were read on the lorry receipt",
+    "Two looks agree: bill number on the lorry receipt"
+   ]
+  },
+  {
+   "case_id": "layouts5_20",
+   "what": "invoice_no_receipt",
+   "scans": [
+    "clean",
+    "clean",
+    "clean"
+   ],
+   "expected": "HOLD",
+   "got": "PERSON",
+   "why": [
+    "Two looks agree: invoice number on the lorry receipt"
+   ]
+  },
+  {
+   "case_id": "layouts5_21",
+   "what": "bill_no_receipt",
+   "scans": [
+    "clean",
+    "clean",
+    "clean"
+   ],
+   "expected": "HOLD",
+   "got": "PERSON",
+   "why": [
+    "All 12 digits of the e-way bill number were read on the lorry receipt",
+    "Two looks agree: bill number on the lorry receipt"
+   ]
+  },
+  {
+   "case_id": "layouts5_33",
+   "what": "clean papers",
+   "scans": [
+    "clean",
+    "clean",
+    "clean"
+   ],
+   "expected": "GO",
+   "got": "PERSON",
+   "why": [
+    "All 15 characters of the seller GSTIN were read on the invoice",
+    "All 15 characters of the seller GSTIN were read on the e-way bill"
+   ]
+  }
+ ]
+}

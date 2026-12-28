@@ -1,0 +1,10 @@
+Frozen on 27 December 2026 before any page of layouts2/ was read, in the Playground or through the API. sha256:
+6fcf7e126b143be32bec9de66cb6baafe6ce00332fe0cb61697f7bcd5cc65f1d  workflow6.json
+0f8df5ba9dfcd85995b40cd7fa822dac1845fea40b6b79a8c3341b5fe940bf19  playground.py
+cbf90b7a9d89e1567228d2b67e3fae27fb2e99699c275b1ec8216ad305f2bd5d  run_cases.py
+bff54e5fd863d54a377fcdbcbe476867d0bf20292d2bd7d88e60d5e7e69b3827  make_layouts.py
+c6df632c3fe708c033b89edecba62bc457d495f788cc7bcf387acd4f7d5f2ce7  make_layouts2.py
+c0979ccf8d0de87ffac6845b5d68b70092e988b5fdb3d00db74b1511627efd5d  layouts2/cases.jsonl
+d871dbb2f5cd516e830748ca2feb3a938e2c73a70111ad80759693f395762dee  layouts2/expected.csv
+6829d297cb35b4e04c4bf4c5f000242912686138e2a4dcfd23bd898a4b3ae045  layouts2/pages (all files, in the order of their names)
+17c57af7af008863dd551031a5a95059b62aa7fb76e99263a062438adfde8f14  layouts2/pdf (all files, in the order of their names)

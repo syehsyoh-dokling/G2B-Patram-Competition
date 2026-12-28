@@ -1,0 +1,69 @@
+"""The library module in demo mode: saved answers only, no model."""
+import importlib
+import sys
+from pathlib import Path
+
+import pytest
+from fastapi.testclient import TestClient
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+
+@pytest.fixture(scope="module")
+def lib(tmp_path_factory):
+    with pytest.MonkeyPatch.context() as m:
+        m.setenv("SUITE_MODE", "demo")
+        m.setenv("SUITE_TOKEN", "")
+        m.setenv("SUITE_DATA", str(tmp_path_factory.mktemp("library")))
+        sys.modules.pop("suite.modules.library", None)
+        yield TestClient(importlib.import_module("suite.modules.library").app)
+        sys.modules.pop("suite.modules.library", None)
+
+
+def ask(lib, question):
+    return lib.post("/v1/records", json={"question": question})
+
+
+def test_every_example_has_a_saved_answer(lib):
+    examples = lib.get("/v1/examples").json()
+    assert len(examples) == 9
+    got = [ask(lib, q) for q in examples]
+    assert [r.status_code for r in got] == [201] * 9
+    results = [r.json()["result"] for r in got]
+    assert sum(x["answer"] is None for x in results) == 1
+    assert all(x["sources"] for x in results if x["answer"])
+    assert len(lib.get("/v1/records").json()) == 9
+
+
+def test_the_fee_now_in_force_is_given(lib):
+    x = ask(lib, "What is the present fee for an income certificate?").json()["result"]
+    assert "45" in x["answer"] and x["sources"][0]["number"] == "FEE/01/2026"
+    assert lib.get("/v1/pages/" + x["sources"][0]["page_id"]).headers["content-type"] == "image/jpeg"
+
+
+def test_new_question_in_demo_is_refused_openly(lib):
+    before = len(lib.get("/v1/records").json())
+    assert ask(lib, "How many bridges are there in the whole district today?").status_code == 404
+    assert len(lib.get("/v1/records").json()) == before
+
+
+def test_page_names_are_checked(lib):
+    assert lib.get("/v1/pages/..%2F..%2Fquestions").status_code == 404
+
+
+def test_the_papers_of_a_truck_do_not_block_the_demo(lib):
+    """The demo has no saved answers about them, so its own questions must not search in them."""
+    module = sys.modules["suite.modules.library"]
+    before = module.store.rows("SELECT MAX(id) AS i FROM documents")[0]["i"] or 0
+    module.store.run("INSERT INTO documents (name, sha, way, origin, added, pages, state) VALUES ('Trips/TX-1/1 Tax invoice.png', 'x', 'trip', '', '2026-12-18', 1, 'ready')")
+    try:
+        assert module.own("What is the present fee for an income certificate?") is None
+    finally:
+        module.store.run("DELETE FROM documents WHERE id>?", (before,))
+
+
+def test_bars_are_drawn_although_the_page_forbids_inline_style():
+    """The security policy blocks a style attribute; the helper of both pages has to set it through the object."""
+    root = Path(__file__).resolve().parents[1]
+    for f in ("suite/static/app.js", "track4/static/app.js"):
+        assert 'k === "style") e.style.cssText = v' in (root / f).read_text(encoding="utf-8"), f

@@ -1,0 +1,30 @@
+[
+ {
+  "document": "eway_circular_64",
+  "question": "What is the penalty under the CGST Act if one digit of the vehicle number in the e-way bill is wrong?"
+ },
+ {
+  "document": "eway_circular_64",
+  "question": "Above what value of goods must a truck carry an e-way bill?"
+ },
+ {
+  "document": "axle_weight_2018",
+  "question": "What is the safe weight of a tandem axle on a rigid truck?"
+ },
+ {
+  "document": "eway_rules_2018_hindi",
+  "question": "Within how many hours can an e-way bill be cancelled?"
+ },
+ {
+  "document": "eway_rules_2018_hindi",
+  "question": "गाड़ी को तीस मिनट से ज़्यादा रोका जाए तो परिवाहक किस फॉर्म में जानकारी देगा?"
+ },
+ {
+  "document": "diesel_nov_2026",
+  "question": "What did a litre of diesel cost at the pump in Delhi from 1 November 2026?"
+ },
+ {
+  "document": "diesel_nov_2026",
+  "question": "What does a litre of petrol cost in Delhi?"
+ }
+]

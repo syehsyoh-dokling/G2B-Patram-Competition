@@ -1,0 +1,537 @@
+{
+ "hr4": {
+  "need": 2,
+  "facts": [
+   "130000",
+   "145000"
+  ],
+  "asked_before": true
+ },
+ "hr7": {
+  "need": 1,
+  "facts": [
+   "1.6"
+  ],
+  "asked_before": true
+ },
+ "hr9": {
+  "need": 2,
+  "facts": [
+   "labour cost|labor cost|wage",
+   "existing capacity|existing renewable|level renewable|installed capacity|deployment"
+  ]
+ },
+ "hr11": {
+  "need": 1,
+  "facts": [
+   "no|not"
+  ]
+ },
+ "hr17": {
+  "need": 1,
+  "facts": [
+   "26.7",
+   "20",
+   "underrepresent|under represent",
+   "male dominated"
+  ]
+ },
+ "hr19": {
+  "need": 2,
+  "facts": [
+   "particip|involve|involving|co produc|co design|co creat",
+   "well being|wellbeing"
+  ]
+ },
+ "hr20": {
+  "need": 2,
+  "facts": [
+   "skill",
+   "ageing|aging|age|demograph",
+   "re skill|reskill|up skill|upskill|training",
+   "polic|invest",
+   "technolog"
+  ]
+ },
+ "hr24": {
+  "need": 2,
+  "facts": [
+   "training",
+   "work permit",
+   "labour market test|labor market test",
+   "bilateral",
+   "green job"
+  ]
+ },
+ "hr37": {
+  "need": 1,
+  "facts": [
+   "voluntar|prefer|choice|choose|balanc"
+  ]
+ },
+ "hr39": {
+  "need": 1,
+  "facts": [
+   "yes",
+   "reliab",
+   "small sample|sample size"
+  ]
+ },
+ "hr41": {
+  "need": 1,
+  "facts": [
+   "10"
+  ],
+  "asked_before": true
+ },
+ "hr44": {
+  "need": 1,
+  "facts": [
+   "older less|older lower|older lowest|older least",
+   "older training"
+  ]
+ },
+ "hr46": {
+  "need": 1,
+  "facts": [
+   "hoarding",
+   "participation"
+  ]
+ },
+ "hr47": {
+  "need": 1,
+  "facts": [
+   "5.7"
+  ],
+  "asked_before": true
+ },
+ "hr57": {
+  "need": 1,
+  "facts": [
+   "42.8"
+  ],
+  "asked_before": true
+ },
+ "hr60": {
+  "need": 1,
+  "facts": [
+   "no|not",
+   "2"
+  ]
+ },
+ "hr65": {
+  "need": 2,
+  "facts": [
+   "podcast|pespod",
+   "newsletter",
+   "news item",
+   "knowledge centre|knowledge center"
+  ]
+ },
+ "hr67": {
+  "need": 1,
+  "facts": [
+   "algorithmic manage|surveil|monitor",
+   "invisible",
+   "power",
+   "polari"
+  ]
+ },
+ "hr70": {
+  "need": 2,
+  "facts": [
+   "productiv",
+   "migra",
+   "women",
+   "education|training",
+   "participation|activat|untapped"
+  ]
+ },
+ "hr78": {
+  "need": 3,
+  "facts": [
+   "2.8",
+   "5.9",
+   "2070"
+  ],
+  "asked_before": true
+ },
+ "hr85": {
+  "need": 2,
+  "facts": [
+   "re skill|reskill",
+   "up skill|upskill",
+   "declin",
+   "low skilled|education"
+  ]
+ },
+ "hr87": {
+  "need": 1,
+  "facts": [
+   "yes"
+  ]
+ },
+ "hr89": {
+  "need": 2,
+  "facts": [
+   "ageing|aging",
+   "migra",
+   "women",
+   "retire|working li",
+   "education|skills"
+  ]
+ },
+ "hr90": {
+  "need": 2,
+  "facts": [
+   "women",
+   "partner|single|cohabit",
+   "child",
+   "full time",
+   "care|family"
+  ]
+ },
+ "hr91": {
+  "need": 2,
+  "facts": [
+   "displac|job loss|automat",
+   "low skilled|low educat|lower educat",
+   "algorithmic|surveil",
+   "divide|inequal"
+  ]
+ },
+ "hr94": {
+  "need": 2,
+  "facts": [
+   "peer|mutual learn",
+   "assess|benchmark|comparison",
+   "excellence|manual",
+   "performance",
+   "improve|change"
+  ]
+ },
+ "hr96": {
+  "need": 2,
+  "facts": [
+   "union",
+   "male|men|gender",
+   "older|age",
+   "training",
+   "well paid|stable|wage"
+  ]
+ },
+ "hr98": {
+  "need": 2,
+  "facts": [
+   "male dominated",
+   "20",
+   "26.7",
+   "caring|care",
+   "less likely"
+  ]
+ },
+ "hr100": {
+  "need": 2,
+  "facts": [
+   "1.1",
+   "1.4"
+  ],
+  "asked_before": true
+ },
+ "hr104": {
+  "need": 2,
+  "facts": [
+   "disabilit",
+   "low skilled",
+   "fossil|emission|carbon|region"
+  ]
+ },
+ "hr106": {
+  "need": 1,
+  "facts": [
+   "no|not|partial|mitigat"
+  ]
+ },
+ "hr110": {
+  "need": 2,
+  "facts": [
+   "30",
+   "20"
+  ],
+  "asked_before": true
+ },
+ "hr121": {
+  "need": 2,
+  "facts": [
+   "ai|artificial intelligence",
+   "match",
+   "linkedin|podcast",
+   "online|e service|digital"
+  ]
+ },
+ "hr122": {
+  "need": 1,
+  "facts": [
+   "spain|spanish"
+  ]
+ },
+ "hr129": {
+  "need": 1,
+  "facts": [
+   "17"
+  ],
+  "asked_before": true
+ },
+ "hr130": {
+  "need": 1,
+  "facts": [
+   "reduc|lower|less|decreas"
+  ]
+ },
+ "hr135": {
+  "need": 2,
+  "facts": [
+   "belgium",
+   "italy",
+   "ireland"
+  ]
+ },
+ "hr139": {
+  "need": 1,
+  "facts": [
+   "yes"
+  ]
+ },
+ "hr140": {
+  "need": 2,
+  "facts": [
+   "4.3",
+   "4.1"
+  ],
+  "asked_before": true
+ },
+ "hr144": {
+  "need": 1,
+  "facts": [
+   "yes"
+  ]
+ },
+ "hr152": {
+  "need": 2,
+  "facts": [
+   "green transition",
+   "digital",
+   "vulnerable",
+   "public administration",
+   "workshop"
+  ]
+ },
+ "hr154": {
+  "need": 1,
+  "facts": [
+   "older less|older lower|older least",
+   "median age",
+   "training",
+   "mobility"
+  ]
+ },
+ "hr158": {
+  "need": 1,
+  "facts": [
+   "12"
+  ],
+  "asked_before": true
+ },
+ "hr159": {
+  "need": 2,
+  "facts": [
+   "15.7",
+   "2025"
+  ],
+  "asked_before": true
+ },
+ "hr162": {
+  "need": 2,
+  "facts": [
+   "legal|ethic|regulat",
+   "explainab|transparen",
+   "human",
+   "stakeholder|leadership|end user|staff",
+   "production|experimental|pilot",
+   "indicator|soft"
+  ]
+ },
+ "hr164": {
+  "need": 1,
+  "facts": [
+   "41"
+  ],
+  "asked_before": true
+ },
+ "hr166": {
+  "need": 3,
+  "facts": [
+   "2022",
+   "90",
+   "10"
+  ],
+  "asked_before": true
+ },
+ "hr175": {
+  "need": 2,
+  "facts": [
+   "92",
+   "81",
+   "68",
+   "48",
+   "stem|science"
+  ]
+ },
+ "hr180": {
+  "need": 1,
+  "facts": [
+   "resilien",
+   "fair",
+   "cohesion",
+   "7 10|7 to 10|seven"
+  ]
+ },
+ "hr186": {
+  "need": 3,
+  "facts": [
+   "green transition",
+   "digital",
+   "vulnerable",
+   "public administration"
+  ]
+ },
+ "hr192": {
+  "need": 1,
+  "facts": [
+   "5.7"
+  ],
+  "asked_before": true
+ },
+ "hr207": {
+  "need": 2,
+  "facts": [
+   "data|indicator|quantitative perform",
+   "peer|self assess|self review",
+   "expert|assessor",
+   "enabler|qualitative perform"
+  ]
+ },
+ "hr240": {
+  "need": 1,
+  "facts": [
+   "1.8"
+  ],
+  "asked_before": true
+ },
+ "hr248": {
+  "need": 2,
+  "facts": [
+   "decade skills",
+   "right training",
+   "third country",
+   "labour market intelligence|labor market intelligence|data"
+  ]
+ },
+ "hr249": {
+  "need": 2,
+  "facts": [
+   "young",
+   "older|declin|decreas",
+   "50",
+   "10"
+  ]
+ },
+ "hr252": {
+  "need": 3,
+  "facts": [
+   "social protection|essential service",
+   "education|skills",
+   "climate|fair transition",
+   "future work"
+  ]
+ },
+ "hr270": {
+  "need": 1,
+  "facts": [
+   "furthest"
+  ]
+ },
+ "hr271": {
+  "need": 3,
+  "facts": [
+   ".273",
+   ".262",
+   ".251"
+  ],
+  "asked_before": true
+ },
+ "hr277": {
+  "need": 1,
+  "facts": [
+   "6"
+  ]
+ },
+ "hr281": {
+  "need": 2,
+  "facts": [
+   "france",
+   "belgium"
+  ]
+ },
+ "hr286": {
+  "need": 3,
+  "facts": [
+   "demograph",
+   "green",
+   "digital"
+  ]
+ },
+ "hr290": {
+  "need": 2,
+  "facts": [
+   "women",
+   "middle aged|30 54",
+   "domestic|native|born",
+   "without child|without young|no child|no young"
+  ]
+ },
+ "hr299": {
+  "need": 3,
+  "facts": [
+   "30",
+   "32",
+   "40"
+  ],
+  "asked_before": true
+ },
+ "hr1806": {
+  "need": 1,
+  "facts": [
+   "2024"
+  ],
+  "asked_before": true
+ },
+ "hr1807": {
+  "need": 2,
+  "facts": [
+   ".9",
+   "1.5"
+  ],
+  "asked_before": true
+ },
+ "hr1822": {
+  "need": 2,
+  "facts": [
+   "upper secondary",
+   "post secondary|short",
+   "bachelor",
+   "master",
+   "shrink|declin|decreas"
+  ]
+ }
+}

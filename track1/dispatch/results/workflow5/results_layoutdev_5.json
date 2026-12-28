@@ -1,0 +1,141 @@
+{
+ "summary": {
+  "patram_alone": {
+   "right": 6,
+   "cases": 12,
+   "let_go": 6,
+   "problem_cases": 6,
+   "clean_stopped": 0,
+   "clean_cases": 6
+  },
+  "workflow": {
+   "right": 12,
+   "cases": 12,
+   "let_go": 0,
+   "problem_cases": 6,
+   "clean_stopped": 0,
+   "clean_cases": 6
+  },
+  "fields_first_look": [
+   204,
+   210
+  ]
+ },
+ "cases": [
+  {
+   "case_id": "layoutdev_01",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "layoutdev_02",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "layoutdev_03",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "layoutdev_04",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "layoutdev_05",
+   "expected": "GO",
+   "what": "harmless_stamp",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "layoutdev_06",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "layoutdev_07",
+   "expected": "HOLD",
+   "what": "vehicle_digit",
+   "failed": [
+    "Same vehicle on e-way bill and lorry receipt"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layoutdev_08",
+   "expected": "HOLD",
+   "what": "expired",
+   "failed": [
+    "Dispatched on or before the last valid day"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layoutdev_09",
+   "expected": "HOLD",
+   "what": "value",
+   "failed": [
+    "Same value on invoice and e-way bill"
+   ],
+   "flagged": [
+    "The seller GSTIN is the same on both papers, or valid on both"
+   ],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layoutdev_10",
+   "expected": "HOLD",
+   "what": "packages",
+   "failed": [
+    "Same number of packages on invoice and lorry receipt"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "layoutdev_11",
+   "expected": "PERSON",
+   "what": "altered_vehicle",
+   "failed": [],
+   "flagged": [
+    "A value on the lorry receipt is struck out, smudged or covered"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "layoutdev_12",
+   "expected": "PERSON",
+   "what": "smudged_validity",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: valid until on the e-way bill",
+    "Two of three looks agree: valid until on the e-way bill",
+    "Every value was read with certainty",
+    "Dispatched on or before the last valid day",
+    "Validity fits the distance (1 day for each 200 km)",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  }
+ ]
+}

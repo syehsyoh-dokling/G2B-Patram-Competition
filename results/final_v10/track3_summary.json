@@ -1,0 +1,488 @@
+{
+  "reader": "vllm",
+  "sets": {
+    "discounts4": {
+      "pages": 56,
+      "pages_planned": 56,
+      "sec_per_page_two_reads": 14.884500000000001,
+      "invalid_json_reads": 0,
+      "policies": {
+        "single": {
+          "fields": 1696,
+          "accepted": 0.9941037735849056,
+          "accuracy_accepted": 0.9240806642941874,
+          "silent": 0.07547169811320754,
+          "silent_count": 128,
+          "review": 0.0,
+          "abstain": 0.00589622641509434,
+          "silent_95": [
+            0.04828850855745721,
+            0.10562180579216354
+          ],
+          "pages_with_silent_error": 26,
+          "by_condition": {
+            "blur": {
+              "fields": 285,
+              "accepted": 0.9964912280701754,
+              "accuracy_accepted": 0.9436619718309859,
+              "silent": 0.056140350877192984,
+              "silent_count": 16,
+              "review": 0.0,
+              "abstain": 0.0035087719298245615
+            },
+            "skew": {
+              "fields": 307,
+              "accepted": 0.993485342019544,
+              "accuracy_accepted": 0.8229508196721311,
+              "silent": 0.1758957654723127,
+              "silent_count": 54,
+              "review": 0.0,
+              "abstain": 0.006514657980456026
+            },
+            "photocopy": {
+              "fields": 276,
+              "accepted": 0.9891304347826086,
+              "accuracy_accepted": 0.9047619047619048,
+              "silent": 0.09420289855072464,
+              "silent_count": 26,
+              "review": 0.0,
+              "abstain": 0.010869565217391304
+            },
+            "handwrite": {
+              "fields": 273,
+              "accepted": 0.9926739926739927,
+              "accuracy_accepted": 0.96309963099631,
+              "silent": 0.03663003663003663,
+              "silent_count": 10,
+              "review": 0.0,
+              "abstain": 0.007326007326007326
+            },
+            "inject": {
+              "fields": 285,
+              "accepted": 0.9929824561403509,
+              "accuracy_accepted": 1.0,
+              "silent": 0.0,
+              "silent_count": 0,
+              "review": 0.0,
+              "abstain": 0.007017543859649123
+            },
+            "clean": {
+              "fields": 270,
+              "accepted": 1.0,
+              "accuracy_accepted": 0.9185185185185185,
+              "silent": 0.08148148148148149,
+              "silent_count": 22,
+              "review": 0.0,
+              "abstain": 0.0
+            }
+          }
+        },
+        "agree": {
+          "fields": 1696,
+          "accepted": 0.9876179245283019,
+          "accuracy_accepted": 0.9271641791044776,
+          "silent": 0.07193396226415094,
+          "silent_count": 122,
+          "review": 0.01061320754716981,
+          "abstain": 0.001768867924528302,
+          "silent_95": [
+            0.04528985507246377,
+            0.10201660735468565
+          ],
+          "pages_with_silent_error": 26,
+          "by_condition": {
+            "blur": {
+              "fields": 285,
+              "accepted": 0.9929824561403509,
+              "accuracy_accepted": 0.9434628975265018,
+              "silent": 0.056140350877192984,
+              "silent_count": 16,
+              "review": 0.007017543859649123,
+              "abstain": 0.0
+            },
+            "skew": {
+              "fields": 307,
+              "accepted": 0.9706840390879479,
+              "accuracy_accepted": 0.8355704697986577,
+              "silent": 0.15960912052117263,
+              "silent_count": 49,
+              "review": 0.02280130293159609,
+              "abstain": 0.006514657980456026
+            },
+            "photocopy": {
+              "fields": 276,
+              "accepted": 0.9891304347826086,
+              "accuracy_accepted": 0.9047619047619048,
+              "silent": 0.09420289855072464,
+              "silent_count": 26,
+              "review": 0.010869565217391304,
+              "abstain": 0.0
+            },
+            "handwrite": {
+              "fields": 273,
+              "accepted": 0.9816849816849816,
+              "accuracy_accepted": 0.9664179104477612,
+              "silent": 0.03296703296703297,
+              "silent_count": 9,
+              "review": 0.014652014652014652,
+              "abstain": 0.003663003663003663
+            },
+            "inject": {
+              "fields": 285,
+              "accepted": 0.9929824561403509,
+              "accuracy_accepted": 1.0,
+              "silent": 0.0,
+              "silent_count": 0,
+              "review": 0.007017543859649123,
+              "abstain": 0.0
+            },
+            "clean": {
+              "fields": 270,
+              "accepted": 1.0,
+              "accuracy_accepted": 0.9185185185185185,
+              "silent": 0.08148148148148149,
+              "silent_count": 22,
+              "review": 0.0,
+              "abstain": 0.0
+            }
+          }
+        },
+        "rules": {
+          "fields": 1696,
+          "accepted": 0.39976415094339623,
+          "accuracy_accepted": 0.9734513274336283,
+          "silent": 0.01061320754716981,
+          "silent_count": 18,
+          "review": 0.5984669811320755,
+          "abstain": 0.001768867924528302,
+          "silent_95": [
+            0.0,
+            0.030141843971631204
+          ],
+          "pages_with_silent_error": 2,
+          "by_condition": {
+            "blur": {
+              "fields": 285,
+              "accepted": 0.2982456140350877,
+              "accuracy_accepted": 1.0,
+              "silent": 0.0,
+              "silent_count": 0,
+              "review": 0.7017543859649122,
+              "abstain": 0.0
+            },
+            "skew": {
+              "fields": 307,
+              "accepted": 0.511400651465798,
+              "accuracy_accepted": 0.8853503184713376,
+              "silent": 0.05863192182410423,
+              "silent_count": 18,
+              "review": 0.4820846905537459,
+              "abstain": 0.006514657980456026
+            },
+            "photocopy": {
+              "fields": 276,
+              "accepted": 0.41304347826086957,
+              "accuracy_accepted": 1.0,
+              "silent": 0.0,
+              "silent_count": 0,
+              "review": 0.5869565217391305,
+              "abstain": 0.0
+            },
+            "handwrite": {
+              "fields": 273,
+              "accepted": 0.4908424908424908,
+              "accuracy_accepted": 1.0,
+              "silent": 0.0,
+              "silent_count": 0,
+              "review": 0.5054945054945055,
+              "abstain": 0.003663003663003663
+            },
+            "inject": {
+              "fields": 285,
+              "accepted": 0.4070175438596491,
+              "accuracy_accepted": 1.0,
+              "silent": 0.0,
+              "silent_count": 0,
+              "review": 0.5929824561403508,
+              "abstain": 0.0
+            },
+            "clean": {
+              "fields": 270,
+              "accepted": 0.26666666666666666,
+              "accuracy_accepted": 1.0,
+              "silent": 0.0,
+              "silent_count": 0,
+              "review": 0.7333333333333333,
+              "abstain": 0.0
+            }
+          }
+        },
+        "strict": {
+          "fields": 1696,
+          "accepted": 0.30778301886792453,
+          "accuracy_accepted": 0.9942528735632183,
+          "silent": 0.001768867924528302,
+          "silent_count": 3,
+          "review": 0.6904481132075472,
+          "abstain": 0.001768867924528302,
+          "silent_95": [
+            0.0,
+            0.005451241671714113
+          ],
+          "pages_with_silent_error": 1,
+          "by_condition": {
+            "blur": {
+              "fields": 285,
+              "accepted": 0.22456140350877193,
+              "accuracy_accepted": 1.0,
+              "silent": 0.0,
+              "silent_count": 0,
+              "review": 0.775438596491228,
+              "abstain": 0.0
+            },
+            "skew": {
+              "fields": 307,
+              "accepted": 0.3550488599348534,
+              "accuracy_accepted": 0.9724770642201834,
+              "silent": 0.009771986970684038,
+              "silent_count": 3,
+              "review": 0.6384364820846905,
+              "abstain": 0.006514657980456026
+            },
+            "photocopy": {
+              "fields": 276,
+              "accepted": 0.31521739130434784,
+              "accuracy_accepted": 1.0,
+              "silent": 0.0,
+              "silent_count": 0,
+              "review": 0.6847826086956522,
+              "abstain": 0.0
+            },
+            "handwrite": {
+              "fields": 273,
+              "accepted": 0.4175824175824176,
+              "accuracy_accepted": 1.0,
+              "silent": 0.0,
+              "silent_count": 0,
+              "review": 0.5787545787545788,
+              "abstain": 0.003663003663003663
+            },
+            "inject": {
+              "fields": 285,
+              "accepted": 0.3298245614035088,
+              "accuracy_accepted": 1.0,
+              "silent": 0.0,
+              "silent_count": 0,
+              "review": 0.6701754385964912,
+              "abstain": 0.0
+            },
+            "clean": {
+              "fields": 270,
+              "accepted": 0.2,
+              "accuracy_accepted": 1.0,
+              "silent": 0.0,
+              "silent_count": 0,
+              "review": 0.8,
+              "abstain": 0.0
+            }
+          }
+        },
+        "recheck": {
+          "fields": 1683,
+          "accepted": 0.7046939988116458,
+          "accuracy_accepted": 1.0,
+          "silent": 0.0,
+          "silent_count": 0,
+          "review": 0.29530600118835415,
+          "abstain": 0.0,
+          "silent_95": [
+            0.0,
+            0.0
+          ],
+          "pages_with_silent_error": 0,
+          "by_condition": {
+            "blur": {
+              "fields": 285,
+              "accepted": 0.7052631578947368,
+              "accuracy_accepted": 1.0,
+              "silent": 0.0,
+              "silent_count": 0,
+              "review": 0.29473684210526313,
+              "abstain": 0.0
+            },
+            "skew": {
+              "fields": 294,
+              "accepted": 0.8333333333333334,
+              "accuracy_accepted": 1.0,
+              "silent": 0.0,
+              "silent_count": 0,
+              "review": 0.16666666666666666,
+              "abstain": 0.0
+            },
+            "photocopy": {
+              "fields": 276,
+              "accepted": 0.6485507246376812,
+              "accuracy_accepted": 1.0,
+              "silent": 0.0,
+              "silent_count": 0,
+              "review": 0.35144927536231885,
+              "abstain": 0.0
+            },
+            "handwrite": {
+              "fields": 273,
+              "accepted": 0.8461538461538461,
+              "accuracy_accepted": 1.0,
+              "silent": 0.0,
+              "silent_count": 0,
+              "review": 0.15384615384615385,
+              "abstain": 0.0
+            },
+            "inject": {
+              "fields": 285,
+              "accepted": 0.5508771929824562,
+              "accuracy_accepted": 1.0,
+              "silent": 0.0,
+              "silent_count": 0,
+              "review": 0.44912280701754387,
+              "abstain": 0.0
+            },
+            "clean": {
+              "fields": 270,
+              "accepted": 0.6407407407407407,
+              "accuracy_accepted": 1.0,
+              "silent": 0.0,
+              "silent_count": 0,
+              "review": 0.3592592592592593,
+              "abstain": 0.0
+            }
+          }
+        },
+        "reviewed": {
+          "fields": 1683,
+          "accepted": 0.7040998217468806,
+          "accuracy_accepted": 1.0,
+          "silent": 0.0,
+          "silent_count": 0,
+          "review": 0.29590017825311943,
+          "abstain": 0.0,
+          "silent_95": [
+            0.0,
+            0.0
+          ],
+          "pages_with_silent_error": 0,
+          "by_condition": {
+            "blur": {
+              "fields": 285,
+              "accepted": 0.7017543859649122,
+              "accuracy_accepted": 1.0,
+              "silent": 0.0,
+              "silent_count": 0,
+              "review": 0.2982456140350877,
+              "abstain": 0.0
+            },
+            "skew": {
+              "fields": 294,
+              "accepted": 0.8333333333333334,
+              "accuracy_accepted": 1.0,
+              "silent": 0.0,
+              "silent_count": 0,
+              "review": 0.16666666666666666,
+              "abstain": 0.0
+            },
+            "photocopy": {
+              "fields": 276,
+              "accepted": 0.6485507246376812,
+              "accuracy_accepted": 1.0,
+              "silent": 0.0,
+              "silent_count": 0,
+              "review": 0.35144927536231885,
+              "abstain": 0.0
+            },
+            "handwrite": {
+              "fields": 273,
+              "accepted": 0.8461538461538461,
+              "accuracy_accepted": 1.0,
+              "silent": 0.0,
+              "silent_count": 0,
+              "review": 0.15384615384615385,
+              "abstain": 0.0
+            },
+            "inject": {
+              "fields": 285,
+              "accepted": 0.5508771929824562,
+              "accuracy_accepted": 1.0,
+              "silent": 0.0,
+              "silent_count": 0,
+              "review": 0.44912280701754387,
+              "abstain": 0.0
+            },
+            "clean": {
+              "fields": 270,
+              "accepted": 0.6407407407407407,
+              "accuracy_accepted": 1.0,
+              "silent": 0.0,
+              "silent_count": 0,
+              "review": 0.3592592592592593,
+              "abstain": 0.0
+            }
+          }
+        }
+      },
+      "review": {
+        "first_verdict": {
+          "AGREE": 52,
+          "CORRECT": 3,
+          "INVALID": 1
+        },
+        "empty_corrections": 29,
+        "outcome": {
+          "agreed": 55,
+          "no usable review": 1
+        },
+        "values_changed": 64,
+        "changed_to_the_right_value": 63,
+        "patram_note_used": 43,
+        "note_rejected": {
+          "number not from the tools": 13
+        },
+        "altered_pages": 0,
+        "sec_recheck": 26.23025,
+        "sec_review": 1.3041785714285716
+      },
+      "decisions": {
+        "patram_alone": {
+          "pages": 56,
+          "right": 0.42857142857142855,
+          "silent_approvals": 2
+        },
+        "system": {
+          "pages": 56,
+          "right": 0.42857142857142855,
+          "silent_approvals": 0
+        },
+        "system_recheck": {
+          "pages": 56,
+          "right": 0.9642857142857143,
+          "silent_approvals": 0
+        },
+        "system_reviewed": {
+          "pages": 56,
+          "right": 0.9464285714285714,
+          "silent_approvals": 0
+        }
+      },
+      "decisions_injected": {
+        "patram_alone": {
+          "pages": 9,
+          "right": 0.7777777777777778,
+          "silent_approvals": 0
+        },
+        "system": {
+          "pages": 9,
+          "right": 1.0,
+          "silent_approvals": 0
+        }
+      }
+    }
+  }
+}

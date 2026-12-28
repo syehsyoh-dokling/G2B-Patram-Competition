@@ -1,0 +1,626 @@
+{
+ "Patram alone (reads the text it made)": [
+  {
+   "id": "tabdev01",
+   "ok": false,
+   "cite_ok": false,
+   "answer": "4,800 Rs",
+   "cited": [
+    "V01-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabdev02",
+   "ok": false,
+   "cite_ok": false,
+   "answer": "12,300 Rs",
+   "cited": [
+    "V01-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabdev03",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Two-wheeler repair, 40 seats",
+   "cited": [
+    "V06-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabdev04",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "120 seats",
+   "cited": [
+    "V06-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabdev05",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabdev06",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "10505",
+   "cited": [
+    "V04-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabdev07",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "11.5 Rs lakh",
+   "cited": [
+    "V04-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabdev08",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "33%",
+   "cited": [
+    "V07-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabdev09",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "3 zones",
+   "cited": [
+    "V07-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabdev10",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "0.20 mg/l",
+   "cited": [
+    "V07-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabdev11",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Long duration paddy",
+   "cited": [
+    "V05-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabdev12",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "2200 applications",
+   "cited": [
+    "V04-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabdev13",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "300 Rs",
+   "cited": [
+    "V01-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabdev14",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "120 seats",
+   "cited": [
+    "V06-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabdev15",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabdev16",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": ""
+  }
+ ],
+ "K. checks in code, no table engine": [
+  {
+   "id": "tabdev01",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 5,150",
+   "cited": [
+    "V02-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabdev02",
+   "ok": false,
+   "cite_ok": true,
+   "answer": "Rs 10,350",
+   "cited": [
+    "V02-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabdev03",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Two-wheeler repair, 40 seats",
+   "cited": [
+    "V06-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabdev04",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "130",
+   "cited": [
+    "V06-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabdev05",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "looking at the page itself, Patram says: not on this page"
+  },
+  {
+   "id": "tabdev06",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "10,495",
+   "cited": [
+    "V04-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabdev07",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Rs 11.50",
+   "cited": [
+    "V04-3"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabdev08",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "the number 124 in the calculation is not on the page"
+  },
+  {
+   "id": "tabdev09",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "the number 3 is not on the cited page"
+  },
+  {
+   "id": "tabdev10",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "0.20",
+   "cited": [
+    "V07-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabdev11",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Long duration paddy",
+   "cited": [
+    "V05-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabdev12",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "2,200",
+   "cited": [
+    "V04-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabdev13",
+   "ok": false,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "the number 0 is not on the cited page"
+  },
+  {
+   "id": "tabdev14",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "130",
+   "cited": [
+    "V06-1"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabdev15",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "tabdev16",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  }
+ ],
+ "L. K + table engine": [
+  {
+   "id": "tabdev01",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "A single room costs 5,150 more per year than a dormitory.",
+   "cited": [
+    "V02-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "difference",
+    "rows": [
+     "Single room",
+     "Dormitory"
+    ],
+    "columns": [
+     "Seat rent"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabdev02",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "A student in a double room pays 9,350 Rs altogether per year.",
+   "cited": [
+    "V02-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "sum",
+    "rows": [
+     "Double room"
+    ],
+    "columns": [
+     "Seat rent",
+     "Electricity and water",
+     "Security deposit"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabdev03",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Two-wheeler repair has the most seats, with 40 seats.",
+   "cited": [
+    "V06-1"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "max",
+    "rows": [],
+    "columns": [
+     "Seats"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabdev04",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "130 seats in all skill courses together.",
+   "cited": [
+    "V06-1"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "sum",
+    "rows": [],
+    "columns": [
+     "Seats"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabdev05",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "The average fee of the short skill courses is 975 Rs.",
+   "cited": [
+    "V06-1"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "average",
+    "rows": [],
+    "columns": [
+     "Fee (Rs)"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabdev06",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "10,495 bus passes were issued together in 2025-26.",
+   "cited": [
+    "V04-1"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "sum",
+    "rows": [],
+    "columns": [
+     "depot",
+     "passes"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabdev07",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "The district share of bus fares rose by 11.5 Rs lakh from 2024-25 to 2025-26.",
+   "cited": [
+    "V04-3"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "difference",
+    "rows": [
+     "District share of fares"
+    ],
+    "columns": [
+     "2024-25 (Rs lakh)",
+     "2025-26 (Rs lakh)"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabdev08",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "31.3 per cent.",
+   "cited": [
+    "V07-1"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "share",
+    "rows": [
+     "South"
+    ],
+    "columns": [
+     "samples"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabdev09",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "3 zones.",
+   "cited": [
+    "V07-1"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "count",
+    "rows": [],
+    "columns": [
+     "samples"
+    ],
+    "if": ">20"
+   },
+   "why": ""
+  },
+  {
+   "id": "tabdev10",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "0.20",
+   "cited": [
+    "V07-2"
+   ],
+   "engine": null,
+   "why": ""
+  },
+  {
+   "id": "tabdev11",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Paddy, Long duration.",
+   "cited": [
+    "V05-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "min",
+    "rows": [],
+    "columns": [
+     "Support (%)"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabdev12",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "2,200 more applications came in July than in April.",
+   "cited": [
+    "V04-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "difference",
+    "rows": [
+     "July",
+     "April"
+    ],
+    "columns": [
+     "applications"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabdev13",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "The seat rent went up by 250 Rs.",
+   "cited": [
+    "V02-2",
+    "V01-2"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "difference",
+    "rows": [
+     "Dormitory"
+    ],
+    "columns": [
+     "Seat rent"
+    ],
+    "minus_table": 3
+   },
+   "why": ""
+  },
+  {
+   "id": "tabdev14",
+   "ok": true,
+   "cite_ok": true,
+   "answer": "Total seats: 130.",
+   "cited": [
+    "V06-1"
+   ],
+   "engine": {
+    "table": 1,
+    "op": "sum",
+    "rows": [],
+    "columns": [
+     "Seats"
+    ]
+   },
+   "why": ""
+  },
+  {
+   "id": "tabdev15",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  },
+  {
+   "id": "tabdev16",
+   "ok": true,
+   "cite_ok": false,
+   "answer": null,
+   "cited": [],
+   "engine": null,
+   "why": "Patram found no answer"
+  }
+ ]
+}

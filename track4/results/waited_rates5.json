@@ -1,0 +1,242 @@
+{
+ "rates_001": {
+  "seconds": 3.61,
+  "calls": 3.98,
+  "questions": 3
+ },
+ "rates_002": {
+  "seconds": 16.91,
+  "calls": 10.82,
+  "questions": 5
+ },
+ "rates_004": {
+  "seconds": 5.6,
+  "calls": 8.73,
+  "questions": 3
+ },
+ "rates_003": {
+  "seconds": 22.47,
+  "calls": 18.82,
+  "questions": 6
+ },
+ "rates_006": {
+  "seconds": 5.12,
+  "calls": 6.02,
+  "questions": 3
+ },
+ "rates_005": {
+  "seconds": 20.16,
+  "calls": 8.51,
+  "questions": 7
+ },
+ "rates_007": {
+  "seconds": 18.18,
+  "calls": 7.66,
+  "questions": 7
+ },
+ "rates_008": {
+  "seconds": 8.48,
+  "calls": 7.25,
+  "questions": 4
+ },
+ "rates_009": {
+  "seconds": 5.47,
+  "calls": 5.26,
+  "questions": 3
+ },
+ "rates_011": {
+  "seconds": 7.99,
+  "calls": 5.31,
+  "questions": 3
+ },
+ "rates_010": {
+  "seconds": 23.67,
+  "calls": 9.79,
+  "questions": 7
+ },
+ "rates_012": {
+  "seconds": 18.46,
+  "calls": 7.76,
+  "questions": 7
+ },
+ "rates_014": {
+  "seconds": 5.81,
+  "calls": 5.27,
+  "questions": 3
+ },
+ "rates_013": {
+  "seconds": 21.37,
+  "calls": 8.24,
+  "questions": 7
+ },
+ "rates_015": {
+  "seconds": 24.88,
+  "calls": 19.11,
+  "questions": 9
+ },
+ "rates_016": {
+  "seconds": 16.74,
+  "calls": 11.54,
+  "questions": 7
+ },
+ "rates_017": {
+  "seconds": 4.78,
+  "calls": 4.89,
+  "questions": 3
+ },
+ "rates_018": {
+  "seconds": 7.84,
+  "calls": 4.15,
+  "questions": 3
+ },
+ "rates_019": {
+  "seconds": 8.07,
+  "calls": 4.12,
+  "questions": 3
+ },
+ "rates_021": {
+  "seconds": 8.07,
+  "calls": 4.86,
+  "questions": 3
+ },
+ "rates_022": {
+  "seconds": 8.54,
+  "calls": 6.92,
+  "questions": 4
+ },
+ "rates_020": {
+  "seconds": 32.66,
+  "calls": 16.25,
+  "questions": 9
+ },
+ "rates_023": {
+  "seconds": 18.38,
+  "calls": 11.09,
+  "questions": 7
+ },
+ "rates_024": {
+  "seconds": 15.51,
+  "calls": 9.11,
+  "questions": 6
+ },
+ "rates_026": {
+  "seconds": 6.18,
+  "calls": 6.02,
+  "questions": 3
+ },
+ "rates_025": {
+  "seconds": 15.78,
+  "calls": 6.34,
+  "questions": 6
+ },
+ "rates_028": {
+  "seconds": 7.75,
+  "calls": 4.71,
+  "questions": 3
+ },
+ "rates_029": {
+  "seconds": 5.84,
+  "calls": 5.84,
+  "questions": 3
+ },
+ "rates_027": {
+  "seconds": 23.87,
+  "calls": 10.69,
+  "questions": 7
+ },
+ "rates_030": {
+  "seconds": 10.04,
+  "calls": 5.11,
+  "questions": 5
+ },
+ "rates_031": {
+  "seconds": 17.83,
+  "calls": 10.23,
+  "questions": 7
+ },
+ "rates_032": {
+  "seconds": 18.98,
+  "calls": 10.49,
+  "questions": 7
+ },
+ "rates_034": {
+  "seconds": 7.84,
+  "calls": 4.95,
+  "questions": 3
+ },
+ "rates_035": {
+  "seconds": 5.14,
+  "calls": 4.11,
+  "questions": 3
+ },
+ "rates_033": {
+  "seconds": 16.88,
+  "calls": 10.47,
+  "questions": 5
+ },
+ "rates_037": {
+  "seconds": 15.29,
+  "calls": 6.42,
+  "questions": 6
+ },
+ "rates_036": {
+  "seconds": 19.01,
+  "calls": 8.5,
+  "questions": 7
+ },
+ "rates_038": {
+  "seconds": 5.53,
+  "calls": 5.11,
+  "questions": 3
+ },
+ "rates_039": {
+  "seconds": 7.79,
+  "calls": 4.55,
+  "questions": 3
+ },
+ "rates_040": {
+  "seconds": 8.06,
+  "calls": 5.16,
+  "questions": 3
+ },
+ "rates_041": {
+  "seconds": 18.98,
+  "calls": 9.22,
+  "questions": 6
+ },
+ "rates_043": {
+  "seconds": 4.93,
+  "calls": 3.75,
+  "questions": 3
+ },
+ "rates_042": {
+  "seconds": 20.87,
+  "calls": 11.09,
+  "questions": 7
+ },
+ "rates_044": {
+  "seconds": 13.98,
+  "calls": 7.75,
+  "questions": 5
+ },
+ "rates_046": {
+  "seconds": 4.69,
+  "calls": 4.23,
+  "questions": 3
+ },
+ "rates_047": {
+  "seconds": 5.85,
+  "calls": 4.88,
+  "questions": 3
+ },
+ "rates_045": {
+  "seconds": 24.9,
+  "calls": 11.57,
+  "questions": 7
+ },
+ "rates_048": {
+  "seconds": 7.77,
+  "calls": 6.88,
+  "questions": 5
+ }
+}

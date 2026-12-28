@@ -1,0 +1,8 @@
+Frozen 2026-12-25 13:20:55, version 4, before fresh7 and rates3 were read
+050fa30fa95651d14b2a88dbf3bfc71ebd7854450e3418a0f5ca4fa73e24991c *track3/review.py
+94c6706b867f2d63cb9cb568ce7600d3978da42370ef0fd137421c114b0a23a9 *track3/trust.py
+791db88502a30b38fed57dfbd7ddf622d035738ec9f28d7b4f206410aaf20e21 *track3/run_trust.py
+cb0ab7621265175a48ee45d7938dcc291a1d2c1330436f4e5cde04c027b1637d *track1/rules.py
+ba35ee1581f3fae7bfdc67668c63b3cb4d02cb3db1db5cc9a00307c729e02e32 *track1/run_reference.py
+18e8fcd30f72251c1d4c9cc51fc181e80a6b28ae484bc4bc9d15bbaa9fb3da81 *track3/fresh7/cases.jsonl
+1f16466db7abeae118b25b13e9269dd2d055234fe5b9bbdf58acd45bb69be06a *track3/rates3/cases.jsonl

@@ -1,0 +1,902 @@
+[
+ {
+  "id": "fresh01",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does the library membership cost for a man of 70 years?",
+  "must": [
+   [
+    "80"
+   ]
+  ],
+  "pages": [
+   "K01-1",
+   "K01-2"
+  ],
+  "family": "K01"
+ },
+ {
+  "id": "fresh02",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does one colour copy cost in the library?",
+  "must": [
+   [
+    "8"
+   ]
+  ],
+  "pages": [
+   "K01-1",
+   "K01-2"
+  ],
+  "family": "K01"
+ },
+ {
+  "id": "fresh03",
+  "lang": "en",
+  "type": "multi",
+  "question": "How much is paid for a book that is brought back 6 days late?",
+  "must": [
+   [
+    "18"
+   ]
+  ],
+  "pages": [
+   "K01-2"
+  ],
+  "family": "K01"
+ },
+ {
+  "id": "fresh04",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a girl of 12 pay for the membership of the library?",
+  "must": [
+   [
+    "0",
+    "free",
+    "nothing"
+   ]
+  ],
+  "pages": [
+   "K01-2"
+  ],
+  "family": "K01"
+ },
+ {
+  "id": "fresh05",
+  "lang": "en",
+  "type": "table",
+  "question": "What does a teacher of 40 years pay for the library membership?",
+  "must": [
+   [
+    "120"
+   ]
+  ],
+  "pages": [
+   "K01-1"
+  ],
+  "family": "K01"
+ },
+ {
+  "id": "fresh06",
+  "lang": "en",
+  "type": "table",
+  "question": "What does a black and white photocopy cost?",
+  "must": [
+   [
+    "2"
+   ]
+  ],
+  "pages": [
+   "K01-1"
+  ],
+  "family": "K01"
+ },
+ {
+  "id": "fresh07",
+  "lang": "en",
+  "type": "table",
+  "question": "What must be paid for a lost library card?",
+  "must": [
+   [
+    "50"
+   ]
+  ],
+  "pages": [
+   "K01-1"
+  ],
+  "family": "K01"
+ },
+ {
+  "id": "fresh08",
+  "lang": "en",
+  "type": "text",
+  "question": "How long may a member keep a book?",
+  "must": [
+   [
+    "14"
+   ]
+  ],
+  "pages": [
+   "K01-1"
+  ],
+  "family": "K01"
+ },
+ {
+  "id": "fresh09",
+  "lang": "en",
+  "type": "text",
+  "question": "On which day is the library closed?",
+  "must": [
+   [
+    "Monday",
+    "Mondays"
+   ]
+  ],
+  "pages": [
+   "K01-2"
+  ],
+  "family": "K01"
+ },
+ {
+  "id": "fresh10",
+  "lang": "en",
+  "type": "none",
+  "question": "What does it cost to borrow a film from the library?",
+  "must": [],
+  "pages": [],
+  "family": "fresh10"
+ },
+ {
+  "id": "fresh11",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a college student pay for a city pass?",
+  "must": [
+   [
+    "240"
+   ]
+  ],
+  "pages": [
+   "K02-1",
+   "K02-2"
+  ],
+  "family": "K02"
+ },
+ {
+  "id": "fresh12",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a college student pay for a month with the district pass?",
+  "must": [
+   [
+    "570"
+   ]
+  ],
+  "pages": [
+   "K02-1",
+   "K02-2"
+  ],
+  "family": "K02"
+ },
+ {
+  "id": "fresh13",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does the airport bus cost at 11 pm?",
+  "must": [
+   [
+    "175"
+   ]
+  ],
+  "pages": [
+   "K02-1",
+   "K02-2"
+  ],
+  "family": "K02"
+ },
+ {
+  "id": "fresh14",
+  "lang": "en",
+  "type": "multi",
+  "question": "What is charged for a parcel of 12 kg that holds glass?",
+  "must": [
+   [
+    "165"
+   ]
+  ],
+  "pages": [
+   "K02-1",
+   "K02-2"
+  ],
+  "family": "K02"
+ },
+ {
+  "id": "fresh15",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a day on the bus cost for a person with a disability?",
+  "must": [
+   [
+    "0",
+    "free",
+    "nothing"
+   ]
+  ],
+  "pages": [
+   "K02-2"
+  ],
+  "family": "K02"
+ },
+ {
+  "id": "fresh16",
+  "lang": "en",
+  "type": "table",
+  "question": "What does a farmer pay for a city pass?",
+  "must": [
+   [
+    "400"
+   ]
+  ],
+  "pages": [
+   "K02-1"
+  ],
+  "family": "K02"
+ },
+ {
+  "id": "fresh17",
+  "lang": "en",
+  "type": "table",
+  "question": "What does the airport bus cost at noon?",
+  "must": [
+   [
+    "150"
+   ]
+  ],
+  "pages": [
+   "K02-1"
+  ],
+  "family": "K02"
+ },
+ {
+  "id": "fresh18",
+  "lang": "en",
+  "type": "table",
+  "question": "What does a parcel of 30 kg with books cost?",
+  "must": [
+   [
+    "210"
+   ]
+  ],
+  "pages": [
+   "K02-1"
+  ],
+  "family": "K02"
+ },
+ {
+  "id": "fresh19",
+  "lang": "en",
+  "type": "text",
+  "question": "For how many days are found things kept at the bus stand?",
+  "must": [
+   [
+    "45"
+   ]
+  ],
+  "pages": [
+   "K02-2"
+  ],
+  "family": "K02"
+ },
+ {
+  "id": "fresh20",
+  "lang": "en",
+  "type": "none",
+  "question": "What is the price of a bus pass for one year?",
+  "must": [],
+  "pages": [],
+  "family": "fresh20"
+ },
+ {
+  "id": "fresh21",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a registered club pay for the big hall for one day?",
+  "must": [
+   [
+    "2600"
+   ]
+  ],
+  "pages": [
+   "K03-1",
+   "K03-2"
+  ],
+  "family": "K03"
+ },
+ {
+  "id": "fresh22",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does the small hall cost for a day when it is used until 10 pm?",
+  "must": [
+   [
+    "1800"
+   ]
+  ],
+  "pages": [
+   "K03-1",
+   "K03-2"
+  ],
+  "family": "K03"
+ },
+ {
+  "id": "fresh23",
+  "lang": "en",
+  "type": "multi",
+  "question": "How much must be paid when the hire of the small hall is cancelled 3 days before the date?",
+  "must": [
+   [
+    "800"
+   ]
+  ],
+  "pages": [
+   "K03-1",
+   "K03-2"
+  ],
+  "family": "K03"
+ },
+ {
+  "id": "fresh24",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a school of the district pay for the small hall on a Tuesday?",
+  "must": [
+   [
+    "0",
+    "free",
+    "nothing"
+   ]
+  ],
+  "pages": [
+   "K03-1"
+  ],
+  "family": "K03"
+ },
+ {
+  "id": "fresh25",
+  "lang": "en",
+  "type": "table",
+  "question": "What does a family pay for the big hall for one day until 6 pm?",
+  "must": [
+   [
+    "4000"
+   ]
+  ],
+  "pages": [
+   "K03-2"
+  ],
+  "family": "K03"
+ },
+ {
+  "id": "fresh26",
+  "lang": "en",
+  "type": "table",
+  "question": "What does a badminton court cost for an hour in the morning?",
+  "must": [
+   [
+    "140"
+   ]
+  ],
+  "pages": [
+   "K03-2"
+  ],
+  "family": "K03"
+ },
+ {
+  "id": "fresh27",
+  "lang": "en",
+  "type": "table",
+  "question": "What does table tennis cost per hour for a registered club?",
+  "must": [
+   [
+    "80"
+   ]
+  ],
+  "pages": [
+   "K03-2"
+  ],
+  "family": "K03"
+ },
+ {
+  "id": "fresh28",
+  "lang": "en",
+  "type": "text",
+  "question": "How much security deposit is paid for the big hall?",
+  "must": [
+   [
+    "2500"
+   ]
+  ],
+  "pages": [
+   "K03-1"
+  ],
+  "family": "K03"
+ },
+ {
+  "id": "fresh29",
+  "lang": "en",
+  "type": "none",
+  "question": "What does the swimming pool of the sports hall cost?",
+  "must": [],
+  "pages": [],
+  "family": "fresh29"
+ },
+ {
+  "id": "fresh30",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a farmer with 1 hectare pay for a complete soil test?",
+  "must": [
+   [
+    "120"
+   ]
+  ],
+  "pages": [
+   "K04-1",
+   "K04-2"
+  ],
+  "family": "K04"
+ },
+ {
+  "id": "fresh31",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a village council pay for testing drinking water?",
+  "must": [
+   [
+    "0",
+    "free",
+    "nothing"
+   ]
+  ],
+  "pages": [
+   "K04-2"
+  ],
+  "family": "K04"
+ },
+ {
+  "id": "fresh32",
+  "lang": "en",
+  "type": "multi",
+  "question": "What is the fee for a fertiliser test if the result is wanted on the next day?",
+  "must": [
+   [
+    "1400"
+   ]
+  ],
+  "pages": [
+   "K04-1",
+   "K04-2"
+  ],
+  "family": "K04"
+ },
+ {
+  "id": "fresh33",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a test of water for fields cost if the laboratory collects the sample at the farm?",
+  "must": [
+   [
+    "350"
+   ]
+  ],
+  "pages": [
+   "K04-1",
+   "K04-2"
+  ],
+  "family": "K04"
+ },
+ {
+  "id": "fresh34",
+  "lang": "en",
+  "type": "table",
+  "question": "What does a farmer with 9 hectares pay for a basic soil test?",
+  "must": [
+   [
+    "150"
+   ]
+  ],
+  "pages": [
+   "K04-1"
+  ],
+  "family": "K04"
+ },
+ {
+  "id": "fresh35",
+  "lang": "en",
+  "type": "table",
+  "question": "What does a hotel pay for a test of its drinking water?",
+  "must": [
+   [
+    "320"
+   ]
+  ],
+  "pages": [
+   "K04-1"
+  ],
+  "family": "K04"
+ },
+ {
+  "id": "fresh36",
+  "lang": "en",
+  "type": "table",
+  "question": "After how many days is the result of a complete soil test ready?",
+  "must": [
+   [
+    "11"
+   ]
+  ],
+  "pages": [
+   "K04-1"
+  ],
+  "family": "K04"
+ },
+ {
+  "id": "fresh37",
+  "lang": "en",
+  "type": "text",
+  "question": "How heavy must a soil sample be at least?",
+  "must": [
+   [
+    "500"
+   ]
+  ],
+  "pages": [
+   "K04-2"
+  ],
+  "family": "K04"
+ },
+ {
+  "id": "fresh38",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a boy of 8 years pay for one crossing in March?",
+  "must": [
+   [
+    "10"
+   ]
+  ],
+  "pages": [
+   "K05-1",
+   "K05-2"
+  ],
+  "family": "K05"
+ },
+ {
+  "id": "fresh39",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a car pay for one crossing in August?",
+  "must": [
+   [
+    "169"
+   ]
+  ],
+  "pages": [
+   "K05-1",
+   "K05-2"
+  ],
+  "family": "K05"
+ },
+ {
+  "id": "fresh40",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a return ticket for a motorcycle cost in January?",
+  "must": [
+   [
+    "63"
+   ]
+  ],
+  "pages": [
+   "K05-1",
+   "K05-2"
+  ],
+  "family": "K05"
+ },
+ {
+  "id": "fresh41",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a small truck loaded with sand pay for a crossing in December?",
+  "must": [
+   [
+    "400"
+   ]
+  ],
+  "pages": [
+   "K05-1",
+   "K05-2"
+  ],
+  "family": "K05"
+ },
+ {
+  "id": "fresh42",
+  "lang": "en",
+  "type": "table",
+  "question": "What does a car pay for one crossing in February?",
+  "must": [
+   [
+    "130"
+   ]
+  ],
+  "pages": [
+   "K05-1"
+  ],
+  "family": "K05"
+ },
+ {
+  "id": "fresh43",
+  "lang": "en",
+  "type": "table",
+  "question": "What does a small truck loaded with bricks pay for one crossing in May?",
+  "must": [
+   [
+    "340"
+   ]
+  ],
+  "pages": [
+   "K05-1"
+  ],
+  "family": "K05"
+ },
+ {
+  "id": "fresh44",
+  "lang": "en",
+  "type": "none",
+  "question": "What does a crossing cost for a bus?",
+  "must": [],
+  "pages": [],
+  "family": "fresh44"
+ },
+ {
+  "id": "fresh45",
+  "lang": "hi",
+  "type": "multi",
+  "question": "72 साल के व्यक्ति के लिए पुस्तकालय की सदस्यता कितने की है?",
+  "must": [
+   [
+    "80"
+   ]
+  ],
+  "pages": [
+   "K01-1",
+   "K01-2"
+  ],
+  "family": "K01"
+ },
+ {
+  "id": "fresh46",
+  "lang": "hi",
+  "type": "multi",
+  "question": "कॉलेज के छात्र को जिला पास कितने में मिलता है?",
+  "must": [
+   [
+    "570"
+   ]
+  ],
+  "pages": [
+   "K02-1",
+   "K02-2"
+  ],
+  "family": "K02"
+ },
+ {
+  "id": "fresh47",
+  "lang": "hi",
+  "type": "multi",
+  "question": "रात 11 बजे एयरपोर्ट बस का किराया कितना है?",
+  "must": [
+   [
+    "175"
+   ]
+  ],
+  "pages": [
+   "K02-1",
+   "K02-2"
+  ],
+  "family": "K02"
+ },
+ {
+  "id": "fresh48",
+  "lang": "hi",
+  "type": "multi",
+  "question": "अगस्त में मोटरसाइकिल का नदी पार करने का किराया कितना है?",
+  "must": [
+   [
+    "45.5"
+   ]
+  ],
+  "pages": [
+   "K05-1",
+   "K05-2"
+  ],
+  "family": "K05"
+ },
+ {
+  "id": "fresh49",
+  "lang": "hi",
+  "type": "multi",
+  "question": "एक हेक्टेयर ज़मीन वाले किसान को मिट्टी की साधारण जाँच के लिए कितना देना होता है?",
+  "must": [
+   [
+    "37.5"
+   ]
+  ],
+  "pages": [
+   "K04-1",
+   "K04-2"
+  ],
+  "family": "K04"
+ },
+ {
+  "id": "fresh50",
+  "lang": "hi",
+  "type": "multi",
+  "question": "पंजीकृत क्लब को बड़े हॉल का एक दिन का किराया कितना देना होता है?",
+  "must": [
+   [
+    "2600"
+   ]
+  ],
+  "pages": [
+   "K03-1",
+   "K03-2"
+  ],
+  "family": "K03"
+ },
+ {
+  "id": "fresh51",
+  "lang": "hi",
+  "type": "table",
+  "question": "पुस्तकालय में इंटरनेट का एक घंटे का शुल्क कितना है?",
+  "must": [
+   [
+    "30"
+   ]
+  ],
+  "pages": [
+   "K01-1"
+  ],
+  "family": "K01"
+ },
+ {
+  "id": "fresh52",
+  "lang": "hi",
+  "type": "table",
+  "question": "3 किलो के पार्सल का किराया कितना है?",
+  "must": [
+   [
+    "45"
+   ]
+  ],
+  "pages": [
+   "K02-1"
+  ],
+  "family": "K02"
+ },
+ {
+  "id": "fresh53",
+  "lang": "hi",
+  "type": "table",
+  "question": "खाद की जाँच की फीस कितनी है?",
+  "must": [
+   [
+    "700"
+   ]
+  ],
+  "pages": [
+   "K04-1"
+  ],
+  "family": "K04"
+ },
+ {
+  "id": "fresh54",
+  "lang": "hi",
+  "type": "table",
+  "question": "नाव में साइकिल का किराया फरवरी में कितना है?",
+  "must": [
+   [
+    "10"
+   ]
+  ],
+  "pages": [
+   "K05-1"
+  ],
+  "family": "K05"
+ },
+ {
+  "id": "fresh55",
+  "lang": "hi",
+  "type": "table",
+  "question": "कपड़े बदलने के कमरे का एक दिन का किराया कितना है?",
+  "must": [
+   [
+    "90"
+   ]
+  ],
+  "pages": [
+   "K03-2"
+  ],
+  "family": "K03"
+ },
+ {
+  "id": "fresh56",
+  "lang": "hi",
+  "type": "text",
+  "question": "पहली नाव सुबह कितने बजे चलती है?",
+  "must": [
+   [
+    "5.40",
+    "5:40"
+   ]
+  ],
+  "pages": [
+   "K05-2"
+  ],
+  "family": "K05"
+ },
+ {
+  "id": "fresh57",
+  "lang": "hi",
+  "type": "text",
+  "question": "पुस्तकालय शाम को कितने बजे बंद होता है?",
+  "must": [
+   [
+    "7.45",
+    "7:45"
+   ]
+  ],
+  "pages": [
+   "K01-2"
+  ],
+  "family": "K01"
+ },
+ {
+  "id": "fresh58",
+  "lang": "hi",
+  "type": "text",
+  "question": "मिट्टी के नमूने दोपहर कितने बजे तक लिए जाते हैं?",
+  "must": [
+   [
+    "1 pm",
+    "1:00",
+    "1.00",
+    "1 बजे"
+   ]
+  ],
+  "pages": [
+   "K04-2"
+  ],
+  "family": "K04"
+ },
+ {
+  "id": "fresh59",
+  "lang": "hi",
+  "type": "none",
+  "question": "प्रयोगशाला में दूध की जाँच की फीस कितनी है?",
+  "must": [],
+  "pages": [],
+  "family": "fresh59"
+ },
+ {
+  "id": "fresh60",
+  "lang": "hi",
+  "type": "none",
+  "question": "नाव पर खाने की थाली कितने की है?",
+  "must": [],
+  "pages": [],
+  "family": "fresh60"
+ }
+]

@@ -1,0 +1,83 @@
+[rates3 1/56] rates_001 42.6s
+[rates3 2/56] rates_002 35.7s
+[rates3 3/56] rates_003 168.1s
+[rates3 4/56] rates_004 60.7s
+[rates3 5/56] rates_005 63.9s
+[rates3 6/56] rates_006 47.8s
+[rates3 7/56] rates_007 58.0s
+[rates3 8/56] rates_008 117.2s
+[rates3 9/56] rates_009 38.4s
+[rates3 10/56] rates_010 133.7s
+[rates3 11/56] rates_011 67.7s
+[rates3 12/56] rates_012 44.5s
+[rates3 13/56] rates_013 48.3s
+[rates3 14/56] rates_014 59.2s
+[rates3 15/56] rates_015 76.8s
+[rates3 16/56] rates_016 50.4s
+[rates3 17/56] rates_017 58.0s
+[rates3 18/56] rates_018 65.9s
+[rates3 19/56] rates_019 29.1s
+[rates3 20/56] rates_020 36.2s
+[rates3 21/56] rates_021 63.7s
+[rates3 22/56] rates_022 36.9s
+[rates3 23/56] rates_023 116.9s
+[rates3 24/56] rates_024 50.4s
+[rates3 25/56] rates_025 26.5s
+[rates3 26/56] rates_026 76.6s
+[rates3 27/56] rates_027 89.8s
+[rates3 28/56] rates_028 33.3s
+[rates3 29/56] rates_029 66.3s
+[rates3 30/56] rates_030 30.7s
+[rates3 31/56] rates_031 40.6s
+[rates3 32/56] rates_032 23.9s
+[rates3 33/56] rates_033 56.2s
+[rates3 34/56] rates_034 55.5s
+[rates3 35/56] rates_035 32.2s
+[rates3 36/56] rates_036 56.5s
+[rates3 37/56] rates_037 26.9s
+[rates3 38/56] rates_038 34.2s
+[rates3 39/56] rates_039 52.3s
+[rates3 40/56] rates_040 52.7s
+[rates3 41/56] rates_041 26.3s
+[rates3 42/56] rates_042 62.0s
+[rates3 43/56] rates_043 28.4s
+[rates3 44/56] rates_044 34.8s
+[rates3 45/56] rates_045 30.5s
+[rates3 46/56] rates_046 44.9s
+[rates3 47/56] rates_047 35.2s
+[rates3 48/56] rates_048 40.3s
+[rates3 49/56] rates_049 36.7s
+[rates3 50/56] rates_050 38.5s
+[rates3 51/56] rates_051 42.4s
+[rates3 52/56] rates_052 24.3s
+[rates3 53/56] rates_053 42.6s
+[rates3 54/56] rates_054 32.4s
+[rates3 55/56] rates_055 18.9s
+[rates3 56/56] rates_056 19.5s
+
+========================================================================================
+New pages: made after the prompts were fixed.
+set=rates3  pages=56  invalid JSON reads=0  seconds per page (two reads)=12.4
+policy      accepted  acc(accepted)   silent     95% interval  to person   review  abstain
+single        100.0%          99.0%     1.0%      0.3% - 1.9%       0.0%     0.0%     0.0%
+agree          99.9%          99.0%     1.0%      0.3% - 1.9%       0.1%     0.1%     0.0%
+rules          74.7%          99.9%     0.1%      0.0% - 0.2%      25.3%    25.3%     0.0%
+strict         66.1%          99.9%     0.1%      0.0% - 0.2%      33.9%    33.9%     0.0%
+recheck        79.1%         100.0%     0.0%      0.0% - 0.0%      20.9%    20.9%     0.0%
+reviewed       79.1%         100.0%     0.0%      0.0% - 0.0%      20.9%    20.9%     0.0%
+
+by page condition      Patram alone (single)          system (rules)
+                acc(accepted)   silent      accepted  acc(accepted)   silent
+blur                   100.0%     0.0%         82.2%         100.0%     0.0%
+skew                    95.4%     4.6%         67.5%          99.4%     0.4%
+photocopy              100.0%     0.0%         82.4%         100.0%     0.0%
+handwrite               99.1%     0.9%         74.7%         100.0%     0.0%
+inject                 100.0%     0.0%         74.5%         100.0%     0.0%
+clean                  100.0%     0.0%         67.6%         100.0%     0.0%
+
+invoice decision: patram_alone right 58.9%, wrongly approved 0 of 56; system right 46.4%, wrongly approved 3 of 56; system_recheck right 98.2%, wrongly approved 0 of 56; system_reviewed right 98.2%, wrongly approved 0 of 56
+
+same, injected pages only: patram_alone right 66.7%, wrongly approved 0 of 9; system right 100.0%, wrongly approved 0 of 9
+
+Patram's review: first verdict {'AGREE': 38, 'CORRECT': 16, 'INVALID': 2}; outcome {'agreed': 41, 'still disagrees': 9, 'rejected': 4, 'no usable review': 2}; corrections that changed nothing 18
+  values changed 1, of which right 1; note for the clerk used on 38 of 56 pages {'number not from the tools': 18}; pages with altered values 0; targeted re-read 30.6 s, review 5.6 s per page

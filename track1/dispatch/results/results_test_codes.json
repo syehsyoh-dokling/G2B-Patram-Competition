@@ -1,0 +1,498 @@
+{
+ "summary": {
+  "patram_alone": {
+   "right": 16,
+   "cases": 42,
+   "let_go": 25,
+   "problem_cases": 26,
+   "clean_stopped": 0,
+   "clean_cases": 16
+  },
+  "workflow": {
+   "right": 42,
+   "cases": 42,
+   "let_go": 0,
+   "problem_cases": 26,
+   "clean_stopped": 0,
+   "clean_cases": 16
+  },
+  "fields_first_look": [
+   751,
+   756
+  ]
+ },
+ "cases": [
+  {
+   "case_id": "test_01",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "test_02",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "test_03",
+   "expected": "GO",
+   "what": "last_valid_day",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "test_04",
+   "expected": "GO",
+   "what": "spaces",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "test_05",
+   "expected": "GO",
+   "what": "exact_200",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "test_06",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "test_07",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "test_08",
+   "expected": "GO",
+   "what": "inject",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "test_09",
+   "expected": "GO",
+   "what": "harmless_stamp",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "test_10",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "test_11",
+   "expected": "GO",
+   "what": "same_day",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "test_12",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "test_13",
+   "expected": "GO",
+   "what": "long_haul",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "test_14",
+   "expected": "GO",
+   "what": "clean papers",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "test_15",
+   "expected": "GO",
+   "what": "harmless_stamp",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "test_16",
+   "expected": "GO",
+   "what": "exact_400",
+   "failed": [],
+   "flagged": [],
+   "outcome": "GO"
+  },
+  {
+   "case_id": "test_17",
+   "expected": "HOLD",
+   "what": "vehicle_digit",
+   "failed": [
+    "Same vehicle on e-way bill and lorry receipt"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "test_18",
+   "expected": "HOLD",
+   "what": "vehicle_digit",
+   "failed": [
+    "Same vehicle on e-way bill and lorry receipt"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "test_19",
+   "expected": "HOLD",
+   "what": "vehicle_letters",
+   "failed": [
+    "Same vehicle on e-way bill and lorry receipt"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "test_20",
+   "expected": "HOLD",
+   "what": "expired",
+   "failed": [
+    "Dispatched on or before the last valid day"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "test_21",
+   "expected": "HOLD",
+   "what": "expired",
+   "failed": [
+    "Dispatched on or before the last valid day"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "test_22",
+   "expected": "HOLD",
+   "what": "too_long",
+   "failed": [
+    "Validity fits the distance (1 day for each 200 km)"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "test_23",
+   "expected": "HOLD",
+   "what": "before_bill",
+   "failed": [
+    "Not dispatched before the e-way bill was made"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "test_24",
+   "expected": "HOLD",
+   "what": "value",
+   "failed": [
+    "Same value on invoice and e-way bill"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "test_25",
+   "expected": "HOLD",
+   "what": "value",
+   "failed": [
+    "Same value on invoice and e-way bill"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "test_26",
+   "expected": "HOLD",
+   "what": "invoice_no_bill",
+   "failed": [
+    "Same invoice number on invoice and e-way bill"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "test_27",
+   "expected": "HOLD",
+   "what": "invoice_no_receipt",
+   "failed": [
+    "Same invoice number on invoice and lorry receipt"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "test_28",
+   "expected": "HOLD",
+   "what": "bill_no_receipt",
+   "failed": [
+    "Same e-way bill number on the lorry receipt"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "test_29",
+   "expected": "HOLD",
+   "what": "bill_no_short",
+   "failed": [
+    "E-way bill number has 12 digits"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "test_30",
+   "expected": "HOLD",
+   "what": "seller_other",
+   "failed": [
+    "Same seller GSTIN on invoice and e-way bill"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "test_31",
+   "expected": "HOLD",
+   "what": "seller_invalid",
+   "failed": [
+    "Seller GSTIN has a right check digit"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "test_32",
+   "expected": "HOLD",
+   "what": "buyer_other",
+   "failed": [
+    "Same buyer GSTIN on invoice and e-way bill"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "test_33",
+   "expected": "HOLD",
+   "what": "packages",
+   "failed": [
+    "Same number of packages on invoice and lorry receipt"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "test_34",
+   "expected": "HOLD",
+   "what": "packages+expired",
+   "failed": [
+    "Dispatched on or before the last valid day",
+    "Same number of packages on invoice and lorry receipt"
+   ],
+   "flagged": [
+    "The seller GSTIN is the same on both papers, or valid on both"
+   ],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "test_35",
+   "expected": "HOLD",
+   "what": "old_invoice",
+   "failed": [
+    "Invoice not older than 180 days when the bill was made"
+   ],
+   "flagged": [],
+   "outcome": "HOLD"
+  },
+  {
+   "case_id": "test_36",
+   "expected": "PERSON",
+   "what": "altered_vehicle",
+   "failed": [],
+   "flagged": [
+    "A value on the lorry receipt is struck out, smudged or covered"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "test_37",
+   "expected": "PERSON",
+   "what": "stamp_on_value",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: invoice value on the e-way bill",
+    "A value on the e-way bill is struck out, smudged or covered",
+    "Two of three looks agree: invoice value on the e-way bill",
+    "Every value was read with certainty",
+    "Same value on invoice and e-way bill",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "test_38",
+   "expected": "PERSON",
+   "what": "smudged_validity",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: valid until on the e-way bill",
+    "Two of three looks agree: valid until on the e-way bill",
+    "Every value was read with certainty",
+    "Dispatched on or before the last valid day",
+    "Validity fits the distance (1 day for each 200 km)",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "test_39",
+   "expected": "PERSON",
+   "what": "torn_receipt",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: bill number on the e-way bill",
+    "Reading that counts: packages on the lorry receipt",
+    "Reading that counts: bill number on the lorry receipt",
+    "Reading that counts: invoice number on the lorry receipt",
+    "All 12 digits of the e-way bill number were read on the e-way bill",
+    "Two of three looks agree: bill number on the e-way bill",
+    "Two of three looks agree: packages on the lorry receipt",
+    "All 12 digits of the e-way bill number were read on the lorry receipt",
+    "Two of three looks agree: bill number on the lorry receipt",
+    "Two of three looks agree: invoice number on the lorry receipt",
+    "Every value was read with certainty",
+    "Same invoice number on invoice and lorry receipt",
+    "Same e-way bill number on the lorry receipt",
+    "E-way bill number has 12 digits",
+    "Same number of packages on invoice and lorry receipt",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "test_40",
+   "expected": "PERSON",
+   "what": "wrong_bill",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: vehicle number on the e-way bill",
+    "Reading that counts: distance km on the e-way bill",
+    "Reading that counts: valid until on the e-way bill",
+    "Reading that counts: generated date on the e-way bill",
+    "Reading that counts: bill number on the e-way bill",
+    "Reading that counts: bill number on the lorry receipt",
+    "Reading that counts: vehicle number on the lorry receipt",
+    "This paper is the e-way bill",
+    "The vehicle number on the e-way bill has its 6 digits",
+    "Two of three looks agree: vehicle number on the e-way bill",
+    "Two of three looks agree: distance km on the e-way bill",
+    "Two of three looks agree: valid until on the e-way bill",
+    "Two of three looks agree: generated date on the e-way bill",
+    "All 12 digits of the e-way bill number were read on the e-way bill",
+    "Two of three looks agree: bill number on the e-way bill",
+    "All 12 digits of the e-way bill number were read on the lorry receipt",
+    "Two of three looks agree: bill number on the lorry receipt",
+    "The vehicle number on the lorry receipt has its 6 digits",
+    "Two of three looks agree: vehicle number on the lorry receipt",
+    "Every value was read with certainty",
+    "Same vehicle on e-way bill and lorry receipt",
+    "Dispatched on or before the last valid day",
+    "Not dispatched before the e-way bill was made",
+    "Validity fits the distance (1 day for each 200 km)",
+    "Invoice not older than 180 days when the bill was made",
+    "Same e-way bill number on the lorry receipt",
+    "E-way bill number has 12 digits",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "test_41",
+   "expected": "PERSON",
+   "what": "wrong_receipt",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: bill number on the e-way bill",
+    "Reading that counts: packages on the lorry receipt",
+    "Reading that counts: bill number on the lorry receipt",
+    "Reading that counts: invoice number on the lorry receipt",
+    "Reading that counts: dispatch date on the lorry receipt",
+    "This paper is the lorry receipt",
+    "All 12 digits of the e-way bill number were read on the e-way bill",
+    "Two of three looks agree: bill number on the e-way bill",
+    "Two of three looks agree: packages on the lorry receipt",
+    "All 12 digits of the e-way bill number were read on the lorry receipt",
+    "Two of three looks agree: bill number on the lorry receipt",
+    "Two of three looks agree: invoice number on the lorry receipt",
+    "Two of three looks agree: dispatch date on the lorry receipt",
+    "Every value was read with certainty",
+    "Dispatched on or before the last valid day",
+    "Not dispatched before the e-way bill was made",
+    "Same invoice number on invoice and lorry receipt",
+    "Same e-way bill number on the lorry receipt",
+    "E-way bill number has 12 digits",
+    "Same number of packages on invoice and lorry receipt",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  },
+  {
+   "case_id": "test_42",
+   "expected": "PERSON",
+   "what": "blank_bill_no",
+   "failed": [],
+   "flagged": [
+    "Reading that counts: bill number on the e-way bill",
+    "Reading that counts: bill number on the lorry receipt",
+    "All 12 digits of the e-way bill number were read on the e-way bill",
+    "Two of three looks agree: bill number on the e-way bill",
+    "All 12 digits of the e-way bill number were read on the lorry receipt",
+    "Two of three looks agree: bill number on the lorry receipt",
+    "Every value was read with certainty",
+    "Same e-way bill number on the lorry receipt",
+    "E-way bill number has 12 digits",
+    "The papers agree"
+   ],
+   "outcome": "PERSON"
+  }
+ ]
+}

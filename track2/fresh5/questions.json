@@ -1,0 +1,1036 @@
+[
+ {
+  "id": "fresh01",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does an adult ticket for the zoo cost on a Sunday?",
+  "must": [
+   [
+    "100"
+   ]
+  ],
+  "pages": [
+   "M01-1",
+   "M01-2"
+  ],
+  "family": "M01"
+ },
+ {
+  "id": "fresh02",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a man of 66 years pay to enter the zoo on a Monday?",
+  "must": [
+   [
+    "40"
+   ]
+  ],
+  "pages": [
+   "M01-1",
+   "M01-2"
+  ],
+  "family": "M01"
+ },
+ {
+  "id": "fresh03",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does the zoo cost for a child of 2 years?",
+  "must": [
+   [
+    "0",
+    "free",
+    "nothing"
+   ]
+  ],
+  "pages": [
+   "M01-2"
+  ],
+  "family": "M01"
+ },
+ {
+  "id": "fresh04",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does each adult pay when a group of 30 persons visits the zoo on a Thursday?",
+  "must": [
+   [
+    "68"
+   ]
+  ],
+  "pages": [
+   "M01-1",
+   "M01-2"
+  ],
+  "family": "M01"
+ },
+ {
+  "id": "fresh05",
+  "lang": "en",
+  "type": "table",
+  "question": "What does an adult ticket for the zoo cost on a Wednesday?",
+  "must": [
+   [
+    "80"
+   ]
+  ],
+  "pages": [
+   "M01-1"
+  ],
+  "family": "M01"
+ },
+ {
+  "id": "fresh06",
+  "lang": "en",
+  "type": "table",
+  "question": "What does a woman of 45 years pay for a day in the zoo on a Friday?",
+  "must": [
+   [
+    "80"
+   ]
+  ],
+  "pages": [
+   "M01-1"
+  ],
+  "family": "M01"
+ },
+ {
+  "id": "fresh07",
+  "lang": "en",
+  "type": "table",
+  "question": "What does a boat ride on the lake cost?",
+  "must": [
+   [
+    "110"
+   ]
+  ],
+  "pages": [
+   "M01-1"
+  ],
+  "family": "M01"
+ },
+ {
+  "id": "fresh08",
+  "lang": "en",
+  "type": "text",
+  "question": "What is the fine for feeding the animals?",
+  "must": [
+   [
+    "700"
+   ]
+  ],
+  "pages": [
+   "M01-2"
+  ],
+  "family": "M01"
+ },
+ {
+  "id": "fresh09",
+  "lang": "en",
+  "type": "text",
+  "question": "On which day is the zoo closed?",
+  "must": [
+   [
+    "Tuesday",
+    "Tuesdays"
+   ]
+  ],
+  "pages": [
+   "M01-1"
+  ],
+  "family": "M01"
+ },
+ {
+  "id": "fresh10",
+  "lang": "en",
+  "type": "none",
+  "question": "What does an elephant ride cost in the zoo?",
+  "must": [],
+  "pages": [],
+  "family": "fresh10"
+ },
+ {
+  "id": "fresh11",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does it cost to park a car for 3 hours at 2 am at the station?",
+  "must": [
+   [
+    "80"
+   ]
+  ],
+  "pages": [
+   "M02-1",
+   "M02-2"
+  ],
+  "family": "M02"
+ },
+ {
+  "id": "fresh12",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a person with a disability pay for parking a car at the station?",
+  "must": [
+   [
+    "0",
+    "free",
+    "nothing"
+   ]
+  ],
+  "pages": [
+   "M02-1"
+  ],
+  "family": "M02"
+ },
+ {
+  "id": "fresh13",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a railway clerk pay for a monthly pass for a motorcycle?",
+  "must": [
+   [
+    "180"
+   ]
+  ],
+  "pages": [
+   "M02-1",
+   "M02-2"
+  ],
+  "family": "M02"
+ },
+ {
+  "id": "fresh14",
+  "lang": "en",
+  "type": "multi",
+  "question": "What must a driver pay who parked a minibus for 2 hours in the afternoon and lost the slip?",
+  "must": [
+   [
+    "165"
+   ]
+  ],
+  "pages": [
+   "M02-1",
+   "M02-2"
+  ],
+  "family": "M02"
+ },
+ {
+  "id": "fresh15",
+  "lang": "en",
+  "type": "table",
+  "question": "What does it cost to park a car for 3 hours at 4 pm at the station?",
+  "must": [
+   [
+    "40"
+   ]
+  ],
+  "pages": [
+   "M02-2"
+  ],
+  "family": "M02"
+ },
+ {
+  "id": "fresh16",
+  "lang": "en",
+  "type": "table",
+  "question": "What does a teacher pay for a monthly parking pass for a car?",
+  "must": [
+   [
+    "950"
+   ]
+  ],
+  "pages": [
+   "M02-2"
+  ],
+  "family": "M02"
+ },
+ {
+  "id": "fresh17",
+  "lang": "en",
+  "type": "table",
+  "question": "How many places for motorcycles does the car park have?",
+  "must": [
+   [
+    "620"
+   ]
+  ],
+  "pages": [
+   "M02-2"
+  ],
+  "family": "M02"
+ },
+ {
+  "id": "fresh18",
+  "lang": "en",
+  "type": "text",
+  "question": "After how many days is a vehicle towed away?",
+  "must": [
+   [
+    "15",
+    "fifteen"
+   ]
+  ],
+  "pages": [
+   "M02-2"
+  ],
+  "family": "M02"
+ },
+ {
+  "id": "fresh19",
+  "lang": "en",
+  "type": "none",
+  "question": "What does a truck pay for parking at the station?",
+  "must": [],
+  "pages": [],
+  "family": "fresh19"
+ },
+ {
+  "id": "fresh20",
+  "lang": "en",
+  "type": "multi",
+  "question": "What is the monthly fee for the full day for the second child of a family?",
+  "must": [
+   [
+    "1680"
+   ]
+  ],
+  "pages": [
+   "M03-1",
+   "M03-2"
+  ],
+  "family": "M03"
+ },
+ {
+  "id": "fresh21",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a mother who works at the municipality pay per month for the full day?",
+  "must": [
+   [
+    "1900"
+   ]
+  ],
+  "pages": [
+   "M03-1",
+   "M03-2"
+  ],
+  "family": "M03"
+ },
+ {
+  "id": "fresh22",
+  "lang": "en",
+  "type": "multi",
+  "question": "How much is paid for the half day if the money comes on the 12th of the month?",
+  "must": [
+   [
+    "1650"
+   ]
+  ],
+  "pages": [
+   "M03-1",
+   "M03-2"
+  ],
+  "family": "M03"
+ },
+ {
+  "id": "fresh23",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a single day cost if the child is collected at 7 pm?",
+  "must": [
+   [
+    "235"
+   ]
+  ],
+  "pages": [
+   "M03-1",
+   "M03-2"
+  ],
+  "family": "M03"
+ },
+ {
+  "id": "fresh24",
+  "lang": "en",
+  "type": "table",
+  "question": "How much is paid for the half day if the money comes on the 3rd of the month?",
+  "must": [
+   [
+    "1500"
+   ]
+  ],
+  "pages": [
+   "M03-1"
+  ],
+  "family": "M03"
+ },
+ {
+  "id": "fresh25",
+  "lang": "en",
+  "type": "table",
+  "question": "What does a single day cost if the child is collected at 5 pm?",
+  "must": [
+   [
+    "160"
+   ]
+  ],
+  "pages": [
+   "M03-1"
+  ],
+  "family": "M03"
+ },
+ {
+  "id": "fresh26",
+  "lang": "en",
+  "type": "table",
+  "question": "What does lunch cost per month in the day care centre?",
+  "must": [
+   [
+    "600"
+   ]
+  ],
+  "pages": [
+   "M03-1"
+  ],
+  "family": "M03"
+ },
+ {
+  "id": "fresh27",
+  "lang": "en",
+  "type": "text",
+  "question": "How much deposit is paid at the start in the day care centre?",
+  "must": [
+   [
+    "1000"
+   ]
+  ],
+  "pages": [
+   "M03-2"
+  ],
+  "family": "M03"
+ },
+ {
+  "id": "fresh28",
+  "lang": "en",
+  "type": "none",
+  "question": "What does the day care centre charge for a night?",
+  "must": [],
+  "pages": [],
+  "family": "fresh28"
+ },
+ {
+  "id": "fresh29",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a school pay for neem saplings?",
+  "must": [
+   [
+    "0",
+    "free",
+    "nothing"
+   ]
+  ],
+  "pages": [
+   "M04-2"
+  ],
+  "family": "M04"
+ },
+ {
+  "id": "fresh30",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does one mango sapling cost in July?",
+  "must": [
+   [
+    "58.5"
+   ]
+  ],
+  "pages": [
+   "M04-1",
+   "M04-2"
+  ],
+  "family": "M04"
+ },
+ {
+  "id": "fresh31",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does delivery cost to a village 20 km away?",
+  "must": [
+   [
+    "270"
+   ]
+  ],
+  "pages": [
+   "M04-2"
+  ],
+  "family": "M04"
+ },
+ {
+  "id": "fresh32",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does one neem sapling cost for a farmer who buys 80 saplings in February?",
+  "must": [
+   [
+    "16"
+   ]
+  ],
+  "pages": [
+   "M04-1",
+   "M04-2"
+  ],
+  "family": "M04"
+ },
+ {
+  "id": "fresh33",
+  "lang": "en",
+  "type": "table",
+  "question": "What does one mango sapling cost in November?",
+  "must": [
+   [
+    "65"
+   ]
+  ],
+  "pages": [
+   "M04-1"
+  ],
+  "family": "M04"
+ },
+ {
+  "id": "fresh34",
+  "lang": "en",
+  "type": "table",
+  "question": "What does a hotel pay for one neem sapling in March?",
+  "must": [
+   [
+    "20"
+   ]
+  ],
+  "pages": [
+   "M04-1"
+  ],
+  "family": "M04"
+ },
+ {
+  "id": "fresh35",
+  "lang": "en",
+  "type": "table",
+  "question": "How heavy is a bag of compost?",
+  "must": [
+   [
+    "40"
+   ]
+  ],
+  "pages": [
+   "M04-1"
+  ],
+  "family": "M04"
+ },
+ {
+  "id": "fresh36",
+  "lang": "en",
+  "type": "table",
+  "question": "What does a large clay pot cost?",
+  "must": [
+   [
+    "85"
+   ]
+  ],
+  "pages": [
+   "M04-1"
+  ],
+  "family": "M04"
+ },
+ {
+  "id": "fresh37",
+  "lang": "en",
+  "type": "none",
+  "question": "What does a banana plant cost in the nursery?",
+  "must": [],
+  "pages": [],
+  "family": "fresh37"
+ },
+ {
+  "id": "fresh38",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does an officer on duty pay for a single room for one night in May?",
+  "must": [
+   [
+    "183.33",
+    "183.3",
+    "183"
+   ]
+  ],
+  "pages": [
+   "M05-1",
+   "M05-2"
+  ],
+  "family": "M05"
+ },
+ {
+  "id": "fresh39",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a double room cost for one night in December?",
+  "must": [
+   [
+    "910"
+   ]
+  ],
+  "pages": [
+   "M05-1",
+   "M05-2"
+  ],
+  "family": "M05"
+ },
+ {
+  "id": "fresh40",
+  "lang": "en",
+  "type": "multi",
+  "question": "What does a family room cost on the seventh night in June?",
+  "must": [
+   [
+    "1040"
+   ]
+  ],
+  "pages": [
+   "M05-1",
+   "M05-2"
+  ],
+  "family": "M05"
+ },
+ {
+  "id": "fresh41",
+  "lang": "en",
+  "type": "table",
+  "question": "What does a double room cost for one night in September?",
+  "must": [
+   [
+    "850"
+   ]
+  ],
+  "pages": [
+   "M05-1"
+  ],
+  "family": "M05"
+ },
+ {
+  "id": "fresh42",
+  "lang": "en",
+  "type": "table",
+  "question": "What does a family room cost on the second night in June?",
+  "must": [
+   [
+    "1300"
+   ]
+  ],
+  "pages": [
+   "M05-1"
+  ],
+  "family": "M05"
+ },
+ {
+  "id": "fresh43",
+  "lang": "en",
+  "type": "text",
+  "question": "By what time must a room be left?",
+  "must": [
+   [
+    "10.30",
+    "10:30"
+   ]
+  ],
+  "pages": [
+   "M05-1"
+  ],
+  "family": "M05"
+ },
+ {
+  "id": "fresh44",
+  "lang": "en",
+  "type": "table",
+  "question": "What does dinner cost in the guest house?",
+  "must": [
+   [
+    "115"
+   ]
+  ],
+  "pages": [
+   "M05-2"
+  ],
+  "family": "M05"
+ },
+ {
+  "id": "fresh45",
+  "lang": "en",
+  "type": "none",
+  "question": "What does it cost to wash a shirt in the guest house?",
+  "must": [],
+  "pages": [],
+  "family": "fresh45"
+ },
+ {
+  "id": "fresh46",
+  "lang": "hi",
+  "type": "multi",
+  "question": "रविवार को चिड़ियाघर में एक बड़े आदमी का टिकट कितने का है?",
+  "must": [
+   [
+    "100"
+   ]
+  ],
+  "pages": [
+   "M01-1",
+   "M01-2"
+  ],
+  "family": "M01"
+ },
+ {
+  "id": "fresh47",
+  "lang": "hi",
+  "type": "multi",
+  "question": "68 साल के आदमी को चिड़ियाघर का टिकट सोमवार को कितने में मिलेगा?",
+  "must": [
+   [
+    "40"
+   ]
+  ],
+  "pages": [
+   "M01-1",
+   "M01-2"
+  ],
+  "family": "M01"
+ },
+ {
+  "id": "fresh48",
+  "lang": "hi",
+  "type": "multi",
+  "question": "रात 1 बजे स्टेशन पर मोटरसाइकिल की पार्किंग का शुल्क कितना है?",
+  "must": [
+   [
+    "30"
+   ]
+  ],
+  "pages": [
+   "M02-1",
+   "M02-2"
+  ],
+  "family": "M02"
+ },
+ {
+  "id": "fresh49",
+  "lang": "hi",
+  "type": "multi",
+  "question": "परिवार के दूसरे बच्चे के लिए आधे दिन की मासिक फीस कितनी है?",
+  "must": [
+   [
+    "1050"
+   ]
+  ],
+  "pages": [
+   "M03-1",
+   "M03-2"
+  ],
+  "family": "M03"
+ },
+ {
+  "id": "fresh50",
+  "lang": "hi",
+  "type": "multi",
+  "question": "जुलाई में नीम का एक पौधा कितने का है?",
+  "must": [
+   [
+    "18"
+   ]
+  ],
+  "pages": [
+   "M04-1",
+   "M04-2"
+  ],
+  "family": "M04"
+ },
+ {
+  "id": "fresh51",
+  "lang": "hi",
+  "type": "multi",
+  "question": "जनवरी में सिंगल कमरे का एक रात का किराया कितना है?",
+  "must": [
+   [
+    "610"
+   ]
+  ],
+  "pages": [
+   "M05-1",
+   "M05-2"
+  ],
+  "family": "M05"
+ },
+ {
+  "id": "fresh52",
+  "lang": "hi",
+  "type": "multi",
+  "question": "विधवा महिला को सिलाई के कोर्स के लिए कितनी फीस देनी होती है?",
+  "must": [
+   [
+    "0",
+    "free",
+    "nothing",
+    "मुफ़्त",
+    "नहीं"
+   ]
+  ],
+  "pages": [
+   "M06-2"
+  ],
+  "family": "M06"
+ },
+ {
+  "id": "fresh53",
+  "lang": "hi",
+  "type": "table",
+  "question": "चिड़ियाघर में कैमरे का टिकट कितने का है?",
+  "must": [
+   [
+    "60"
+   ]
+  ],
+  "pages": [
+   "M01-1"
+  ],
+  "family": "M01"
+ },
+ {
+  "id": "fresh54",
+  "lang": "hi",
+  "type": "table",
+  "question": "स्टेशन पर साइकिल का मासिक पास कितने का है?",
+  "must": [
+   [
+    "90"
+   ]
+  ],
+  "pages": [
+   "M02-2"
+  ],
+  "family": "M02"
+ },
+ {
+  "id": "fresh55",
+  "lang": "hi",
+  "type": "table",
+  "question": "दिसंबर में आम का एक पौधा कितने का मिलता है?",
+  "must": [
+   [
+    "65"
+   ]
+  ],
+  "pages": [
+   "M04-1"
+  ],
+  "family": "M04"
+ },
+ {
+  "id": "fresh56",
+  "lang": "hi",
+  "type": "table",
+  "question": "घास के बीज एक किलो कितने के हैं?",
+  "must": [
+   [
+    "310"
+   ]
+  ],
+  "pages": [
+   "M04-1"
+  ],
+  "family": "M04"
+ },
+ {
+  "id": "fresh57",
+  "lang": "hi",
+  "type": "table",
+  "question": "अतिथि गृह में नाश्ता कितने का है?",
+  "must": [
+   [
+    "50"
+   ]
+  ],
+  "pages": [
+   "M05-2"
+  ],
+  "family": "M05"
+ },
+ {
+  "id": "fresh58",
+  "lang": "hi",
+  "type": "table",
+  "question": "अगस्त में डबल कमरे का एक रात का किराया कितना है?",
+  "must": [
+   [
+    "850"
+   ]
+  ],
+  "pages": [
+   "M05-1"
+  ],
+  "family": "M05"
+ },
+ {
+  "id": "fresh59",
+  "lang": "hi",
+  "type": "text",
+  "question": "चिड़ियाघर शाम को कितने बजे बंद होता है?",
+  "must": [
+   [
+    "5.15",
+    "5:15"
+   ]
+  ],
+  "pages": [
+   "M01-1"
+  ],
+  "family": "M01"
+ },
+ {
+  "id": "fresh60",
+  "lang": "hi",
+  "type": "text",
+  "question": "चिड़ियाघर में लॉकर की चाबी खोने पर कितने पैसे देने होते हैं?",
+  "must": [
+   [
+    "130"
+   ]
+  ],
+  "pages": [
+   "M01-2"
+  ],
+  "family": "M01"
+ },
+ {
+  "id": "fresh61",
+  "lang": "hi",
+  "type": "text",
+  "question": "मरे हुए पौधे को कितने दिन के अंदर बदला जाता है?",
+  "must": [
+   [
+    "30",
+    "thirty",
+    "तीस"
+   ]
+  ],
+  "pages": [
+   "M04-2"
+  ],
+  "family": "M04"
+ },
+ {
+  "id": "fresh62",
+  "lang": "hi",
+  "type": "text",
+  "question": "कंप्यूटर के कोर्स की फीस कितनी है?",
+  "must": [
+   [
+    "3200"
+   ]
+  ],
+  "pages": [
+   "M06-1"
+  ],
+  "family": "M06"
+ },
+ {
+  "id": "fresh63",
+  "lang": "hi",
+  "type": "text",
+  "question": "सिलाई का कोर्स कितने महीने का है?",
+  "must": [
+   [
+    "4",
+    "four",
+    "चार"
+   ]
+  ],
+  "pages": [
+   "M06-1"
+  ],
+  "family": "M06"
+ },
+ {
+  "id": "fresh64",
+  "lang": "hi",
+  "type": "text",
+  "question": "प्रशिक्षण केंद्र में आवेदन की अंतिम तारीख क्या है?",
+  "must": [
+   [
+    "5 September",
+    "5 सितंबर",
+    "05-09-2026"
+   ]
+  ],
+  "pages": [
+   "M06-1"
+  ],
+  "family": "M06"
+ },
+ {
+  "id": "fresh65",
+  "lang": "hi",
+  "type": "text",
+  "question": "प्रशिक्षण केंद्र किस दिन बंद रहता है?",
+  "must": [
+   [
+    "Sunday",
+    "रविवार"
+   ]
+  ],
+  "pages": [
+   "M06-2"
+  ],
+  "family": "M06"
+ },
+ {
+  "id": "fresh66",
+  "lang": "hi",
+  "type": "none",
+  "question": "चिड़ियाघर में घोड़े की सवारी कितने की है?",
+  "must": [],
+  "pages": [],
+  "family": "fresh66"
+ },
+ {
+  "id": "fresh67",
+  "lang": "hi",
+  "type": "none",
+  "question": "नर्सरी में केले का पौधा कितने का है?",
+  "must": [],
+  "pages": [],
+  "family": "fresh67"
+ },
+ {
+  "id": "fresh68",
+  "lang": "hi",
+  "type": "none",
+  "question": "स्टेशन पर ट्रक की पार्किंग का शुल्क कितना है?",
+  "must": [],
+  "pages": [],
+  "family": "fresh68"
+ },
+ {
+  "id": "fresh69",
+  "lang": "hi",
+  "type": "none",
+  "question": "अतिथि गृह में दूध का एक गिलास कितने का है?",
+  "must": [],
+  "pages": [],
+  "family": "fresh69"
+ },
+ {
+  "id": "fresh70",
+  "lang": "hi",
+  "type": "none",
+  "question": "प्रशिक्षण केंद्र में ड्राइविंग के कोर्स की फीस कितनी है?",
+  "must": [],
+  "pages": [],
+  "family": "fresh70"
+ }
+]

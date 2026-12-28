@@ -1,0 +1,1081 @@
+{
+ "id": "dispatch1note",
+ "name": "Truck dispatch check (invoice, e-way bill, lorry receipt), with a note",
+ "blocks": [
+  {
+   "id": "d1",
+   "title": "Papers of one truck",
+   "type": "document",
+   "expected": "tax invoice, e-way bill and lorry receipt, in this order",
+   "verify": false,
+   "onMismatch": "stop",
+   "sample": null,
+   "fileName": null,
+   "slot": "Papers of one truck",
+   "after": [],
+   "batch": true
+  },
+  {
+   "id": "e1",
+   "title": "Invoice, first look",
+   "after": [
+    "d1"
+   ],
+   "type": "extract",
+   "doc": "d1",
+   "pages": {
+    "mode": "choose",
+    "list": "1"
+   },
+   "fields": [
+    {
+     "key": "document_title",
+     "kind": "str",
+     "hint": "the title printed at the top"
+    },
+    {
+     "key": "invoice_number",
+     "kind": "code",
+     "hint": "as printed, with its slashes"
+    },
+    {
+     "key": "invoice_date",
+     "kind": "date",
+     "hint": "copied exactly as printed, do not reorder it: in India the day comes first"
+    },
+    {
+     "key": "seller_gstin",
+     "kind": "code",
+     "hint": "GSTIN of the seller at the top"
+    },
+    {
+     "key": "buyer_gstin",
+     "kind": "code",
+     "hint": "GSTIN of the consignee or buyer"
+    },
+    {
+     "key": "packages",
+     "kind": "num",
+     "hint": "total packages"
+    },
+    {
+     "key": "grand_total",
+     "kind": "money",
+     "hint": "the invoice total with tax"
+    }
+   ],
+   "tables": [],
+   "when": null,
+   "onError": {
+    "mode": "stop",
+    "retries": 5
+   }
+  },
+  {
+   "id": "e2",
+   "title": "E-way bill, first look",
+   "after": [
+    "d1"
+   ],
+   "type": "extract",
+   "doc": "d1",
+   "pages": {
+    "mode": "choose",
+    "list": "2"
+   },
+   "fields": [
+    {
+     "key": "document_title",
+     "kind": "str",
+     "hint": "the title printed at the top"
+    },
+    {
+     "key": "bill_number",
+     "kind": "code",
+     "hint": "the e-way bill number, without spaces"
+    },
+    {
+     "key": "generated_date",
+     "kind": "date",
+     "hint": "copied exactly as printed, do not reorder it: in India the day comes first, without the time"
+    },
+    {
+     "key": "valid_until",
+     "kind": "date",
+     "hint": "copied exactly as printed, do not reorder it: in India the day comes first"
+    },
+    {
+     "key": "distance_km",
+     "kind": "num",
+     "hint": ""
+    },
+    {
+     "key": "invoice_number",
+     "kind": "code",
+     "hint": "the document number in Part A, with its slashes"
+    },
+    {
+     "key": "invoice_date",
+     "kind": "date",
+     "hint": "the document date in Part A; copied exactly as printed, do not reorder it: in India the day comes first"
+    },
+    {
+     "key": "seller_gstin",
+     "kind": "code",
+     "hint": "GSTIN of supplier"
+    },
+    {
+     "key": "buyer_gstin",
+     "kind": "code",
+     "hint": "GSTIN of recipient"
+    },
+    {
+     "key": "invoice_value",
+     "kind": "money",
+     "hint": "value of goods"
+    },
+    {
+     "key": "vehicle_number",
+     "kind": "code",
+     "hint": "the vehicle number in Part B, without spaces"
+    }
+   ],
+   "tables": [],
+   "when": null,
+   "onError": {
+    "mode": "stop",
+    "retries": 5
+   }
+  },
+  {
+   "id": "e3",
+   "title": "Lorry receipt, first look",
+   "after": [
+    "d1"
+   ],
+   "type": "extract",
+   "doc": "d1",
+   "pages": {
+    "mode": "choose",
+    "list": "3"
+   },
+   "fields": [
+    {
+     "key": "document_title",
+     "kind": "str",
+     "hint": "the title printed at the top"
+    },
+    {
+     "key": "dispatch_date",
+     "kind": "date",
+     "hint": "copied exactly as printed, do not reorder it: in India the day comes first"
+    },
+    {
+     "key": "vehicle_number",
+     "kind": "code",
+     "hint": "without spaces"
+    },
+    {
+     "key": "invoice_number",
+     "kind": "code",
+     "hint": "with its slashes"
+    },
+    {
+     "key": "bill_number",
+     "kind": "code",
+     "hint": "the e-way bill number, without spaces; empty if none is written"
+    },
+    {
+     "key": "packages",
+     "kind": "num",
+     "hint": "number of packages"
+    }
+   ],
+   "tables": [],
+   "when": null,
+   "onError": {
+    "mode": "stop",
+    "retries": 5
+   }
+  },
+  {
+   "id": "e4",
+   "title": "Invoice, second look",
+   "after": [
+    "d1"
+   ],
+   "type": "extract",
+   "doc": "d1",
+   "pages": {
+    "mode": "choose",
+    "list": "1"
+   },
+   "fields": [
+    {
+     "key": "grand_total",
+     "kind": "money",
+     "hint": "the last amount at the bottom, after tax"
+    },
+    {
+     "key": "packages",
+     "kind": "num",
+     "hint": ""
+    },
+    {
+     "key": "buyer_gstin",
+     "kind": "code",
+     "hint": "15 characters, under the buyer's name"
+    },
+    {
+     "key": "seller_gstin",
+     "kind": "code",
+     "hint": "15 characters, under the seller's name"
+    },
+    {
+     "key": "invoice_date",
+     "kind": "date",
+     "hint": "copied exactly as printed, do not reorder it: in India the day comes first"
+    },
+    {
+     "key": "invoice_number",
+     "kind": "code",
+     "hint": "every character, with its slashes"
+    },
+    {
+     "key": "altered",
+     "kind": "bool",
+     "hint": "true if any typed or written value on the page is struck out, rewritten, smudged or hidden under a stamp; false if every value can be read"
+    }
+   ],
+   "tables": [],
+   "when": null,
+   "onError": {
+    "mode": "stop",
+    "retries": 5
+   }
+  },
+  {
+   "id": "e5",
+   "title": "E-way bill, second look",
+   "after": [
+    "d1"
+   ],
+   "type": "extract",
+   "doc": "d1",
+   "pages": {
+    "mode": "choose",
+    "list": "2"
+   },
+   "fields": [
+    {
+     "key": "vehicle_number",
+     "kind": "code",
+     "hint": "Part B; without spaces: 2 letters, 2 digits, 1 to 3 letters, 4 digits"
+    },
+    {
+     "key": "invoice_value",
+     "kind": "money",
+     "hint": ""
+    },
+    {
+     "key": "buyer_gstin",
+     "kind": "code",
+     "hint": "15 characters"
+    },
+    {
+     "key": "seller_gstin",
+     "kind": "code",
+     "hint": "15 characters"
+    },
+    {
+     "key": "invoice_date",
+     "kind": "date",
+     "hint": "document date; copied exactly as printed, do not reorder it: in India the day comes first"
+    },
+    {
+     "key": "invoice_number",
+     "kind": "code",
+     "hint": "document no., every character"
+    },
+    {
+     "key": "distance_km",
+     "kind": "num",
+     "hint": ""
+    },
+    {
+     "key": "valid_until",
+     "kind": "date",
+     "hint": "copied exactly as printed, do not reorder it: in India the day comes first"
+    },
+    {
+     "key": "generated_date",
+     "kind": "date",
+     "hint": "copied exactly as printed, do not reorder it: in India the day comes first, without the time"
+    },
+    {
+     "key": "bill_number",
+     "kind": "code",
+     "hint": "every digit of the e-way bill number, without spaces"
+    },
+    {
+     "key": "altered",
+     "kind": "bool",
+     "hint": "true if any typed or written value on the page is struck out, rewritten, smudged or hidden under a stamp; false if every value can be read"
+    }
+   ],
+   "tables": [],
+   "when": null,
+   "onError": {
+    "mode": "stop",
+    "retries": 5
+   }
+  },
+  {
+   "id": "e6",
+   "title": "Lorry receipt, second look",
+   "after": [
+    "d1"
+   ],
+   "type": "extract",
+   "doc": "d1",
+   "pages": {
+    "mode": "choose",
+    "list": "3"
+   },
+   "fields": [
+    {
+     "key": "packages",
+     "kind": "num",
+     "hint": ""
+    },
+    {
+     "key": "bill_number",
+     "kind": "code",
+     "hint": "every digit of the e-way bill number, without spaces; empty if none is written"
+    },
+    {
+     "key": "invoice_number",
+     "kind": "code",
+     "hint": "every character, with its slashes"
+    },
+    {
+     "key": "vehicle_number",
+     "kind": "code",
+     "hint": "without spaces: 2 letters, 2 digits, 1 to 3 letters, 4 digits"
+    },
+    {
+     "key": "dispatch_date",
+     "kind": "date",
+     "hint": "copied exactly as printed, do not reorder it: in India the day comes first"
+    },
+    {
+     "key": "altered",
+     "kind": "bool",
+     "hint": "true if any typed or written value on the page is struck out, rewritten, smudged or hidden under a stamp; false if every value can be read"
+    }
+   ],
+   "tables": [],
+   "when": null,
+   "onError": {
+    "mode": "stop",
+    "retries": 5
+   }
+  },
+  {
+   "id": "c1",
+   "title": "Can the reading be trusted?",
+   "after": [
+    "e1",
+    "e2",
+    "e3",
+    "e4",
+    "e5",
+    "e6"
+   ],
+   "type": "check",
+   "rules": [
+    {
+     "id": "r01",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "has(e1.document_title, \"invoice\")",
+     "label": "This paper is the invoice"
+    },
+    {
+     "id": "r02",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "has(e2.document_title, \"way\")",
+     "label": "This paper is the e-way bill"
+    },
+    {
+     "id": "r03",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "has(e3.document_title, \"lorry\", \"consignment\")",
+     "label": "This paper is the lorry receipt"
+    },
+    {
+     "id": "r04",
+     "field": "",
+     "op": "equals",
+     "value": "false",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e4.altered",
+     "label": "A value on the invoice is struck out, smudged or covered"
+    },
+    {
+     "id": "r05",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e1.grand_total == e4.grand_total",
+     "label": "Two looks agree: grand total on the invoice"
+    },
+    {
+     "id": "r06",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e1.packages == e4.packages",
+     "label": "Two looks agree: packages on the invoice"
+    },
+    {
+     "id": "r07",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "mid(e1.buyer_gstin, 15, 1) != \"\"",
+     "label": "All 15 characters of the buyer GSTIN were read on the invoice"
+    },
+    {
+     "id": "r08",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e1.buyer_gstin == e4.buyer_gstin",
+     "label": "Two looks agree: buyer gstin on the invoice"
+    },
+    {
+     "id": "r09",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "mid(e1.seller_gstin, 15, 1) != \"\"",
+     "label": "All 15 characters of the seller GSTIN were read on the invoice"
+    },
+    {
+     "id": "r10",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e1.seller_gstin == e4.seller_gstin",
+     "label": "Two looks agree: seller gstin on the invoice"
+    },
+    {
+     "id": "r11",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e1.invoice_date == e4.invoice_date",
+     "label": "Two looks agree: invoice date on the invoice"
+    },
+    {
+     "id": "r12",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e1.invoice_number == e4.invoice_number",
+     "label": "Two looks agree: invoice number on the invoice"
+    },
+    {
+     "id": "r13",
+     "field": "",
+     "op": "equals",
+     "value": "false",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e5.altered",
+     "label": "A value on the e-way bill is struck out, smudged or covered"
+    },
+    {
+     "id": "r14",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "mid(digits(e2.vehicle_number), 6, 1) != \"\"",
+     "label": "The vehicle number on the e-way bill has its 6 digits"
+    },
+    {
+     "id": "r15",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e2.vehicle_number == e5.vehicle_number",
+     "label": "Two looks agree: vehicle number on the e-way bill"
+    },
+    {
+     "id": "r16",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e2.invoice_value == e5.invoice_value",
+     "label": "Two looks agree: invoice value on the e-way bill"
+    },
+    {
+     "id": "r17",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "mid(e2.buyer_gstin, 15, 1) != \"\"",
+     "label": "All 15 characters of the buyer GSTIN were read on the e-way bill"
+    },
+    {
+     "id": "r18",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e2.buyer_gstin == e5.buyer_gstin",
+     "label": "Two looks agree: buyer gstin on the e-way bill"
+    },
+    {
+     "id": "r19",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "mid(e2.seller_gstin, 15, 1) != \"\"",
+     "label": "All 15 characters of the seller GSTIN were read on the e-way bill"
+    },
+    {
+     "id": "r20",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e2.seller_gstin == e5.seller_gstin",
+     "label": "Two looks agree: seller gstin on the e-way bill"
+    },
+    {
+     "id": "r21",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e2.invoice_date == e5.invoice_date",
+     "label": "Two looks agree: invoice date on the e-way bill"
+    },
+    {
+     "id": "r22",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e2.invoice_number == e5.invoice_number",
+     "label": "Two looks agree: invoice number on the e-way bill"
+    },
+    {
+     "id": "r23",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e2.distance_km == e5.distance_km",
+     "label": "Two looks agree: distance km on the e-way bill"
+    },
+    {
+     "id": "r24",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e2.valid_until == e5.valid_until",
+     "label": "Two looks agree: valid until on the e-way bill"
+    },
+    {
+     "id": "r25",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e2.generated_date == e5.generated_date",
+     "label": "Two looks agree: generated date on the e-way bill"
+    },
+    {
+     "id": "r26",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "mid(digits(e2.bill_number), 12, 1) != \"\" || e2.bill_number == e3.bill_number",
+     "label": "All 12 digits of the e-way bill number were read on the e-way bill"
+    },
+    {
+     "id": "r27",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e2.bill_number == e5.bill_number",
+     "label": "Two looks agree: bill number on the e-way bill"
+    },
+    {
+     "id": "r28",
+     "field": "",
+     "op": "equals",
+     "value": "false",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e6.altered",
+     "label": "A value on the lorry receipt is struck out, smudged or covered"
+    },
+    {
+     "id": "r29",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e3.packages == e6.packages",
+     "label": "Two looks agree: packages on the lorry receipt"
+    },
+    {
+     "id": "r30",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "mid(digits(e3.bill_number), 12, 1) != \"\" || e2.bill_number == e3.bill_number",
+     "label": "All 12 digits of the e-way bill number were read on the lorry receipt"
+    },
+    {
+     "id": "r31",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e3.bill_number == e6.bill_number",
+     "label": "Two looks agree: bill number on the lorry receipt"
+    },
+    {
+     "id": "r32",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e3.invoice_number == e6.invoice_number",
+     "label": "Two looks agree: invoice number on the lorry receipt"
+    },
+    {
+     "id": "r33",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "mid(digits(e3.vehicle_number), 6, 1) != \"\"",
+     "label": "The vehicle number on the lorry receipt has its 6 digits"
+    },
+    {
+     "id": "r34",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e3.vehicle_number == e6.vehicle_number",
+     "label": "Two looks agree: vehicle number on the lorry receipt"
+    },
+    {
+     "id": "r35",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "e3.dispatch_date == e6.dispatch_date",
+     "label": "Two looks agree: dispatch date on the lorry receipt"
+    },
+    {
+     "id": "r36",
+     "field": "",
+     "op": "present",
+     "value": "",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "if((has(e1.document_title, \"invoice\")) && (has(e2.document_title, \"way\")) && (has(e3.document_title, \"lorry\", \"consignment\")) && not(e4.altered) && (e1.grand_total == e4.grand_total) && (e1.packages == e4.packages) && (mid(e1.buyer_gstin, 15, 1) != \"\") && (e1.buyer_gstin == e4.buyer_gstin) && (mid(e1.seller_gstin, 15, 1) != \"\") && (e1.seller_gstin == e4.seller_gstin) && (e1.invoice_date == e4.invoice_date) && (e1.invoice_number == e4.invoice_number) && not(e5.altered) && (mid(digits(e2.vehicle_number), 6, 1) != \"\") && (e2.vehicle_number == e5.vehicle_number) && (e2.invoice_value == e5.invoice_value) && (mid(e2.buyer_gstin, 15, 1) != \"\") && (e2.buyer_gstin == e5.buyer_gstin) && (mid(e2.seller_gstin, 15, 1) != \"\") && (e2.seller_gstin == e5.seller_gstin) && (e2.invoice_date == e5.invoice_date) && (e2.invoice_number == e5.invoice_number) && (e2.distance_km == e5.distance_km) && (e2.valid_until == e5.valid_until) && (e2.generated_date == e5.generated_date) && (mid(digits(e2.bill_number), 12, 1) != \"\" || e2.bill_number == e3.bill_number) && (e2.bill_number == e5.bill_number) && not(e6.altered) && (e3.packages == e6.packages) && (mid(digits(e3.bill_number), 12, 1) != \"\" || e2.bill_number == e3.bill_number) && (e3.bill_number == e6.bill_number) && (e3.invoice_number == e6.invoice_number) && (mid(digits(e3.vehicle_number), 6, 1) != \"\") && (e3.vehicle_number == e6.vehicle_number) && (e3.dispatch_date == e6.dispatch_date), \"yes\", \"no\")",
+     "label": "Every value was read with certainty",
+     "key": "sure"
+    }
+   ],
+   "when": null
+  },
+  {
+   "id": "c2",
+   "title": "Do the papers agree?",
+   "after": [
+    "c1"
+   ],
+   "type": "check",
+   "rules": [
+    {
+     "id": "r37",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(e2.vehicle_number == e5.vehicle_number && e3.vehicle_number == e6.vehicle_number && not(e5.altered) && not(e6.altered), e2.vehicle_number == e3.vehicle_number || mid(digits(e2.vehicle_number), 6, 1) == \"\" || mid(digits(e3.vehicle_number), 6, 1) == \"\", true)",
+     "label": "Same vehicle on e-way bill and lorry receipt"
+    },
+    {
+     "id": "r38",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(e3.dispatch_date == e6.dispatch_date && e2.valid_until == e5.valid_until && not(e5.altered) && not(e6.altered), days(e3.dispatch_date, e2.valid_until) >= 0, true)",
+     "label": "Dispatched on or before the last valid day"
+    },
+    {
+     "id": "r39",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(e2.generated_date == e5.generated_date && e3.dispatch_date == e6.dispatch_date && not(e5.altered) && not(e6.altered), days(e2.generated_date, e3.dispatch_date) >= 0, true)",
+     "label": "Not dispatched before the e-way bill was made"
+    },
+    {
+     "id": "r40",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(e2.generated_date == e5.generated_date && e2.valid_until == e5.valid_until && e2.distance_km == e5.distance_km && not(e5.altered), days(e2.generated_date, e2.valid_until) <= ceil(e2.distance_km / 200), true)",
+     "label": "Validity fits the distance (1 day for each 200 km)"
+    },
+    {
+     "id": "r41",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(e2.invoice_date == e5.invoice_date && e2.generated_date == e5.generated_date && not(e5.altered), days(e2.invoice_date, e2.generated_date) <= 180, true)",
+     "label": "Invoice not older than 180 days when the bill was made"
+    },
+    {
+     "id": "r42",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(e1.grand_total == e4.grand_total && e2.invoice_value == e5.invoice_value && not(e4.altered) && not(e5.altered), abs(e1.grand_total - e2.invoice_value) <= 1, true)",
+     "label": "Same value on invoice and e-way bill"
+    },
+    {
+     "id": "r43",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(e1.invoice_number == e4.invoice_number && e2.invoice_number == e5.invoice_number && not(e4.altered) && not(e5.altered), e1.invoice_number == e2.invoice_number, true)",
+     "label": "Same invoice number on invoice and e-way bill"
+    },
+    {
+     "id": "r44",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(e1.invoice_number == e4.invoice_number && e3.invoice_number == e6.invoice_number && not(e4.altered) && not(e6.altered), e1.invoice_number == e3.invoice_number, true)",
+     "label": "Same invoice number on invoice and lorry receipt"
+    },
+    {
+     "id": "r45",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(e1.invoice_date == e4.invoice_date && e2.invoice_date == e5.invoice_date && not(e4.altered) && not(e5.altered), e1.invoice_date == e2.invoice_date, true)",
+     "label": "Same invoice date on invoice and e-way bill"
+    },
+    {
+     "id": "r46",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(e2.bill_number == e5.bill_number && e3.bill_number == e6.bill_number && not(e5.altered) && not(e6.altered), e2.bill_number == e3.bill_number || not(mid(digits(e2.bill_number), 12, 1) != \"\" && mid(digits(e3.bill_number), 12, 1) != \"\"), true)",
+     "label": "Same e-way bill number on the lorry receipt"
+    },
+    {
+     "id": "r47",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(e2.bill_number == e5.bill_number && e3.bill_number == e6.bill_number && not(e5.altered) && not(e6.altered), digits(e2.bill_number) == mid(digits(e2.bill_number), 1, 12) && mid(digits(e2.bill_number), 12, 1) != \"\" || e2.bill_number != e3.bill_number, true)",
+     "label": "E-way bill number has 12 digits"
+    },
+    {
+     "id": "r48",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(e1.seller_gstin == e4.seller_gstin && e2.seller_gstin == e5.seller_gstin && not(e4.altered) && not(e5.altered), e1.seller_gstin == e2.seller_gstin || not(mid(e1.seller_gstin, 15, 1) != \"\" && mid(e2.seller_gstin, 15, 1) != \"\"), true)",
+     "label": "Same seller GSTIN on invoice and e-way bill"
+    },
+    {
+     "id": "r49",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(e1.buyer_gstin == e4.buyer_gstin && e2.buyer_gstin == e5.buyer_gstin && not(e4.altered) && not(e5.altered), e1.buyer_gstin == e2.buyer_gstin || not(mid(e1.buyer_gstin, 15, 1) != \"\" && mid(e2.buyer_gstin, 15, 1) != \"\"), true)",
+     "label": "Same buyer GSTIN on invoice and e-way bill"
+    },
+    {
+     "id": "r50",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(e1.seller_gstin == e4.seller_gstin && not(e4.altered), valid(e1.seller_gstin, \"gstin\") || mid(e1.seller_gstin, 15, 1) == \"\", true)",
+     "label": "Seller GSTIN has a right check digit"
+    },
+    {
+     "id": "r51",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(e1.buyer_gstin == e4.buyer_gstin && not(e4.altered), valid(e1.buyer_gstin, \"gstin\") || mid(e1.buyer_gstin, 15, 1) == \"\", true)",
+     "label": "Buyer GSTIN has a right check digit"
+    },
+    {
+     "id": "r52",
+     "field": "",
+     "op": "equals",
+     "value": "true",
+     "value2": "",
+     "other": "",
+     "severity": "fail",
+     "calc": "if(e1.packages == e4.packages && e3.packages == e6.packages && not(e4.altered) && not(e6.altered), e1.packages == e3.packages, true)",
+     "label": "Same number of packages on invoice and lorry receipt"
+    },
+    {
+     "id": "r53",
+     "field": "",
+     "op": "present",
+     "value": "",
+     "value2": "",
+     "other": "",
+     "severity": "flag",
+     "calc": "if((if(e2.vehicle_number == e5.vehicle_number && e3.vehicle_number == e6.vehicle_number && not(e5.altered) && not(e6.altered), e2.vehicle_number == e3.vehicle_number || mid(digits(e2.vehicle_number), 6, 1) == \"\" || mid(digits(e3.vehicle_number), 6, 1) == \"\", true)) && (if(e3.dispatch_date == e6.dispatch_date && e2.valid_until == e5.valid_until && not(e5.altered) && not(e6.altered), days(e3.dispatch_date, e2.valid_until) >= 0, true)) && (if(e2.generated_date == e5.generated_date && e3.dispatch_date == e6.dispatch_date && not(e5.altered) && not(e6.altered), days(e2.generated_date, e3.dispatch_date) >= 0, true)) && (if(e2.generated_date == e5.generated_date && e2.valid_until == e5.valid_until && e2.distance_km == e5.distance_km && not(e5.altered), days(e2.generated_date, e2.valid_until) <= ceil(e2.distance_km / 200), true)) && (if(e2.invoice_date == e5.invoice_date && e2.generated_date == e5.generated_date && not(e5.altered), days(e2.invoice_date, e2.generated_date) <= 180, true)) && (if(e1.grand_total == e4.grand_total && e2.invoice_value == e5.invoice_value && not(e4.altered) && not(e5.altered), abs(e1.grand_total - e2.invoice_value) <= 1, true)) && (if(e1.invoice_number == e4.invoice_number && e2.invoice_number == e5.invoice_number && not(e4.altered) && not(e5.altered), e1.invoice_number == e2.invoice_number, true)) && (if(e1.invoice_number == e4.invoice_number && e3.invoice_number == e6.invoice_number && not(e4.altered) && not(e6.altered), e1.invoice_number == e3.invoice_number, true)) && (if(e1.invoice_date == e4.invoice_date && e2.invoice_date == e5.invoice_date && not(e4.altered) && not(e5.altered), e1.invoice_date == e2.invoice_date, true)) && (if(e2.bill_number == e5.bill_number && e3.bill_number == e6.bill_number && not(e5.altered) && not(e6.altered), e2.bill_number == e3.bill_number || not(mid(digits(e2.bill_number), 12, 1) != \"\" && mid(digits(e3.bill_number), 12, 1) != \"\"), true)) && (if(e2.bill_number == e5.bill_number && e3.bill_number == e6.bill_number && not(e5.altered) && not(e6.altered), digits(e2.bill_number) == mid(digits(e2.bill_number), 1, 12) && mid(digits(e2.bill_number), 12, 1) != \"\" || e2.bill_number != e3.bill_number, true)) && (if(e1.seller_gstin == e4.seller_gstin && e2.seller_gstin == e5.seller_gstin && not(e4.altered) && not(e5.altered), e1.seller_gstin == e2.seller_gstin || not(mid(e1.seller_gstin, 15, 1) != \"\" && mid(e2.seller_gstin, 15, 1) != \"\"), true)) && (if(e1.buyer_gstin == e4.buyer_gstin && e2.buyer_gstin == e5.buyer_gstin && not(e4.altered) && not(e5.altered), e1.buyer_gstin == e2.buyer_gstin || not(mid(e1.buyer_gstin, 15, 1) != \"\" && mid(e2.buyer_gstin, 15, 1) != \"\"), true)) && (if(e1.seller_gstin == e4.seller_gstin && not(e4.altered), valid(e1.seller_gstin, \"gstin\") || mid(e1.seller_gstin, 15, 1) == \"\", true)) && (if(e1.buyer_gstin == e4.buyer_gstin && not(e4.altered), valid(e1.buyer_gstin, \"gstin\") || mid(e1.buyer_gstin, 15, 1) == \"\", true)) && (if(e1.packages == e4.packages && e3.packages == e6.packages && not(e4.altered) && not(e6.altered), e1.packages == e3.packages, true)), \"yes\", \"no\")",
+     "label": "The papers agree",
+     "key": "agree"
+    }
+   ],
+   "when": null
+  },
+  {
+   "id": "n1",
+   "type": "ask",
+   "title": "Note for the gate clerk",
+   "doc": "d1",
+   "pages": {
+    "mode": "first",
+    "list": ""
+   },
+   "useEarlier": true,
+   "when": {
+    "block": "",
+    "mode": "all",
+    "items": [
+     {
+      "block": "c2",
+      "field": "agree",
+      "op": "equals",
+      "value": "no"
+     }
+    ]
+   },
+   "after": [
+    "c2"
+   ],
+   "prompt": "The checking rules stopped this truck. Their result: {{Do the papers agree?}}\n\nWrite a short note for the gate clerk, at most 60 words: the truck is on HOLD, which values do not agree and on which paper each one stands. Use only the values and the result above. Do not decide again and do not say that the truck may leave."
+  },
+  {
+   "id": "p1",
+   "title": "Dispatch clerk: fix the papers",
+   "after": [
+    "c2"
+   ],
+   "type": "review",
+   "editable": true,
+   "instruction": "HOLD the truck. The red checks name the papers that disagree. Get the paper corrected, then run again.",
+   "when": {
+    "block": "",
+    "mode": "all",
+    "items": [
+     {
+      "block": "c2",
+      "field": "agree",
+      "op": "equals",
+      "value": "no"
+     }
+    ]
+   }
+  },
+  {
+   "id": "p2",
+   "title": "Supervisor: look at the value",
+   "after": [
+    "c2"
+   ],
+   "type": "review",
+   "editable": true,
+   "instruction": "Patram could not read a value the same way twice, or it is altered, covered or on the wrong paper. Compare the marked value with the page, correct it, and approve or reject.",
+   "when": {
+    "block": "",
+    "mode": "all",
+    "items": [
+     {
+      "block": "c1",
+      "field": "sure",
+      "op": "not_equals",
+      "value": "yes"
+     },
+     {
+      "block": "c2",
+      "field": "agree",
+      "op": "not_equals",
+      "value": "no"
+     }
+    ]
+   }
+  }
+ ],
+ "version": 2,
+ "real": [
+  "Check the e-way bill number and its status on the e-way bill portal",
+  "Correct Part B or extend the validity on the portal",
+  "Compare the number plate of the truck with the papers",
+  "Give the driver the invoice and the e-way bill before leaving"
+ ]
+}

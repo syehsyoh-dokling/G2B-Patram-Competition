@@ -1,0 +1,20 @@
+[
+ {"question": "What does a person with a disability pay for the solar panel fitting course?", "must": [["600"]]},
+ {"question": "What does a woman pay for the bakery course?", "must": [["525"]]},
+ {"question": "How much seed support can a farmer with two hectares of green gram get at most?", "must": [["4300"]]},
+ {"question": "How many books can a library member borrow and what is the fine per day in the first week?", "must": [["4", "four"], ["2"]]},
+ {"question": "How many bus passes were issued at Mill Road, and what did counter staff cost in 2025-26?", "must": [["2275"], ["9.3"]]},
+ {"question": "By when must a seed claim be filed and what is the ceiling for millets?", "must": [["25"], ["1250"]]},
+ {"question": "What is the hostel deposit for a dormitory now, and how soon is it returned?", "must": [["1250"], ["30"]]},
+ {"question": "Between which ages may people join a skill course?", "must": [["18"], ["40"]]},
+ {"question": "What is the charge for electricity and water in a single hostel room now?", "must": [["2050"]]},
+ {"question": "In which month was residual chlorine lowest?", "must": [["Jul", "July"]]},
+ {"question": "Which zone had the most failed water samples?", "must": [["South"]]},
+ {"question": "What does colour printing cost in the digital room?", "must": []},
+ {"question": "What is the fee for the welding course?", "must": []},
+ {"question": "What is the seed support for wheat?", "must": []},
+ {"question": "How many samples failed in the airport zone?", "must": []},
+ {"question": "What is the charge for a lost hostel key?", "must": []},
+ {"question": "What is the seat rent for a triple room in the hostel?", "must": []},
+ {"question": "How many bus passes were issued at the Lake View depot?", "must": []}
+]
