@@ -18,7 +18,7 @@ const MODULES = {
 };
 const WORD = {running: "Reading", ok: "OK", person: "Needs a person", stop: "On hold", failed: "Failed"};
 const REMOVED = "Removed in the module";
-const GROUPS = {you: "Needs you", next: "Ready for the next step", held: "On hold", running: "Being read", done: "Finished"};
+const GROUPS = {you: "Needs you", next: "Ready for the next step", held: "On hold", running: "In progress", done: "Finished"};
 const main = document.getElementById("main");
 let timer = 0, samples = [], showing = 0, TEXT = null, TODAY = "", FRONT = {};
 
@@ -179,7 +179,7 @@ async function toPay(txn, link) {  // what the books know about this bill, and h
   if (came === "ahead") throw Object.assign(new Error("The truck has not come yet. The payment follows when the gate has seen it"), {wait: true});
   if (!arrived && !v.invoice_date) throw new Error("The bill has no date: complete it in the books first");
   const po = await call("po/" + txn);  // the server asks the same once more before it lets the payment in
-  if (po.txn && !po.ready && (po.order || po.needed)) throw Object.assign(new Error("Still being compared with its purchase order"), {wait: true});
+  if (po.txn && !po.ready && (po.order || po.needed)) throw Object.assign(new Error("Still being compared with its purchase order"), {wait: true, status: 425});
   if (po.stop) throw new Error(po.why[0]);
   return {order: po.order ? po.order.number : null, by_hand: !!po.txn && !po.auto, supplier_name: v.supplier_name, supplier_gstin: v.supplier_gstin, invoice_number: v.invoice_number, invoice_date: v.invoice_date, grand_total: v.grand_total == null ? null : Number(v.grand_total),
     accepted_on: arrived || v.invoice_date, accepted_from: arrived ? "arrival" : "invoice", steps: Object.fromEntries(LINE.slice(0, 3).filter(last).map(m => [m, last(m).status]))};
@@ -193,6 +193,14 @@ async function carryOn(txn, link, next) {
     await join(txn, next, await send(next, [[await page.blob(), `${txn}.jpg`]], next === "payments" ? {...more, txn} : more), "from " + MODULES[link.module].name);
   });
   draw();
+}
+
+// The comparison with the prices and the order may still run when a person clicks: the click waits for it, a minute and a half at most.
+async function patient(f) {
+  for (let k = 0; ; k++) {
+    try { return await f(); } catch (e) { if (e.status !== 425 || k > 44) throw e; toast("Still being compared with the agreed prices. It goes on by itself"); }
+    await new Promise(r => setTimeout(r, 2000));
+  }
 }
 
 // With automatic payment on, a purchase that passed a step goes to the next one without a click. Every step still judges for itself.

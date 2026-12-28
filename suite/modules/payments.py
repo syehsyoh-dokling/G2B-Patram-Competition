@@ -360,7 +360,7 @@ def create(files: list[UploadFile], bill: Annotated[str, Form()]):
             for r in db.execute("SELECT * FROM payments WHERE gstin=? AND state<>'rejected'", (key(v),)):
                 if json.loads(r["bill"]).get("txn") == b.txn:
                     return shown(r)
-        i = run("INSERT INTO payments (created, name, state, bill) VALUES (?,?,'new',?)", (now(), f"{v['supplier_name'] or 'Supplier'}, {v['invoice_number'] or 'no number'}"[:120], json.dumps(v))).lastrowid
+        i = run("INSERT INTO payments (created, name, state, bill) VALUES (?,?,'new',?)", (stamp(), f"{v['supplier_name'] or 'Supplier'}, {v['invoice_number'] or 'no number'}"[:120], json.dumps(v))).lastrowid
         (FOLDER / f"{i:06d}.jpg").write_bytes(page)
         run("UPDATE payments SET state='queued', gstin=? WHERE id=?", (key(v) or f"payment {i}", i))
     wake.set()
@@ -582,7 +582,7 @@ def paid(i: int, w: Words, by: Who = ""):
     if len(w.note.strip()) < 3:
         raise HTTPException(422, "write the reference of the bank")
     second(one(i), by)
-    if not run("UPDATE payments SET state='paid', paid=?, reference=? WHERE id=? AND state='approved'", (now(), w.note.strip(), i)).rowcount:
+    if not run("UPDATE payments SET state='paid', paid=?, reference=? WHERE id=? AND state='approved'", (stamp(), w.note.strip(), i)).rowcount:
         one(i)
         raise HTTPException(409, "not approved yet")
     return one(i)

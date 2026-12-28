@@ -5,6 +5,7 @@ import os
 import sys
 
 from typing import Annotated
+from urllib.parse import urlparse
 
 from fastapi import Body, HTTPException
 
@@ -47,7 +48,7 @@ class Reader:
         return ask
 
 
-app = guard(track4.create_app(data_folder("books"), Reader(), MODE, os.environ.get("SUITE_SERVER", ""), workers=1, today=today,
+app = guard(track4.create_app(data_folder("books"), Reader(), MODE, urlparse(os.environ.get("PATRAM_UPSTREAM", "")).hostname or "", workers=1, today=today,
                               ask=None if MODE == "demo" else patram_text(), locked=True))
 
 

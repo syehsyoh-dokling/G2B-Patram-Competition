@@ -14,7 +14,7 @@ const parts = (read, worked, answer) => el("ol", {class: "parts"}, [["Patram rea
 function nextStep(txn, at, differs, transport) {  // the one thing to do now
   const {link, next, group, todo} = at;
   if (differs && (next === "payments" || link.module === "payments" && group === "you")) return el("section", {class: "now held"}, el("p", {}, "Do not pay yet: this invoice does not fit to a paper in the archive. See below."));
-  if (group === "next") return el("section", {class: "now next"}, el("p", {}, `${link.summary}.`), el("button", {onclick: guarded(() => carryOn(txn, link, next))}, todo));
+  if (group === "next") return el("section", {class: "now next"}, el("p", {}, `${link.summary}.`), el("button", {onclick: guarded(() => patient(() => carryOn(txn, link, next)))}, todo));
   if (group === "done") return el("section", {class: "now done"}, el("p", {}, link.summary === REMOVED ? "This bill was removed from the books." : transport ? `Goods: ${link.summary[0].toLowerCase() + link.summary.slice(1)}. The transport is still open.` : `Finished. ${link.summary}.`), el("a", {class: "button quiet", href: "#/books"}, "Open the register"));
   if (link.module === "payments" && group === "held") return el("section", {class: "now held"}, el("p", {}, `${link.summary}. ${link.summary.startsWith("Hold") ? "See why below." : ""}`));
   const text = {running: link.summary ? link.summary + "." : "Patram is reading. This takes a few seconds in the demo.", you: `Your turn: ${todo}${/[.]$/.test(todo) ? "" : "."}`, held: `${link.summary}. ${DECIDED.test(link.summary) ? "Use corrected papers to go on." : "Use corrected papers, or decide yourself with a reason."}`}[group];
