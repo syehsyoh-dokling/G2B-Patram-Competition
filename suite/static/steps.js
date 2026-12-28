@@ -7,6 +7,7 @@ const DECIDED = /decided by a person/;
 const toggled = new Map();  // cards the user opened or closed, kept while the page redraws
 const money = x => x == null ? "–" : "₹" + Number(x).toLocaleString("en-IN", {minimumFractionDigits: 2, maximumFractionDigits: 2});
 const t = (group, k, v = {}) => ((TEXT && TEXT[group][k]) || String(k).replaceAll("_", " ")).replace(/\{(\w+)\}/g, (_, n) => v[n]);
+const named = s => typeof s === "string" ? s.replace(/_/g, " ").replace(/\b(cgst|sgst|igst|gstin|hsn)\b/g, x => x.toUpperCase()) : s;
 const bullets = list => el("ul", {}, list.map(x => el("li", {}, x)));
 const by = who => el("p", {class: "muted"}, who === "patram" ? "Written by Patram; the program checked every number in it." : "Written by the program itself.");
 const parts = (read, worked, answer) => el("ol", {class: "parts"}, [["Patram read", read], ["The program worked out", worked], ["Answer", answer]].map(([title, kids]) => el("li", {}, el("h3", {}, title), kids)));
@@ -17,7 +18,7 @@ function nextStep(txn, at, differs, transport) {  // the one thing to do now
   if (group === "next") return el("section", {class: "now next"}, el("p", {}, `${link.summary}.`), el("button", {onclick: guarded(() => patient(() => carryOn(txn, link, next)))}, todo));
   if (group === "done") return el("section", {class: "now done"}, el("p", {}, link.summary === REMOVED ? "This bill was removed from the books." : transport ? `Goods: ${link.summary[0].toLowerCase() + link.summary.slice(1)}. The transport is still open.` : `Finished. ${link.summary}.`), el("a", {class: "button quiet", href: "#/books"}, "Open the register"));
   if (link.module === "payments" && group === "held") return el("section", {class: "now held"}, el("p", {}, `${link.summary}. ${link.summary.startsWith("Hold") ? "See why below." : ""}`));
-  const text = {running: link.summary ? link.summary + "." : "Patram is reading. This takes a few seconds in the demo.", you: `Your turn: ${todo}${/[.]$/.test(todo) ? "" : "."}`, held: `${link.summary}. ${DECIDED.test(link.summary) ? "Use corrected papers to go on." : "Use corrected papers, or decide yourself with a reason."}`}[group];
+  const text = {running: link.summary ? link.summary + "." : "Patram is reading. " + (MODE === "demo" ? "This takes a few seconds in the demo." : "This can take one to four minutes."), you: `Your turn: ${todo}${/[.]$/.test(todo) ? "" : "."}`, held: `${link.summary}. ${DECIDED.test(link.summary) ? "Use corrected papers to go on." : "Use corrected papers, or decide yourself with a reason."}`}[group];
   return el("section", {class: "now " + group}, el("p", {}, text));
 }
 
@@ -31,14 +32,14 @@ function answerCard(r) {  // a question to the library
 
 function values(module, r) {
   const show = v => v == null ? "–" : typeof v === "boolean" ? (v ? "yes" : "no") : String(v);
-  const rows = r.fields.map(f => module === "trucks" ? el("tr", {}, el("td", {class: "muted"}, f.paper), el("td", {}, f.field.replaceAll("_", " ")), el("td", {}, show(f.value), f.again ? el("span", {class: "muted"}, " (read again)") : ""))
-    : el("tr", {title: f.why || ""}, el("td", {}, f.field.replaceAll("_", " ")), el("td", {}, show(f.value)), el("td", {}, badge(FIELD[f.status], f.status === "ACCEPT" ? "Accepted" : f.status === "REVIEW" ? "Check" : "Not read"))));
+  const rows = r.fields.map(f => module === "trucks" ? el("tr", {}, el("td", {class: "muted"}, f.paper), el("td", {}, named(f.field)), el("td", {}, show(f.value), f.again ? el("span", {class: "muted"}, " (read again)") : ""))
+    : el("tr", {title: f.why || ""}, el("td", {}, named(f.field)), el("td", {}, show(f.value)), el("td", {}, badge(FIELD[f.status], f.status === "ACCEPT" ? "Accepted" : f.status === "REVIEW" ? "Check" : "Not read"))));
   return el("details", {}, el("summary", {}, "Show the values"), el("div", {class: "scroll"}, el("table", {}, el("tbody", {}, rows))));
 }
 
 // ---------- a person compares the values with the papers, corrects them and saves; then the same rules decide again ----------
 function correctForm(link, r) {
-  const text = v => v == null ? "" : String(v), inputs = {}, x = r.result, title = f => (f.paper ? f.paper + ": " : "") + f.field.replaceAll("_", " ").replace("gstin", "GSTIN");
+  const text = v => v == null ? "" : String(v), inputs = {}, x = r.result, title = f => (f.paper ? f.paper + ": " : "") + named(f.field);
   const row = f => {
     const id = `v_${link.module}_${r.id}_${f.key}`;
     inputs[f.key] = el("input", {type: "text", id, value: text(f.value), autocomplete: "off", spellcheck: "false", placeholder: "Not read"});
@@ -56,13 +57,13 @@ function correctForm(link, r) {
     })}, el("div", {class: "grid"}, open.map(row)), rest.length ? el("details", {}, el("summary", {}, `${plural(rest.length, ["value was", "values were"])} read for certain and stay`), el("dl", {class: "fixed"}, rest.map(f => el("div", {}, el("dt", {}, title(f)), el("dd", {}, text(f.value) || "–"))))) : "",
       el("div", {class: "row"}, note, el("button", {}, "Save and check again"))));
 }
-const edited = x => (x.edits || []).map(e => el("p", {class: "decided"}, `A person checked the values on ${e.at.replace("T", " ")}: ${e.changed.length ? e.changed.map(c => `${c.field.replace(/^e\d\./, "").replaceAll("_", " ")} from ${c.from ?? "nothing"} to ${c.to ?? "nothing"}`).join("; ") : "nothing changed"}.${e.note ? " " + e.note : ""}`));
+const edited = x => (x.edits || []).map(e => el("p", {class: "decided"}, `A person checked the values on ${clock(e.at)}: ${e.changed.length ? e.changed.map(c => `${c.field.replace(/^e\d\./, "").replaceAll("_", " ")} from ${c.from ?? "nothing"} to ${c.to ?? "nothing"}`).join("; ") : "nothing changed"}.${e.note ? " " + e.note : ""}`));
 
 function stepCard(txn, links, link, r, current) {
   const m = MODULES[link.module], key = link.module + link.record_id, newest = links.filter(l => l.module === link.module).at(-1) === link;
   const card = el("details", {class: "card step", open: toggled.has(key) ? toggled.get(key) : current});
   card.append(el("summary", {onclick: () => toggled.set(key, !card.open)}, el("h2", {}, newest ? m.name : m.name + ", earlier papers"), badge(link.status, link.summary || WORD[link.status])));
-  if (!r) card.append(el("p", {}, "This module is not running. The rest of the application keeps working."));
+  if (!r) card.append(el("p", {}, FRONT.who && !FRONT.who.root && !FRONT.who.looks ? "This step is not part of your role." : "This module is not running. The rest of the application keeps working."));
   else if (r.state === "removed") card.append(el("p", {}, "This record was removed in its module."));
   else card.append(el("div", {class: "sheet"}, pictures(link, r), el("div", {}, link.module === "books" ? billBody(link, r) : home(link.module) === "payments" ? payBody(link, r) : paperBody(txn, links, link, r, current))));
   card.append(el("p", {class: "muted foot"}, `Module ${link.module}, record ${link.record_id}`));
@@ -102,7 +103,7 @@ function newsNotes(txn) {
     const why = el("input", {type: "text", maxlength: "300", placeholder: "What you found, kept with the note", "aria-label": "What you found"});
     return el("section", {class: "notice" + (n.looked ? " done" : "")}, el("h3", {}, n.looked ? "Report from outside, looked at" : "Report from outside: please look"), el("p", {class: "answer"}, n.text), by(n.by),
       n.sentence ? el("blockquote", {}, n.sentence) : "", el("p", {}, el("a", {href: n.url, target: "_blank", rel: "noreferrer"}, n.title), ` ${n.site}${n.date ? ", " + date(n.date) : ""}`),
-      n.looked ? el("p", {class: "decided"}, `A person looked at it on ${n.looked.replace("T", " ")}: ${n.remark}`) : el("div", {class: "row"}, why, el("button", {class: "quiet", onclick: guarded(async () => {
+      n.looked ? el("p", {class: "decided"}, `A person looked at it on ${clock(n.looked)}: ${n.remark}`) : el("div", {class: "row"}, why, el("button", {class: "quiet", onclick: guarded(async () => {
         if (!why.value.trim()) { why.focus(); throw new Error("Write what you found first"); }
         await call(`library/v1/news/notes/${n.id}/looked`, {remark: why.value});
         draw();
@@ -125,12 +126,12 @@ function paperBody(txn, links, link, r, current) {
   const x = r.result, n = x.note, sure = x.fields.filter(f => FIELD[f.status] === "ok").length, again = x.fields.filter(f => f.again).length;
   const facts = n ? n.facts.filter(f => link.module === "trucks" || !f.startsWith("Decision:")) : [];
   out.push(parts([el("p", {}, `${x.fields.length} values from ${r.pages} page${r.pages > 1 ? "s" : ""}` + (link.module === "invoices" && x.fields.length ? `; ${sure} accepted, ${x.fields.length - sure} to check.` : ", each paper four times" + (again ? `; ${again} doubtful value${again > 1 ? "s" : ""} read again.` : "."))), r.arrived === "ahead" ? el("p", {}, "The truck has not come yet: these papers were checked before the drive.") : r.arrived ? el("p", {}, `The truck arrived on ${date(r.arrived)}${x.at ? " at " + x.at.slice(11, 16) : ""}.` + (x.before ? ` Its papers were checked before the drive: ${{GO: "go", HOLD: "hold", PERSON: "a person had to look"}[x.before.decision || x.before.outcome]}.` : "")) : "", link.module !== "trucks" || r.arrived === "ahead" ? "" : !x.plate ? el("p", {class: "muted"}, "No picture of the truck was given: compare its number plate yourself.") : el("p", {}, x.plate.value ? `Number plate of the truck: ${x.plate.value}${x.plate.state === "sure" ? "" : ", not certain"}.` : "The number plate of the truck could not be read."), values(link.module, x)],
-    link.module === "invoices" ? (x.why.length ? bullets(x.why) : el("p", {}, "All checks passed.")) : [bullets(facts.length ? facts : x.why), x.why.length && facts.length ? el("details", {}, el("summary", {}, "Checks that did not pass"), bullets(x.why)) : ""],
+    link.module === "invoices" ? (x.why.length ? bullets(x.why.map(named)) : el("p", {}, "All checks passed.")) : [bullets(facts.length ? facts : x.why), x.why.length && facts.length ? el("details", {}, el("summary", {}, "Checks that did not pass"), bullets(x.why.map(named))) : ""],
     n ? [el("p", {class: "answer"}, n.text), by(n.by)] : el("p", {class: "answer"}, m.say[r.outcome][1])));
   if (link.module === "trucks") out.push(newsNotes(txn));
   if (link.module === "trucks" && r.outcome !== "GO") out.push(publicSources(path));
   out.push(...edited(x));
-  if (r.decision) out.push(el("p", {class: "decided"}, `A person decided on ${r.decided.replace("T", " ")}: ${m.say[r.decision][1]}. Reason: ${r.note}`));
+  if (r.decision) out.push(el("p", {class: "decided"}, `A person decided on ${clock(r.decided)}: ${m.say[r.decision][1]}. Reason: ${r.note}`));
   if (link.status === "ok" || !current) return out;
   const why = el("input", {type: "text", maxlength: "300", placeholder: "Reason, kept with the decision", "aria-label": "Reason"});
   if (!r.decision && x.read) out.push(correctForm(link, r));
@@ -151,7 +152,7 @@ function payBody(link, r) {
   const out = [parts([truck ? el("p", {}, `The lorry receipt ${b.invoice_number} of ${b.supplier_name}. It is no bill, so a person gives the account.`) : el("p", {}, {sure: `Bank details on the bill: ${read.holder || "no name"}, account ${read.account}, IFSC ${read.ifsc}.`, none: "The bill shows no bank details.", doubt: "The bank details on the bill could not be read with certainty."}[read.state]),
       truck ? el("p", {class: "muted"}, `Worked out from the agreed price: ${money(b.grand_total)}. `, el("a", {href: "#/freight"}, "Freight & Rates")) : el("p", {class: "muted"}, `From the books: ${b.supplier_name || "supplier"}, invoice ${b.invoice_number || "without a number"}, ${money(b.grand_total)}.`),
       r.proof ? el("p", {}, r.proof.state === "sure" ? `Passbook or cheque: ${r.proof.holder || "no name"}, account ${r.proof.account}, IFSC ${r.proof.ifsc}.` : "Passbook or cheque: not read with certainty.") : ""],
-    [x.proof ? el("p", {}, x.proof.replace(/^It/, "The passbook or cheque")) : "", x.why.length ? bullets(x.why) : el("p", {}, truck ? "The truck passed the gate, the account is the one saved for this transport company, and this lorry receipt was not paid before." : "The steps before passed, the account is the one saved for this supplier, and this invoice was not paid before."),
+    [x.proof ? el("p", {}, x.proof.replace(/^It/, "The passbook or cheque")) : "", x.why.length ? bullets(x.why.map(named)) : el("p", {}, truck ? "The truck passed the gate, the account is the one saved for this transport company, and this lorry receipt was not paid before." : "The steps before passed, the account is the one saved for this supplier, and this invoice was not paid before."),
       !truck && x.account && read.state === "sure" && (read.account !== x.account.account || read.ifsc !== x.account.ifsc) ? el("p", {class: "decided"}, `The bill itself asks for the account ${end(read.account)}. A person confirmed the account ${end(x.account.account)} instead, and the money goes there.`) : "",
       el("p", {}, x.due ? [el("strong", {}, `Last day to pay: ${date(x.due)}${x.late ? " (passed)" : ""}`), `, ${x.due_why}.`] : `No last day to pay is known for this ${who}.`)],
     [el("p", {class: "answer"}, x.note.text), by(x.note.by)])];
@@ -192,7 +193,7 @@ function bankLog(r) {  // what the bank answered, word for word
   return el("details", {ontoggle: guarded(async ev => {
     if (!ev.target.open || box.childNodes.length) return;
     const rows = await call(`payments/v1/records/${r.id}/bank-log`);
-    box.replaceChildren(...rows.map(x => el("div", {}, el("p", {}, el("strong", {}, `${x.at.replace("T", " ")} ${x.bank}: ${x.status || "answer"}`), ` (HTTP ${x.http}, ${x.call}${x.trace ? ", trace " + x.trace : ""})`), el("pre", {}, JSON.stringify(x.answer, null, 1)))));
+    box.replaceChildren(...rows.map(x => el("div", {}, el("p", {}, el("strong", {}, `${clock(x.at)} ${x.bank}: ${x.status || "answer"}`), ` (HTTP ${x.http}, ${x.call}${x.trace ? ", trace " + x.trace : ""})`), el("pre", {}, JSON.stringify(x.answer, null, 1)))));
   })}, el("summary", {}, "Answers of the bank"), box);
 }
 

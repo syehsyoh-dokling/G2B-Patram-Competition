@@ -22,8 +22,8 @@ function addDocuments(x, p, at) {
       input("progname", "Name of the program", "", {required: true, maxlength: 60, placeholder: "Scanner in the office"}), el("button", {class: "quiet"}, "Make a key")),
     NEWKEY ? el("div", {role: "status"}, el("p", {}, `Key for ${NEWKEY.name}. It is shown only now:`), el("p", {}, el("code", {}, NEWKEY.key)), el("button", {type: "button", class: "quiet", onclick: () => { NEWKEY = null; draw(); }}, "I have copied it")) : "",
     el("pre", {}, `curl -X POST ${here}/api/documents \\\n  -H "Authorization: Bearer YOUR_KEY" \\\n  -F "files=@memo.pdf" -F "folder=General"`),
-    p.addresses.length ? "" : el("p", {class: "muted"}, "Now only programs on this computer can reach this address. Start G2B with ", el("code", {}, "--phone"), " to open it for your network."),
-    p.programs.length ? el("ul", {class: "plain"}, p.programs.map(g => el("li", {class: "source"}, el("div", {}, el("strong", {}, g.name), el("small", {}, g.seen ? "Last used " + g.seen.replace("T", " ") : "Not used yet")),
+    p.addresses.length ? "" : el("p", {class: "muted"}, "Now only programs on the computer of G2B can reach this address. Whoever runs G2B starts it with ", el("code", {}, "--phone"), " to open it for your network."),
+    p.programs.length ? el("ul", {class: "plain"}, p.programs.map(g => el("li", {class: "source"}, el("div", {}, el("strong", {}, g.name), el("small", {}, g.seen ? "Last used " + clock(g.seen) : "Not used yet")),
       el("button", {class: "quiet", onclick: guarded(async () => { await call(`programs/${g.id}/remove`, {}); toast("This key no longer works"); draw(); })}, "Remove")))) : "");
 
   const often = el("select", {id: "docoften"}, [[1, "Every minute"], [15, "Every 15 minutes"], [60, "Every hour"], [1440, "Every day"], [0, "Only when I ask"]].map(([v, t]) => el("option", {value: v, selected: v === 15}, t)));

@@ -20,7 +20,7 @@ const WORD = {running: "Reading", ok: "OK", person: "Needs a person", stop: "On 
 const REMOVED = "Removed in the module";
 const GROUPS = {you: "Needs you", next: "Ready for the next step", held: "On hold", running: "In progress", done: "Finished"};
 const main = document.getElementById("main");
-let timer = 0, samples = [], showing = 0, TEXT = null, TODAY = "", FRONT = {};
+let timer = 0, samples = [], showing = 0, TEXT = null, TODAY = "", FIXED = "", MODE = "", FRONT = {};
 
 function el(tag, attrs, ...kids) {
   const e = document.createElement(tag);
@@ -76,7 +76,7 @@ function truckCard(question, x) {
   const out = (href, text) => el("a", {href, target: "_blank", rel: "noreferrer"}, text);
   return el("article", {class: "step"}, el("h3", {}, question), el("div", {}, el("p", {class: "answer"}, x.text), by(x.by),
     x.purchases.length ? el("ul", {class: "plain"}, x.purchases.map(p => el("li", {}, el("a", {href: "#/tx/" + p.txn}, p.txn), ` ${[p.vendor || p.gstin, p.invoice, p.stand].filter(Boolean).join(", ")}`))) : "",
-    x.gate.length ? el("p", {}, "At the gate: ", x.gate.map(g => `${g.at.replace("T", " ")} (${g.result})`).join("; ")) : "",
+    x.gate.length ? el("p", {}, "At the gate: ", x.gate.map(g => `${clock(g.at)} (${g.result})`).join("; ")) : "",
     x.pages.map(p => el("p", {}, out(`/api/library/v1/pages/D${p.id}-${p.page}`, `${p.name}, page ${p.page}`))),
     x.public.map(p => el("p", {}, out(p.url, p.title), ` ${[p.site, p.date && date(p.date)].filter(Boolean).join(", ")}. ${p.text}`)),
     el("details", {open: !x.known}, el("summary", {}, "Look outside G2B"), el("p", {class: "muted"}, "G2B does not follow trucks on the road. These public sites open in a new tab with this number; some ask for a sign-in or a picture puzzle."),
@@ -170,6 +170,12 @@ function where(links) {
   return {at, link, next, group, todo};
 }
 
+// Purchases that do not keep to their order: the payment waits, so no list may call them ready.
+async function orderHolds() {
+  const all = await call("orders/v1/deliveries").catch(() => []);
+  return new Map(all.filter(d => d.stop).map(d => [d.txn, d.why[0]]));
+}
+
 async function begin(module, files, arrived) {
   const rows = await once(async () => join(null, module, await send(module, files, {arrived}), files[0][1]));
   location.hash = "#/tx/" + rows[0].txn_id;
@@ -217,7 +223,9 @@ async function onward(txn, at) {
 }
 
 // ---------- parts used on several pages ----------
-const date = d => new Date(d.slice(0, 10) + "T00:00").toLocaleDateString("en-GB", {day: "numeric", month: "long", year: "numeric"});
+const ours = at => FIXED && at.length > 10 && at.slice(0, 10) > FIXED ? FIXED + at.slice(10) : at;  // what happened in a sample company happened on its own day
+const clock = at => ours(at).replace("T", " ");
+const date = d => new Date(ours(d).slice(0, 10) + "T00:00").toLocaleDateString("en-GB", {day: "numeric", month: "long", year: "numeric"});
 const badge = (s, text) => el("span", {class: "badge " + s}, text || WORD[s]);
 
 function picker(module, text, quiet, use) {

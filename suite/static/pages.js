@@ -59,10 +59,10 @@ function monitor(seen, card, film) {
   const show = () => {
     const now = seen.find(x => x.id === LOOK.shot) || seen.find(x => x.state === "truck" && !x.txn) || seen[0], pic = x => `/api/camera/v1/sightings/${x.id}/camera.jpg`;
     const info = card(now); info.querySelector("a").remove();
-    box.replaceChildren(el("figure", {class: "screen"}, el("a", {href: pic(now), target: "_blank"}, el("img", {src: pic(now), alt: `Picture of the camera, ${now.at.replace("T", " ")}`})),
+    box.replaceChildren(el("figure", {class: "screen"}, el("a", {href: pic(now), target: "_blank"}, el("img", {src: pic(now), alt: `Picture of the camera, ${clock(now.at)}`})),
         el("figcaption", {}, el("span", {}, now.source), el("time", {}, now.at.replace("T", "  ")), now.plate && now.plate.state === "sure" ? el("b", {class: "plate"}, now.plate.value) : "")),
       el("ul", {class: "atshot"}, info),
-      el("ul", {class: "reel", "aria-label": "Pictures"}, seen.map(x => el("li", {}, el("button", {type: "button", "aria-current": x === now ? "true" : null, "aria-label": `${x.source}, ${x.at.replace("T", " ")}`, onclick: () => { LOOK.shot = x.id; show(); }}, el("img", {src: pic(x), alt: "", loading: "lazy"}), el("small", {}, x.at.slice(11, 16)), x.state === "truck" && !x.txn ? el("i", {}) : "")))));
+      el("ul", {class: "reel", "aria-label": "Pictures"}, seen.map(x => el("li", {}, el("button", {type: "button", "aria-current": x === now ? "true" : null, "aria-label": `${x.source}, ${clock(x.at)}`, onclick: () => { LOOK.shot = x.id; show(); }}, el("img", {src: pic(x), alt: "", loading: "lazy"}), el("small", {}, x.at.slice(11, 16)), x.state === "truck" && !x.txn ? el("i", {}) : "")))));
   };
   if (seen.length) show(); else box.append(el("figure", {class: "screen empty"}, film || el("p", {}, "No picture yet. Add one below, or use the sample.")));
   return box;

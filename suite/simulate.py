@@ -42,7 +42,7 @@ FIRMS = [("Aravali Mills", "08", "Cotton yarn cones", "5205", 5, 3180.0, "Himgir
 # how the purchase ends, what is wrong with its papers, how many
 PLAN = [("paid", "", 18), ("waits", "", 9), ("approved", "", 4), ("rejected", "account", 2), ("rejected", "", 2), ("returned", "", 2), ("held", "vehicle", 2), ("held", "packages", 1), ("held", "value", 1), ("held", "expired", 1),
         ("person", "altered_vehicle", 1), ("person", "stamp_on_value", 1), ("refused", "sum", 2), ("road", "", 4)]
-SAY = {"GO": ("ok", "Go-ahead given: the truck may drive"), "HOLD": ("stop", "On hold"), "PERSON": ("person", "Needs a person")}
+SAY = {"GO": ("ok", "Go: goods may be received"), "HOLD": ("stop", "Hold: papers are not in order"), "PERSON": ("person", "A person must look")}  # the words of the page: other words would be noted a second time, later
 WRONG = {"vehicle": "another truck number on the lorry receipt", "packages": "packages are missing", "value": "another value on the e-way bill", "expired": "e-way bill had ended", "altered_vehicle": "truck number changed by hand",
          "stamp_on_value": "a stamp covers the value", "sum": "the invoice does not add up", "account": "asks for another bank account"}
 
@@ -98,6 +98,10 @@ def make() -> None:
     print(len(cases), "purchases drawn")
 
 
+PAGE_WORDS = {("trucks", "GO"): SAY["GO"][1], ("trucks", "HOLD"): SAY["HOLD"][1], ("trucks", "PERSON"): SAY["PERSON"][1], ("trucks", "allowed"): SAY["GO"][1] + " (decided by a person)",
+              ("invoices", "APPROVE"): "Approve: invoice is in order", ("invoices", "approved"): "Approve: invoice is in order (decided by a person)", ("invoices", "FLAG"): "Flag: has an error", ("invoices", "REVIEW"): "A person must look", ("books", "done"): "In the books"}
+
+
 def company_app(url: str):
     from play import App
 
@@ -106,6 +110,9 @@ def company_app(url: str):
 
         def txn(self, module: str, i: int, title: str, txn: str = "") -> str:
             return super().txn(module, i, re.sub(r"^[A-Z]\d\d:? ", "", title), txn)
+
+        def status(self, module: str, i: int, status: str, text: str = "") -> None:
+            super().status(module, i, status, PAGE_WORDS.get((module, text), text))
 
     return Company(url)
 
@@ -124,7 +131,7 @@ def buy(app, c: dict) -> dict:
     if r["state"] == "failed":
         raise RuntimeError(f"truck: {r['error']}")
     out["gate"], out["why"] = r["outcome"], r["result"]["why"]
-    app.status("trucks", i, *SAY[r["outcome"]])
+    app.status("trucks", i, *(("ok", "Go-ahead given: the truck may drive") if c["end"] == "road" and r["outcome"] == "GO" else SAY[r["outcome"]]))
     if c["end"] == "road":
         return {**out, "end": "road" if r["outcome"] == "GO" else "held"}
     if c["end"] in ("held", "person"):
@@ -152,11 +159,11 @@ def buy(app, c: dict) -> dict:
     out["check"] = r["outcome"]
     if c["fault"] == "sum" and r["outcome"] != "APPROVE":
         app.post(f"/api/invoices/v1/records/{k}/decision", json={"decision": "REJECT", "note": "Sent back to the supplier: a correct invoice is needed"})
-        app.status("invoices", k, "stop", "Sent back to the supplier")
+        app.status("invoices", k, "stop", "Rejected (decided by a person)")
         return {**out, "end": "refused", "why": r["result"]["why"]}
     if r["outcome"] != "APPROVE":  # not read for certain: the person compares it with the paper
         app.post(f"/api/invoices/v1/records/{k}/decision", json={"decision": "APPROVE", "note": "Compared with the paper"})
-    app.status("invoices", k, "ok", "The invoice is right")
+    app.status("invoices", k, "ok", "Approve: invoice is in order" + ("" if r["outcome"] == "APPROVE" else " (decided by a person)"))
     # the books
     b = app.post("/books/api/bills", files={"files": (f"{txn}.jpg", page)})["ids"][0]
     app.txn("books", b, title, txn)
@@ -328,6 +335,12 @@ def directory(app) -> None:
         app.http.post("/api/payments/v1/vendors", json={"name": name, "kind": m["kind"], "gstin": m["gstin"] or "", "emails": [f"accounts@{name.lower().replace(' ', '-')}.example"]}).raise_for_status()
 
 
+def stock(app) -> None:
+    """The goods of these trucks came this week. What was not sold yet lies in the store and is counted, otherwise the accounts would show it as a loss."""
+    came = sum(float(b["values"].get("taxable_value") or 0) for b in app.get("/books/api/state")["bills"] if b["state"] == "done" and b.get("values"))
+    app.http.post("/api/ledger/v1/entries", json={"kind": "stock", "date": DAY, "amount": round(548000 + 0.9 * came), "unit": "goods", "note": "Simulation: goods counted in the store", "once": "simulation-stock"}).raise_for_status()
+
+
 def fill(app, workers: int = 3) -> dict:
     import record_scenes
 
@@ -355,6 +368,7 @@ def fill(app, workers: int = 3) -> dict:
     transport(app)
     orders(app, cases, got)
     directory(app)
+    stock(app)
     app.wait("/api/library/v1/documents", lambda x: not x["busy"], 1800)
     print(f"filled in {time.time() - began:.0f} s", flush=True)
     return {"cases": cases, "got": got, "scenes": scenes}

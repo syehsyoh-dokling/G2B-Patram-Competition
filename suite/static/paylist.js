@@ -39,8 +39,8 @@ function ruleCard(rule) {
     : el("p", {}, badge("none", "Off"), " A person approves every payment."));
 }
 
-function notYet(list, trips, pays) {  // what will become a payment, and what it waits for
-  const rows = list.map(t => ({t, at: where(t.links)})).filter(x => x.at && x.at.next === "payments").map(({t}) => [t.txn_id, "payments", "Goods", "In the books, payment not prepared yet"]);
+function notYet(list, trips, pays, holds) {  // what will become a payment, and what it waits for
+  const rows = list.map(t => ({t, at: where(t.links)})).filter(x => x.at && x.at.next === "payments").map(({t}) => [t.txn_id, "payments", "Goods", holds.has(t.txn_id) ? "On hold: " + holds.get(t.txn_id) : "In the books, payment not prepared yet"]);
   for (const j of trips.filter(x => x.truck === "GO" && !(x.payment && pays.some(p => p.id === x.payment)))) {
     const [s, text] = owed(j, pays);
     rows.push([j.txn, "transport", j.read && j.read.transporter || "Transport", (text || WORD[s]) + (j.result && j.result.amount ? ", " + money(j.result.amount) : "")]);
@@ -58,7 +58,7 @@ function paidLately(all, txnOf) {
 }
 
 async function pagePayments(turn) {
-  const [list, all, rule, trips] = await Promise.all([sync(), call("payments/v1/records?limit=0"), call("payments/v1/auto").catch(() => null), call("freight/v1/trips?limit=0").catch(() => [])]);
+  const [list, all, rule, trips, holds] = await Promise.all([sync(), call("payments/v1/records?limit=0"), call("payments/v1/auto").catch(() => null), call("freight/v1/trips?limit=0").catch(() => []), orderHolds()]);
   if (turn !== showing) return;
   const txnOf = new Map(list.flatMap(t => t.links.filter(l => home(l.module) === "payments").map(l => [l.record_id, t.txn_id])));
   const total = rows => rows.reduce((a, r) => a + Number(r.bill.grand_total || 0), 0), last = r => r.result && r.result.due || "9";
@@ -77,6 +77,6 @@ async function pagePayments(turn) {
   };
   show();
   main.replaceChildren(el("div", {class: "head"}, el("div", {class: "today"}, el("p", {}, `Supplier Payments, ${date(TODAY)}. All go to a sandbox: a test, no real money.`), head), el("a", {class: "button quiet", href: "#/report/payments"}, "Payment History")), road,
-    el("div", {class: "dashgrid"}, el("div", {}, box), el("div", {class: "beside"}, notYet(list, trips, all), ruleCard(rule), paidLately(all, txnOf))));
+    el("div", {class: "dashgrid"}, el("div", {}, box), el("div", {class: "beside"}, notYet(list, trips, all, holds), ruleCard(rule), paidLately(all, txnOf))));
   if (all.some(r => ["queued", "running", "new", "paying"].includes(r.state))) again(); else later();
 }

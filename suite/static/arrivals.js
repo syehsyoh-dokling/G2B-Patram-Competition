@@ -48,7 +48,7 @@ async function pageArrivals(turn) {
     el("td", {}, r.plate && r.sure ? el("b", {class: "plate"}, r.plate) : r.plate ? `${r.plate}?` : "–"), el("td", {}, r.source),
     el("td", {}, badge(CAME[r.state], r.result), why(r) ? el("small", {}, why(r)) : "", r.state === "choose" ? r.could.map(t => join_(r, t)) : r.near.map(t => join_(r, t)), r.state === "unread" ? x.waiting.map(w => join_(r, w.txn_id)) : ""),
     el("td", {}, r.invoice || "–"), el("td", {}, r.trips.length ? r.trips.map(t => { const at = where(t.links); return el("div", {}, tripLink(t.txn_id), at ? el("small", {}, `${MODULES[LINE[at.at]].name}: ${at.link.summary || WORD[at.link.status]}`) : ""); }) : "–"));
-  main.replaceChildren(el("div", {class: "head"}, el("div", {}, el("h1", {}, "Arrival Log"), el("p", {class: "muted"}, "Every truck at the gate: Patram reads its number on the picture, the program finds its papers and compares them.")),
+  main.replaceChildren(el("div", {class: "head"}, el("div", {}, el("h1", {}, "Arrival Log"), el("p", {class: "muted"}, "Every truck that a camera or a phone photographed: Patram reads its number on the picture, the program finds its papers and compares them.")),
       el("div", {class: "row noprint"}, el("a", {class: "button quiet", href: "/api/arrivals.csv" + q, download: true}, "Table for Excel"), el("button", {class: "quiet", onclick: () => window.print()}, "Print"),
         el("button", {onclick: guarded(async () => { REPORT = await call("arrivals/report" + q, {}); draw(); })}, "Write the report"))),
     el("div", {class: "row noprint span"}, pick("since", "From"), pick("until", "to")),
@@ -97,12 +97,12 @@ async function tabPhones() {
   const [x, a] = await Promise.all([call("phones"), appFacts()]), code = el("p", {class: "code", role: "status"});
   const make = role => el("button", {type: "button", class: "quiet", onclick: guarded(async () => { const c = await call("phones/code", {role}); code.textContent = `${c.code}  (${SIDES[c.role][0]})`; })}, SIDES[role][0]);
   return [el("aside", {class: "handset"}, el("div", {}, el("strong", {}, "G2B"), el("p", {}, "Write the address and the code here, once."), code, el("p", {class: "muted"}, "The code shows on this phone after you choose who will use it."))), el("section", {class: "card"}, el("h2", {}, "Join a phone"), el("ol", {class: "steps"},
-      el("li", {}, "Start G2B with ", el("code", {}, "--phone"), ". ", x.addresses.length ? badge("ok", "Done") : badge("person", "Not yet: no phone can reach this computer")),
+      el("li", {}, "Whoever runs G2B opens it for phones: its start gets the word ", el("code", {}, "--phone"), ". ", x.addresses.length ? badge("ok", "Done") : badge("person", "Not yet: no phone can reach this computer")),
       el("li", {}, "Open this address on the phone, in the same Wi-Fi: ", x.addresses.length ? x.addresses.map((a, k) => [k ? " or " : "", el("code", {}, a)]) : el("code", {}, "shown here after the start")),
       el("li", {}, x.app ? ["Install the ", el("a", {href: appLink(a.version), download: a.version ? `g2b-${a.version}.apk` : "g2b.apk"}, "G2B app for Android"), a.version ? ` (version ${a.version}) from the first page.` : " from the first page."] : "The app is not part of this installation."),
       el("li", {}, "Make a code for the person who will use the phone, and write the address and the code into the app: ", el("div", {class: "row"}, make("transport"), make("staff"), make("shop")), Object.values(SIDES).map(([n, t]) => el("p", {class: "muted"}, `${n}: ${t}`)))),
       el("p", {class: "muted"}, "The code works once, for ten minutes. A phone can do only what its side allows, and the server checks it each time. In a network you do not trust, use an https address.")),
-    el("section", {class: "card"}, el("h2", {}, "Joined phones"), x.phones.length ? el("ul", {class: "plain"}, x.phones.map(p => el("li", {class: "source"}, el("div", {}, el("strong", {}, p.name), el("small", {}, SIDES[p.role][0]), el("small", {}, p.seen ? "Last used " + p.seen.replace("T", " ") : "Not used yet")),
+    el("section", {class: "card"}, el("h2", {}, "Joined phones"), x.phones.length ? el("ul", {class: "plain"}, x.phones.map(p => el("li", {class: "source"}, el("div", {}, el("strong", {}, p.name), el("small", {}, SIDES[p.role][0]), el("small", {}, p.seen ? "Last used " + clock(p.seen) : "Not used yet")),
       el("button", {class: "quiet", onclick: guarded(async () => { await call(`phones/${p.id}/remove`, {}); toast("This phone can no longer send"); draw(); })}, "Remove")))) : el("p", {class: "muted"}, "No phone is joined."))];
 }
 

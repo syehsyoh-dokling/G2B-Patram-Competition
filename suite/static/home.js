@@ -71,6 +71,7 @@ async function pageInbox(turn) {
       el("div", {}, el("h2", {}, x.subject || ({folder: "Papers in the folder", phone: "Papers from the phone", manual: "Papers from the driver"}[x.channel] || "No subject")), el("p", {class: "muted"}, (inside.includes(x.channel) ? `${names[x.channel]} ${x.name}, ` : `${names[x.channel]} from ${x.name ? x.name + ", " : ""}${x.sender}, `) + `${date(x.received)} ${x.received.slice(11, 16)}`),
         x.known ? "" : el("p", {class: "muted"}, "This sender is not on your list."),
         el("p", {}, badge(...(p ? PAPERS_WAIT[p.state] : STATE[x.state])), " ", x.module && open ? `For: ${GOES[x.module]}` : x.why || ""),
+        open && x.channel === "manual" && /^Missing/.test(x.why || "") ? el("p", {class: "muted"}, "When the driver has it: hand in all the papers together under ", el("a", {href: "#/trucks"}, "Manual Gate Clearance"), ", then set this one aside.") : "",
         p ? el("p", {class: "muted"}, paperLine(p)) : "", p && p.near.length ? el("p", {class: "muted"}, "A truck with almost the same number is at the gate. Look at both.") : ""),
       el("div", {class: "do"}, x.txn ? el("a", {class: "button quiet", href: x.txn.startsWith("PO-") ? "#/po/" + x.txn.slice(3) : "#/tx/" + x.txn}, x.txn.startsWith("PO-") ? "Open the order" : "Open " + x.txn) : "",
         here.map(t => el("button", {onclick: meet(x.id, t.id)}, `Compare with the truck of ${date(t.at)} ${t.at.slice(11, 16)}`)),
@@ -79,7 +80,7 @@ async function pageInbox(turn) {
         open ? x.module ? el("button", {class: p ? "quiet" : "", onclick: begin(x.module)}, x.module === "orders" ? "Read this order" : p ? "Start without its picture" : "Start the check") : fits.map(m => el("button", {class: "quiet", onclick: begin(m)}, "Use for: " + GOES[m])) : "",
         open ? el("button", {class: "quiet", onclick: guarded(async () => { await call(`inbox/v1/items/${x.id}/aside`, {}); draw(); })}, "Set aside") : ""));
   };
-  const said = s => el("li", {}, el("strong", {}, {email: s.address, folder: "Folder " + (s.name || ""), sample: "Sample mailbox"}[s.kind]), ` ${s.checked ? `${s.said || ""}, looked at ${s.checked.slice(11, 16)}` : "not looked at yet"}${s.minutes ? `, every ${s.minutes} minutes` : ""}`);
+  const said = s => el("li", {}, el("strong", {}, {email: s.address, folder: "Folder " + (s.name || ""), sample: "Sample mailbox"}[s.kind]), ` ${s.checked ? `${s.said || ""}, looked at ${s.checked.slice(11, 16)}` : "not looked at yet"}${s.minutes ? `, every ${s.minutes === 1 ? "minute" : s.minutes + " minutes"}` : ""}`);
   main.replaceChildren(el("div", {class: "head"}, el("div", {}, el("h1", {}, "Document Inbox"), el("p", {class: "muted"}, "Papers come by email, from a folder, from the G2B app on a phone, or by hand at the gate. Patram says what each page is; the program sorts them.")),
       el("div", {class: "row"}, el("button", {onclick: guarded(checkAll)}, "Check now"), tryTrip(), el("a", {class: "button quiet", href: "#/settings/sources"}, "Sources"))),
     src.sources.length ? el("ul", {class: "sources"}, src.sources.map(said)) : el("p", {class: "card"}, "No mailbox is connected. ", el("a", {href: "#/settings/mails"}, "Connect a mailbox")),

@@ -57,7 +57,7 @@ async def hand_on(request: Request) -> Response | None:
             sent["hour"] = hour
         if sent.get(me, 0) + size > EACH or sent.get("bytes", 0) + size > ALL:
             return JSONResponse({"detail": "The open demo has taken enough files for today"}, 429)
-    h = {k: request.headers[k] for k in ("content-type", "x-suite", "x-bills", "accept") if k in request.headers}
+    h = {k: request.headers[k] for k in ("content-type", "x-suite", "x-bills", "accept", "if-none-match") if k in request.headers}
     try:
         r = await client.request(request.method, AT + path, params=request.query_params, content=await request.body(), headers={**h, "host": "127.0.0.1", "cookie": f"g2b_session={request.cookies[COOKIE]}"})
     except httpx.HTTPError:
@@ -71,7 +71,7 @@ async def hand_on(request: Request) -> Response | None:
     body = r.content
     if "json" in r.headers.get("content-type", ""):  # no folder names of this computer
         body = body.replace(json.dumps(str(ROOT), ensure_ascii=False)[1:-1].encode(), b"G2B").replace(json.dumps(str(ROOT))[1:-1].encode(), b"G2B")
-    out = Response(body, r.status_code, headers={k: r.headers[k] for k in ("content-type", "content-disposition", "content-security-policy", "x-content-type-options", "cache-control", "referrer-policy") if k in r.headers})
+    out = Response(body, r.status_code, headers={k: r.headers[k] for k in ("content-type", "content-disposition", "content-security-policy", "x-content-type-options", "cache-control", "etag", "referrer-policy") if k in r.headers})
     if path == "/api/logout":
         out.delete_cookie(COOKIE)
     return out

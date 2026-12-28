@@ -141,7 +141,7 @@ const HINDI = {
   "No purchase paper": "खरीद का कागज़ नहीं",
   "Papers handed in at the gate": "गेट पर दिए गए कागज़",
   "Handed in at the gate by": "गेट पर देने वाले:",
-  "Every truck at the gate: Patram reads its number on the picture, the program finds its papers and compares them.": "गेट पर हर ट्रक: पत्रम फ़ोटो से उसका नंबर पढ़ता है, प्रोग्राम उसके कागज़ ढूँढकर मिलाता है।",
+  "Every truck that a camera or a phone photographed: Patram reads its number on the picture, the program finds its papers and compares them.": "गेट पर हर ट्रक: पत्रम फ़ोटो से उसका नंबर पढ़ता है, प्रोग्राम उसके कागज़ ढूँढकर मिलाता है।",
   "The papers of a truck agree: the owner, the driver, the gate and your purchase desk get a mail. Every trip keeps one ID until its payment.": "ट्रक के कागज़ मेल खाते हैं: मालिक, ड्राइवर, गेट और खरीद डेस्क को ईमेल जाता है। भुगतान तक हर यात्रा की एक ही ID रहती है।",
   "Do now": "अब करें",
   "What happened": "क्या हुआ",
@@ -175,7 +175,7 @@ function turned(node) {
   node.childNodes.forEach(turned);
 }
 function tongue() {  // the switch; it stands on the first page and in the menu
-  const set = to => () => { try { localStorage.setItem("g2b-language", to); } catch { /* counts for this page only */ } if (typeof HANDED !== "undefined" && HANDED.rows && HANDED.rows.some(r => r.file)) return toast("Submit or remove the documents first: a change of language loads the page again"); location.reload(); };
+  const set = to => () => { try { localStorage.setItem("g2b-language", to); } catch { /* counts for this page only */ } if (/^#\/(new|gate|manual|trucks)/.test(location.hash) && typeof HANDED !== "undefined" && HANDED.rows && HANDED.rows.some(r => r.file)) return toast("Submit or remove the documents first: a change of language loads the page again"); location.reload(); };
   return el("div", {class: "tongue", role: "group", "aria-label": "Language"}, [["en", "English"], ["hi", "हिन्दी"]].map(([k, t]) => el("button", {type: "button", lang: k, class: k === TONGUE.now ? "" : "quiet", "aria-pressed": String(k === TONGUE.now), onclick: set(k)}, t)));
 }
 if (TONGUE.now === "hi") {

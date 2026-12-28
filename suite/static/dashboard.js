@@ -13,7 +13,7 @@ function strip() {  // the line above the page: where Patram runs, and the measu
 
 // ---------- what has to be done ----------
 const plainly = text => ({"Flag: has an error": "The invoice has an error"})[text] || text.replace(/\.$/, "").replace(/^Hold: (.)/, (_, c) => c.toUpperCase());  // the sign beside it says "On hold" already
-function tasksOf(jobs, items, wait, found, trips, pays, orders) {  // -> [{at: stage, kind, text, name, sub, href}]
+function tasksOf(jobs, items, wait, found, trips, pays, orders, holds) {  // -> [{at: stage, kind, text, name, sub, href}]
   const out = [], put = (at, kind, text, name, sub, href) => out.push({at, kind, text: plainly(text), name, sub, href});
   for (const x of items.filter(y => ["ready", "unclear"].includes(y.state))) {
     const p = wait.papers.find(y => y.id === x.id), name = x.name || x.sender || "Papers";
@@ -24,6 +24,7 @@ function tasksOf(jobs, items, wait, found, trips, pays, orders) {  // -> [{at: s
   for (const t of wait.trucks.filter(y => ["late", "choose"].includes(y.state))) put(1, "you", TRUCK_WAITS[t.state][1], t.plate || "Number not read", `At the gate for ${lasting(t.minutes)}`, "#/camera");
   const stopped = new Set(found.map(f => f.txn));
   for (const f of found) { const t = jobs.find(y => y.txn_id === f.txn); put(t ? t.at.at + 1 : 2, "held", FOUND[f.state][1], f.txn, f.text, "#/tx/" + f.txn); }
+  for (const t of jobs) if (t.at.group === "next" && holds.has(t.txn_id) && !stopped.has(t.txn_id)) { put(t.at.at + 1, "held", "Does not keep to its order", t.txn_id, holds.get(t.txn_id), "#/tx/" + t.txn_id); stopped.add(t.txn_id); }
   for (const t of jobs) if (["you", "next", "held"].includes(t.at.group) && !stopped.has(t.txn_id)) put(t.at.at + 1, t.at.group, t.at.todo, t.txn_id, t.title, "#/tx/" + t.txn_id);
   for (const j of trips.filter(y => y.truck === "GO")) {  // a trip whose truck is not GO waits at the gate already
     const [s, text] = owed(j, pays);
@@ -81,8 +82,10 @@ async function pageHome(turn) {
     call("freight/v1/trips?limit=0").catch(() => []), call("ledger/v1/reports/cash").catch(() => null), call("orders/v1/orders").then(x => x.orders).catch(() => [])]);
   if (turn !== showing) return;
   counted(items);
+  const holds = await orderHolds();
+  if (turn !== showing) return;
   const jobs = list.map(t => ({...t, at: where(t.links)})).filter(t => t.at), links = list.flatMap(t => t.links).filter(l => l.summary !== REMOVED);
-  const tasks = tasksOf(jobs, items, wait, m.found.filter(openFinding), trips, pays, orders), n = (kind, at) => tasks.filter(t => (!kind || t.kind === kind) && (at == null || t.at === at)).length;
+  const tasks = tasksOf(jobs, items, wait, m.found.filter(openFinding), trips, pays, orders, holds), n = (kind, at) => tasks.filter(t => (!kind || t.kind === kind) && (at == null || t.at === at)).length;
   const [you, held, next] = ["you", "held", "next"].map(k => n(k)), due = pays.filter(openPay).filter(r => r.result.due).sort((a, b) => a.result.due < b.result.due ? -1 : 1);
   const says = [you && `${you} need${you === 1 ? "s" : ""} you`, held && `${held} ${held === 1 ? "is" : "are"} on hold`].filter(Boolean).join(", ") || (next ? `${next} ready for the next step` : "Nothing waits for you");
   const passed = (module, unit) => { const mine = links.filter(l => l.module === module); return mine.length ? `${mine.filter(l => l.status === "ok").length} of ${plural(mine.length, unit)} passed` : `No ${unit[0]} yet`; };

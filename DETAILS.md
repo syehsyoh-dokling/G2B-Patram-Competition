@@ -315,3 +315,20 @@ all 193 values of 10 invoices, and the same decision for all 10 trucks we compar
 - **Track 3:** two wrong invoices of 212 got through the last tests; in both the check digit of the GSTIN was a look-alike (5 for S, O for 0). Large amounts that touch the line of a narrow column were misread on 2 of 28 correct invoices with discounts.
 - The first design, with beam problems, table engines and its own `run_eval.py`, is in [`patram_orch`](patram_orch/README.md); no result is claimed for it.
 - `track1/README.md` describes an invoice approval workflow. The rules forbid that process for Track 1; it stays because Tracks 3 and 4 use its rules.
+
+## What two testers found
+
+On 28 December 2026 two AI agents led ten purchases from the order to the payment in the online application and then read the demo as a jury would. All ten ended as planned. What they found, and what became of it:
+
+| Found | Now |
+|---|---|
+| After a change from the company to the demo, the browser showed kept pictures of the other company. The server had sent the right ones | The browser asks for every picture again |
+| A purchase that breaks its order was listed as "Ready" on the dashboard and in the report, although its payment was locked | It is "On hold" in every list, with the reason |
+| The diary of the sample purchases said "paid" before "the goods may be received" | Noted in the right order |
+| The payment card of the test results answered another question (25 of 30) | It says 0 of 54 problem purchases paid |
+| A sample company lives on 18 December, but its diary showed the real date | One calendar, and a line at the top says so |
+| The sample accounts showed a large loss, because goods that had just come were not counted as stock | They are counted |
+| A role without the right to a step read "This module is not running" | "This step is not part of your role" |
+| The page for a new vendor was empty when it was opened from an order; two vendors with one name and two GSTINs got no remark | Filled in from the order; a remark |
+
+Still open: a wrong day of arrival cannot be corrected, only received with a reason or handed in again. Payment terms printed on an order do not set the last day to pay: a person enters agreed days at the vendor. The purchase register counts credit that section 17(5) does not allow; the GST report takes it out. Long texts stay English in the Hindi view.

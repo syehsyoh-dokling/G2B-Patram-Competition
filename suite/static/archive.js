@@ -72,7 +72,7 @@ function matchCard(f) {
     el("details", {open: openFinding(f)}, el("summary", {}, "See both papers"), el("div", {class: "pair"},
       f.paper ? side({contract: "Contract", "price memo": "Price memo", "price list": "Price list"}[f.paper.kind] || "Price paper", f.paper.id, f.paper.page, `Page ${f.paper.page}. ${folder(f.paper.name)}`) : f.other && f.other.id ? side("The invoice before", f.other.id, f.other.page, `${f.other.txn}, ${f.other.number}`) : "",
       inv.id ? side("Invoice", inv.id, inv.page, `Page ${inv.page}. ${folder(inv.name)}`) : "")),
-    f.accepted ? el("p", {class: "decided"}, `A person accepted this on ${f.accepted.at.replace("T", " ")}. Reason: ${f.accepted.note}`) : f.stop ? el("div", {class: "act"}, el("p", {}, "The payment waits. Ask the supplier for a corrected invoice, or accept this one with a reason."),
+    f.accepted ? el("p", {class: "decided"}, `A person accepted this on ${clock(f.accepted.at)}. Reason: ${f.accepted.note}`) : f.stop ? el("div", {class: "act"}, el("p", {}, "The payment waits. Ask the supplier for a corrected invoice, or accept this one with a reason."),
       el("div", {class: "row"}, why, el("button", {class: "quiet", onclick: guarded(async () => { await call("library/v1/matches/accept", {key: f.key, note: why.value}); tried.clear(); toast("Kept. The payment may go on"); draw(); })}, "Accept this invoice"))) : "");
 }
 

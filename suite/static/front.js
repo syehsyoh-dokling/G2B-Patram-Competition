@@ -149,7 +149,10 @@ async function open() {  // shows the desk if somebody is logged in, else the fi
 async function mode() {
   const h = await call("health").catch(() => ({mode: "", today: ""}));
   TODAY = h.today;
+  FIXED = TODAY && Math.abs(Date.parse(TODAY) - Date.now()) > 2 * 864e5 ? TODAY : "";  // the day of a sample company stands still
   document.getElementById("mode").textContent = {demo: "Demo: saved answers, no network. Works for the sample papers.", hosted: "Hosted Patram: pictures leave this computer. Use test papers only.", own: "Patram on your own server."}[h.mode] || "";
+  if (FIXED) document.getElementById("mode").append(" ", el("span", {}, `In this sample company it is always ${date(FIXED)}.`));
+  MODE = h.mode;
   strip();
   return h;
 }

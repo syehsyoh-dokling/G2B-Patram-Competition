@@ -90,9 +90,11 @@ async function pageTransaction(turn, txn) {
   else if (first === "transport") hint.append(el("button", {type: "button", class: "quiet", onclick: jump}, "Look at the transport"));
   const paid = links.some(l => l.module === "payments" && l.status === "ok"), order = papers ? poCard(papers, po) : "", held = po.stop && !paid;
   if (held) hint.querySelectorAll("button").forEach(b => { if (at.next === "payments") b.disabled = true; b.classList.add("quiet"); });
+  if (at.group === "next" && !of(at.link)) hint.querySelectorAll("button").forEach(b => b.remove());  // another role does this step
+  if (held && at.group === "next") { hint.className = "now you"; hint.querySelector("p").textContent = `${at.link.summary}. This is about the paper alone: the payment waits, see above.`; }
   const poWarn = held ? el("section", {class: "now held"}, el("p", {}, po.why[0] + (po.why.length > 1 ? ` And ${po.why.length - 1} more.` : "")), el("button", {type: "button", onclick: () => order.scrollIntoView({block: "start"})}, "Look at the order")) : "";
   const state = held && at.group === "next" ? "held" : at.group === "done" && first === "transport" ? "transport" : at.group === "next" && differs.length ? "you" : at.group;  // from the steps themselves: the report can be one step behind
-  main.replaceChildren(tripHead(txn, title, row, state, state === "transport" ? "Goods paid, transport open" : GROUPS[state]), el("div", {class: "trip"}, el("div", {class: "tripsteps"}, steps), el("div", {class: "tripnow"}, el("h2", {}, "Do now"), warn, poWarn, hint),
+  main.replaceChildren(tripHead(txn, title, row, state, state === "transport" ? "Goods paid, transport open" : GROUPS[state]), el("div", {class: "trip"}, el("div", {class: "tripsteps"}, steps), el("div", {class: "tripnow"}, el("h2", {}, "Do now"), warn, at.group === "held" ? [hint, poWarn] : [poWarn, hint]),
     el("div", {class: "tripmain"}, held ? order : "", body, held ? "" : order, askCard(txn, "Questions about this purchase", asked, of, examples)),
     el("aside", {class: "tripside"}, events.length ? el("section", {class: "card"}, el("h2", {}, "What happened"), el("ol", {class: "story"}, events.map(e => el("li", {}, el("time", {datetime: e.at}, `${date(e.at)}, ${e.at.slice(11, 16)}`), el("span", {}, e.text))))) : "",
       el("details", {class: "card"}, el("summary", {}, "Technical details"), el("ul", {class: "plain"}, links.map(l => el("li", {class: "muted"}, `Module ${l.module}, record ${l.record_id}`)))))));

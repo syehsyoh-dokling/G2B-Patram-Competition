@@ -23,7 +23,7 @@ checks and calculates, and Patram words the result. What does not fit is stopped
 | | Open | Do | You should see |
 |---|---|---|---|
 | 1 | Truck Tracking → Manual Gate Clearance | choose "Vehicle numbers differ", **Use sample** | the truck is held, and the two numbers stand side by side |
-| 2 | Invoices & Payments → Invoice Verification | choose "Round-off too large", **Use sample** | the invoice is not accepted, with the amount that is wrong |
+| 2 | Invoices & Payments → Invoice Verification | choose "Round-off too large", **Use sample** | the invoice is not accepted: its round-off of 3.16 is more than one rupee. It also has no purchase order |
 | 3 | System Settings → Upload Any Document | choose "All papers of a new vendor in one PDF", **Use sample** | one PDF becomes a vendor, a bank paper that waits for a person, and a price list in the archive |
 | 4 | Live Archive → Ask Patram | press one of the prepared questions | an answer with the page it comes from |
 | 5 | Reconciliation → Payment History | open a purchase | its way from the papers to the payment |

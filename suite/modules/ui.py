@@ -27,6 +27,7 @@ import asyncio
 import hmac
 import csv
 import functools
+import hashlib
 import html
 import io
 import json
@@ -121,7 +122,8 @@ async def only_this_page(request: Request, call_next):
         r.headers["Strict-Transport-Security"] = "max-age=2592000"
     r.headers["Content-Security-Policy"] = "default-src 'self'; img-src 'self' data: blob:; frame-ancestors 'self'"
     r.headers["X-Content-Type-Options"] = "nosniff"
-    r.headers["Cache-Control"] = "private, max-age=3600" if r.headers.get("content-type", "").startswith("image/") else "no-store"  # pages never change
+    picture = r.status_code == 304 or r.headers.get("content-type", "").startswith("image/")
+    r.headers["Cache-Control"] = "no-store" if not picture else "private, max-age=3600" if path.startswith(("/api/evidence/", "/api/samples/", "/static/")) else "private, no-cache"  # another company has the same addresses, but other pictures
     return r
 
 
@@ -144,6 +146,10 @@ async def forward(module: str, path: str, request: Request) -> Response:
     except httpx.HTTPError:
         return JSONResponse({"detail": f"the module {module} is not running"}, 503)
     keep = {k: r.headers[k] for k in ("content-type", "content-disposition") if k in r.headers}
+    if r.status_code == 200 and request.method == "GET" and keep.get("content-type", "").startswith("image/"):
+        keep["ETag"] = f'"{hashlib.sha256(r.content).hexdigest()[:32]}"'
+        if keep["ETag"] in request.headers.get("if-none-match", ""):
+            return Response(status_code=304, headers={"ETag": keep["ETag"]})
     return Response(r.content, r.status_code, headers=keep)
 
 
@@ -929,6 +935,10 @@ async def purchases_report(since: str, until: str, state: str, vendor: str, q: s
     paid = await get("payments", "v1/money", None)
     all_ = report.rows((await ask("transactions", "GET", "v1/transactions")).json(), await get("trucks", "v1/gate?limit=0", []), books["bills"], paid or [],
                        await get("freight", "v1/trips?limit=0", []), known["vendors"], await get("library", "v1/news/notes", []))
+    stopped = {d["txn"] for d in await get("orders", "v1/deliveries", []) if d["stop"]}
+    for r in all_:
+        if r["state"] == "next" and r["txn"] in stopped:  # it does not keep to its order: nothing is paid until a person decides
+            r["state"] = "held"
     for day in (since, until):
         if day and not re.fullmatch(r"\d{4}-\d\d-\d\d", day):
             raise HTTPException(422, "the days must look like 2026-12-18")

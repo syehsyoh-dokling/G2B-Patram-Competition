@@ -25,14 +25,15 @@ function vendorForm(v, kinds, done) {
     input("v_emails", "Email addresses", (v.emails || []).join(", "), {placeholder: "sales@vendor.in, accounts@vendor.in"}, "From where this vendor sends its papers"), input("v_contact", "Person to talk to", v.contact, {maxlength: 120}), input("v_phone", "Phone", v.phone, {maxlength: 40}), input("v_note", "Note", v.note, {maxlength: 500}), el("button", {}, v.id ? "Save" : "Save and go on"));
 }
 
+let WANTED = null;  // the vendor of an order that is not on the list yet
 async function pageVendorNew(turn) {
   const {kinds} = await call("payments/v1/vendors");
   if (turn !== showing) return;
-  main.replaceChildren(el("p", {}, el("a", {href: "#/vendors"}, "All vendors")), el("h1", {}, "New vendor"), vendorForm({kind: "goods"}, kinds, v => { location.hash = "#/vendors/" + v.id; }));
+  main.replaceChildren(el("p", {}, el("a", {href: "#/vendors"}, "All vendors")), el("h1", {}, "New vendor"), vendorForm({kind: "goods", ...WANTED}, kinds, v => { WANTED = null; location.hash = "#/vendors/" + v.id; }));
 }
 
 async function pageVendor(turn, id) {
-  const [v, {kinds}] = await Promise.all([call("payments/v1/vendors/" + id), call("payments/v1/vendors")]), path = "payments/v1/vendors/" + id;
+  const [v, {kinds, vendors}] = await Promise.all([call("payments/v1/vendors/" + id), call("payments/v1/vendors")]), path = "payments/v1/vendors/" + id;
   const [papers, rule, bought] = await Promise.all([call(`library/v1/vendor?gstin=${v.gstin && v.kind === "goods" ? v.gstin : ""}&name=${encodeURIComponent(v.name)}`).catch(() => null), call("inbox/v1/rule").catch(() => null), v.kind === "goods" ? call("report?vendor=" + v.gstin).catch(() => null) : null]);
   if (turn !== showing) return;
 
@@ -61,8 +62,9 @@ async function pageVendor(turn, id) {
         el("h3", {}, v.account ? "Change it" : "Confirm it"), input("a_holder", "Account holder", (sure && p.holder) || (v.account && v.account.holder) || "", {required: true, maxlength: 120}), input("a_account", "Account number", (sure && p.account) || "", {required: true}), input("a_ifsc", "IFSC", (sure && p.ifsc) || "", {required: true, maxlength: 14}),
         el("div", {class: "in"}, el("label", {for: "a_size"}, "Size of the company"), size, el("small", {}, "A micro or small enterprise has to be paid within 15 days, or as agreed, 45 at most")), input("a_days", "Agreed days to pay", v.account && v.account.agreed_days, {type: "number", min: 1, max: 365}), input("a_how", "How did you check it?", "", {required: true, minlength: 3, maxlength: 300, placeholder: "Called them on the number of the contract"}),
         FRONT.who.pays === false ? el("p", {class: "muted"}, "Your account may not confirm bank accounts. Ask root.") : el("button", {}, "Save this account"))));
+  const plain = s => s.toLowerCase().replace(/[^a-z0-9]+/g, ""), twin = v.kind === "goods" && vendors.find(x => x.id !== v.id && x.kind === v.kind && plain(x.name) === plain(v.name));
   const steps = bought && bought.rows.length ? el("section", {class: "card"}, el("h2", {}, "Purchases"), reportTable(bought), el("p", {}, el("a", {href: "#/report"}, "Whole report"))) : "";
-  main.replaceChildren(el("p", {}, el("a", {href: "#/vendors"}, "All vendors")), el("h1", {}, v.name, " ", el("small", {}, kinds[v.kind])), el("aside", {class: "vside"}, el("div", {}, el("strong", {}, v.gstin || kinds[v.kind]), el("br", {}), [v.contact, v.phone].filter(Boolean).join(", ")), mail ? el("div", {}, el("strong", {}, v.emails.join(", ")), mail) : "",
+  main.replaceChildren(el("p", {}, el("a", {href: "#/vendors"}, "All vendors")), el("h1", {}, v.name, " ", el("small", {}, kinds[v.kind])), el("aside", {class: "vside"}, el("div", {}, el("strong", {}, v.gstin || kinds[v.kind]), el("br", {}), [v.contact, v.phone].filter(Boolean).join(", ")), mail ? el("div", {}, el("strong", {}, v.emails.join(", ")), mail) : "", twin ? el("div", {}, badge("person", "Same name, other GSTIN"), " ", el("a", {href: "#/vendors/" + twin.id}, `${twin.name}, ${twin.gstin}`), " is on the list too. Check that both are real.") : "",
     el("details", {}, el("summary", {}, "Change the details, or remove this vendor"), vendorForm(v, kinds, () => { toast("Saved"); draw(); }), el("button", {class: "quiet", onclick: ev => { ev.currentTarget.replaceWith(el("button", {onclick: guarded(async () => { await call(path + "/remove", {}); location.hash = "#/vendors"; })}, `Yes, remove ${v.name}. Its saved account stays`)); }}, "Remove from the list"))), el("div", {}, bank, docs, steps));
   if (v.proof_state === "reading" || papers && papers.documents.some(d => ["waiting", "reading"].includes(d.state))) again();
 }

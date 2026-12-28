@@ -32,6 +32,7 @@ Every row compares the same papers. **Passed** means the answer that was written
 | **G2B:** 96 trucks drawn to be hard ³ | 96 trucks | not tested | **84 passed; 1 of 44** let go | 88% |
 | **G2B:** from the truck to the payment, three runs | 120 purchases | not tested | **120 passed; 0 of 54** problem purchases paid | 100% |
 | **G2B:** 40 purchases with the troubles the organisers name | 40 purchases | 0 of 19 good ones paid, 0 of 21 bad ones | **17 of 19** good ones paid, **0 of 21** bad ones | 95% |
+| **G2B online:** two testers in a browser, from the upload of the order to the payment | 10 purchases | not run | **10 ended as planned: 5 of 5** good ones paid, **0 of 5** wrong ones | 100% |
 
 ¹ Patram alone got the same pages and all rules through the hosted API: G2B itself never lets Patram decide.
 ² Seen, all or most, while we built G2B: these rows show equal treatment, not fresh accuracy. The 72 trucks were new.
@@ -165,6 +166,19 @@ Goods are paid only for a verified purchase, to an account that a person confirm
 |---|---|---|
 | Problem purchases paid (21) | 0 | **0** |
 | Good purchases paid (19) | 0, it says no to all 40 | **17**, the other 2 waited for a person |
+
+**Two testers, 28 December 2026.** Each led five purchases through <https://g2b.muwahid.org> in a browser, page by page, beginning with the upload of a purchase order. The testers were AI agents, the papers were drawn, and the bank was the test bank.
+
+| Purchase | What was wrong on purpose | Where it ended |
+|---|---|---|
+| 5 of 10 | nothing | **paid**, all five |
+| Chambal Cables | another truck number on the lorry receipt | held at the gate |
+| Betwa Paints | e-way bill ended eight days before the truck came | held at the gate |
+| Tungabhadra Oils | price above the order: Rs 2,480 instead of Rs 2,390 | not paid, held by its order |
+| Tapi Glassware | 19 packages invoiced, 13 ordered | not paid, held by its order |
+| Ghaggar Plastics | the invoice asks for another bank account | not paid, held at the payment |
+
+The decisions were right; the pages had faults, which were repaired the same night and have tests now ([list](DETAILS.md#what-two-testers-found)).
 
 **Progress:** in use online with more than 100 simulated purchases. **Still open:** real users.
 

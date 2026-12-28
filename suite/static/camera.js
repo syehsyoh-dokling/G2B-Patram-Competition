@@ -22,7 +22,7 @@ async function pageCamera(turn) {
   const fits = (x, s) => { const t = place(x); return t && t.papers.includes(s.id); };
   const waits = x => { const t = place(x); return t ? el("p", {}, badge(...TRUCK_WAITS[t.state]), t.state === "here" ? "" : ` for ${lasting(t.minutes)}`) : ""; };
   const card = x => el("li", {class: "letter seen" + (x.state === "truck" && !x.txn ? "" : " old")},
-    el("a", {href: `/api/camera/v1/sightings/${x.id}/camera.jpg`, target: "_blank"}, el("img", {src: `/api/camera/v1/sightings/${x.id}/camera.jpg`, alt: `Picture of the camera, ${x.at.replace("T", " ")}`, loading: "lazy"})),
+    el("a", {href: `/api/camera/v1/sightings/${x.id}/camera.jpg`, target: "_blank"}, el("img", {src: `/api/camera/v1/sightings/${x.id}/camera.jpg`, alt: `Picture of the camera, ${clock(x.at)}`, loading: "lazy"})),
     el("div", {}, el("h2", {}, x.at.slice(11, 19)), el("p", {class: "muted"}, `${x.source}, ${date(x.at)}`), el("p", {}, badge(...SEEN[x.state])), plate(x), waits(x), el("p", {class: "muted"}, TOOK[x.why])),
     el("div", {class: "do"}, x.txn ? x.txns.map(t => el("a", {class: "button quiet", href: "#/tx/" + t}, "Open " + t)) : x.state === "truck" ? [
         mine(x).map(s => el("button", {class: fits(x, s) ? "" : "quiet", onclick: meet(s.id, x.id)}, `Compare with the papers of ${s.name || s.sender}`)),
