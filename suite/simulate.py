@@ -301,6 +301,13 @@ def scenario_rows(app) -> dict:
     return out
 
 
+def directory(app) -> None:
+    """The companies that a bill was paid to go on the list of vendors, as with the button Add. The last three stay under "Known from their bills"."""
+    for m in app.get("/api/payments/v1/vendors")["met"][:-3]:
+        name = m["name"].replace(" (SYNTHETIC)", "")
+        app.http.post("/api/payments/v1/vendors", json={"name": name, "kind": m["kind"], "gstin": m["gstin"] or "", "emails": [f"accounts@{name.lower().replace(' ', '-')}.example"]}).raise_for_status()
+
+
 def fill(app, workers: int = 3) -> dict:
     import record_scenes
 
@@ -327,6 +334,7 @@ def fill(app, workers: int = 3) -> dict:
     scenes = scenario_rows(app)
     transport(app)
     orders(app, cases, got)
+    directory(app)
     app.wait("/api/library/v1/documents", lambda x: not x["busy"], 1800)
     print(f"filled in {time.time() - began:.0f} s", flush=True)
     return {"cases": cases, "got": got, "scenes": scenes}
