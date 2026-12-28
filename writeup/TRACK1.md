@@ -46,7 +46,8 @@ The expected answer of every truck was written down before anything was read. **
 | In the Playground, 16 trucks with a fourth page: `workflow7.json` | 12 of 16 | 0 of 6 | 3 of 10 |
 | Through the API, the same 60: `workflow6.json` | 53 of 60 | 0 of 36 | 5 of 24 |
 | Through the API, the same 60: Patram alone, best of three ways | 36 of 60 | 1 of 36 | 17 of 24 |
-| In our web application G2B, the same 60 | 59 of 60 | 0 of 36 | 0 of 24 |
+| In our web application G2B, the same 60, seen before | 59 of 60 | 0 of 36 | 0 of 24 |
+| In our web application G2B, 72 trucks new to it | 68 of 72 | 0 of 48 | 2 of 24 |
 
 In the Playground no miss let a truck go: eight went to a person, one good truck was held because a digit was misread. G2B asks again about a doubtful value, so it stops fewer good trucks. `workflow7.json`, the one we submit, is `workflow6.json` with the thirteenth look; the daily limit of the Playground kept us from running the 75 trucks again. A truck costs 65 credits. The repository holds 15 trucks as PDF files with their expected answers, for a new account.
 

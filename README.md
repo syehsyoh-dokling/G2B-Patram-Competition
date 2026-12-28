@@ -25,15 +25,16 @@ Every row compares the same papers. **Passed** means the answer that was written
 |---|---|---|---|---|
 | **BharatGen Playground:** new trucks, papers in other layouts | 60 trucks | 30 passed; **22 of 36** problem trucks let go | **51 passed; 0 of 36** let go | 85% |
 | **BharatGen Playground:** the pack for the jury | 15 trucks | 7 passed; **8 of 10** let go | **14 passed; 0 of 10** let go | 93% |
-| **Our web application G2B:** the same new trucks | 60 trucks | 30 passed; 12 of 36 let go ¹ | **59 passed; 0 of 36** let go | 98% |
-| **G2B:** the same pack | 15 trucks | 9 passed; 0 of 10 let go ¹ | **15 passed; 0 of 10** let go | 100% |
+| **Our web application G2B:** the same trucks ² | 60 trucks | 30 passed; 12 of 36 let go ¹ | **59 passed; 0 of 36** let go | 98% |
+| **G2B:** trucks new to it, half of the papers in another layout | 72 trucks | 34 passed; 17 of 48 let go ¹ | **68 passed; 0 of 48** let go | 94% |
+| **G2B:** the same pack ² | 15 trucks | 9 passed; 0 of 10 let go ¹ | **15 passed; 0 of 10** let go | 100% |
 | **G2B:** every truck that ever ran in the Playground ² | 283 trucks | 141 passed; 25 of 176 let go ¹ | **280 passed; 0 of 176** let go | 99% |
 | **G2B:** 96 trucks drawn to be hard | 96 trucks | not tested | **84 passed; 1 of 44** let go | 88% |
 | **G2B:** from the truck to the payment, three runs | 120 purchases | not tested | **120 passed; 0 of 54** problem purchases paid | 100% |
 | **G2B:** 40 purchases with the troubles the organisers name | 40 purchases | 0 of 19 good ones paid, 0 of 21 bad ones | **17 of 19** good ones paid, **0 of 21** bad ones | 95% |
 
 ¹ Patram alone got the same pages and all rules through the hosted API: G2B itself never lets Patram decide.
-² Most of these were seen while we built G2B, so the row shows equal treatment, not fresh accuracy.
+² Seen, all or most, while we built G2B: these rows show equal treatment, not fresh accuracy. The 72 trucks were new.
 
 In the Playground, Patram alone had all three pages and all rules in one Extract block ([`patram_alone.json`](track1/dispatch/patram_alone.json)); ours was [`workflow6.json`](track1/dispatch/workflow6.json). We submit [`workflow7.json`](track1/dispatch/workflow7.json): the same twelve looks and rules, and a look at the pages behind the three papers. On 16 more trucks with a fourth page it stopped all 6 with a foreign paper and 3 of 10 good ones; the Playground's daily limit kept us from running the 75 again. **Tracks 2, 3 and 4 were not tested in the Playground,** neither alone nor with orchestration: they are programs, and their results stand in the steps below.
 

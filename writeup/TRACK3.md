@@ -10,7 +10,7 @@ G2B joins the four tracks in one working application. It is built for companies 
 
 ## The problem
 
-A payments clerk checks supplier invoices before money leaves. A wrong GSTIN, tax line or total that nobody notices costs money. In a case before the Delhi High Court, invoices carried the GSTIN of the wrong branch and the tax office refused a credit of 5.65 crore rupees. So a system must not only read. It must say which values may be trusted.
+A payments clerk checks supplier invoices before money leaves. A wrong GSTIN, tax line or total that nobody notices costs money. In a case before the Delhi High Court, invoices carried the GSTIN of the wrong branch and the tax office refused a credit of 5.65 crore rupees; the court gave it back. So a system must not only read. It must say which values may be trusted.
 
 - Every value gets **ACCEPT**, **REVIEW** (a person looks, and sees why) or **ABSTAIN** (nothing readable).
 - Every invoice gets **APPROVE**, **FLAG** (the invoice itself is wrong) or **REVIEW**.
