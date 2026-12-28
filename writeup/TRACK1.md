@@ -4,6 +4,10 @@
 
 Code: https://github.com/syehsyoh-dokling/G2B-Patram-Competition (`track1/dispatch/workflow6.json`). Demo: https://g2b.muwahid.org, button "Demo only". Video, 3 minutes: https://youtu.be/6277zZ02pHo. Live test results: https://g2b.muwahid.org/#/results
 
+## One application for all four tracks
+
+G2B joins the four tracks in one working application. It is built for companies that live by goods and paper: truck and transport companies, logistics firms, distributors, warehouses and shops. Their real problem is the same: money leaves before anybody has compared the papers. In G2B one purchase keeps one ID all the way: the truck's papers are checked at the gate (Track 1), contracts, price memos and circulars answer questions (Track 2), the invoice is verified (Track 3), the bill goes into the books (Track 4), and only then can the goods and the transport be paid. This write-up covers the first step.
+
 ## The problem
 
 A goods truck in India carries the seller's tax invoice, the e-way bill and the lorry receipt. A dispatch clerk compares them by eye. One wrong character is easy to miss and expensive:

@@ -4,6 +4,10 @@
 
 Code: https://github.com/syehsyoh-dokling/G2B-Patram-Competition (`track4/`). Demo: https://g2b.muwahid.org, button "Demo only", then Purchase Register. Video, 3 minutes: https://youtu.be/6277zZ02pHo. Live test results: https://g2b.muwahid.org/#/results
 
+## One application for all four tracks
+
+G2B joins the four tracks in one working application. It is built for companies that live by goods and paper: truck and transport companies, logistics firms, distributors, warehouses and shops. Their real problem is the same: money leaves before anybody has compared the papers. In G2B one purchase keeps one ID all the way: the truck's papers are checked at the gate (Track 1), contracts, price memos and circulars answer questions (Track 2), the invoice is verified (Track 3), the bill goes into the books (Track 4), and only then can the goods and the transport be paid. This write-up covers the books.
+
 ## The problem
 
 A small shop with a GST number gets its purchase bills on paper. To claim the tax credit, each bill must match what the supplier reported, so one wrong character in a GSTIN or bill number can cost the credit. India has 14.87 million normal GST taxpayers, and 76.9% of all active ones are proprietorships (GSTN, June 2026).
