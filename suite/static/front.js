@@ -43,37 +43,41 @@ function entry(front) {  // the form on the right: log in, make the first accoun
       el("p", {}, "It opens as root, who sees everything. Or see what one account below it sees:"), el("p", {class: "chips"}, [["transport", "Truck company"], ["goods", "Distributor"], ["office", "Operations"]].map(([k, t]) => el("button", {type: "button", class: "quiet small", onclick: go("demo", () => ({part: k, start: start()}))}, t)))) : "");
 }
 
-// Step 0: the truck arrives. 1 to 9: waiting, reading, result for each paper. 10: rest. 11: the truck drives through, or back.
-const TIMES = [2600, 900, 1100, 800, 900, 1100, 800, 900, 1100, 800, 20000, 1200], REST = 10;
+// Step 0: the truck arrives. 1 to 9: waiting, reading, result for each paper. 10: the gate is open, or stays shut. 11: the truck drives through, or back. 12: nobody at the gate.
+const TIMES = [2600, 900, 1100, 800, 900, 1100, 800, 900, 1100, 800, 4000, 1200, 6000], REST = 10;
+const PLATES = ["MH 19 DA 2278", "GJ 05 BX 4417", "KA 51 AC 9036", "TN 44 CD 4807"];  // the next truck is another one
 let stopGate = () => {}, JOINING = false, FORGOT = false;
 
 function gateScene(company) {
   const names = ["Tax invoice", "E-way bill", "Lorry receipt"], quiet = matchMedia("(prefers-reduced-motion: reduce)");
   let right = true, step = REST, paused = false, asked = false, clock;
-  const svg = drawing(GATE), sign = svg.querySelector(".sign");
-  const cards = names.map(name => ({look: "", lamp: el("span", {class: "lamp"}), tail: el("span", {}, "2278"), head: el("span", {}, "MH19DA")}));
+  let turn = 0;
+  const svg = drawing(GATE), sign = svg.querySelector(".sign"), plate = svg.querySelector(".plate");
+  const cards = names.map(name => ({look: "", lamp: el("span", {class: "lamp"}), tail: el("span", {}), head: el("span", {})}));
   const list = el("ul", {class: "papers"}, cards.map((c, i) => c.box = el("li", {}, el("div", {}, el("span", {class: "paper"}, names[i]), el("b", {}, c.head, c.tail)), c.lamp)));
   const said = el("p", {class: "said", "aria-live": "off"});
-  const swap = el("button", {type: "button", onclick: () => { right = !right; asked = true; paused = false; if (quiet.matches) show(); else go(7); }});
+  const swap = el("button", {type: "button", onclick: () => { right = !right; asked = true; paused = false; if (quiet.matches) show(); else go(step > REST || step === 0 ? 0 : 7); }});
   const hold = el("button", {type: "button", onclick: () => { paused = !paused; if (paused) clearTimeout(clock); else wait(); show(); }});
   const wait = () => { clearTimeout(clock); clock = setTimeout(() => go((step + 1) % TIMES.length), TIMES[step]); };
-  const go = n => { step = n; show(); wait(); };
+  const go = n => { step = n; if (n === 12) turn = (turn + 1) % PLATES.length; show(); wait(); };
 
   function show() {
-    const end = step >= REST, open = end && right;
+    const empty = step === 12, end = step >= REST && !empty, open = end && right, number = PLATES[turn].replace(/ /g, "");
+    plate.textContent = PLATES[turn];
     cards.forEach((c, i) => {
-      const at = step - 1 - i * 3, wrong = i === 2 && !right, look = step === 0 || at < 0 ? "idle" : at === 0 ? "red" : at === 1 ? "yellow" : wrong ? "no" : "yes";
-      c.tail.textContent = wrong ? "2287" : "2278";
+      const at = step - 1 - i * 3, wrong = i === 2 && !right, look = step === 0 || empty || at < 0 ? "idle" : at === 0 ? "red" : at === 1 ? "yellow" : wrong ? "no" : "yes";
+      c.head.textContent = number.slice(0, 6);
+      c.tail.textContent = wrong ? number.slice(6, 8) + number[9] + number[8] : number.slice(6);
       if (c.look === look) return;
       c.look = look; c.box.className = look;
       c.lamp.replaceChildren(drawing(lampOf(look, ...LOOKS[look])));
     });
-    said.textContent = step === 0 ? "A truck is coming to the gate." : !end ? `Checking the ${names[Math.floor((step - 1) / 3)].replace(/^[TL]/, x => x.toLowerCase())}.`
+    said.textContent = empty ? "The papers of the next truck are here before the truck." : step === 0 ? "A truck is coming to the gate." : !end ? `Checking the ${names[Math.floor((step - 1) / 3)].replace(/^[TL]/, x => x.toLowerCase())}.`
       : right ? "The truck at the gate is the truck on the papers." : "The lorry receipt names another truck. The gate stays shut.";
     said.className = "said" + (end ? right ? " yes" : " no" : "");
     said.setAttribute("aria-live", asked && end ? "polite" : "off");
-    svg.setAttribute("class", ["gate", open && "open", paused && "paused", !quiet.matches && (step === 0 ? "arrive" : step === 11 ? right ? "leave" : "reverse" : "")].filter(Boolean).join(" "));
-    svg.setAttribute("aria-label", `A goods truck at the gate with the barrier ${open ? "open" : "shut"}`);
+    svg.setAttribute("class", ["gate", open && "open", paused && "paused", !quiet.matches && (step === 0 ? "arrive" : step === 11 ? right ? "leave" : "reverse" : empty ? "empty" : "")].filter(Boolean).join(" "));
+    svg.setAttribute("aria-label", empty ? "The gate is shut and no truck is there" : `A goods truck at the gate with the barrier ${open ? "open" : "shut"}`);
     swap.textContent = right ? "Try a wrong lorry receipt" : "Correct the lorry receipt";
     hold.textContent = paused ? "Play" : "Pause"; hold.hidden = quiet.matches;
   }

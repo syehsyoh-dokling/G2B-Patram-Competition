@@ -282,7 +282,7 @@ EVERYBODY = {"front", "logout", "password", "health", "samples", "simulations", 
 EACH_PART = {"ledger", "billing"}  # these modules get the parts of the person and show nothing else
 BUYING = {"trucks", "truck", "invoices", "library", "transactions", "inbox", "camera", "passes", "payments", "freight", "start", "waiting", "arrive", "arrivals", "arrivals.csv", "freight-pay", "orders", "po", "outside", "report", "report.csv"}
 BANK_KEYS = re.compile(r"/api/payments/v1/bank(/|$)")  # not even to look at
-SETTING = re.compile(r"/api/(orders/v1/must|inbox/v1/(sources(?!/\d+/check$)|rule|google)|payments/v1/auto|passes/v1/(people|account)|camera/v1/(cameras|folders)|library/v1/places)(/|$)")
+SETTING = re.compile(r"/api/(orders/v1/must|inbox/v1/(anything|sources(?!/\d+/check$)|rule|google)|payments/v1/auto|passes/v1/(people|account)|camera/v1/(cameras|folders)|library/v1/places)(/|$)")
 RELEASE = re.compile(r"/api/(payments/v1/(records/\d+/(approve|pay|paid|account|reject)|vendors/\d+/account)|orders/v1/deliveries/TX-\d+/accept)$")
 
 
@@ -295,7 +295,7 @@ def may(who: dict, method: str, path: str) -> str:
         return ""
     if "goods" not in who["parts"] or not (path.startswith("/books/") or first in BUYING):
         return "This belongs to another account. Ask the root account of your company"
-    if BANK_KEYS.match(path) or method != "GET" and SETTING.match(path):
+    if BANK_KEYS.match(path) or method != "GET" and SETTING.match(path) and not (demo() and path.startswith("/api/inbox/v1/anything")):
         return "Only the root account changes the settings"
     if method != "GET" and RELEASE.match(path) and not who["pays"]:
         return "Your account prepares payments. Root, or a person whom root allowed it, releases them"

@@ -1,0 +1,391 @@
+[
+ {
+  "file": "any_01.jpg",
+  "pages": 1,
+  "answers": [
+   "REGISTRATION",
+   "REGISTRATION",
+   "{\"name\": \"PENCH AGRO TOOLS\", \"gstin\": \"27ZZZFD1739P8Z6\", \"address\": \"Shed 53, Industrial Estate Nagpur, Maharashtra\", \"city\": \"Nagpur\", \"contact\": null, \"phone\": null, \"email\": null, \"business\": \"Sale of agro tools\"}",
+   "{\"business\": \"Sale of agro tools\", \"email\": null, \"phone\": null, \"contact\": null, \"city\": \"Nagpur\", \"address\": \"Shed 53, Industrial Estate Nagpur, Maharashtra\", \"gstin\": \"27ZZZFD1739P8Z6\", \"name\": \"PENCH AGRO TOOLS\"}"
+  ]
+ },
+ {
+  "file": "any_02.jpg",
+  "pages": 1,
+  "answers": [
+   "REGISTRATION",
+   "REGISTRATION",
+   "{\"name\": \"MAHANADI CERAMICS\", \"gstin\": \"23ZZZFR6442C6ZR\", \"address\": \"Shed 22, Industrial Estate, Indore, Madhya Pradesh\", \"city\": \"Indore\", \"contact\": null, \"phone\": \"00000 86947\", \"email\": \"sales@mahanadi.example\", \"business\": \"Sale of ceramics\"}",
+   "{\"business\": \"Sale of ceramics\", \"email\": \"sales@mahanadi.example\", \"phone\": \"00000 86947\", \"contact\": null, \"city\": \"Indore\", \"address\": \"Shed 22, Industrial Estate, Indore, Madhya Pradesh\", \"gstin\": \"23ZZZFR6442C6ZR\", \"name\": \"MAHANADI CERAMICS\"}"
+  ]
+ },
+ {
+  "file": "any_03.jpg",
+  "pages": 1,
+  "answers": [
+   "REGISTRATION",
+   "REGISTRATION",
+   "{\"name\": \"SHARAVATHI PAINTS\", \"gstin\": \"29ZZZFC3935X6ZN\", \"address\": \"Shed 35, Industrial Estate\", \"city\": \"Hubballi, Karnataka\", \"contact\": null, \"phone\": null, \"email\": null, \"business\": \"Sale of paints\"}",
+   "{\"business\": \"Sale of paints\", \"email\": null, \"phone\": null, \"contact\": null, \"city\": \"Hubballi\", \"address\": \"Shed 35, Industrial Estate Hubballi, Karnataka\", \"gstin\": \"29ZZZFC3935X6ZN\", \"name\": \"SHARAVATHI PAINTS\"}"
+  ]
+ },
+ {
+  "file": "any_04.jpg",
+  "pages": 1,
+  "answers": [
+   "REGISTRATION",
+   "REGISTRATION",
+   "{\"name\": \"BETWA GLASS HOUSE\", \"gstin\": \"08ZZZCT0310R4ZF\", \"address\": \"Shed 24, Industrial Estate, Kota, Rajasthan\", \"city\": \"Kota\", \"contact\": null, \"phone\": \"00000 85205\", \"email\": \"sales@betwa.example\", \"business\": \"Sale of glass house\"}",
+   "{\"business\": \"Sale of glass house\", \"email\": \"sales@betwa.example\", \"phone\": \"00000 85205\", \"contact\": null, \"city\": \"Kota\", \"address\": \"Shed 24, Industrial Estate, Kota, Rajasthan\", \"gstin\": \"08ZZZCT0310R4ZF\", \"name\": \"BETWA GLASS HOUSE\"}"
+  ]
+ },
+ {
+  "file": "any_05.jpg",
+  "pages": 1,
+  "answers": [
+   "REGISTRATION",
+   "REGISTRATION",
+   "{\"name\": \"INDRAVATI FOODS\", \"gstin\": \"33ZZZPL3736A9ZR\", \"address\": \"Shed 87, Industrial Estate Vellore, Tamil Nadu\", \"city\": \"Vellore\", \"contact\": null, \"phone\": null, \"email\": null, \"business\": \"Sale of foods\"}",
+   "{\"business\": \"Sale of foods\", \"email\": null, \"phone\": null, \"contact\": null, \"city\": \"Vellore\", \"address\": \"Shed 87, Industrial Estate Vellore, Tamil Nadu\", \"gstin\": \"33ZZZPL3736A9ZR\", \"name\": \"INDRAVATI FOODS\"}"
+  ]
+ },
+ {
+  "file": "any_06.jpg",
+  "pages": 1,
+  "answers": [
+   "REGISTRATION",
+   "REGISTRATION",
+   "{\"name\": \"ARAVALLI ROAD CARRIERS\", \"gstin\": \"27ZZZFX6102W2ZN\", \"address\": \"Shed 19, Industrial Estate\", \"city\": \"Nagpur, Maharashtra\", \"contact\": null, \"phone\": null, \"email\": null, \"business\": \"Transport of goods by road\"}",
+   "{\"business\": \"Transport of goods by road\", \"email\": null, \"phone\": null, \"contact\": null, \"city\": \"Nagpur\", \"address\": \"Shed 19, Industrial Estate, Nagpur, Maharashtra\", \"gstin\": \"27ZZZFX6102W2ZN\", \"name\": \"ARAVALLI ROAD CARRIERS\"}"
+  ]
+ },
+ {
+  "file": "any_07.jpg",
+  "pages": 1,
+  "answers": [
+   "REGISTRATION",
+   "REGISTRATION",
+   "{\"name\": \"TAPTI WHOLESALE\", \"gstin\": \"24ZZZFJ9904E4ZQ\", \"address\": \"Ring Road\", \"city\": \"Surat, Gujarat\", \"contact\": null, \"phone\": null, \"email\": null, \"business\": \"Wholesale of tools\"}",
+   "{\"business\": \"Wholesale of tools\", \"email\": null, \"phone\": null, \"contact\": null, \"city\": \"Surat\", \"address\": \"Ring Road, Surat, Gujarat\", \"gstin\": \"24ZZZFJ9904E4ZQ\", \"name\": \"TAPTI WHOLESALE\"}"
+  ]
+ },
+ {
+  "file": "any_08.jpg",
+  "pages": 1,
+  "answers": [
+   "PROFILE",
+   "PROFILE",
+   "{\"name\": \"Tungabhadra Cables\", \"gstin\": \"24ZZZPM0118F2ZM\", \"address\": \"Shed 79, Industrial Estate, Rajkot, Gujarat\", \"city\": \"Rajkot\", \"contact\": \"Harpreet Singh\", \"phone\": \"00000 58239\", \"email\": \"sales@tungabhadra.example\", \"business\": \"Sale of cables\"}",
+   "{\"business\": \"Sale of cables\", \"email\": \"sales@tungabhadra.example\", \"phone\": \"00000 58239\", \"contact\": \"Harpreet Singh\", \"city\": \"Rajkot\", \"address\": \"Shed 79, Industrial Estate, Rajkot, Gujarat\", \"gstin\": \"24ZZZPM0118F2ZM\", \"name\": \"Tungabhadra Cables\"}"
+  ]
+ },
+ {
+  "file": "any_09.jpg",
+  "pages": 1,
+  "answers": [
+   "PROFILE",
+   "PROFILE",
+   "{\"name\": \"Lohit Tea Company\", \"gstin\": \"27ZZZFF2277J6ZF\", \"address\": \"Shed 25, Industrial Estate, Nagpur, Maharashtra\", \"city\": \"Nagpur\", \"contact\": \"Meera Kulkarni\", \"phone\": \"00000 51454\", \"email\": \"sales@lohit.example\", \"business\": \"Sale of tea company\"}",
+   "{\"business\": \"Sale of tea company\", \"email\": \"sales@lohit.example\", \"phone\": \"00000 51454\", \"contact\": \"Meera Kulkarni\", \"city\": \"Nagpur\", \"address\": \"Shed 25, Industrial Estate, Nagpur, Maharashtra\", \"gstin\": \"27ZZZFF2277J6ZF\", \"name\": \"Lohit Tea Company\"}"
+  ]
+ },
+ {
+  "file": "any_10.jpg",
+  "pages": 1,
+  "answers": [
+   "PROFILE",
+   "PROFILE",
+   "{\"name\": \"Palar Leather Works\", \"gstin\": \"23ZZZCS4448L1ZG\", \"address\": \"Shed 9, Industrial Estate, Indore, Madhya Pradesh\", \"city\": \"Indore\", \"contact\": \"Arjun Reddy\", \"phone\": \"00000 68581\", \"email\": \"sales@palar.example\", \"business\": \"Sale of leather works\"}",
+   "{\"business\": \"Sale of leather works\", \"email\": \"sales@palar.example\", \"phone\": \"00000 68581\", \"contact\": \"Arjun Reddy\", \"city\": \"Indore\", \"address\": \"Shed 9, Industrial Estate, Indore, Madhya Pradesh\", \"gstin\": \"23ZZZCS4448L1ZG\", \"name\": \"Palar Leather Works\"}"
+  ]
+ },
+ {
+  "file": "any_11.jpg",
+  "pages": 1,
+  "answers": [
+   "PROFILE",
+   "PROFILE",
+   "{\"name\": \"Chambal Transport Company\", \"gstin\": \"23ZZZFG1942R5ZD\", \"address\": \"Shed 18, Industrial Estate, Indore, Madhya Pradesh\", \"city\": \"Indore\", \"contact\": \"Arjun Reddy\", \"phone\": \"00000 14464\", \"email\": \"sales@chambal.example\", \"business\": \"Transport of goods by road\"}",
+   "{\"business\": \"Transport of goods by road\", \"email\": \"sales@chambal.example\", \"phone\": \"00000 14464\", \"contact\": \"Arjun Reddy\", \"city\": \"Indore\", \"address\": \"Shed 18, Industrial Estate, Indore, Madhya Pradesh\", \"gstin\": \"23ZZZFG1942R5ZD\", \"name\": \"Chambal Transport Company\"}"
+  ]
+ },
+ {
+  "file": "any_12.jpg",
+  "pages": 1,
+  "answers": [
+   "PROFILE",
+   "PROFILE",
+   "{\"name\": \"Sone Bearings\", \"gstin\": \"29ZZZF54762L9ZP\", \"address\": \"Shed 29, Industrial Estate, Hubballi, Karnataka\", \"city\": \"Hubballi\", \"contact\": \"Farida Shaikh\", \"phone\": \"00000 15663\", \"email\": \"sales@sone.example\", \"business\": \"Sale of bearings\"}",
+   "{\"business\": \"Sale of bearings\", \"email\": \"sales@none.example\", \"phone\": \"00000 15663\", \"contact\": \"Farida Shaikh\", \"city\": \"Hubballi\", \"address\": \"Shed 29, Industrial Estate, Hubballi, Karnataka\", \"gstin\": \"29ZZZF54762L9ZP\", \"name\": \"None Bearings\"}"
+  ]
+ },
+ {
+  "file": "any_13.jpg",
+  "pages": 1,
+  "answers": [
+   "PROFILE",
+   "PROFILE",
+   "{\"name\": \"Rapti Hosiery\", \"gstin\": \"08ZZZFB9441Y4ZN\", \"address\": \"Shed 4, Industrial Estate, Kota, Rajasthan\", \"city\": \"Kota\", \"contact\": \"Joseph Mathew\", \"phone\": \"00000 49326\", \"email\": \"sales@rapti.example\", \"business\": \"Sale of hosiery\"}",
+   "{\"business\": \"Sale of hosiery\", \"email\": \"sales@rapti.example\", \"phone\": \"00000 49326\", \"contact\": \"Joseph Mathew\", \"city\": \"Kota\", \"address\": \"Shed 4, Industrial Estate, Kota, Rajasthan\", \"gstin\": \"08ZZZFB9441Y4ZN\", \"name\": \"Rapti Hosiery\"}"
+  ]
+ },
+ {
+  "file": "any_14.jpg",
+  "pages": 1,
+  "answers": [
+   "BANK",
+   "BANK",
+   "{\"account_holder\": null, \"account_number\": \"12750907311775\", \"ifsc\": \"SYNB0702395\"}",
+   "{\"cif\": \"279520\", \"micr\": \"606412716\", \"ifsc\": \"SYNB0702395\", \"account_number\": \"12750907311775\", \"account_holder\": null}",
+   "PENCH AGRO TOOLS"
+  ]
+ },
+ {
+  "file": "any_15.jpg",
+  "pages": 1,
+  "answers": [
+   "BANK",
+   "BANK",
+   "{\"account_holder\": \"MAHANADI CERAMICS\", \"account_number\": \"74027314263058\", \"ifsc\": \"SYNB0274734\"}",
+   "{\"cif\": \"33182070800\", \"micr\": \"465549952\", \"ifsc\": \"SYNB0274734\", \"account_number\": \"74027314263058\", \"account_holder\": \"MAHANADI CERAMICS\"}"
+  ]
+ },
+ {
+  "file": "any_16.jpg",
+  "pages": 1,
+  "answers": [
+   "BANK",
+   "BANK",
+   "```json\n{\n  \"account_holder\": \"TUNGABHADRA CABLES\",\n  \"account_number\": \"97211016547498\",\n  \"ifsc\": \"SYNB0475258\"\n}\n```",
+   "{\"cif\": \"49904230345\", \"micr\": \"271752454\", \"ifsc\": \"SYNB0475258\", \"account_number\": \"97211016547498\", \"account_holder\": \"TUNGABHADRA CABLES\"}"
+  ]
+ },
+ {
+  "file": "any_17.jpg",
+  "pages": 1,
+  "answers": [
+   "BANK",
+   "BANK",
+   "{\"account_holder\": null, \"account_number\": \"49117855927213\", \"ifsc\": \"SYNB0545549\"}",
+   "{\"cif\": \"264726\", \"micr\": \"401597307\", \"ifsc\": \"SYNB0545549\", \"account_number\": \"49117855927213\", \"account_holder\": null}",
+   "none"
+  ]
+ },
+ {
+  "file": "any_18.jpg",
+  "pages": 1,
+  "answers": [
+   "INVOICE",
+   "INVOICE",
+   "```json\n{\n  \"name\": \"Sharavathi Paints\",\n  \"gstin\": \"29ZZZFC3935X6ZN\",\n  \"address\": \"Shed 35, Industrial Estate, Hubballi, Karnataka\",\n  \"city\": \"Hubballi\",\n  \"contact\": null,\n  \"phone\": \"00000 36157\",\n  \"email\": \"sales@sharavathi.example\",\n  \"business\": \"Paints\"\n}\n```",
+   "{\"business\": \"Paints\", \"email\": \"sales@sharavathi.example\", \"phone\": \"00000 36157\", \"contact\": null, \"city\": \"Hubballi\", \"address\": \"Shed 35, Industrial Estate, Hubballi, Karnataka\", \"gstin\": \"29ZZZFC3935X6ZN\", \"name\": \"Sharavathi Paints\"}"
+  ]
+ },
+ {
+  "file": "any_19.jpg",
+  "pages": 1,
+  "answers": [
+   "INVOICE",
+   "INVOICE",
+   "```json\n{\n  \"name\": \"Betwa Glass House\",\n  \"gstin\": \"08ZZZCT0310R4ZF\",\n  \"address\": \"Shed 24, Industrial Estate, Kota, Rajasthan\",\n  \"city\": \"Kota\",\n  \"contact\": null,\n  \"phone\": \"00000 85205\",\n  \"email\": \"sales@betwa.example\",\n  \"business\": null\n}\n```",
+   "{\"business\": \"Glass House\", \"email\": \"sales@betwa.example\", \"phone\": \"00000 85205\", \"contact\": null, \"city\": \"Kota\", \"address\": \"Shed 24, Industrial Estate, Kota, Rajasthan\", \"gstin\": \"08ZZZCT0310R4ZF\", \"name\": \"Betwa Glass House\"}"
+  ]
+ },
+ {
+  "file": "any_20.jpg",
+  "pages": 1,
+  "answers": [
+   "INVOICE",
+   "INVOICE",
+   "```json\n{\n  \"name\": \"Lohit Tea Company\",\n  \"gstin\": \"27ZZZF2277J6ZF\",\n  \"address\": \"Shed 25, Industrial Estate, Nagpur, Maharashtra\",\n  \"city\": \"Nagpur\",\n  \"contact\": null,\n  \"phone\": \"00000 51454\",\n  \"email\": \"sales@lohit.example\",\n  \"business\": \"Tea\"\n}\n```",
+   "{\"business\": \"Tea Company\", \"email\": \"sales@lohit.example\", \"phone\": \"00000 51454\", \"contact\": null, \"city\": \"Nagpur\", \"address\": \"Shed 25, Industrial Estate, Nagpur, Maharashtra\", \"gstin\": \"27ZZZF2277J6ZF\", \"name\": \"Lohit Tea Company\"}"
+  ]
+ },
+ {
+  "file": "any_21.jpg",
+  "pages": 1,
+  "answers": [
+   "INVOICE",
+   "INVOICE",
+   "```json\n{\n  \"name\": \"Rapti Hosiery\",\n  \"gstin\": \"08ZZZFB9441Y4ZN\",\n  \"address\": \"Shed 4, Industrial Estate, Kota, Rajasthan\",\n  \"city\": \"Kota\",\n  \"contact\": null,\n  \"phone\": \"00000 49326\",\n  \"email\": \"sales@rapti.example\",\n  \"business\": null\n}\n```",
+   "{\"business\": \"Hosiery\", \"email\": \"sales@rapti.example\", \"phone\": \"00000 49326\", \"contact\": null, \"city\": \"Kota\", \"address\": \"Shed 4, Industrial Estate, Kota, Rajasthan\", \"gstin\": \"08ZZZFB9441Y4ZN\", \"name\": \"Rapti Hosiery\"}"
+  ]
+ },
+ {
+  "file": "any_22.jpg",
+  "pages": 1,
+  "answers": [
+   "LORRY",
+   "LORRY",
+   "{\n  \"name\": \"Aravalli Road Carriers\",\n  \"gstin\": \"27ZZZFX6102W2ZN\",\n  \"address\": \"Shed 19, Industrial Estate, Nagpur, Maharashtra\",\n  \"city\": \"Nagpur\",\n  \"contact\": null,\n  \"phone\": \"00000 68725\",\n  \"email\": \"sales@aravalli.example\",\n  \"business\": null\n}",
+   "{\"business\": null, \"email\": \"sales@aravalli.example\", \"phone\": \"00000 68725\", \"contact\": null, \"city\": \"Nagpur\", \"address\": \"Shed 19, Industrial Estate, Nagpur, Maharashtra\", \"gstin\": \"27ZZZFX6102W2ZN\", \"name\": \"Aravalli Road Carriers\"}"
+  ]
+ },
+ {
+  "file": "any_23.jpg",
+  "pages": 1,
+  "answers": [
+   "LORRY",
+   "LORRY",
+   "{\"name\": \"Chambal Transport Company\", \"gstin\": \"23ZZZFG1942R5ZD\", \"address\": \"Shed 18, Industrial Estate, Indore, Madhya Pradesh\", \"city\": \"Indore\", \"contact\": null, \"phone\": \"00000 14464\", \"email\": \"sales@chambal.example\", \"business\": null}",
+   "{\"business\": null, \"email\": \"sales@chambal.example\", \"phone\": \"00000 14464\", \"contact\": null, \"city\": \"Indore\", \"address\": \"Shed 18, Industrial Estate, Indore, Madhya Pradesh\", \"gstin\": \"23ZZZFG1942R5ZD\", \"name\": \"Chambal Transport Company\"}"
+  ]
+ },
+ {
+  "file": "any_24.jpg",
+  "pages": 1,
+  "answers": [
+   "LORRY",
+   "LORRY",
+   "```json\n{\n  \"name\": \"Satpura Logistics\",\n  \"gstin\": \"29ZZZCD1218D1ZE\",\n  \"address\": \"Shed 60, Industrial Estate, Hubballi, Karnataka\",\n  \"city\": \"Hubballi\",\n  \"contact\": null,\n  \"phone\": \"00000 59384\",\n  \"email\": \"sales@satpura.example\",\n  \"business\": null\n}\n```",
+   "{\"business\": \"Logistics\", \"email\": \"sales@satpura.example\", \"phone\": \"00000 59384\", \"contact\": null, \"city\": \"Hubballi\", \"address\": \"Shed 60, Industrial Estate, Hubballi, Karnataka\", \"gstin\": \"29ZZZCD1218D1ZE\", \"name\": \"Satpura Logistics\"}"
+  ]
+ },
+ {
+  "file": "any_25.jpg",
+  "pages": 1,
+  "answers": [
+   "ORDER",
+   "ORDER",
+   "{\"name\": \"Mahanadi Ceramics\", \"gstin\": \"23ZZZFR6442C6ZR\", \"address\": \"Shed 22, Industrial Estate, Indore, Madhya Pradesh\", \"city\": \"Indore\", \"contact\": null, \"phone\": \"00000 86947\", \"email\": \"sales@mahanadi.example\", \"business\": null}",
+   "{\"business\": null, \"email\": \"sales@mahanadi.example\", \"phone\": \"00000 86947\", \"contact\": null, \"city\": \"Indore\", \"address\": \"Shed 22, Industrial Estate, Indore, Madhya Pradesh\", \"gstin\": \"23ZZZFR6442C6ZR\", \"name\": \"Mahanadi Ceramics\"}"
+  ]
+ },
+ {
+  "file": "any_26.jpg",
+  "pages": 1,
+  "answers": [
+   "ORDER",
+   "ORDER",
+   "{\"name\": \"Indravati Foods\", \"gstin\": \"33ZZZPL3736A9ZD\", \"address\": \"Shed 87, Industrial Estate, Vellore, Tamil Nadu\", \"city\": \"Vellore\", \"contact\": null, \"phone\": \"00000 77891\", \"email\": \"sales@indravati.example\", \"business\": null}",
+   "{\"business\": null, \"email\": \"sales@indravati.example\", \"phone\": \"00000 77891\", \"contact\": null, \"city\": \"Vellore\", \"address\": \"Shed 87, Industrial Estate, Vellore, Tamil Nadu\", \"gstin\": \"33ZZZPL3736A9ZD\", \"name\": \"Indravati Foods\"}"
+  ]
+ },
+ {
+  "file": "any_27.jpg",
+  "pages": 1,
+  "answers": [
+   "ORDER",
+   "ORDER",
+   "{\"name\": \"Palar Leather Works\", \"gstin\": \"23ZZZCS4448L1ZG\", \"address\": \"Shed 9, Industrial Estate, Indore, Madhya Pradesh\", \"city\": \"Indore\", \"contact\": null, \"phone\": \"00000 68581\", \"email\": \"sales@palar.example\", \"business\": null}",
+   "{\"business\": null, \"email\": \"sales@palar.example\", \"phone\": \"00000 68581\", \"contact\": null, \"city\": \"Indore\", \"address\": \"Shed 9, Industrial Estate, Indore, Madhya Pradesh\", \"gstin\": \"23ZZZCS4448L1ZG\", \"name\": \"Palar Leather Works\"}"
+  ]
+ },
+ {
+  "file": "any_28.jpg",
+  "pages": 1,
+  "answers": [
+   "CONTRACT",
+   "CONTRACT",
+   "{\"name\": \"Sharavathi Paints\", \"gstin\": \"29ZZZFC3935X6ZN\", \"address\": \"Shed 35, Industrial Estate, Hubballi, Karnataka\", \"city\": \"Hubballi\", \"contact\": null, \"phone\": \"00000 36157\", \"email\": \"sales@sharavathi.example\", \"business\": null}",
+   "{\"business\": null, \"email\": \"sales@sharavathi.example\", \"phone\": \"00000 36157\", \"contact\": null, \"city\": \"Hubballi\", \"address\": \"Shed 35, Industrial Estate, Hubballi, Karnataka\", \"gstin\": \"29ZZZFC3935X6ZN\", \"name\": \"Sharavathi Paints\"}"
+  ]
+ },
+ {
+  "file": "any_29.jpg",
+  "pages": 1,
+  "answers": [
+   "CONTRACT",
+   "CONTRACT",
+   "{\"name\": \"Tungabhadra Cables\", \"gstin\": \"24ZZZPM0118F2ZM\", \"address\": \"Shed 79, Industrial Estate\", \"city\": \"Rajkot\", \"contact\": null, \"phone\": \"00000 58239\", \"email\": \"sales@tungabhadra.example\", \"business\": null}",
+   "{\"business\": null, \"email\": \"sales@tungabhadra.example\", \"phone\": \"00000 58239\", \"contact\": null, \"city\": \"Rajkot\", \"address\": \"Shed 79, Industrial Estate, Rajkot, Gujarat\", \"gstin\": \"24ZZZPM0118F2ZM\", \"name\": \"Tungabhadra Cables\"}"
+  ]
+ },
+ {
+  "file": "any_30.jpg",
+  "pages": 1,
+  "answers": [
+   "PRICES",
+   "PRICES",
+   "{\"name\": \"Betwa Glass House\", \"gstin\": \"08ZZZCT0310R4ZF\", \"address\": \"Shed 24, Industrial Estate, Kota, Rajasthan\", \"city\": \"Kota\", \"contact\": null, \"phone\": \"00000 85205\", \"email\": \"sales@betwa.example\", \"business\": null}",
+   "{\"business\": \"Glass House\", \"email\": \"sales@betwa.example\", \"phone\": \"00000 85205\", \"contact\": null, \"city\": \"Kota\", \"address\": \"Shed 24, Industrial Estate, Kota, Rajasthan\", \"gstin\": \"08ZZZCT0310R4ZF\", \"name\": \"Betwa Glass House\"}"
+  ]
+ },
+ {
+  "file": "any_31.jpg",
+  "pages": 1,
+  "answers": [
+   "PRICES",
+   "PRICES",
+   "{\"name\": \"Lohit Tea Company\", \"gstin\": \"27ZZZFF2277J6ZF\", \"address\": \"Shed 25, Industrial Estate\", \"city\": \"Nagpur\", \"contact\": null, \"phone\": \"00000 51454\", \"email\": \"sales@lohit.example\", \"business\": null}",
+   "{\"business\": null, \"email\": \"sales@lohit.example\", \"phone\": \"00000 51454\", \"contact\": null, \"city\": \"Nagpur\", \"address\": \"Shed 25, Industrial Estate, Nagpur, Maharashtra\", \"gstin\": \"27ZZZFF2277J6ZF\", \"name\": \"Lohit Tea Company\"}"
+  ]
+ },
+ {
+  "file": "any_32.jpg",
+  "pages": 1,
+  "answers": [
+   "PRICES",
+   "PRICES",
+   "{\"name\": \"Rapti Hosiery\", \"gstin\": \"08ZZZFB9441Y4ZN\", \"address\": \"Shed 4, Industrial Estate, Kota, Rajasthan\", \"city\": \"Kota\", \"contact\": null, \"phone\": \"00000 49326\", \"email\": \"sales@rapti.example\", \"business\": null}",
+   "{\"business\": \"Hosiery\", \"email\": \"sales@rapti.example\", \"phone\": \"00000 49326\", \"contact\": null, \"city\": \"Kota\", \"address\": \"Shed 4, Industrial Estate, Kota, Rajasthan\", \"gstin\": \"08ZZZFB9441Y4ZN\", \"name\": \"Rapti Hosiery\"}"
+  ]
+ },
+ {
+  "file": "any_33.jpg",
+  "pages": 1,
+  "answers": [
+   "RULE",
+   "RULE"
+  ]
+ },
+ {
+  "file": "any_34.jpg",
+  "pages": 1,
+  "answers": [
+   "RULE",
+   "RULE"
+  ]
+ },
+ {
+  "file": "any_35.pdf",
+  "pages": 3,
+  "answers": [
+   "REGISTRATION",
+   "REGISTRATION",
+   "BANK",
+   "BANK",
+   "PRICES",
+   "PRICES",
+   "{\"name\": \"BETWA GLASS HOUSE\", \"gstin\": \"08ZZZCT0310R4ZF\", \"address\": \"Shed 24, Industrial Estate\", \"city\": \"Kota, Rajasthan\", \"contact\": null, \"phone\": null, \"email\": null, \"business\": \"Sale of glass house\"}",
+   "{\"business\": \"Sale of glass house\", \"email\": null, \"phone\": null, \"contact\": null, \"city\": \"Kota\", \"address\": \"Shed 24, Industrial Estate, Kota, Rajasthan\", \"gstin\": \"08ZZZCT0310R4ZF\", \"name\": \"BETWA GLASS HOUSE\"}",
+   "```json\n{\n  \"account_holder\": \"BETWA GLASS HOUSE\",\n  \"account_number\": \"79831587360100\",\n  \"ifsc\": \"SYNB0916125\"\n}\n```",
+   "{\"cif\": \"X\", \"micr\": \"265131806\", \"ifsc\": \"SYNB0916125\", \"account_number\": \"79831587360100\", \"account_holder\": \"BETWA GLASS HOUSE\"}",
+   "{\"name\": \"Betwa Glass House\", \"gstin\": \"08ZZZCT0310R4ZF\", \"address\": \"Shed 24, Industrial Estate, Kota, Rajasthan\", \"city\": \"Kota\", \"contact\": null, \"phone\": \"00000 85205\", \"email\": \"sales@betwa.example\", \"business\": null}",
+   "{\"business\": \"Glass House\", \"email\": \"sales@betwa.example\", \"phone\": \"00000 85205\", \"contact\": null, \"city\": \"Kota\", \"address\": \"Shed 24, Industrial Estate, Kota, Rajasthan\", \"gstin\": \"08ZZZCT0310R4ZF\", \"name\": \"Betwa Glass House\"}"
+  ]
+ },
+ {
+  "file": "any_36.pdf",
+  "pages": 3,
+  "answers": [
+   "REGISTRATION",
+   "REGISTRATION",
+   "BANK",
+   "BANK",
+   "PRICES",
+   "PRICES",
+   "{\"name\": \"SONE BEARINGS\", \"gstin\": \"29ZZZFS4762L9ZP\", \"address\": \"Shed 29, Industrial Estate\", \"city\": \"Hubballi, Karnataka\", \"contact\": null, \"phone\": null, \"email\": null, \"business\": \"Sale of bearings\"}",
+   "{\"business\": \"Sale of bearings\", \"email\": null, \"phone\": null, \"contact\": null, \"city\": \"Hubballi\", \"address\": \"Shed 29, Industrial Estate Hubballi, Karnataka\", \"gstin\": \"29ZZZFS4762L9ZP\", \"name\": \"SONE BEARINGS\"}",
+   "{\"account_holder\": null, \"account_number\": \"24560732157968\", \"ifsc\": \"SYNB0564341\"}",
+   "{\"cif\": \"800412\", \"micr\": \"322741344\", \"ifsc\": \"SYNB0564341\", \"account_number\": \"24560732157968\", \"account_holder\": null}",
+   "none",
+   "{\"name\": \"Sone Bearings\", \"gstin\": \"29ZZZFS4762L9ZP\", \"address\": \"Shed 29, Industrial Estate, Hubballi, Karnataka\", \"city\": \"Hubballi\", \"contact\": null, \"phone\": \"00000 15663\", \"email\": \"sales@sonexample.example\", \"business\": null}",
+   "{\"business\": null, \"email\": \"sales@none.example\", \"phone\": \"00000 15663\", \"contact\": null, \"city\": \"Hubballi\", \"address\": \"Shed 29, Industrial Estate, Hubballi, Karnataka\", \"gstin\": \"29ZZZFS4762L9ZP\", \"name\": \"Sone Bearings\"}"
+  ]
+ },
+ {
+  "file": "any_37.pdf",
+  "pages": 2,
+  "answers": [
+   "INVOICE",
+   "INVOICE",
+   "ORDER",
+   "ORDER",
+   "{\n  \"name\": \"Mahanadi Ceramics\",\n  \"gstin\": \"23ZZZFR6442C6ZR\",\n  \"address\": \"Shed 22, Industrial Estate, Indore, Madhya Pradesh\",\n  \"city\": \"Indore\",\n  \"contact\": null,\n  \"phone\": \"00000 86947\",\n  \"email\": \"sales@mahanadi.example\",\n  \"business\": null\n}",
+   "{\"business\": \"Ceramics\", \"email\": \"sales@mahanadi.example\", \"phone\": \"00000 86947\", \"contact\": null, \"city\": \"Indore\", \"address\": \"Shed 22, Industrial Estate, Indore, Madhya Pradesh\", \"gstin\": \"23ZZZFR6442C6ZR\", \"name\": \"Mahanadi Ceramics\"}",
+   "{\"name\": \"Mahanadi Ceramics\", \"gstin\": \"23ZZZFR6442C6ZR\", \"address\": \"Shed 22, Industrial Estate, Indore, Madhya Pradesh\", \"city\": \"Indore\", \"contact\": null, \"phone\": \"00000 86947\", \"email\": \"sales@mahanadi.example\", \"business\": null}",
+   "{\"business\": null, \"email\": \"sales@mahanadi.example\", \"phone\": \"00000 86947\", \"contact\": null, \"city\": \"Indore\", \"address\": \"Shed 22, Industrial Estate, Indore, Madhya Pradesh\", \"gstin\": \"23ZZZFR6442C6ZR\", \"name\": \"Mahanadi Ceramics\"}"
+  ]
+ }
+]

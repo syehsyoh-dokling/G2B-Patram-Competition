@@ -27,7 +27,7 @@ from fastapi import Path as PathParam
 from fastapi.responses import FileResponse, Response
 from pydantic import BaseModel, Field
 
-from suite import folders, mail_in, outside, pairing
+from suite import anything, folders, mail_in, outside, pairing
 from suite.common import MAX_BYTES, MAX_PAGES, NotInDemo, data_folder, guard, masked, now, patram, to_images, to_pages
 
 FOLDER = data_folder("inbox")
@@ -263,6 +263,7 @@ def number(r: dict) -> None:
 
 
 def loop() -> None:
+    global _generate
     while not stop.is_set():
         try:
             for s in rows("SELECT id FROM sources WHERE kind NOT IN ('drive','disk') AND minutes>0 AND next<=?", (time.time(),)):
@@ -272,6 +273,9 @@ def loop() -> None:
                     sort(r)
             for r in rows("SELECT * FROM items WHERE state='ready' AND module='trucks' AND pages=3 AND vehicles IS NULL ORDER BY id"):
                 number(r)
+            _generate = _generate or patram()
+            while anything_waits(_generate):
+                pass
         except Exception as exc:
             print("inbox:", type(exc).__name__, flush=True)
         wake.wait(1)
@@ -288,6 +292,7 @@ async def life(_):
 
 
 app = guard(FastAPI(title="Papers that come in", lifespan=life, docs_url=None, redoc_url=None))
+anything_waits = anything.routes(app, FOLDER / "anything", run, rows, lock, wake)
 
 
 @app.get("/health")

@@ -45,7 +45,7 @@ from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, Response
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from suite import accounts, pairing, payable, placement, report, truck_status, visitors
+from suite import accounts, anything, pairing, payable, placement, report, truck_status, visitors
 from suite.common import AHEAD, ROOT, masked, today
 
 HERE = ROOT / "suite"
@@ -432,6 +432,78 @@ async def start_by_itself() -> None:
             await transport()
         with suppress(HTTPException, ValueError, KeyError, IndexError):
             await to_orders()
+        with suppress(HTTPException, ValueError, KeyError, IndexError):
+            await enter_papers()
+
+
+# ---------------------------------------------------------------- Upload Any Document
+_no_vendor: dict[int, tuple] = {}  # paper -> how many vendors were on the list, and our own name, when it was looked at last
+
+
+async def enter_papers() -> None:
+    """The inbox read what somebody uploaded, anything.plan() says where it belongs, and here it is entered. Only empty fields are filled; a bank account still needs a person."""
+    due = [p for p in (await ask("inbox", "GET", "v1/anything")).json()["papers"] if p["state"] in ("read", "vendor")]
+    for p in sorted(due, key=lambda p: (p["state"] == "vendor" or p["kind"] == "BANK", p["id"])):  # a passbook after the paper that names its vendor
+        vendors = (await ask("payments", "GET", "v1/vendors")).json()["vendors"]
+        if p["state"] == "vendor" and _no_vendor.get(p["id"]) == (len(vendors), (accounts.company() or {}).get("name")):
+            continue
+        with suppress(HTTPException):
+            await ask("inbox", "POST", f"v1/anything/{p['id']}/claim")
+        x = anything.plan(p["kind"], p["values"], p["doubt"], accounts.company() or {}, vendors, p["vendor"])
+        out = {"state": "done", "why": x.get("said", ""), "places": []}
+        if "ask" in x or "vendor" in x:
+            out = {"state": "ask" if "ask" in x else "vendor", "why": x.get("ask") or x["vendor"], "places": []}
+            _no_vendor[p["id"]] = (len(vendors), (accounts.company() or {}).get("name"))
+        try:
+            for step in x.get("steps", []):
+                out["places"].append(await enter(p, step, vendors))
+        except HTTPException as exc:
+            out = {**out, "state": "ask", "why": str(exc.detail)[:400]}
+        except (ValueError, KeyError, IndexError):
+            out = {**out, "state": "ask", "why": "This could not be entered. Compare the values and save once more"}
+        await ask("inbox", "POST", f"v1/anything/{p['id']}/placed", json=out)
+
+
+async def enter(p: dict, step: list, vendors: list[dict]) -> dict:
+    """One paper into one place -> {"text", "link"} for the person who sent it"""
+    v, what = p["values"], step[0]
+    if what == "company":
+        us = accounts.company() or {}
+        new = {"name": us.get("name") or v["name"], "about": us.get("about") or v.get("business") or "", "city": us.get("city") or v.get("city") or "", "gstin": us.get("gstin") or v.get("gstin") or "",
+               "contact": us.get("contact") or ", ".join(x for x in (v.get("phone"), v.get("email")) if x)}
+        more = [k for k in new if new[k] and not us.get(k)]
+        if more:
+            accounts.save_company(accounts.Company(**{k: t[:{"name": 80, "about": 160, "city": 80}.get(k, 120)] for k, t in new.items()}))
+        return {"text": f"Company profile: {', '.join({'gstin': 'GSTIN'}.get(k, k) for k in more)} entered" if more else "Company profile: everything was there already", "link": "#/settings/company"}
+    if what == "vendor":
+        old = anything.known(step[1], v, vendors) or {}
+        new, more = anything.filled(old, v, step[1])
+        if not old or more:
+            r, was = await ask("payments", "POST", f"v1/vendors/{old['id']}" if old else "v1/vendors", json=new), bool(old)
+            if r.status_code == 409:
+                raise HTTPException(409, r.json()["detail"])
+            old = {**r.json(), "was": was}
+        text = "New vendor" if old.get("was") is False else f"Vendor, {', '.join(more)} added" if more else "Vendor, on the list already"
+        return {"text": f"{text}: {old['name']}", "link": f"#/vendors/{old['id']}"}
+    r = await ask("inbox", "GET", f"v1/anything/{p['id']}/file")
+    pdf = r.headers.get("content-type", "").startswith("application/pdf")
+    name = p["name"] if pdf else re.sub(r"\.\w{2,4}$", "", p["name"]) + (f" page {p['pages'][0]}" if p["pages"][0] > 1 else "") + ".jpg"
+    files = [("files", (name, r.content, "application/octet-stream"))]
+    if not pdf and len(p["pages"]) > 1:
+        files += [("files", (name, (await ask("inbox", "GET", f"v1/anything/{p['id']}/pages/{k}")).content, "application/octet-stream")) for k in p["pages"][1:]]
+    if what == "bank":
+        await ask("payments", "POST", f"v1/vendors/{step[1]}/passbook", files=files[:1])
+        return {"text": f"Bank paper of {next(x['name'] for x in vendors if x['id'] == step[1])}. A person confirms the account there", "link": f"#/vendors/{step[1]}"}
+    if what == "order":
+        o = (await ask("orders", "POST", "v1/orders", files=files, data={"kind": "po" if step[1] == "ORDER" else "contract"})).json()
+        return {"text": f"{anything.KINDS[step[1]][0]}: compare it and confirm it", "link": f"#/po/{o['id']}"}
+    folder = step[1]
+    if what == "papers":
+        folder = (await ask("library", "GET", "v1/vendor", params={"gstin": v.get("gstin") or "", "name": v["name"]})).json()["folder"] + "/" + step[1]
+    got = (await ask("library", "POST", "v1/documents", files=files, data={"way": "upload", "origin": "Upload Any Document", "folder": folder})).json()
+    if bad := next((g for g in got if g["state"] == "refused"), None):
+        raise HTTPException(422, bad["why"])
+    return {"text": f"Archive: {folder}", "link": "#/archive"}
 
 
 # ---------------------------------------------------------------- the archive
@@ -1268,7 +1340,7 @@ def sample(name: str):
 
 
 # what only the server itself tells the modules; a page has no business there
-INTERNAL = re.compile(r"freight/v1/trips(/\d+/payment)?|inbox/v1/items/\d+/(claim|started|release)|passes/v1/passes|trucks/v1/records/\d+/arrival|transactions/v1/transactions/[^/]+/events|(billing|orders)/company|ledger/feed|passes/v1/letters|orders/v1/deliveries(/[^/]+/release)?|orders/v1/orders/\d+/(match|sent|came)")
+INTERNAL = re.compile(r"freight/v1/trips(/\d+/payment)?|inbox/v1/items/\d+/(claim|started|release)|inbox/v1/anything/\d+/(claim|placed)|passes/v1/passes|trucks/v1/records/\d+/arrival|transactions/v1/transactions/[^/]+/events|(billing|orders)/company|ledger/feed|passes/v1/letters|orders/v1/deliveries(/[^/]+/release)?|orders/v1/orders/\d+/(match|sent|came)")
 
 
 async def passed(module: str, i: int) -> bool:

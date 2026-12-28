@@ -1,0 +1,634 @@
+[
+ {
+  "file": "any_01.jpg",
+  "look": "tilt",
+  "papers": [
+   {
+    "kind": "REGISTRATION",
+    "company": {
+     "name": "Zuari Marine Foods",
+     "gstin": "27ZZZPL3502C6ZH",
+     "phone": "00000 40344",
+     "email": "sales@zuari.example"
+    },
+    "goes": "vendor goods"
+   }
+  ]
+ },
+ {
+  "file": "any_02.jpg",
+  "look": "blur",
+  "papers": [
+   {
+    "kind": "REGISTRATION",
+    "company": {
+     "name": "Bhima Steel Furniture",
+     "gstin": "23ZZZFS4929H4ZE",
+     "phone": "00000 52069",
+     "email": "sales@bhima.example"
+    },
+    "goes": "vendor goods"
+   }
+  ]
+ },
+ {
+  "file": "any_03.jpg",
+  "look": "dark",
+  "papers": [
+   {
+    "kind": "REGISTRATION",
+    "company": {
+     "name": "Manjira Seeds",
+     "gstin": "29ZZZFT0826B2ZR",
+     "phone": "00000 32581",
+     "email": "sales@manjira.example"
+    },
+    "goes": "vendor goods"
+   }
+  ]
+ },
+ {
+  "file": "any_04.jpg",
+  "look": "stamp",
+  "papers": [
+   {
+    "kind": "REGISTRATION",
+    "company": {
+     "name": "Koyna Batteries",
+     "gstin": "08ZZZCR1649X5ZK",
+     "phone": "00000 25428",
+     "email": "sales@koyna.example"
+    },
+    "goes": "vendor goods"
+   }
+  ]
+ },
+ {
+  "file": "any_05.jpg",
+  "look": "far",
+  "papers": [
+   {
+    "kind": "REGISTRATION",
+    "company": {
+     "name": "Ghataprabha Cement Depot",
+     "gstin": null,
+     "phone": "00000 92434",
+     "email": "sales@ghataprabha.example"
+    },
+    "goes": "ask"
+   }
+  ]
+ },
+ {
+  "file": "any_06.jpg",
+  "look": "tilt",
+  "papers": [
+   {
+    "kind": "REGISTRATION",
+    "company": {
+     "name": "Vindhya Freight Carriers",
+     "gstin": "27ZZZPT7645R9ZR",
+     "phone": "00000 98697",
+     "email": "sales@vindhya.example"
+    },
+    "goes": "vendor transport"
+   }
+  ]
+ },
+ {
+  "file": "any_07.jpg",
+  "look": "tilt",
+  "papers": [
+   {
+    "kind": "REGISTRATION",
+    "company": {
+     "name": "Tapti Wholesale",
+     "gstin": "24ZZZFJ9904E4ZQ",
+     "phone": "00000 24680",
+     "email": "office@tapti.example"
+    },
+    "goes": "company"
+   }
+  ]
+ },
+ {
+  "file": "any_08.jpg",
+  "look": "dark",
+  "papers": [
+   {
+    "kind": "PROFILE",
+    "company": {
+     "name": "Tawi Woollens",
+     "gstin": "24ZZZCD2605S6ZN",
+     "phone": "00000 84283",
+     "email": "sales@tawi.example"
+    },
+    "goes": "vendor goods"
+   }
+  ]
+ },
+ {
+  "file": "any_09.jpg",
+  "look": "tilt",
+  "papers": [
+   {
+    "kind": "PROFILE",
+    "company": {
+     "name": "Noyyal Dyes",
+     "gstin": "27ZZZFY2649M7ZP",
+     "phone": "00000 12269",
+     "email": "sales@noyyal.example"
+    },
+    "goes": "vendor goods"
+   }
+  ]
+ },
+ {
+  "file": "any_10.jpg",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "PROFILE",
+    "company": {
+     "name": "Brahmani Toys",
+     "gstin": "23ZZZCN2304C9ZD",
+     "phone": "00000 18251",
+     "email": "sales@brahmani.example"
+    },
+    "goes": "vendor goods"
+   }
+  ]
+ },
+ {
+  "file": "any_11.jpg",
+  "look": "far",
+  "papers": [
+   {
+    "kind": "PROFILE",
+    "company": {
+     "name": "Doddabetta Roadways",
+     "gstin": "23ZZZFM8780F3ZG",
+     "phone": "00000 21502",
+     "email": "sales@doddabetta.example"
+    },
+    "goes": "vendor transport"
+   }
+  ]
+ },
+ {
+  "file": "any_12.jpg",
+  "look": "blur",
+  "papers": [
+   {
+    "kind": "PROFILE",
+    "company": {
+     "name": "Kosi Rice Mill",
+     "gstin": "29ZZZCT2536Y6ZF",
+     "phone": "00000 61699",
+     "email": "sales@kosi.example"
+    },
+    "goes": "vendor goods"
+   }
+  ]
+ },
+ {
+  "file": "any_13.jpg",
+  "look": "tilt",
+  "papers": [
+   {
+    "kind": "PROFILE",
+    "company": {
+     "name": "Netravati Cashews",
+     "gstin": "08ZZZCY1318W2ZS",
+     "phone": "00000 61332",
+     "email": "sales@netravati.example"
+    },
+    "goes": "vendor goods"
+   }
+  ]
+ },
+ {
+  "file": "any_14.jpg",
+  "look": "dark",
+  "papers": [
+   {
+    "kind": "BANK",
+    "company": {
+     "name": "Zuari Marine Foods",
+     "gstin": null,
+     "phone": "00000 40344",
+     "email": "sales@zuari.example"
+    },
+    "goes": "bank"
+   }
+  ]
+ },
+ {
+  "file": "any_15.jpg",
+  "look": "tilt",
+  "papers": [
+   {
+    "kind": "BANK",
+    "company": {
+     "name": "Bhima Steel Furniture",
+     "gstin": null,
+     "phone": "00000 52069",
+     "email": "sales@bhima.example"
+    },
+    "goes": "bank"
+   }
+  ]
+ },
+ {
+  "file": "any_16.jpg",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "BANK",
+    "company": {
+     "name": "Tawi Woollens",
+     "gstin": null,
+     "phone": "00000 84283",
+     "email": "sales@tawi.example"
+    },
+    "goes": "bank"
+   }
+  ]
+ },
+ {
+  "file": "any_17.jpg",
+  "look": "blur",
+  "papers": [
+   {
+    "kind": "BANK",
+    "company": {
+     "name": "Kosi Rice Mill",
+     "gstin": null,
+     "phone": "00000 61699",
+     "email": "sales@kosi.example"
+    },
+    "goes": "bank"
+   }
+  ]
+ },
+ {
+  "file": "any_18.jpg",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "INVOICE",
+    "company": {
+     "name": "Manjira Seeds",
+     "gstin": "29ZZZFT0826B2ZR",
+     "phone": "00000 32581",
+     "email": "sales@manjira.example"
+    },
+    "goes": "vendor goods"
+   }
+  ]
+ },
+ {
+  "file": "any_19.jpg",
+  "look": "dark",
+  "papers": [
+   {
+    "kind": "INVOICE",
+    "company": {
+     "name": "Koyna Batteries",
+     "gstin": "08ZZZCR1649X5ZK",
+     "phone": "00000 25428",
+     "email": "sales@koyna.example"
+    },
+    "goes": "vendor goods"
+   }
+  ]
+ },
+ {
+  "file": "any_20.jpg",
+  "look": "tilt",
+  "papers": [
+   {
+    "kind": "INVOICE",
+    "company": {
+     "name": "Noyyal Dyes",
+     "gstin": "27ZZZFY2649M7ZP",
+     "phone": "00000 12269",
+     "email": "sales@noyyal.example"
+    },
+    "goes": "vendor goods"
+   }
+  ]
+ },
+ {
+  "file": "any_21.jpg",
+  "look": "dark",
+  "papers": [
+   {
+    "kind": "INVOICE",
+    "company": {
+     "name": "Netravati Cashews",
+     "gstin": "08ZZZCY1318W2ZS",
+     "phone": "00000 61332",
+     "email": "sales@netravati.example"
+    },
+    "goes": "vendor goods"
+   }
+  ]
+ },
+ {
+  "file": "any_22.jpg",
+  "look": "stamp",
+  "papers": [
+   {
+    "kind": "LORRY",
+    "company": {
+     "name": "Vindhya Freight Carriers",
+     "gstin": "27ZZZPT7645R9ZR",
+     "phone": "00000 98697",
+     "email": "sales@vindhya.example"
+    },
+    "goes": "vendor transport"
+   }
+  ]
+ },
+ {
+  "file": "any_23.jpg",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "LORRY",
+    "company": {
+     "name": "Doddabetta Roadways",
+     "gstin": "23ZZZFM8780F3ZG",
+     "phone": "00000 21502",
+     "email": "sales@doddabetta.example"
+    },
+    "goes": "vendor transport"
+   }
+  ]
+ },
+ {
+  "file": "any_24.jpg",
+  "look": "dark",
+  "papers": [
+   {
+    "kind": "LORRY",
+    "company": {
+     "name": "Garo Transport Services",
+     "gstin": "29ZZZFT9985G6ZJ",
+     "phone": "00000 60355",
+     "email": "sales@garo.example"
+    },
+    "goes": "vendor transport"
+   }
+  ]
+ },
+ {
+  "file": "any_25.jpg",
+  "look": "tilt",
+  "papers": [
+   {
+    "kind": "ORDER",
+    "company": {
+     "name": "Bhima Steel Furniture",
+     "gstin": "23ZZZFS4929H4ZE",
+     "phone": "00000 52069",
+     "email": "sales@bhima.example"
+    },
+    "goes": "vendor goods+order"
+   }
+  ]
+ },
+ {
+  "file": "any_26.jpg",
+  "look": "blur",
+  "papers": [
+   {
+    "kind": "ORDER",
+    "company": {
+     "name": "Ghataprabha Cement Depot",
+     "gstin": "33ZZZPA5117J1ZI",
+     "phone": "00000 92434",
+     "email": "sales@ghataprabha.example"
+    },
+    "goes": "vendor goods+order"
+   }
+  ]
+ },
+ {
+  "file": "any_27.jpg",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "ORDER",
+    "company": {
+     "name": "Brahmani Toys",
+     "gstin": "23ZZZCN2304C9ZD",
+     "phone": "00000 18251",
+     "email": "sales@brahmani.example"
+    },
+    "goes": "vendor goods+order"
+   }
+  ]
+ },
+ {
+  "file": "any_28.jpg",
+  "look": "stamp",
+  "papers": [
+   {
+    "kind": "CONTRACT",
+    "company": {
+     "name": "Manjira Seeds",
+     "gstin": "29ZZZFT0826B2ZR",
+     "phone": "00000 32581",
+     "email": "sales@manjira.example"
+    },
+    "goes": "vendor goods+order"
+   }
+  ]
+ },
+ {
+  "file": "any_29.jpg",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "CONTRACT",
+    "company": {
+     "name": "Tawi Woollens",
+     "gstin": "24ZZZCD2605S6ZN",
+     "phone": "00000 84283",
+     "email": "sales@tawi.example"
+    },
+    "goes": "vendor goods+order"
+   }
+  ]
+ },
+ {
+  "file": "any_30.jpg",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "PRICES",
+    "company": {
+     "name": "Koyna Batteries",
+     "gstin": "08ZZZCR1649X5ZK",
+     "phone": "00000 25428",
+     "email": "sales@koyna.example"
+    },
+    "goes": "vendor goods+papers"
+   }
+  ]
+ },
+ {
+  "file": "any_31.jpg",
+  "look": "dark",
+  "papers": [
+   {
+    "kind": "PRICES",
+    "company": {
+     "name": "Noyyal Dyes",
+     "gstin": "27ZZZFY2649M7ZP",
+     "phone": "00000 12269",
+     "email": "sales@noyyal.example"
+    },
+    "goes": "vendor goods+papers"
+   }
+  ]
+ },
+ {
+  "file": "any_32.jpg",
+  "look": "dark",
+  "papers": [
+   {
+    "kind": "PRICES",
+    "company": {
+     "name": "Netravati Cashews",
+     "gstin": "08ZZZCY1318W2ZS",
+     "phone": "00000 61332",
+     "email": "sales@netravati.example"
+    },
+    "goes": "vendor goods+papers"
+   }
+  ]
+ },
+ {
+  "file": "any_33.jpg",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "RULE",
+    "company": null,
+    "goes": "archive"
+   }
+  ]
+ },
+ {
+  "file": "any_34.jpg",
+  "look": "far",
+  "papers": [
+   {
+    "kind": "RULE",
+    "company": null,
+    "goes": "archive"
+   }
+  ]
+ },
+ {
+  "file": "any_35.pdf",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "REGISTRATION",
+    "company": {
+     "name": "Koyna Batteries",
+     "gstin": "08ZZZCR1649X5ZK",
+     "phone": "00000 25428",
+     "email": "sales@koyna.example"
+    },
+    "goes": "vendor goods"
+   },
+   {
+    "kind": "BANK",
+    "company": {
+     "name": "Koyna Batteries",
+     "gstin": null,
+     "phone": "00000 25428",
+     "email": "sales@koyna.example"
+    },
+    "goes": "bank"
+   },
+   {
+    "kind": "PRICES",
+    "company": {
+     "name": "Koyna Batteries",
+     "gstin": "08ZZZCR1649X5ZK",
+     "phone": "00000 25428",
+     "email": "sales@koyna.example"
+    },
+    "goes": "vendor goods+papers"
+   }
+  ]
+ },
+ {
+  "file": "any_36.pdf",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "REGISTRATION",
+    "company": {
+     "name": "Kosi Rice Mill",
+     "gstin": "29ZZZCT2536Y6ZF",
+     "phone": "00000 61699",
+     "email": "sales@kosi.example"
+    },
+    "goes": "vendor goods"
+   },
+   {
+    "kind": "BANK",
+    "company": {
+     "name": "Kosi Rice Mill",
+     "gstin": null,
+     "phone": "00000 61699",
+     "email": "sales@kosi.example"
+    },
+    "goes": "bank"
+   },
+   {
+    "kind": "PRICES",
+    "company": {
+     "name": "Kosi Rice Mill",
+     "gstin": "29ZZZCT2536Y6ZF",
+     "phone": "00000 61699",
+     "email": "sales@kosi.example"
+    },
+    "goes": "vendor goods+papers"
+   }
+  ]
+ },
+ {
+  "file": "any_37.pdf",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "INVOICE",
+    "company": {
+     "name": "Bhima Steel Furniture",
+     "gstin": "23ZZZFS4929H4ZE",
+     "phone": "00000 52069",
+     "email": "sales@bhima.example"
+    },
+    "goes": "vendor goods"
+   },
+   {
+    "kind": "ORDER",
+    "company": {
+     "name": "Bhima Steel Furniture",
+     "gstin": "23ZZZFS4929H4ZE",
+     "phone": "00000 52069",
+     "email": "sales@bhima.example"
+    },
+    "goes": "vendor goods+order"
+   }
+  ]
+ }
+]

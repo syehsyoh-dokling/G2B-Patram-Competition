@@ -109,5 +109,20 @@
   "module": "orders",
   "file": "purchase_order_format.pdf",
   "title": "Sample format"
+ },
+ {
+  "module": "anything",
+  "file": "any_vendor.pdf",
+  "title": "All papers of a new vendor in one PDF"
+ },
+ {
+  "module": "anything",
+  "file": "any_card.jpg",
+  "title": "Visiting card of a transport company"
+ },
+ {
+  "module": "anything",
+  "file": "any_company.jpg",
+  "title": "GST certificate of your own company"
  }
 ]

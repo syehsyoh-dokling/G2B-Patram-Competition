@@ -36,7 +36,7 @@ const GATE = `<svg viewBox="0 0 520 510" role="img" aria-label="A goods truck at
   <rect x="100" y="394" width="320" height="50" rx="8" fill="#e9efec"/>
   <path d="M112 444l16-50h16l-16 50zM150 444l16-50h10l-16 50zM360 444l-16-50h10l16 50zM392 444l-16-50h16l16 50z" fill="#d93a20"/>
   <rect x="177" y="388" width="166" height="62" rx="6" fill="#f7c600" stroke="#10231b" stroke-width="4"/>
-  <text x="260" y="429" text-anchor="middle" fill="#10231b" font-weight="700" font-size="28">MH 19 DA 2278</text>
+  <text x="260" y="429" text-anchor="middle" fill="#10231b" font-weight="700" font-size="28" class="plate">MH 19 DA 2278</text>
   </g></g></g>
   <rect x="8" y="40" width="22" height="444" fill="#dfe9e4"/><rect x="490" y="40" width="22" height="444" fill="#dfe9e4"/>
   <rect x="-6" y="14" width="532" height="74" rx="6" fill="#ffffff"/>

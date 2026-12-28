@@ -1,0 +1,392 @@
+[
+ {
+  "file": "any_01.jpg",
+  "pages": 1,
+  "answers": [
+   "REGISTRATION",
+   "REGISTRATION",
+   "{\"name\": \"ZUARI MARINE FOODS\", \"gstin\": \"27ZZZPL3502C6ZH\", \"address\": \"Shed 82, Industrial Estate\", \"city\": \"Nagpur, Maharashtra\", \"contact\": null, \"phone\": null, \"email\": null, \"business\": \"Sale of marine foods\"}",
+   "{\"business\": \"Sale of marine foods\", \"email\": null, \"phone\": null, \"contact\": null, \"city\": \"Nagpur\", \"address\": \"Shed 82, Industrial Estate, Nagpur, Maharashtra\", \"gstin\": \"27ZZZPL3502C6ZH\", \"name\": \"ZUARI MARINE FOODS\"}"
+  ]
+ },
+ {
+  "file": "any_02.jpg",
+  "pages": 1,
+  "answers": [
+   "REGISTRATION",
+   "REGISTRATION",
+   "{\"name\": \"BHIMA STEEL FURNITURE\", \"gstin\": \"23ZZZFS4929H4ZE\", \"address\": \"Shed 83, Industrial Estate, Indore, Madhya Pradesh\", \"city\": \"Indore\", \"contact\": null, \"phone\": \"00000 52069\", \"email\": \"sales@bhima.example\", \"business\": \"Sale of steel furniture\"}",
+   "{\"business\": \"Sale of steel furniture\", \"email\": \"sales@bhima.example\", \"phone\": \"00000 52069\", \"contact\": null, \"city\": \"Indore\", \"address\": \"Shed 83, Industrial Estate, Indore, Madhya Pradesh\", \"gstin\": \"23ZZZFS4929H4ZE\", \"name\": \"BHIMA STEEL FURNITURE\"}"
+  ]
+ },
+ {
+  "file": "any_03.jpg",
+  "pages": 1,
+  "answers": [
+   "REGISTRATION",
+   "REGISTRATION",
+   "{\"name\": \"MANJIRA SEEDS\", \"gstin\": \"29ZZZFT0826B2ZR\", \"address\": \"Shed 56, Industrial Estate\", \"city\": \"Hubballi, Karnataka\", \"contact\": null, \"phone\": null, \"email\": null, \"business\": \"Sale of seeds\"}",
+   "{\"business\": \"Sale of seeds\", \"email\": null, \"phone\": null, \"contact\": null, \"city\": \"Hubballi\", \"address\": \"Shed 56, Industrial Estate Hubballi, Karnataka\", \"gstin\": \"29ZZZFT0826B2ZR\", \"name\": \"MANJIRA SEEDS\"}"
+  ]
+ },
+ {
+  "file": "any_04.jpg",
+  "pages": 1,
+  "answers": [
+   "REGISTRATION",
+   "REGISTRATION",
+   "{\"name\": \"KOYNA BATTERIES\", \"gstin\": \"08ZZZCR1649X5ZK\", \"address\": \"Shed 61, Industrial Estate, Kota, Rajasthan\", \"city\": \"Kota\", \"contact\": null, \"phone\": \"00000 25428\", \"email\": \"sales@koyna.example\", \"business\": \"Sale of batteries\"}",
+   "{\"business\": \"Sale of batteries\", \"email\": \"sales@koyna.example\", \"phone\": \"00000 25428\", \"contact\": null, \"city\": \"Kota\", \"address\": \"Shed 61, Industrial Estate, Kota, Rajasthan\", \"gstin\": \"08ZZZCR1649X5ZK\", \"name\": \"KOYNA BATTERIES\"}"
+  ]
+ },
+ {
+  "file": "any_05.jpg",
+  "pages": 1,
+  "answers": [
+   "REGISTRATION",
+   "REGISTRATION",
+   "{\"name\": \"GHATAPRABHA CEMENT DEPOT\", \"gstin\": \"33ZZZPA5117J1ZG\", \"address\": \"Shed 43, Industrial Estate\", \"city\": \"Vellore, Tamil Nadu\", \"contact\": null, \"phone\": null, \"email\": null, \"business\": \"Sale of cement depot\"}",
+   "{\"business\": \"Sale of cement depot\", \"email\": null, \"phone\": null, \"contact\": null, \"city\": \"Vellore\", \"address\": \"Shed 43, Industrial Estate Vellore, Tamil Nadu\", \"gstin\": \"33ZZZPA5117J1ZG\", \"name\": \"GHATAPRABHA CEMENT DEPOT\"}"
+  ]
+ },
+ {
+  "file": "any_06.jpg",
+  "pages": 1,
+  "answers": [
+   "REGISTRATION",
+   "REGISTRATION",
+   "{\"name\": \"VINDHYA FREIGHT CARRIERS\", \"gstin\": \"27ZZZPT7645R9ZR\", \"address\": \"Shed 26, Industrial Estate Nagpur, Maharashtra\", \"city\": \"Nagpur\", \"contact\": null, \"phone\": null, \"email\": null, \"business\": \"Transport of goods by road\"}",
+   "{\"business\": \"Transport of goods by road\", \"email\": null, \"phone\": null, \"contact\": null, \"city\": \"Nagpur\", \"address\": \"Shed 26, Industrial Estate, Nagpur, Maharashtra\", \"gstin\": \"27ZZZPT7645R9ZR\", \"name\": \"VINDHYA FREIGHT CARRIERS\"}"
+  ]
+ },
+ {
+  "file": "any_07.jpg",
+  "pages": 1,
+  "answers": [
+   "REGISTRATION",
+   "REGISTRATION",
+   "{\"name\": \"TAPTI WHOLESALE\", \"gstin\": \"24ZZZFJ9904E4ZQ\", \"address\": \"Ring Road\", \"city\": \"Surat, Gujarat\", \"contact\": null, \"phone\": null, \"email\": null, \"business\": \"Wholesale of tools\"}",
+   "{\"business\": \"Wholesale of tools\", \"email\": null, \"phone\": null, \"contact\": null, \"city\": \"Surat\", \"address\": \"Ring Road, Surat, Gujarat\", \"gstin\": \"24ZZZFJ9904E4ZQ\", \"name\": \"TAPTI WHOLESALE\"}"
+  ]
+ },
+ {
+  "file": "any_08.jpg",
+  "pages": 1,
+  "answers": [
+   "PROFILE",
+   "PROFILE",
+   "{\"name\": \"Tawi Woollens\", \"gstin\": \"24ZZZCD2605S6ZN\", \"address\": \"Shed 54, Industrial Estate, Rajkot, Gujarat\", \"city\": \"Rajkot\", \"contact\": \"Harpreet Singh\", \"phone\": \"00000 84283\", \"email\": \"sales@tawi.example\", \"business\": \"Sale of woollens\"}",
+   "{\"business\": \"Sale of woollens\", \"email\": \"sales@tawi.example\", \"phone\": \"00000 84283\", \"contact\": \"Harpreet Singh\", \"city\": \"Rajkot\", \"address\": \"Shed 54, Industrial Estate, Rajkot, Gujarat\", \"gstin\": \"24ZZZCD2605S6ZN\", \"name\": \"Tawi Woollens\"}"
+  ]
+ },
+ {
+  "file": "any_09.jpg",
+  "pages": 1,
+  "answers": [
+   "PROFILE",
+   "PROFILE",
+   "{\"name\": \"Noyyal Dyes\", \"gstin\": \"27ZZZFY2649M7ZP\", \"address\": \"Shed 85, Industrial Estate, Nagpur, Maharashtra\", \"city\": \"Nagpur\", \"contact\": \"Meera Kulkarni\", \"phone\": \"00000 12269\", \"email\": \"sales@noyyal.example\", \"business\": \"Sale of dyes\"}",
+   "{\"business\": \"Sale of dyes\", \"email\": \"sales@noyyal.example\", \"phone\": \"00000 12269\", \"contact\": \"Meera Kulkarni\", \"city\": \"Nagpur\", \"address\": \"Shed 85, Industrial Estate, Nagpur, Maharashtra\", \"gstin\": \"27ZZZFY2649M7ZP\", \"name\": \"Noyyal Dyes\"}"
+  ]
+ },
+ {
+  "file": "any_10.jpg",
+  "pages": 1,
+  "answers": [
+   "PROFILE",
+   "PROFILE",
+   "{\"name\": \"Brahmani Toys\", \"gstin\": \"23ZZZCN2304C9ZD\", \"address\": \"Shed 77, Industrial Estate, Indore, Madhya Pradesh\", \"city\": \"Indore\", \"contact\": \"Arjun Reddy\", \"phone\": \"00000 18251\", \"email\": \"sales@brahmani.example\", \"business\": \"Sale of toys\"}",
+   "{\"business\": \"Sale of toys\", \"email\": \"sales@brahmani.example\", \"phone\": \"00000 18251\", \"contact\": \"Arjun Reddy\", \"city\": \"Indore\", \"address\": \"Shed 77, Industrial Estate, Indore, Madhya Pradesh\", \"gstin\": \"23ZZZCN2304C9ZD\", \"name\": \"Brahmani Toys\"}"
+  ]
+ },
+ {
+  "file": "any_11.jpg",
+  "pages": 1,
+  "answers": [
+   "PROFILE",
+   "PROFILE",
+   "{\"name\": \"Doddabetta Roadways\", \"gstin\": \"23ZZZFM8780F3ZG\", \"address\": \"Shed 67, Industrial Estate, Indore, Madhya Pradesh\", \"city\": \"Indore\", \"contact\": \"Arjun Reddy\", \"phone\": \"00000 21502\", \"email\": \"sales@doddabetta.example\", \"business\": \"Transport of goods by road\"}",
+   "{\"business\": \"Transport of goods by road\", \"email\": \"sales@doddabetta.example\", \"phone\": \"00000 21502\", \"contact\": \"Arjun Reddy\", \"city\": \"Indore\", \"address\": \"Shed 67, Industrial Estate, Indore, Madhya Pradesh\", \"gstin\": \"23ZZZFM8780F3ZG\", \"name\": \"Doddabetta Roadways\"}"
+  ]
+ },
+ {
+  "file": "any_12.jpg",
+  "pages": 1,
+  "answers": [
+   "PROFILE",
+   "PROFILE",
+   "{\"name\": \"Kosi Rice Mill\", \"gstin\": \"29ZZZCT2536Y6ZF\", \"address\": \"Shed 20, Industrial Estate, Hubballi, Karnataka\", \"city\": \"Hubballi\", \"contact\": \"Farida Shaikh\", \"phone\": \"00000 61699\", \"email\": \"sales@kosi.example\", \"business\": \"Sale of rice mill\"}",
+   "{\"business\": \"Sale of rice mill\", \"email\": \"sales@kosi.example\", \"phone\": \"00000 61699\", \"contact\": \"Farida Shaikh\", \"city\": \"Hubballi\", \"address\": \"Shed 20, Industrial Estate, Hubballi, Karnataka\", \"gstin\": \"29ZZZCT2536Y6ZF\", \"name\": \"Kosi Rice Mill\"}"
+  ]
+ },
+ {
+  "file": "any_13.jpg",
+  "pages": 1,
+  "answers": [
+   "PROFILE",
+   "PROFILE",
+   "{\"name\": \"Netravati Cashews\", \"gstin\": \"08ZZZCY1318W2ZS\", \"address\": \"Shed 54, Industrial Estate, Kota, Rajasthan\", \"city\": \"Kota\", \"contact\": \"Joseph Mathew\", \"phone\": \"00000 61332\", \"email\": \"sales@netravati.example\", \"business\": \"Sale of cashews\"}",
+   "{\"business\": \"Sale of cashews\", \"email\": \"sales@netravati.example\", \"phone\": \"00000 61332\", \"contact\": \"Joseph Mathew\", \"city\": \"Kota\", \"address\": \"Shed 54, Industrial Estate, Kota, Rajasthan\", \"gstin\": \"08ZZZCY1318W2ZS\", \"name\": \"Netravati Cashews\"}"
+  ]
+ },
+ {
+  "file": "any_14.jpg",
+  "pages": 1,
+  "answers": [
+   "BANK",
+   "BANK",
+   "{\"account_holder\": null, \"account_number\": \"51281347287826\", \"ifsc\": \"SYNB0576339\"}",
+   "{\"cif\": \"387819\", \"micr\": \"549459561\", \"ifsc\": \"SYNB0576339\", \"account_number\": \"51281347287826\", \"account_holder\": null}",
+   "ZUARI MARINE FOODS"
+  ]
+ },
+ {
+  "file": "any_15.jpg",
+  "pages": 1,
+  "answers": [
+   "BANK",
+   "BANK",
+   "{\"account_holder\": \"BHIMA STEEL FURNITURE\", \"account_number\": \"65750068950292\", \"ifsc\": \"SYNB0538103\"}",
+   "{\"cif\": \"75959826134\", \"micr\": \"920736767\", \"ifsc\": \"SYNB0538103\", \"account_number\": \"65750068950292\", \"account_holder\": \"BHIMA STEEL FURNITURE\"}"
+  ]
+ },
+ {
+  "file": "any_16.jpg",
+  "pages": 1,
+  "answers": [
+   "BANK",
+   "BANK",
+   "```json\n{\n  \"account_holder\": \"TAWI WOOLLENS\",\n  \"account_number\": \"42204157673220\",\n  \"ifsc\": \"SYNB0500491\"\n}\n```",
+   "{\"cif\": \"73563257548\", \"micr\": \"158726858\", \"ifsc\": \"SYNB0500491\", \"account_number\": \"42204157673220\", \"account_holder\": \"TAWI WOOLLENS\"}"
+  ]
+ },
+ {
+  "file": "any_17.jpg",
+  "pages": 1,
+  "answers": [
+   "BANK",
+   "BANK",
+   "{\"account_holder\": null, \"account_number\": \"73059054480513\", \"ifsc\": \"SYNB0597197\"}",
+   "{\"cif\": \"825717\", \"micr\": \"89385218\", \"ifsc\": \"SYNB097197\", \"account_number\": \"73059054480513\", \"account_holder\": null}",
+   "KOSI RICE MILL"
+  ]
+ },
+ {
+  "file": "any_18.jpg",
+  "pages": 1,
+  "answers": [
+   "INVOICE",
+   "INVOICE",
+   "```json\n{\n  \"name\": \"Manjira Seeds\",\n  \"gstin\": \"29ZZZFT0826B2ZR\",\n  \"address\": \"Shed 56, Industrial Estate, Hubballi, Karnataka\",\n  \"city\": \"Hubballi\",\n  \"contact\": null,\n  \"phone\": \"00000 32581\",\n  \"email\": \"sales@manjira.example\",\n  \"business\": null\n}\n```",
+   "{\"business\": null, \"email\": \"sales@manjira.example\", \"phone\": \"00000 32581\", \"contact\": null, \"city\": \"Hubballi\", \"address\": \"Shed 56, Industrial Estate, Hubballi, Karnataka\", \"gstin\": \"29ZZZFT0826B2ZR\", \"name\": \"Manjira Seeds\"}"
+  ]
+ },
+ {
+  "file": "any_19.jpg",
+  "pages": 1,
+  "answers": [
+   "INVOICE",
+   "INVOICE",
+   "```json\n{\n  \"name\": \"Koyna Batteries\",\n  \"gstin\": \"08ZZZCR1649X5ZK\",\n  \"address\": \"Shed 61, Industrial Estate, Kota, Rajasthan\",\n  \"city\": \"Kota\",\n  \"contact\": null,\n  \"phone\": \"00000 25428\",\n  \"email\": \"sales@koyna.example\",\n  \"business\": null\n}\n```",
+   "{\"business\": \"Batteries\", \"email\": \"sales@koyna.example\", \"phone\": \"00000 25428\", \"contact\": null, \"city\": \"Kota\", \"address\": \"Shed 61, Industrial Estate, Kota, Rajasthan\", \"gstin\": \"08ZZZCR1649X5ZK\", \"name\": \"Koyna Batteries\"}"
+  ]
+ },
+ {
+  "file": "any_20.jpg",
+  "pages": 1,
+  "answers": [
+   "INVOICE",
+   "INVOICE",
+   "```json\n{\n  \"name\": \"Noyyal Dyes\",\n  \"gstin\": \"27ZZZFY2649M7ZP\",\n  \"address\": \"Shed 85, Industrial Estate, Nagpur, Maharashtra\",\n  \"city\": \"Nagpur\",\n  \"contact\": null,\n  \"phone\": \"00000 12269\",\n  \"email\": \"sales@noyyal.example\",\n  \"business\": null\n}\n```",
+   "{\"business\": null, \"email\": \"sales@noyyal.example\", \"phone\": \"00000 12269\", \"contact\": null, \"city\": \"Nagpur\", \"address\": \"Shed 85, Industrial Estate, Nagpur, Maharashtra\", \"gstin\": \"27ZZZFY2649M7ZP\", \"name\": \"Noyyal Dyes\"}"
+  ]
+ },
+ {
+  "file": "any_21.jpg",
+  "pages": 1,
+  "answers": [
+   "INVOICE",
+   "INVOICE",
+   "```json\n{\n  \"name\": \"Netravati Cashews\",\n  \"gstin\": \"08ZZZCY1318W2ZS\",\n  \"address\": \"Shed 54, Industrial Estate, Kota, Rajasthan\",\n  \"city\": \"Kota\",\n  \"contact\": null,\n  \"phone\": \"00000 61332\",\n  \"email\": \"sales@netravati.example\",\n  \"business\": null\n}\n```",
+   "{\"business\": \"Cashews\", \"email\": \"sales@netravati.example\", \"phone\": \"00000 61332\", \"contact\": null, \"city\": \"Kota\", \"address\": \"Shed 54, Industrial Estate, Kota, Rajasthan\", \"gstin\": \"08ZZZCY1318W2ZS\", \"name\": \"Netravati Cashews\"}"
+  ]
+ },
+ {
+  "file": "any_22.jpg",
+  "pages": 1,
+  "answers": [
+   "LORRY",
+   "LORRY",
+   "{\n  \"name\": \"Vindhya Freight Carriers\",\n  \"gstin\": \"27ZZZPT7645R9ZR\",\n  \"address\": \"Shed 26, Industrial Estate, Nagpur, Maharashtra\",\n  \"city\": \"Nagpur\",\n  \"contact\": null,\n  \"phone\": \"00000 98697\",\n  \"email\": \"sales@vindhya.example\",\n  \"business\": \"Freight Carriers\"\n}",
+   "{\"business\": \"Freight Carriers\", \"email\": \"sales@vindhya.example\", \"phone\": \"00000 98697\", \"contact\": null, \"city\": \"Nagpur\", \"address\": \"Shed 26, Industrial Estate, Nagpur, Maharashtra\", \"gstin\": \"27ZZZPT7645R9ZR\", \"name\": \"Vindhya Freight Carriers\"}"
+  ]
+ },
+ {
+  "file": "any_23.jpg",
+  "pages": 1,
+  "answers": [
+   "LORRY",
+   "LORRY",
+   "{\"name\": \"Doddabetta Roadways\", \"gstin\": \"23ZZZFM8780F3ZG\", \"address\": \"Shed 67, Industrial Estate, Indore, Madhya Pradesh\", \"city\": \"Indore\", \"contact\": null, \"phone\": \"00000 21502\", \"email\": \"sales@doddabetta.example\", \"business\": null}",
+   "{\"business\": null, \"email\": \"sales@doddabetta.example\", \"phone\": \"00000 21502\", \"contact\": null, \"city\": \"Indore\", \"address\": \"Shed 67, Industrial Estate, Indore, Madhya Pradesh\", \"gstin\": \"23ZZZFM8780F3ZG\", \"name\": \"Doddabetta Roadways\"}"
+  ]
+ },
+ {
+  "file": "any_24.jpg",
+  "pages": 1,
+  "answers": [
+   "LORRY",
+   "LORRY",
+   "```json\n{\n  \"name\": \"Garo Transport Services\",\n  \"gstin\": \"29ZZZFT9985G6ZJ\",\n  \"address\": \"Shed 53, Industrial Estate\",\n  \"city\": \"Hubballi\",\n  \"contact\": null,\n  \"phone\": \"00000 60355\",\n  \"email\": \"sales@garo.example\",\n  \"business\": null\n}\n```",
+   "{\"business\": \"Transport Services\", \"email\": \"sales@garo.example\", \"phone\": \"00000 60355\", \"contact\": null, \"city\": \"Hubballi\", \"address\": \"Shed 53, Industrial Estate, Hubballi, Karnataka\", \"gstin\": \"29ZZZFT9985G6ZJ\", \"name\": \"Garo Transport Services\"}"
+  ]
+ },
+ {
+  "file": "any_25.jpg",
+  "pages": 1,
+  "answers": [
+   "ORDER",
+   "ORDER",
+   "{\"name\": \"Bhima Steel Furniture\", \"gstin\": \"23ZZZFS4929H4ZE\", \"address\": \"Shed 83, Industrial Estate, Indore, Madhya Pradesh\", \"city\": \"Indore\", \"contact\": null, \"phone\": \"00000 52069\", \"email\": \"sales@bhima.example\", \"business\": null}",
+   "{\"business\": \"Steel Furniture\", \"email\": \"sales@bhima.example\", \"phone\": \"00000 52069\", \"contact\": null, \"city\": \"Indore\", \"address\": \"Shed 83, Industrial Estate, Indore, Madhya Pradesh\", \"gstin\": \"23ZZZFS4929H4ZE\", \"name\": \"Bhima Steel Furniture\"}"
+  ]
+ },
+ {
+  "file": "any_26.jpg",
+  "pages": 1,
+  "answers": [
+   "ORDER",
+   "ORDER",
+   "{\"name\": \"Ghataprabha Cement Depot\", \"gstin\": \"33ZZZPA5117J1Z\", \"address\": \"Shed 43, Industrial Estate, Vellore, Tamil Nadu\", \"city\": \"Vellore\", \"contact\": null, \"phone\": \"00000 92434\", \"email\": \"sales@ghataprabha.example\", \"business\": null}",
+   "{\"business\": \"Cement Depot\", \"email\": \"sales@ghataprabha.example\", \"phone\": \"00000 92434\", \"contact\": null, \"city\": \"Vellore\", \"address\": \"Shed 43, Industrial Estate, Vellore, Tamil Nadu\", \"gstin\": \"33ZZZPA5117J1Z\", \"name\": \"Ghataprabha Cement Depot\"}"
+  ]
+ },
+ {
+  "file": "any_27.jpg",
+  "pages": 1,
+  "answers": [
+   "ORDER",
+   "ORDER",
+   "{\"name\": \"Brahmani Toys\", \"gstin\": \"23ZZZCN2304C9ZD\", \"address\": \"Shed 77, Industrial Estate, Indore, Madhya Pradesh\", \"city\": \"Indore\", \"contact\": null, \"phone\": \"00000 18251\", \"email\": \"sales@brahmani.example\", \"business\": null}",
+   "{\"business\": null, \"email\": \"sales@brahmani.example\", \"phone\": \"00000 18251\", \"contact\": null, \"city\": \"Indore\", \"address\": \"Shed 77, Industrial Estate, Indore, Madhya Pradesh\", \"gstin\": \"23ZZZCN2304C9ZD\", \"name\": \"Brahmani Toys\"}"
+  ]
+ },
+ {
+  "file": "any_28.jpg",
+  "pages": 1,
+  "answers": [
+   "CONTRACT",
+   "CONTRACT",
+   "{\"name\": \"Manjira Seeds\", \"gstin\": \"29ZZZFT0826B2ZR\", \"address\": \"Shed 56, Industrial Estate, Hubballi, Karnataka\", \"city\": \"Hubballi\", \"contact\": null, \"phone\": \"00000 32581\", \"email\": \"sales@manjira.example\", \"business\": null}",
+   "{\"business\": null, \"email\": \"sales@manjira.example\", \"phone\": \"00000 32581\", \"contact\": null, \"city\": \"Hubballi\", \"address\": \"Shed 56, Industrial Estate, Hubballi, Karnataka\", \"gstin\": \"29ZZZFT0826B2ZR\", \"name\": \"Manjira Seeds\"}"
+  ]
+ },
+ {
+  "file": "any_29.jpg",
+  "pages": 1,
+  "answers": [
+   "CONTRACT",
+   "CONTRACT",
+   "{\"name\": \"Tawi Woollens\", \"gstin\": \"24ZZZCD2605S6ZN\", \"address\": \"Shed 54, Industrial Estate, Rajkot, Gujarat\", \"city\": \"Rajkot\", \"contact\": null, \"phone\": \"00000 84283\", \"email\": \"sales@tawi.example\", \"business\": null}",
+   "{\"business\": null, \"email\": \"sales@tawi.example\", \"phone\": \"00000 84283\", \"contact\": null, \"city\": \"Rajkot\", \"address\": \"Shed 54, Industrial Estate, Rajkot, Gujarat\", \"gstin\": \"24ZZZCD2605S6ZN\", \"name\": \"Tawi Woollens\"}"
+  ]
+ },
+ {
+  "file": "any_30.jpg",
+  "pages": 1,
+  "answers": [
+   "PRICES",
+   "PRICES",
+   "{\"name\": \"Koyna Batteries\", \"gstin\": \"08ZZZCR1649X5ZK\", \"address\": \"Shed 61, Industrial Estate, Kota, Rajasthan\", \"city\": \"Kota\", \"contact\": null, \"phone\": \"00000 25428\", \"email\": \"sales@koyna.example\", \"business\": null}",
+   "{\"business\": \"Batteries\", \"email\": \"sales@koyna.example\", \"phone\": \"00000 25428\", \"contact\": null, \"city\": \"Kota\", \"address\": \"Shed 61, Industrial Estate, Kota, Rajasthan\", \"gstin\": \"08ZZZCR1649X5ZK\", \"name\": \"Koyna Batteries\"}"
+  ]
+ },
+ {
+  "file": "any_31.jpg",
+  "pages": 1,
+  "answers": [
+   "PRICES",
+   "PRICES",
+   "{\"name\": \"Noyyal Dyes\", \"gstin\": \"27ZZZFY2649M7ZP\", \"address\": \"Shed 85, Industrial Estate, Nagpur, Maharashtra\", \"city\": \"Nagpur\", \"contact\": null, \"phone\": \"00000 12269\", \"email\": \"sales@noyyal.example\", \"business\": null}",
+   "{\"business\": null, \"email\": \"sales@noyyal.example\", \"phone\": \"00000 12269\", \"contact\": null, \"city\": \"Nagpur\", \"address\": \"Shed 85, Industrial Estate, Nagpur, Maharashtra\", \"gstin\": \"27ZZZFY2649M7ZP\", \"name\": \"Noyyal Dyes\"}"
+  ]
+ },
+ {
+  "file": "any_32.jpg",
+  "pages": 1,
+  "answers": [
+   "PRICES",
+   "PRICES",
+   "{\"name\": \"Netravati Cashews\", \"gstin\": \"08ZZZCY1318W2ZS\", \"address\": \"Shed 54, Industrial Estate, Kota, Rajasthan\", \"city\": \"Kota\", \"contact\": null, \"phone\": \"00000 61332\", \"email\": \"sales@netravati.example\", \"business\": null}",
+   "{\"business\": \"Cashews\", \"email\": \"sales@netravati.example\", \"phone\": \"00000 61332\", \"contact\": null, \"city\": \"Kota\", \"address\": \"Shed 54, Industrial Estate, Kota, Rajasthan\", \"gstin\": \"08ZZZCY1318W2ZS\", \"name\": \"Netravati Cashews\"}"
+  ]
+ },
+ {
+  "file": "any_33.jpg",
+  "pages": 1,
+  "answers": [
+   "RULE",
+   "RULE"
+  ]
+ },
+ {
+  "file": "any_34.jpg",
+  "pages": 1,
+  "answers": [
+   "RULE",
+   "RULE"
+  ]
+ },
+ {
+  "file": "any_35.pdf",
+  "pages": 3,
+  "answers": [
+   "REGISTRATION",
+   "REGISTRATION",
+   "BANK",
+   "BANK",
+   "PRICES",
+   "PRICES",
+   "{\"name\": \"KOYNA BATTERIES\", \"gstin\": \"08ZZZCR1649X5ZK\", \"address\": \"Shed 61, Industrial Estate\", \"city\": \"Kota, Rajasthan\", \"contact\": null, \"phone\": null, \"email\": null, \"business\": \"Sale of batteries\"}",
+   "{\"business\": \"Sale of batteries\", \"email\": null, \"phone\": null, \"contact\": null, \"city\": \"Kota\", \"address\": \"Shed 61, Industrial Estate, Kota, Rajasthan\", \"gstin\": \"08ZZZCR1649X5ZK\", \"name\": \"KOYNA BATTERIES\"}",
+   "```json\n{\n  \"account_holder\": \"KOYNA BATTERIES\",\n  \"account_number\": \"17730359370395\",\n  \"ifsc\": \"SYNB0844026\"\n}\n```",
+   "{\"cif\": \"X\", \"micr\": \"987014343\", \"ifsc\": \"SYNB0844026\", \"account_number\": \"17730359370395\", \"account_holder\": null}",
+   "KOYNA BATTERIES",
+   "{\"name\": \"Koyna Batteries\", \"gstin\": \"08ZZZCR1649X5ZK\", \"address\": \"Shed 61, Industrial Estate, Kota, Rajasthan\", \"city\": \"Kota\", \"contact\": null, \"phone\": \"00000 25428\", \"email\": \"sales@koyna.example\", \"business\": null}",
+   "{\"business\": null, \"email\": \"sales@koyna.example\", \"phone\": \"00000 25428\", \"contact\": null, \"city\": \"Kota\", \"address\": \"Shed 61, Industrial Estate, Kota, Rajasthan\", \"gstin\": \"08ZZZCR1649X5ZK\", \"name\": \"Koyna Batteries\"}"
+  ]
+ },
+ {
+  "file": "any_36.pdf",
+  "pages": 3,
+  "answers": [
+   "REGISTRATION",
+   "REGISTRATION",
+   "BANK",
+   "BANK",
+   "PRICES",
+   "PRICES",
+   "{\"name\": \"KOSI RICE MILL\", \"gstin\": \"29ZZZCT2536Y6ZF\", \"address\": \"Shed 20, Industrial Estate\", \"city\": \"Hubballi, Karnataka\", \"contact\": null, \"phone\": null, \"email\": null, \"business\": \"Sale of rice mill\"}",
+   "{\"business\": \"Sale of rice mill\", \"email\": null, \"phone\": null, \"contact\": null, \"city\": \"Hubballi\", \"address\": \"Shed 20, Industrial Estate Hubballi, Karnataka\", \"gstin\": \"29ZZZCT2536Y6ZF\", \"name\": \"KOSI RICE MILL\"}",
+   "```json\n{\n  \"account_holder\": \"KOSI RICE MILL\",\n  \"account_number\": \"17489827147095\",\n  \"ifsc\": \"SYNB0155163\"\n}\n```",
+   "{\"cif\": \"573779\", \"micr\": \"235533842\", \"ifsc\": \"SYNB0155163\", \"account_number\": \"17489827147095\", \"account_holder\": null}",
+   "KOSI RICE MILL",
+   "{\"name\": \"Kosi Rice Mill\", \"gstin\": \"29ZZZCT2536Y6ZF\", \"address\": \"Shed 20, Industrial Estate, Hubballi, Karnataka\", \"city\": \"Hubballi\", \"contact\": null, \"phone\": \"00000 61699\", \"email\": \"sales@kosi.example\", \"business\": null}",
+   "{\"business\": \"Rice Mill\", \"email\": \"sales@kosi.example\", \"phone\": \"00000 61699\", \"contact\": null, \"city\": \"Hubballi\", \"address\": \"Shed 20, Industrial Estate, Hubballi, Karnataka\", \"gstin\": \"29ZZZCT2536Y6ZF\", \"name\": \"Kosi Rice Mill\"}"
+  ]
+ },
+ {
+  "file": "any_37.pdf",
+  "pages": 2,
+  "answers": [
+   "INVOICE",
+   "INVOICE",
+   "ORDER",
+   "ORDER",
+   "```json\n{\n  \"name\": \"Bhima Steel Furniture\",\n  \"gstin\": \"23ZZZFS4929H4ZE\",\n  \"address\": \"Shed 83, Industrial Estate, Indore, Madhya Pradesh\",\n  \"city\": \"Indore\",\n  \"contact\": null,\n  \"phone\": \"00000 52069\",\n  \"email\": \"sales@bhima.example\",\n  \"business\": \"Steel Furniture\"\n}\n```",
+   "{\"business\": \"Steel Furniture\", \"email\": \"sales@bhima.example\", \"phone\": \"00000 52069\", \"contact\": null, \"city\": \"Indore\", \"address\": \"Shed 83, Industrial Estate, Indore, Madhya Pradesh\", \"gstin\": \"23ZZZFS4929H4ZE\", \"name\": \"Bhima Steel Furniture\"}",
+   "{\"name\": \"Bhima Steel Furniture\", \"gstin\": \"23ZZZFS4929H4ZE\", \"address\": \"Shed 83, Industrial Estate, Indore, Madhya Pradesh\", \"city\": \"Indore\", \"contact\": null, \"phone\": \"00000 52069\", \"email\": \"sales@bhima.example\", \"business\": null}",
+   "{\"business\": \"Steel Furniture\", \"email\": \"sales@bhima.example\", \"phone\": \"00000 52069\", \"contact\": null, \"city\": \"Indore\", \"address\": \"Shed 83, Industrial Estate, Indore, Madhya Pradesh\", \"gstin\": \"23ZZZFS4929H4ZE\", \"name\": \"Bhima Steel Furniture\"}"
+  ]
+ }
+]

@@ -44,6 +44,7 @@
   .gate.arrive .truck { animation: arrive 2.6s cubic-bezier(.3, .5, .4, 1) both; }
   .gate.leave .truck { animation: leave 1.2s ease-in both; }
   .gate.reverse .truck { animation: reverse 1.2s ease-in both; }
+  .gate.empty .truck { visibility: hidden; }
   .gate:is(.arrive, .leave, .reverse) .tread { animation: tread .12s linear infinite; }
   .gate .idle { animation: idle .16s ease-in-out infinite alternate; }
   .gate .swing { animation: swing 1.1s ease-in-out infinite alternate; }

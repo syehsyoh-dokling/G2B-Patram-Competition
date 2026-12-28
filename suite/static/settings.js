@@ -1,7 +1,7 @@
 "use strict";
 // Settings: the company, where Patram runs, where papers come from, automatic payment, and the modules.
 
-const TABS = {start: ["Setup Checklist", tabStart], company: ["Company Profile", tabCompany], keys: ["Connections & Keys", () => tabKeys()], model: ["AI Model", tabModel], mails: ["Email Integration", tabEmail], sources: ["Folders & Drives", tabDrives], camera: ["Camera Setup", tabCamera], documents: ["Document Upload", tabDocuments], people: ["Users & Roles", tabPeople], phones: ["Mobile Devices", tabPhones], payments: ["Payment Automation", tabPayments], modules: ["System Health", tabModules]};
+const TABS = {start: ["Setup Checklist", tabStart], anything: ["Upload Any Document", () => tabAnything()], company: ["Company Profile", tabCompany], keys: ["Connections & Keys", () => tabKeys()], model: ["AI Model", tabModel], mails: ["Email Integration", tabEmail], sources: ["Folders & Drives", tabDrives], camera: ["Camera Setup", tabCamera], documents: ["Document Upload", tabDocuments], people: ["Users & Roles", tabPeople], phones: ["Mobile Devices", tabPhones], payments: ["Payment Automation", tabPayments], modules: ["System Health", tabModules]};
 
 async function pageSettings(turn, tab) {
   tab = TABS[tab] ? tab : "start";

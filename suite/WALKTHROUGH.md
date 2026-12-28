@@ -33,7 +33,7 @@ The menu at the left has seven groups; a click on a group opens its pages. Below
 | **Books & Ledger** (Track 4) | Purchase Register, Customer Billing, General Ledger, Financial Statements, Bank & Loan Reports, Journal Entry |
 | **Reconciliation** | Purchase Report, Payment History, GST History, Tax Returns |
 | **User Management** | Users & Roles, Mobile Devices |
-| **System Settings** | Setup Checklist, Company Profile, Connections & Keys, AI Model, Email Integration, Folders & Drives, Camera Setup, Document Upload, Payment Automation, System Health, Accuracy Results |
+| **System Settings** | Setup Checklist, Upload Any Document, Company Profile, Connections & Keys, AI Model, Email Integration, Folders & Drives, Camera Setup, Document Upload, Payment Automation, System Health, Accuracy Results |
 
 ### 1.1 Login as superadmin
 
@@ -47,6 +47,7 @@ With your own data, start with `--mode hosted` or `--mode own`. The first page t
 
 | Page under **System Settings** | What you set | What happens with it |
 |---|---|---|
+| **Upload Any Document** | Any paper that tells who somebody is: a GST certificate, a visiting card, a cheque, an invoice, an order, a contract, a price list. One PDF may hold several | Patram says what each page is and reads the company on it; G2B enters it in the Company Profile, the Vendor Directory, POs & Contracts or the archive. If two looks differ, the paper waits with a filled form. A bank account always waits for a person |
 | **Company Profile** | Name, address and GSTIN of your company | The GSTIN is compared with the buyer on every invoice |
 | **Connections & Keys** | Every connection on one page: model, mailboxes, Drive, sandbox bank, cameras, phones | Replace a key with your own. It is tested first; a saved key shows only its last four characters |
 | **AI Model** | Hosted API, your own server, or the saved answers of the demo | The connection is tested before anything changes |

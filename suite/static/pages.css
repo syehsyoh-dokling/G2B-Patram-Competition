@@ -397,3 +397,10 @@ input[type=url] { font: inherit; padding: 8px 10px; border: 1px solid var(--edge
 .source:has(.rekey[open]) .rekey, .source form.edit { flex: 1 1 100%; }
 .fixed { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 8px 18px; margin: 10px 0; } .fixed dt { color: var(--muted); font-size: 14px; } .fixed dd { margin: 0; overflow-wrap: anywhere; }
 @media (max-width: 760px) { .connkeys > li { grid-template-columns: minmax(0, 1fr) auto; } .connkeys .what, .connkeys .do { grid-column: 1 / -1; justify-self: start; } }
+/* Upload Any Document */
+.anybox .goes { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px 22px; margin: 18px 0 0; } .anybox dt { font-weight: 600; } .anybox dd { margin: 2px 0 0; color: var(--muted); font-size: 15px; }
+.papersin { list-style: none; margin: 20px 0 0; padding: 0; } .papersin > li { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 20px; padding: 18px 0; border-top: 1px solid var(--line); }
+.papersin img { width: 130px; max-height: 170px; object-fit: cover; object-position: top; border: 1px solid var(--line); } .papersin h3 { margin: 0; }
+.papersin .went { margin: 10px 0; padding-left: 18px; font-weight: 600; } .papersin .why { font-weight: 600; } .papersin .read { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 8px 18px; margin: 10px 0; } .papersin .read dt { color: var(--muted); font-size: 14px; } .papersin .read dd { margin: 0; overflow-wrap: anywhere; }
+.papersin .values { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 0 18px; } .papersin [hidden] { display: none; }
+@media (max-width: 760px) { .papersin > li { grid-template-columns: 1fr; } }

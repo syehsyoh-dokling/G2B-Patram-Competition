@@ -318,6 +318,29 @@ lorry receipt (page 3 of the truck papers)  ->  Patram reads it twice  ->  agree
 The first look alone, with the same rules, was right on all 60, so the second look cost two answers here and caught no mistake. The papers are our own drawings, much like the samples. GST on transport (also when the buyer owes it) is not worked out: ask your accountant.
 **Tested:** `tests/test_freight.py`, with the way from the contract to the paid transport.
 
+## Upload Any Document: nobody types a profile
+
+System Settings, Upload Any Document (`anything.py`, `static/anything.js`). A file goes in, and Patram says twice what each page is; a third look decides if the two differ. A PDF with several papers is divided.
+Then Patram reads the company on it twice. Code keeps what both looks read the same and checks the check digit of the GSTIN. What it means:
+
+| Paper | It is entered here |
+|---|---|
+| GST or Udyam certificate, visiting card, vendor form | Vendor Directory; your Company Profile if name or GSTIN are yours |
+| Tax invoice, lorry receipt | Vendor Directory: the seller, or the transport company |
+| Passbook, cancelled cheque | the photo goes to its vendor; a person confirms the account there |
+| Purchase order, contract | POs & Contracts, where a person confirms it, and the vendor |
+| Price list, circular, rule | the archive, for the price list in the folder of the vendor |
+
+Only empty fields are filled; what a person entered stays. A phone number or email address on which the two looks differ is left out. A name or GSTIN that is not sure is not entered: the paper waits with a filled form.
+
+Measured on papers we drew ourselves (certificates, cards, forms, cheques, invoices and more; some tilted, dark, blurred or small). The way of reading was fixed on a first set, `anything_cases/`: at its first reading 36 of 42 papers were entered right, 5 went to a person and 1 got a wrong
+email address. After that, a second set with other companies and other damage was drawn and read once, `anything_check/`: **41 of 42 entered right, 1 to a person, 0 wrong.** Layouts are the same in both sets, and no real certificate was tried.
+
+```
+python suite/measure_anything.py                        # 41 of 42, from the saved answers, no key
+python suite/measure_anything.py --set anything_cases   # the first set with the way of reading as it is now: 38 of 42, 4 to a person
+```
+
 ## The purchase order: what every purchase is held against
 
 `orders.py` holds the rules, `modules/orders.py` the module, `order_sheet.py` draws the PDF; the page is "POs & Contracts", with a tab that lists all of them.

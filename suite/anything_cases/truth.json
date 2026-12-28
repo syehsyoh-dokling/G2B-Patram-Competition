@@ -1,0 +1,634 @@
+[
+ {
+  "file": "any_01.jpg",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "REGISTRATION",
+    "company": {
+     "name": "Pench Agro Tools",
+     "gstin": "27ZZZFD1739P8Z6",
+     "phone": "00000 15840",
+     "email": "sales@pench.example"
+    },
+    "goes": "vendor goods"
+   }
+  ]
+ },
+ {
+  "file": "any_02.jpg",
+  "look": "tilt",
+  "papers": [
+   {
+    "kind": "REGISTRATION",
+    "company": {
+     "name": "Mahanadi Ceramics",
+     "gstin": "23ZZZFR6442C6ZR",
+     "phone": "00000 86947",
+     "email": "sales@mahanadi.example"
+    },
+    "goes": "vendor goods"
+   }
+  ]
+ },
+ {
+  "file": "any_03.jpg",
+  "look": "dark",
+  "papers": [
+   {
+    "kind": "REGISTRATION",
+    "company": {
+     "name": "Sharavathi Paints",
+     "gstin": "29ZZZFC3935X6ZN",
+     "phone": "00000 36157",
+     "email": "sales@sharavathi.example"
+    },
+    "goes": "vendor goods"
+   }
+  ]
+ },
+ {
+  "file": "any_04.jpg",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "REGISTRATION",
+    "company": {
+     "name": "Betwa Glass House",
+     "gstin": "08ZZZCT0310R4ZF",
+     "phone": "00000 85205",
+     "email": "sales@betwa.example"
+    },
+    "goes": "vendor goods"
+   }
+  ]
+ },
+ {
+  "file": "any_05.jpg",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "REGISTRATION",
+    "company": {
+     "name": "Indravati Foods",
+     "gstin": null,
+     "phone": "00000 77891",
+     "email": "sales@indravati.example"
+    },
+    "goes": "ask"
+   }
+  ]
+ },
+ {
+  "file": "any_06.jpg",
+  "look": "tilt",
+  "papers": [
+   {
+    "kind": "REGISTRATION",
+    "company": {
+     "name": "Aravalli Road Carriers",
+     "gstin": "27ZZZFX6102W2ZN",
+     "phone": "00000 68725",
+     "email": "sales@aravalli.example"
+    },
+    "goes": "vendor transport"
+   }
+  ]
+ },
+ {
+  "file": "any_07.jpg",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "REGISTRATION",
+    "company": {
+     "name": "Tapti Wholesale",
+     "gstin": "24ZZZFJ9904E4ZQ",
+     "phone": "00000 24680",
+     "email": "office@tapti.example"
+    },
+    "goes": "company"
+   }
+  ]
+ },
+ {
+  "file": "any_08.jpg",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "PROFILE",
+    "company": {
+     "name": "Tungabhadra Cables",
+     "gstin": "24ZZZPM0118F2ZM",
+     "phone": "00000 58239",
+     "email": "sales@tungabhadra.example"
+    },
+    "goes": "vendor goods"
+   }
+  ]
+ },
+ {
+  "file": "any_09.jpg",
+  "look": "tilt",
+  "papers": [
+   {
+    "kind": "PROFILE",
+    "company": {
+     "name": "Lohit Tea Company",
+     "gstin": "27ZZZFF2277J6ZF",
+     "phone": "00000 51454",
+     "email": "sales@lohit.example"
+    },
+    "goes": "vendor goods"
+   }
+  ]
+ },
+ {
+  "file": "any_10.jpg",
+  "look": "dark",
+  "papers": [
+   {
+    "kind": "PROFILE",
+    "company": {
+     "name": "Palar Leather Works",
+     "gstin": "23ZZZCS4448L1ZG",
+     "phone": "00000 68581",
+     "email": "sales@palar.example"
+    },
+    "goes": "vendor goods"
+   }
+  ]
+ },
+ {
+  "file": "any_11.jpg",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "PROFILE",
+    "company": {
+     "name": "Chambal Transport Company",
+     "gstin": "23ZZZFG1942R5ZD",
+     "phone": "00000 14464",
+     "email": "sales@chambal.example"
+    },
+    "goes": "vendor transport"
+   }
+  ]
+ },
+ {
+  "file": "any_12.jpg",
+  "look": "blur",
+  "papers": [
+   {
+    "kind": "PROFILE",
+    "company": {
+     "name": "Sone Bearings",
+     "gstin": "29ZZZFS4762L9ZP",
+     "phone": "00000 15663",
+     "email": "sales@sone.example"
+    },
+    "goes": "vendor goods"
+   }
+  ]
+ },
+ {
+  "file": "any_13.jpg",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "PROFILE",
+    "company": {
+     "name": "Rapti Hosiery",
+     "gstin": "08ZZZFB9441Y4ZN",
+     "phone": "00000 49326",
+     "email": "sales@rapti.example"
+    },
+    "goes": "vendor goods"
+   }
+  ]
+ },
+ {
+  "file": "any_14.jpg",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "BANK",
+    "company": {
+     "name": "Pench Agro Tools",
+     "gstin": null,
+     "phone": "00000 15840",
+     "email": "sales@pench.example"
+    },
+    "goes": "bank"
+   }
+  ]
+ },
+ {
+  "file": "any_15.jpg",
+  "look": "tilt",
+  "papers": [
+   {
+    "kind": "BANK",
+    "company": {
+     "name": "Mahanadi Ceramics",
+     "gstin": null,
+     "phone": "00000 86947",
+     "email": "sales@mahanadi.example"
+    },
+    "goes": "bank"
+   }
+  ]
+ },
+ {
+  "file": "any_16.jpg",
+  "look": "dark",
+  "papers": [
+   {
+    "kind": "BANK",
+    "company": {
+     "name": "Tungabhadra Cables",
+     "gstin": null,
+     "phone": "00000 58239",
+     "email": "sales@tungabhadra.example"
+    },
+    "goes": "bank"
+   }
+  ]
+ },
+ {
+  "file": "any_17.jpg",
+  "look": "stamp",
+  "papers": [
+   {
+    "kind": "BANK",
+    "company": {
+     "name": "Sone Bearings",
+     "gstin": null,
+     "phone": "00000 15663",
+     "email": "sales@sone.example"
+    },
+    "goes": "bank"
+   }
+  ]
+ },
+ {
+  "file": "any_18.jpg",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "INVOICE",
+    "company": {
+     "name": "Sharavathi Paints",
+     "gstin": "29ZZZFC3935X6ZN",
+     "phone": "00000 36157",
+     "email": "sales@sharavathi.example"
+    },
+    "goes": "vendor goods"
+   }
+  ]
+ },
+ {
+  "file": "any_19.jpg",
+  "look": "tilt",
+  "papers": [
+   {
+    "kind": "INVOICE",
+    "company": {
+     "name": "Betwa Glass House",
+     "gstin": "08ZZZCT0310R4ZF",
+     "phone": "00000 85205",
+     "email": "sales@betwa.example"
+    },
+    "goes": "vendor goods"
+   }
+  ]
+ },
+ {
+  "file": "any_20.jpg",
+  "look": "far",
+  "papers": [
+   {
+    "kind": "INVOICE",
+    "company": {
+     "name": "Lohit Tea Company",
+     "gstin": "27ZZZFF2277J6ZF",
+     "phone": "00000 51454",
+     "email": "sales@lohit.example"
+    },
+    "goes": "vendor goods"
+   }
+  ]
+ },
+ {
+  "file": "any_21.jpg",
+  "look": "dark",
+  "papers": [
+   {
+    "kind": "INVOICE",
+    "company": {
+     "name": "Rapti Hosiery",
+     "gstin": "08ZZZFB9441Y4ZN",
+     "phone": "00000 49326",
+     "email": "sales@rapti.example"
+    },
+    "goes": "vendor goods"
+   }
+  ]
+ },
+ {
+  "file": "any_22.jpg",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "LORRY",
+    "company": {
+     "name": "Aravalli Road Carriers",
+     "gstin": "27ZZZFX6102W2ZN",
+     "phone": "00000 68725",
+     "email": "sales@aravalli.example"
+    },
+    "goes": "vendor transport"
+   }
+  ]
+ },
+ {
+  "file": "any_23.jpg",
+  "look": "tilt",
+  "papers": [
+   {
+    "kind": "LORRY",
+    "company": {
+     "name": "Chambal Transport Company",
+     "gstin": "23ZZZFG1942R5ZD",
+     "phone": "00000 14464",
+     "email": "sales@chambal.example"
+    },
+    "goes": "vendor transport"
+   }
+  ]
+ },
+ {
+  "file": "any_24.jpg",
+  "look": "dark",
+  "papers": [
+   {
+    "kind": "LORRY",
+    "company": {
+     "name": "Satpura Logistics",
+     "gstin": "29ZZZCD1218D1ZE",
+     "phone": "00000 59384",
+     "email": "sales@satpura.example"
+    },
+    "goes": "vendor transport"
+   }
+  ]
+ },
+ {
+  "file": "any_25.jpg",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "ORDER",
+    "company": {
+     "name": "Mahanadi Ceramics",
+     "gstin": "23ZZZFR6442C6ZR",
+     "phone": "00000 86947",
+     "email": "sales@mahanadi.example"
+    },
+    "goes": "vendor goods+order"
+   }
+  ]
+ },
+ {
+  "file": "any_26.jpg",
+  "look": "tilt",
+  "papers": [
+   {
+    "kind": "ORDER",
+    "company": {
+     "name": "Indravati Foods",
+     "gstin": "33ZZZPL3736A9ZD",
+     "phone": "00000 77891",
+     "email": "sales@indravati.example"
+    },
+    "goes": "vendor goods+order"
+   }
+  ]
+ },
+ {
+  "file": "any_27.jpg",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "ORDER",
+    "company": {
+     "name": "Palar Leather Works",
+     "gstin": "23ZZZCS4448L1ZG",
+     "phone": "00000 68581",
+     "email": "sales@palar.example"
+    },
+    "goes": "vendor goods+order"
+   }
+  ]
+ },
+ {
+  "file": "any_28.jpg",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "CONTRACT",
+    "company": {
+     "name": "Sharavathi Paints",
+     "gstin": "29ZZZFC3935X6ZN",
+     "phone": "00000 36157",
+     "email": "sales@sharavathi.example"
+    },
+    "goes": "vendor goods+order"
+   }
+  ]
+ },
+ {
+  "file": "any_29.jpg",
+  "look": "tilt",
+  "papers": [
+   {
+    "kind": "CONTRACT",
+    "company": {
+     "name": "Tungabhadra Cables",
+     "gstin": "24ZZZPM0118F2ZM",
+     "phone": "00000 58239",
+     "email": "sales@tungabhadra.example"
+    },
+    "goes": "vendor goods+order"
+   }
+  ]
+ },
+ {
+  "file": "any_30.jpg",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "PRICES",
+    "company": {
+     "name": "Betwa Glass House",
+     "gstin": "08ZZZCT0310R4ZF",
+     "phone": "00000 85205",
+     "email": "sales@betwa.example"
+    },
+    "goes": "vendor goods+papers"
+   }
+  ]
+ },
+ {
+  "file": "any_31.jpg",
+  "look": "tilt",
+  "papers": [
+   {
+    "kind": "PRICES",
+    "company": {
+     "name": "Lohit Tea Company",
+     "gstin": "27ZZZFF2277J6ZF",
+     "phone": "00000 51454",
+     "email": "sales@lohit.example"
+    },
+    "goes": "vendor goods+papers"
+   }
+  ]
+ },
+ {
+  "file": "any_32.jpg",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "PRICES",
+    "company": {
+     "name": "Rapti Hosiery",
+     "gstin": "08ZZZFB9441Y4ZN",
+     "phone": "00000 49326",
+     "email": "sales@rapti.example"
+    },
+    "goes": "vendor goods+papers"
+   }
+  ]
+ },
+ {
+  "file": "any_33.jpg",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "RULE",
+    "company": null,
+    "goes": "archive"
+   }
+  ]
+ },
+ {
+  "file": "any_34.jpg",
+  "look": "tilt",
+  "papers": [
+   {
+    "kind": "RULE",
+    "company": null,
+    "goes": "archive"
+   }
+  ]
+ },
+ {
+  "file": "any_35.pdf",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "REGISTRATION",
+    "company": {
+     "name": "Betwa Glass House",
+     "gstin": "08ZZZCT0310R4ZF",
+     "phone": "00000 85205",
+     "email": "sales@betwa.example"
+    },
+    "goes": "vendor goods"
+   },
+   {
+    "kind": "BANK",
+    "company": {
+     "name": "Betwa Glass House",
+     "gstin": null,
+     "phone": "00000 85205",
+     "email": "sales@betwa.example"
+    },
+    "goes": "bank"
+   },
+   {
+    "kind": "PRICES",
+    "company": {
+     "name": "Betwa Glass House",
+     "gstin": "08ZZZCT0310R4ZF",
+     "phone": "00000 85205",
+     "email": "sales@betwa.example"
+    },
+    "goes": "vendor goods+papers"
+   }
+  ]
+ },
+ {
+  "file": "any_36.pdf",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "REGISTRATION",
+    "company": {
+     "name": "Sone Bearings",
+     "gstin": "29ZZZFS4762L9ZP",
+     "phone": "00000 15663",
+     "email": "sales@sone.example"
+    },
+    "goes": "vendor goods"
+   },
+   {
+    "kind": "BANK",
+    "company": {
+     "name": "Sone Bearings",
+     "gstin": null,
+     "phone": "00000 15663",
+     "email": "sales@sone.example"
+    },
+    "goes": "bank"
+   },
+   {
+    "kind": "PRICES",
+    "company": {
+     "name": "Sone Bearings",
+     "gstin": "29ZZZFS4762L9ZP",
+     "phone": "00000 15663",
+     "email": "sales@sone.example"
+    },
+    "goes": "vendor goods+papers"
+   }
+  ]
+ },
+ {
+  "file": "any_37.pdf",
+  "look": "scan",
+  "papers": [
+   {
+    "kind": "INVOICE",
+    "company": {
+     "name": "Mahanadi Ceramics",
+     "gstin": "23ZZZFR6442C6ZR",
+     "phone": "00000 86947",
+     "email": "sales@mahanadi.example"
+    },
+    "goes": "vendor goods"
+   },
+   {
+    "kind": "ORDER",
+    "company": {
+     "name": "Mahanadi Ceramics",
+     "gstin": "23ZZZFR6442C6ZR",
+     "phone": "00000 86947",
+     "email": "sales@mahanadi.example"
+    },
+    "goes": "vendor goods+order"
+   }
+  ]
+ }
+]
