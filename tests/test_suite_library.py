@@ -106,7 +106,11 @@ def test_the_questions_about_a_truck_are_understood_in_both_languages():
         assert [words.one_value(x[k].format(n="SYN/26-27/7267")) for x in library.OF_A_TRUCK] == [("SYN/26-27/7267", w) for w in want]
 
 
-def test_a_long_question_is_shown_in_full(lib):
+def test_a_long_question_is_shown_in_full(tmp_path):
+    from suite.common import Records
+
     q = "What does Sagar Goods Carriers charge for one tonne from Madhya Pradesh to Gujarat?"
-    db = sys.modules["suite.modules.library"].db
+    db = Records(tmp_path)
     assert len(q) > 80 and db.one(db.add(q, []))["name"] == q
+    assert len(db.one(db.add("x" * 200, [b"a page"]))["name"]) == 80  # the name of a file stays short
+    db.db.close()
