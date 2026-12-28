@@ -356,3 +356,30 @@ def test_the_private_part_of_an_answer_is_left_out(monkeypatch):
     b.record = lambda *a: kept.append(a)
     b.look("1")
     assert kept == [("GET /api/v1/transfers/1", 200, "abc", {"id": "1"})]
+
+
+def test_a_payment_that_failed_can_be_refused_and_one_purchase_is_paid_once(client):
+    c, looks = client
+    i = send(c, looks, SAME, invoice_number="F1")["id"]
+    payments = __import__("sys").modules["suite.modules.payments"]
+    payments.run("UPDATE payments SET state='failed' WHERE id=?", (i,))
+    assert c.post(f"/v1/records/{i}/reject", json={"note": "not needed"}).json()["state"] == "rejected"
+    from PIL import Image
+
+    Image.new("RGB", (40, 60), "white").save(b := io.BytesIO(), "JPEG")
+    one = lambda n: c.post("/v1/records", files={"files": ("b.jpg", b.getvalue())}, data={"bill": json.dumps({**BILL, "invoice_number": n}), "txn": "TX-000077"})  # noqa: E731
+    assert one("T1").status_code == 202 and one("T2").status_code == 409
+
+
+def test_a_hold_without_an_account_in_its_reason_has_its_sentence():
+    from suite import payable
+    d = {"outcome": "HOLD", "why": ["Invoice 7 of this supplier was already approved for payment on 1 December 2026."], "need": ["account"], "due": None, "account": None}
+    assert "already approved" in " ".join(payable.facts(BILL, d)[0])
+
+
+def test_the_standing_approval_does_not_reach_back(client):
+    c, looks = client
+    a = {"on": True, "limit": 1e7, "day_limit": 1e8, "bank": "local"}
+    first = c.post("/v1/auto", json=a).json()
+    assert first["from"] and c.post("/v1/auto", json={**a, "limit": 2e7}).json()["from"] == first["from"]  # another limit does not begin it anew
+    c.post("/v1/auto", json={**a, "on": False})

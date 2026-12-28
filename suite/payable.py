@@ -259,7 +259,7 @@ def facts(bill: dict, d: dict) -> tuple[list[str], list[str]]:
     if d["outcome"] == "PERSON":
         must += [m for m in ("account", "GSTIN") if re.search(rf"\b{m}\b", " ".join(d["why"]))]
     if d["need"] and d["outcome"] == "HOLD":
-        must.append(re.search(r"ending (\d{4})|end in (\d{4})", " ".join(d["why"])).group(0)[-4:])
+        must += [m.group(0)[-4:]] if (m := re.search(r"ending (\d{4})|end in (\d{4})", " ".join(d["why"]))) else []
     return out, must
 
 

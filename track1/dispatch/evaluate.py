@@ -59,7 +59,7 @@ def run(job) -> dict:
         return {"name": name, "script": script, "text": "not run in the Playground yet", "error": None, "missing": True}
     x = subprocess.run([sys.executable, str(HERE / script), *args, *(["--from-cache"] if script == API else [])], cwd=HERE.parents[1], capture_output=True,
                        text=True, encoding="utf-8", env={**os.environ, "PYTHONUTF8": "1"})
-    return {"name": name, "script": script, "text": x.stdout.strip(), "error": x.stderr[-600:] if x.returncode else None, "missing": False}
+    return {"name": name, "script": script, "text": x.stdout.strip(), "error": x.stderr[-600:] or "it stopped" if x.returncode else None if x.stdout.strip() else "it printed nothing", "missing": False}
 
 
 def row(r: dict) -> list | None:

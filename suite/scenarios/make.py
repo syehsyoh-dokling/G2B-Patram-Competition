@@ -97,7 +97,7 @@ PAYMENTS = [
     ("P06", "The same invoice a second time", "k", "again", "STOP", "not prepared", "double"),
     ("P07", "Price higher than in the price memo", "k", "price", "STOP", "not prepared", ""),
     ("P08", "Above the limit of the automation: a person approves", "k", "limit", "READY", "paid", ""),
-    ("P09", "The invoice did not pass its check", "k", "failed", "HOLD", "rejected", ""),
+    ("P09", "The invoice did not pass its check", "k", "failed", "refused", "refused", ""),  # until 28 December 2026: HOLD, rejected; since then the server lets no such payment be prepared
     ("P10", "No bank details on the invoice", "k", "no_bank", "READY", "paid", ""),
     ("P11", "A stamp covers the account number", "k", "covered", "PERSON", "paid", ""),
     ("P12", "The cancelled cheque is in another name", "n", "cheque", "PERSON", "rejected", "fake_cheque"),

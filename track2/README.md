@@ -100,7 +100,7 @@ questions ask for an explanation ("Describe ...", "Analyze ..."), 38 of the 66 n
 - **Hindi.** Translate the question, not the library: right page first in 84%, against 0% for Hindi as typed. BharatGen's own Param 2 Embedding finds it better still (84% against 57% on 37 newer questions), but
   needs a GPU and is not in the application.
 - **Calculations** over tables: 26 of 26 numbers right with the table engine, one with a wrong unit; Patram alone 21 of 26.
-- **Four real Indian documents about trucks**, half of the pages Hindi, 30 questions: 25 right, 3 wrong shown, with M and R alike.
+- **Four real Indian documents about trucks**, half of the pages Hindi, 30 questions: 25 right, 3 wrong shown, with M and R alike (the version before them, when these questions were new: 25 right, 2 wrong shown).
 - **Open weights** on our own GPU give the same content as the hosted API in 24 of 30 answers.
 
 ## Limits

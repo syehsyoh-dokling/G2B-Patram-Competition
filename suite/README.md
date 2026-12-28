@@ -52,7 +52,7 @@ python suite/run.py --mode own --server http://localhost:8000/v1     # Patram on
 python suite/run.py --mode hosted    # hosted Patram: pictures leave this computer, test papers only
 ```
 
-How to use it, from the first login to a paid truck: [`WALKTHROUGH.md`](WALKTHROUGH.md).
+How to use it, from the first login to a paid truck: [`WALKTHROUGH.md`](../WALKTHROUGH.md).
 
 Open http://127.0.0.1:8100 (if another program uses these ports, add `--port 8200`) and press "Enter the demo". "Check the mail now" brings in four sample emails; start them under "Document Inbox".
 Or open "Gate Clearance", choose "Papers agree" and press "Use sample". When the goods may be received, "Check its invoice" hands page 1
@@ -116,7 +116,7 @@ papers: mail, folder or phone  ->  Patram reads, rules compare  ->  go-ahead by 
 - **The truck at the gate.** Pictures come from the phone, from a folder with pictures taken when the gate opens, or out of a recording of the camera. The time is the one written in the picture, else in the name of the file, else the time of the file (the page says so).
   Patram reads the number plate, the program finds the trip, and the rules run again with the plate and the day of arrival; the papers are not read a second time. Two trips that fit, or a number that is one sign off, are left to a person.
 - **Arrival Log** is the log of the gate: picture, day, time, number plate, source, result, invoice and trip, for the days you choose. Also as a table for Excel, on paper, and as a short report: the program counts, Patram writes.
-- **No payment before the truck has come.** The invoice may be checked and booked earlier.
+- **No payment before the truck has come.** The server checks this itself when a payment is prepared and when it is released. The invoice may be checked and booked earlier.
 
 **The app for Android** (`mobile/`, version 1.4, 54 kB, Android 10 or newer) photographs papers and sends them. It is offered on the first page. Start with `python suite/run.py --phone`, install the app from the address shown under
 User Management, "Mobile Devices", and join it with a code that works once, for ten minutes. The code decides what the phone may do, and the server checks it on every call:
@@ -321,17 +321,17 @@ The first look alone, with the same rules, was right on all 60, so the second lo
 ## Upload Any Document: nobody types a profile
 
 System Settings, Upload Any Document (`anything.py`, `static/anything.js`). A file goes in, and Patram says twice what each page is; a third look decides if the two differ. A PDF with several papers is divided.
-Then Patram reads the company on it twice. Code keeps what both looks read the same and checks the check digit of the GSTIN. What it means:
+Then Patram reads the company on it twice. Code enters what both looks read the same, or what only one of them saw, and checks the check digit of the GSTIN. Where it goes:
 
 | Paper | It is entered here |
 |---|---|
-| GST or Udyam certificate, visiting card, vendor form | Vendor Directory; your Company Profile if name or GSTIN are yours |
+| GST or Udyam certificate, visiting card, vendor form | Vendor Directory; your Company Profile if the GSTIN or the whole name is yours; if the name is only alike, a person says who it is |
 | Tax invoice, lorry receipt | Vendor Directory: the seller, or the transport company |
-| Passbook, cancelled cheque | the photo goes to its vendor; a person confirms the account there |
+| Passbook, cancelled cheque | the photo goes to the vendor with exactly this name, else a person chooses; a person also confirms the account there |
 | Purchase order, contract | POs & Contracts, where a person confirms it, and the vendor |
 | Price list, circular, rule | the archive, for the price list in the folder of the vendor |
 
-Only empty fields are filled; what a person entered stays. A phone number or email address on which the two looks differ is left out. A name or GSTIN that is not sure is not entered: the paper waits with a filled form.
+Only empty fields are filled; what a person entered stays. A value on which the two looks differ, such as a city or a phone number, is left out, and the page says which. A name or GSTIN that is not sure is not entered: the paper waits with a filled form.
 
 Measured on papers we drew ourselves (certificates, cards, forms, cheques, invoices and more; some tilted, dark, blurred or small). The way of reading was fixed on a first set, `anything_cases/`: at its first reading 36 of 42 papers were entered right, 5 went to a person and 1 got a wrong
 email address. After that, a second set with other companies and other damage was drawn and read once, `anything_check/`: **41 of 42 entered right, 1 to a person, 0 wrong.** Layouts are the same in both sets, and no real certificate was tried.
@@ -355,7 +355,7 @@ python suite/measure_anything.py --set anything_cases   # the first set with the
   ```
 - **Every invoice is compared** with vendor, buyer, days, articles, unit prices, quantities and total. Deliveries of one order are added up. An order or contract can also be for one delivery only.
 - **Asked papers must come.** A missing paper holds the payment, and no reason replaces it. A difference in price or quantity can be accepted by a person who may release payments, with a reason; if the numbers change, the question comes back.
-- **The payment asks the server, not the page.** `ui.py` checks the order again before a payment is created and before it is approved. An order without auto approve always waits for a person.
+- **The payment asks the server, not the page.** `ui.py` checks the order and every step again before a payment is created and before it is approved: the purchase stands in the books, no step is left out, the gate still says GO, and the truck has come. One purchase has one payment for its goods. An order without auto approve always waits for a person.
 - **It goes to its own vendor only.** The rules compare GSTIN and name of the chosen vendor with the order before a mail is written.
 
 **Measured:** 40 new drawn orders and contracts in four layouts (clean, blurred, skewed, photocopied, phone photo), read once after the rules were fixed; scored as read, before a person corrects anything:
@@ -372,7 +372,7 @@ One paper could not be used as read, because its number was missing. `python sui
 
 **Is it an order at all?** The two questions of the inbox found all 40 of these orders and contracts, and took none of 60 other tax invoices and 14 circular pages for one (`python suite/measure_order_mail.py`).
 
-**Tested:** `tests/test_orders.py`, `tests/test_desk.py` (the copied mail), and part 4.10 of the walkthrough. A real mail to a vendor, with an Outlook mailbox in the copy, was taken in and recognised as a purchase order on 28 December 2026. That is one mail, not a measurement.
+**Tested:** `tests/test_orders.py`, `tests/test_desk.py` (the copied mail), and part 2 of the walkthrough. A real mail to a vendor, with an Outlook mailbox in the copy, was taken in and recognised as a purchase order on 28 December 2026. That is one mail, not a measurement.
 
 ## One company, four kinds of account
 
@@ -430,6 +430,7 @@ Patram reads the bank details on the bill twice. Rules in `payable.py` then deci
 - **HOLD** if the bill asks for another account than the one saved for this supplier, if the same invoice was already approved, or if an earlier step did not pass. If the first account that a person confirms is not the one on the bill, the payment is held as well, until it is confirmed once more.
 - **PERSON** for the first payment to a supplier, a doubtful reading, a missing GSTIN, or a purchase that skipped a step.
   Without a GSTIN only the name can be compared: the same name with the same invoice number, or with the same day and amount, is shown as a possible copy.
+- **Automatic payment** counts for payments that are prepared after it was switched on, never for older ones.
 - **Two people for a new account** is a switch under Payment Automation, off at the start. With it, whoever confirmed a new account cannot release the first payment to it.
 - **READY** otherwise. A person approves. "Approve and pay" sends the order to a **sandbox bank** and shows its way until it arrives or comes back.
   "Approve only" gives a CSV with the payment details instead, to pay at your own bank and write its reference here.

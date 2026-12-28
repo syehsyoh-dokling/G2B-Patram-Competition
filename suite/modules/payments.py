@@ -197,6 +197,7 @@ def work(r: dict) -> None:
     with lock:  # judged again at this moment, because writing the note took a while
         fresh = decide(r)
         why = ["The papers changed while they were read."] if fresh["outcome"] != d["outcome"] else ["The bank returned this payment before."] if r["transfer"] else \
+            ["This payment was prepared before automatic payment was switched on."] if r["created"] < auto().get("from", "") else \
             payable.not_automatic(r["bill"], r["bank"], supplier(r["gstin"]), fresh, auto(), spent())
         d["not_automatic"] = why
         if run("UPDATE payments SET state='ready', result=? WHERE id=? AND state='running'", (json.dumps(d, ensure_ascii=False), r["id"])).rowcount and not why:
@@ -348,7 +349,7 @@ def health():
 
 
 @app.post("/v1/records", status_code=202)
-def create(files: list[UploadFile], bill: Annotated[str, Form()]):
+def create(files: list[UploadFile], bill: Annotated[str, Form()], txn: Annotated[str, Form(max_length=20)] = ""):
     """files: the picture of the bill. bill: JSON with the values from the books, the day of acceptance and how the earlier steps ended."""
     try:
         b = Bill.model_validate_json(bill)
@@ -363,11 +364,14 @@ def create(files: list[UploadFile], bill: Annotated[str, Form()]):
         raise HTTPException(413, "one picture of at most 20 MB")
     page, v = to_pages([(files[0].filename or "bill", data)])[0], b.model_dump(mode="json")
     v["supplier_gstin"] = (v["supplier_gstin"] or "").strip().upper() or None
+    v["txn"] = b.txn if b.kind == "freight" else txn
     with lock:
         if b.kind == "freight":  # one trip, one payment for its transport
             for r in db.execute("SELECT * FROM payments WHERE gstin=? AND state<>'rejected'", (key(v),)):
                 if json.loads(r["bill"]).get("txn") == b.txn:
                     return shown(r)
+        elif txn and (r := next((r for r in db.execute("SELECT * FROM payments WHERE state<>'rejected'") if (x := json.loads(r["bill"])).get("txn") == txn and not payable.freight(x)), None)):
+            raise HTTPException(409, f"this purchase has a payment for its goods already: payment {r['id']}")
         i = run("INSERT INTO payments (created, name, state, bill) VALUES (?,?,'new',?)", (stamp(), f"{v['supplier_name'] or 'Supplier'}, {v['invoice_number'] or 'no number'}"[:120], json.dumps(v))).lastrowid
         (FOLDER / f"{i:06d}.jpg").write_bytes(page)
         run("UPDATE payments SET state='queued', gstin=? WHERE id=?", (key(v) or f"payment {i}", i))
@@ -493,7 +497,8 @@ def auto_rule():
 def set_auto(a: Auto):
     """A person's standing approval, with a limit for one bill and one day. It counts for bills that come after it."""
     usable(a.bank)
-    run("INSERT OR REPLACE INTO settings VALUES ('auto', ?)", (json.dumps({**a.model_dump(), "two": auto()["two"] if a.two is None else a.two, "since": now()}),))
+    old = auto()
+    run("INSERT OR REPLACE INTO settings VALUES ('auto', ?)", (json.dumps({**a.model_dump(), "two": old["two"] if a.two is None else a.two, "since": now(), "from": old.get("from", "") if old["on"] else stamp()}),))
     return auto_rule()
 
 
@@ -605,7 +610,7 @@ def paid(i: int, w: Words, by: Who = ""):
 def reject(i: int, w: Words):
     if len(w.note.strip()) < 3:
         raise HTTPException(422, "write a short reason first")
-    if not run("UPDATE payments SET state='rejected', rejected=? WHERE id=? AND state IN ('ready','approved','returned')", (w.note.strip(), i)).rowcount:
+    if not run("UPDATE payments SET state='rejected', rejected=? WHERE id=? AND state IN ('ready','approved','returned','failed')", (w.note.strip(), i)).rowcount:
         one(i)
         raise HTTPException(409, "this payment is closed")
     return one(i)

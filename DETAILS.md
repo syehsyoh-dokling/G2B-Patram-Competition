@@ -72,7 +72,7 @@ With room to reason Patram alone does better, as the first table says: [three wa
 
 ### 3. The result together
 
-After several rounds of testing, new engines + harness + Patram give the table in the [README](README.md#the-result).
+After several rounds of testing, new engines + harness + Patram give the table in the [README](README.md#the-process-step-by-step-with-its-results).
 
 More results, each against Patram alone:
 
@@ -232,7 +232,7 @@ The shared code is in [`engines`](engines/__init__.py).
 - **The whole way:** three runs of 40 new drawn trucks (24, 26 and 27 December), from the picture of the truck to the answer of a sandbox bank. All 120 ended as they should, with a simulated person where the program asked for one; 0 of 54 problem purchases were paid. The third run also paid the transport: 18 of 18 that were due, with the right amount, and none of the 22 others.
 - **Truck papers in the application:** the 12 looks of `workflow6.json`, and each doubtful value asked again, alone. 497 of 504 trucks right (98.6%), 0 of 312 problem trucks let go, 3 of 192 clean trucks stopped, with 1.2 extra questions for each truck. An older reader had seen these trucks once (492 right); a repair for one of the misses, made on 28 December, left the count the same.
 
-**How to use G2B**, from the first setting to a finished purchase in the report: [`suite/WALKTHROUGH.md`](suite/WALKTHROUGH.md).
+**How to use G2B**, from the first setting to a finished purchase in the report: [`WALKTHROUGH.md`](WALKTHROUGH.md).
 
 ## Repeat the results
 

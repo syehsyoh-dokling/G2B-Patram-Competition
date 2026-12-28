@@ -17,31 +17,122 @@ From the truck's papers to the payment, one unique ID follows the purchase throu
 
 ![Patram reads three papers, rules check them, and the answer is GO, HOLD or PERSON](docs/flow.png)
 
-## The result
+## The process, step by step, with its results
 
-New cases, unless the row says otherwise. "Patram alone" got the same pages; for trucks it is the best of three ways of asking it, unless the row says otherwise.
+One purchase keeps one ID from the order to the payment. Each step below says what happens, then how it did in tests. **Patram alone** means that Patram gets the same pages and decides or fills in by itself. **Patram + orchestration** is G2B: Patram reads, engines check, Patram words the result.
+Cases are new to the program unless a line says otherwise, and papers are drawn by us unless it says public. How to click through all this: [`WALKTHROUGH.md`](WALKTHROUGH.md).
 
-| | Patram alone | G2B |
+### 1. Order or contract
+
+The purchase order or contract is uploaded, written in G2B, or arrives as a copy (CC) of the mail to the vendor. Every later paper is held against it: vendor, articles, prices, quantities.
+
+| 40 new orders | Patram alone | Patram + orchestration |
 |---|---|---|
-| **60 new trucks, papers in other layouts**, `workflow6.json`, the one we submit, through the API | 36 right, 1 of 36 let go, 17 of 24 stopped | **53 right, 0 of 36 let go, 5 of 24 stopped** |
-| **Trucks, an earlier workflow in the BharatGen Playground** (75, `workflow4.json`, one layout) | not run there | **74 of 75 right, 0 of 52 problem trucks let go, 1 of 23 clean trucks stopped** |
-| Trucks through the API (126, `workflow4.json`, one layout) | 85 right, 7 of 78 let go, 19 of 48 stopped | **126 right, 0 of 78 let go, 0 of 48 stopped** |
-| 504 trucks, one layout, at the gate of G2B (read once before by an older version) | not run | **497 right, 0 of 312 let go, 3 of 192 stopped** |
-| [48 trucks drawn to be hard](track1/dispatch/HISTORY.md#96-trucks-drawn-to-be-hard-28-december-2026), new and read once: a digit three to five times in a row in the e-way bill number, or a fourth page behind the papers. The 48 before them: 40 right, 1 of 20 let go through a mistake of ours, since corrected | not run | 40 right, **1 of 24 let go**, 6 of 24 stopped |
-| Trucks with one value covered or struck out (48) | 4 let go; 45 if it is asked for one word | **0 let go, all to a person** |
-| Wrong invoice values accepted (24,276) | 1,009 | **12** |
-| Wrong or damaged invoices approved, the newest eight sets (212) | 18, and only 14 of 188 correct ones approved | **2, and 176 of 188 correct ones approved** |
-| Correct public invoices approved without a person (120, version 2 of the reader; an earlier public set gave 70.8%, the newest version has had no new public set) | 69.2% | **95.0%** |
-| Bills with a wrong value taken as sure (288, 60 of them Hindi) | 87 | **7** |
+| Values read right | 1,148 of 1,169, the reading is Patram's | the same, and a person confirms the order |
+| Invoices that break the order, stopped | not tested | **223 of 224** |
+| Invoices that keep to it, not stopped | not tested | 35 of 39 |
+
+**Progress:** in use. Among 114 mailed pages all 40 orders and contracts were recognised, and none of the 74 others was taken for one.
+
+### 2. Papers come in and find their place (Track 1)
+
+Papers come by email, folder, phone or upload. Patram says what each page is, and rules match it with its truck. **Upload Any Document** makes vendors and the company profile out of papers, so nobody types them.
+
+| | Patram alone | Patram + orchestration |
+|---|---|---|
+| Kind of page named right (120) | **119** | an incomplete set waits for a person |
+| Vendor and company papers entered right (42) | not tested | **41**, 1 to a person, 0 wrong |
+
+**Progress:** the first set of 42 papers gave 36 right and 1 wrong; after the repair a second set was drawn and read once, the one in the table. A bank account always waits for a person.
+
+### 3. May the truck leave? (Track 1)
+
+Patram reads invoice, e-way bill and lorry receipt; rules compare them: GO, HOLD or PERSON. A GO is mailed to truck owner, driver, gate and purchase desk.
+
+| | Patram alone, best of three ways of asking | Patram + orchestration |
+|---|---|---|
+| **60 trucks, papers in other layouts**, `workflow6.json`, the one we submit, through the API | 36 right, 1 of 36 problem trucks let go, 17 of 24 clean ones stopped | **53 right, 0 of 36 let go, 5 of 24 stopped** |
+| The first 32 of them in the BharatGen Playground itself | not run there | 28 right, 0 of 18 let go, 2 of 14 stopped |
+| 75 trucks in the Playground, `workflow4.json`, one layout | not run there | 74 right, 0 of 52 let go, 1 of 23 stopped |
+| 504 trucks at the gate of the application, one layout, read once before by an older version | not run | 497 right, 0 of 312 let go, 3 of 192 stopped |
+| [48 trucks drawn to be hard](track1/dispatch/HISTORY.md#96-trucks-drawn-to-be-hard-28-december-2026) | not run | 40 right, **1 of 24 let go**, 6 of 24 stopped |
+
+**Progress:** `workflow4.json` was right on every truck of one layout, but on only 15 of 30 in other layouts. `workflow5.json` had 28 of 30 through the API and 24 of 30 in the Playground. `workflow6.json` is the one we submit. **Still open:** 28 of the 60 trucks and the pack of 15 in the Playground.
+With 0 of 36, the true share let go is below about 10%, not zero.
+
+### 4. The truck at the gate (Track 1)
+
+The gate camera takes a picture. Patram reads the number plate twice, and the rules compare it with the papers and the day of arrival.
+
+| | Patram alone | Patram + orchestration |
+|---|---|---|
+| Trucks recognised, number read right (18 drawn films) | not tested | **18 of 18** |
+| Films without a truck where one was reported (12) | not tested | **0** |
+| Number plates in the whole-way test (40) | not tested | **36 right**, 4 under mud went to a person |
+
+**Progress:** two real camera recordings, of a car and a bus, were tried as well. Not tried at a real gate.
+
+### 5. The archive answers and compares (Track 2)
+
+Every paper is filed. Ask in English or Hindi, and the answer names its page. A new contract or price memo is compared with all invoices, old ones too.
+
+| | Patram alone | Patram + orchestration |
+|---|---|---|
+| Questions about circulars: wrong answers shown | 24% with page pictures (28% with plain OCR text) | **6%** |
+| 80 answerable questions: right | 66% (52% with plain OCR text) | **72%** |
+| 66 new, harder questions with rules, 26 of them in Hindi | not run; the version before had 49 right, 7 wrong shown | **54 right, 1 wrong shown** |
+| Invoice against contract and price memo, 42 new cases | 7 right | **36 right**, 0 of 22 problem invoices let through |
+
+**Progress:** six sets of new questions, each followed by a repair ([table](track2/README.md#new-questions-each-set-run-once)). **On a public benchmark we show no gain over OCR.**
+
+### 6. Is the invoice right? (Track 3)
+
+Patram reads every value. Code checks GST, sums, rounding, check digits and doubles. Each value is accepted, to be looked at, or not readable.
+
+| | Patram alone | Patram + orchestration |
+|---|---|---|
+| Wrong or damaged invoices approved (212) | 18 | **2** |
+| Correct invoices approved without a person (188) | 14 | **176** |
+| Wrong values taken as right (9,549 accepted by G2B) | 589 | **8** |
+| Correct public invoices approved without a person (120, version 2 of the reader) | 69.2% | **95.0%** |
+
+**Progress:** 18 sets, 1,060 invoices, each read once: 3 of 430 wrong ones approved. **Still open:** the CORD-v2 benchmark, and a new public set for the newest version.
+
+### 7. Into the books (Track 4)
+
+A bill becomes a line in the purchase register and entries in one journal. From the journal come 15 reports, histories of payments and GST, and files for Tally.
+
+| | Patram alone | Patram + orchestration |
+|---|---|---|
+| Bills with a wrong value taken as sure (288 new bills, 60 in Hindi) | 87 | **7** |
+| The 60 newest Hindi bills | 35 | **4**, no wrong amount |
+| Faulty bills stopped (73) | does not check | **73** |
 | Questions about the books (65) | 16 | **62** |
-| The whole way, truck to payment (three runs of 40 trucks) | not run | **120 ended as they should; 0 of 54 problem purchases paid** |
-| The whole application, 40 purchases with [the troubles the organisers name](suite/whole/LOG.md) | no to all 40 | **38 ended right; 0 of 21 problem purchases paid; 2 good ones waited for a person** |
 
-With 0 of 52, the true share let go in the Playground is below about 6%, not zero.
-The 60 trucks include forms that no version had ever seen: with one of those on the truck 27 of 34 were right, without 26 of 26. All seven misses went to a person.
-In the Playground itself 32 of the 60 have run so far: 28 right, 0 of 18 let go, 2 of 14 clean trucks stopped. Then its limit for 24 hours was reached. The version before, `workflow5.json`, had only 24 of 30 right there, although our test through the API had said 28: [what went wrong](track1/dispatch/README.md#in-the-playground-itself).
+**Progress:** the Hindi reader was repaired once (10 wrong bills with the version before, 4 after). A second bookkeeping program, Beancount, adds the reports up to the same figures. No accountant has checked them.
 
-### Right papers and wrong papers, side by side
+### 8. The payments: goods and transport
+
+Goods are paid only for a verified purchase, to an account that a person confirmed, by hand or automatically within your limits. The transport is a second payment: weight and route from the lorry receipt, times the agreed price.
+
+| | Patram alone | Patram + orchestration |
+|---|---|---|
+| From the truck to the payment, three runs of 40 trucks | not run | **120 ended as they should; 0 of 54 problem purchases paid** |
+| Transport: right decision and amount (60 receipts) | not run | **58**, 2 left to a person, 0 wrong payments |
+| Bank account read from a passbook or cheque (30 pictures) | 2 wrong at one look | 19 right, 10 to a person, **1 wrong**; that is why a person must confirm every account |
+
+**Progress:** payments run in a sandbox only, on purpose. Real payments need the bank's production API.
+
+### 9. All of it as one application
+
+| 40 purchases with [the troubles the organisers name](suite/whole/LOG.md) | Patram alone | Patram + orchestration |
+|---|---|---|
+| Problem purchases paid (21) | 0 | **0** |
+| Good purchases paid (19) | 0, it says no to all 40 | **17**, the other 2 waited for a person |
+
+**Progress:** in use online with more than 100 simulated purchases. **Still open:** real users.
+
+## Why orchestration: right papers and wrong papers, side by side
 
 Patram **reads** well: 99.2% of the values on 126 trucks were right at the first look. Asked whether the truck may leave, it says GO to almost all of them:
 
@@ -75,80 +166,40 @@ These are three trucks of the pack below. All three went to a person, in the Pla
 | ![The last valid day is covered by a dark bar](docs/walkthrough/pack_13.png) | no last valid day, at all three looks | HOLD | **PERSON:** "valid until on the e-way bill missing" |
 | ![A weighbridge slip lies in the place of the lorry receipt](docs/walkthrough/pack_15.png) | "WEIGHBRIDGE SLIP". Its vehicle number even matches | GO | **PERSON:** the check "This paper is the lorry receipt" fails |
 
-## One delivery, from the truck to the payment
-
-One ID follows the trip through all four tracks:
-
-| | Step | Track |
-|---|---|---|
-| 1 | The papers come in by email, a folder or the mobile app. G2B sorts the pages and matches them with the right truck | 1 |
-| 2 | Patram reads the three papers, engines check them: GO, HOLD or PERSON. If not GO: the reason, the smallest repair, and what courts and offices say about this mistake | 1 |
-| 3 | The go-ahead goes by email to the truck owner, driver, gate guard and purchase desk. It is withdrawn if the papers stop passing | 1 |
-| 4 | The gate camera takes the truck's picture. Patram reads the number plate; another truck means HOLD | 1 |
-| 5 | Every paper goes into an archive that answers questions in English or Hindi and names the page. A new price memo is compared with all invoices, old ones too | 2 |
-| 6 | The invoice is checked against the contract, the price memos and the GST rules. Each value gets a status: accepted, look at it, or not readable. Invoices without a truck can come in here as well | 2, 3 |
-| 7 | The purchase is entered in the books, with 15 reports, histories of payments and GST, and files for Tally | 4 |
-| 8 | The goods are paid, only for a verified purchase, by hand or automatically within limits you set | all |
-| 9 | The transport is paid too: Patram reads the lorry receipt, the engine works out the amount from the agreed price, a person approves | all |
-
-**What sets G2B apart**
+## What sets G2B apart
 
 - **It says "I am not sure".** A doubtful value goes to a person, and is never guessed.
 - **Clean papers need no person.** Automatic start and automatic payment are switches; both are off until you turn them on.
 - **Every rupee can be traced to its papers,** through one ID and one journal for the whole company. Truck company, distributor and operations have their own accounts, and a root account stands above them.
 - **Your data can stay with you:** Patram's open weights run on your own GPU.
 
-**Note:** during development, payments run only in a sandbox. To use G2B for real payments, it has to be connected to the bank's production API.
-
 All 18 steps, and which of them are new: [details](DETAILS.md#one-delivery-from-the-truck-to-the-payment). The accounts: [details](DETAILS.md#one-company-several-accounts).
 
 ## Try it
 
+- **Online, nothing to install:** https://g2b.muwahid.org, button **Demo only**.
+- **How to use it,** from the address and the login to a paid purchase: [`WALKTHROUGH.md`](WALKTHROUGH.md).
+- **The workflow in the Playground,** three trucks with pictures: [`track1/dispatch/WALKTHROUGH.md`](track1/dispatch/WALKTHROUGH.md). The [pack of 15 trucks](track1/dispatch/pack/README.md) costs 900 of the 1,000 credits of a new account; its expected answers were written before any paper was read.
+- **On your computer,** without a key or a GPU:
+
 ```bash
 git clone --depth 1 https://github.com/syehsyoh-dokling/G2B-Patram-Competition.git      # 1.2 GB: every test paper is in it
 cd G2B-Patram-Competition
-```
-
-**In the Playground, with a new account.** Import [`track1/dispatch/workflow6.json`](track1/dispatch/workflow6.json) and add the PDF files of the [pack of 15 trucks](track1/dispatch/pack/README.md).
-The whole pack costs 900 of the 1,000 credits of a new account. The expected answers were written before any paper was read.
-
-**On your computer, without a key or a GPU.** This scores the saved answers of Patram again:
-
-```bash
 pip install -r track2/requirements.txt -r track4/requirements.txt -r suite/requirements.txt
-python track1/dispatch/evaluate.py
+python suite/run.py            # open http://127.0.0.1:8100, "Enter the demo"
+python suite/simulate.py       # or: a company with 111 purchases, about five minutes; then http://127.0.0.1:8400
 ```
-
-**The application, also without a key or a GPU:**
-
-```bash
-python suite/run.py            # open http://127.0.0.1:8100, "Enter the demo", "Check the mail now"
-                               # or "Test results (demo only): see here" on the same page: every track, every case with its paper, no account
-```
-
-"Enter the demo" opens the root account. The buttons below it open the demo as the truck company, the distributor or operations.
 
 The demo replays answers that Patram gave for the sample papers; everything after the answers is the real program. For your own papers use `--mode own` (Patram on your GPU) or `--mode hosted`.
 
-**With pictures, step by step:** [`WALKTHROUGH.md`](WALKTHROUGH.md).
-
-How to use G2B every day, from the first setting to a finished purchase: [`suite/WALKTHROUGH.md`](suite/WALKTHROUGH.md).
-
-**It can start earlier, with the purchase order.** Upload one, write one in G2B, or put the mailbox of G2B in the copy (CC) when you mail it to your vendor. Every invoice is then compared with it (vendor, articles, prices, quantities), and a purchase waits until every paper you ticked is there.
-On 40 new drawn orders, 1,148 of 1,169 values were read right, and 223 of 224 invoices that break their order were stopped. [How it works](suite/README.md#the-purchase-order-what-every-purchase-is-held-against)
-
-To see the scenes of the video about the archive and the status of a truck again, without a key: `python suite/record_scenes.py`. With `--check` it plays all thirteen and compares them.
-
-**A company with 111 purchases, without a key:** `python suite/simulate.py` fills the demo through its own API in about five minutes, so every page of the menu has something to show: payments that are paid, waiting, approved, returned by the bank or refused, trucks that are held or still on the road, orders, transport, customer bills and the books. With `--check` it compares each of the 50 new purchases with the end that was written down before. All papers are drawn and a program plays the person. The same data opens at https://g2b.muwahid.org with the button "Demo only"; it runs on a server.
-
 ## The four tracks
 
-| Track | What it does | Main result on pages not used for building |
+| Track | What it does | Results |
 |---|---|---|
-| 1 Playground: [`track1/dispatch`](track1/dispatch/README.md) | invoice + e-way bill + lorry receipt: may the truck leave? | see the first rows [above](#the-result) |
-| 2 Documents: [`track2`](track2/README.md) | answers questions about circulars and names the page | wrong answers shown fall from 28% (plain OCR text) to 6%; 72% of 80 answerable questions right, against 52%. On 66 new, harder questions 54 right and 1 wrong shown. On a public benchmark: no gain over OCR |
-| 3 Zero silent errors: [`track3`](track3/README.md) | GST invoice: approve, flag or review, a status for every value | 400 new invoices: 2 of 212 wrong ones approved, 176 of 188 correct ones approved without a person, 8 of 9,549 values accepted and wrong (Patram alone: 589) |
-| 4 Built for Bharat: [`track4`](track4/README.md) | supplier bills to a purchase register for a small shop | a wrong value got through on 7 of 288 new bills, 5 of them among the 60 in Hindi (Patram alone: 87). After a repair, on 60 newer Hindi bills: 4, where the older version let 10 through. All 73 faulty bills were stopped, 185 of 215 correct ones needed nobody |
+| 1 Playground: [`track1/dispatch`](track1/dispatch/README.md) | invoice + e-way bill + lorry receipt: may the truck leave? | steps 2 to 4 |
+| 2 Documents: [`track2`](track2/README.md) | answers questions about circulars and names the page | step 5 |
+| 3 Zero silent errors: [`track3`](track3/README.md) | GST invoice: approve, flag or review, a status for every value | step 6 |
+| 4 Built for Bharat: [`track4`](track4/README.md) | supplier bills to a purchase register for a small shop | step 7 |
 
 ### What the checklist asks for, and where it is
 
@@ -215,11 +266,11 @@ python track4/crosscheck.py                           # Track 4: the reports aga
 python track4/crosscheck_tax.py                       # Track 4: the tax returns and bank forms, worked out a second time
 python suite/measure_order_mail.py                    # is a mailed page an order, a contract or an invoice: 114 pages
 python suite/measure_orders.py                        # purchase orders: 40 papers and the invoices held against them
-python suite/check_walkthrough.py                     # the application follows suite/WALKTHROUGH.md in Chrome (pip install websockets)
+python suite/check_walkthrough.py                     # the application follows WALKTHROUGH.md in Chrome (pip install websockets)
 python suite/flow_test.py --log third                 # the last 40 trucks, from the gate to the payment of the transport
 python suite/whole_test.py --log                      # G2B as one application: 40 purchases with the troubles that the organisers name
 python suite/scenarios/play.py                        # 93 cases, from the best to the worst; the application stays open, filled with them
-python -m pytest -q tests track2 track4               # about four minutes
+python -m pytest -q tests track2 track4               # about four to seven minutes
 ```
 
 [All commands](DETAILS.md#repeat-the-results), and [how to run Patram on your own GPU](DETAILS.md#self-hosting).

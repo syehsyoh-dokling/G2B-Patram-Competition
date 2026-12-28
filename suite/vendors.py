@@ -55,7 +55,7 @@ def clean(v: Vendor) -> dict:
 def fits(holder: str | None, name: str) -> bool:
     """Does the account belong to this company, as far as the names tell?"""
     a, b = payable.plain(holder), payable.plain(name)
-    return bool(a and b) and (a in b or b in a)
+    return bool(a) and a == b  # "Shree Traders" is not "Jai Shree Traders Pune"
 
 
 def routes(app, db: sqlite3.Connection, lock: threading.RLock, folder: Path, supplier, save_account, account_model) -> None:

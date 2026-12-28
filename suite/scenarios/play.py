@@ -247,6 +247,9 @@ def payment(app: App, r: dict, seen: dict) -> dict:
     v = r["true"]["invoice"]
     body = {"supplier_name": r["supplier"]["name"] + " (SYNTHETIC)", "supplier_gstin": v["seller_gstin"], "invoice_number": v["invoice_number"], "invoice_date": v["invoice_date"], "grand_total": v["grand_total"],
             "accepted_on": r["accepted_on"], "accepted_from": "arrival", "steps": steps}
+    if what == "failed":  # it never came into the books, so the server lets no payment be prepared
+        x = app.post("/api/payments/v1/records", ok=(409,), files={"files": (r["file"], data)}, data={"bill": json.dumps(body), "txn": txn})
+        return answer("refused" if "id" not in x else "prepared", text=str(x.get("why") or x.get("detail") or ""), txn=txn)
     i = app.post("/api/payments/v1/records", files={"files": (r["file"], data)}, data={"bill": json.dumps(body), "txn": txn})["id"]
     app.txn("payments", i, title, txn)
     path, open_ = f"/api/payments/v1/records/{i}", lambda p: p["state"] not in ("new", "queued", "running")

@@ -42,6 +42,21 @@ def test_where_a_paper_belongs():
     assert go("BANK", {"holder": "R K Traders"}, [KONKAN], vendor=1)["steps"] == [["bank", 1]] and not go("BANK", {"holder": "Tapti Wholesale"}, [KONKAN])["steps"] and go("BANK", {})["ask"]
 
 
+def test_a_name_that_only_looks_alike():
+    """Part of a name is not the name: a person says who it is."""
+    go = lambda kind, v, vendors=(), us=US, doubt=(): a.plan(kind, v, list(doubt), us, list(vendors))  # noqa: E731
+    steel = {"name": "Tapti Steel Works", "gstin": GOOD["gstin"]}
+    assert "own company, or a vendor" in go("REGISTRATION", steel, us={"name": "Tapti", "gstin": ""})["vendor"]
+    assert go("REGISTRATION", steel, us={"name": "Tapti", "gstin": ""}, doubt=["seen"])["steps"][0] == ["vendor", "goods"]
+    assert "Jai Shree" in go("BANK", {"holder": "Jai Shree Traders Pune"}, [{**KONKAN, "name": "Shree Traders"}])["vendor"]
+    assert "RK" in go("BANK", {"holder": "RK"}, [{**KONKAN, "name": "Bharkhand Steel"}])["vendor"]
+    assert go("BANK", {"holder": "KONKAN SUPPLIES PVT. LTD."}, [KONKAN])["steps"] == [["bank", 1]]
+    assert go("PROFILE", {"name": "Freight Pack Industries", "gstin": GOOD["gstin"]})["steps"][0] == ["vendor", "goods"]
+    two = [{**GOOD, "city": "Pune"}, {**GOOD, "city": "Nashik"}]
+    said = iter(json.dumps(x) for x in two)
+    assert a.company(lambda *_: next(said), "page", "INVOICE")[1] == ["city"]
+
+
 def test_what_a_person_entered_stays():
     old = {**KONKAN, "contact": "Ravi", "phone": "", "emails": ["a@b.example"], "note": "call before noon"}
     new, more = a.filled(old, {**GOOD, "name": "KONKAN", "contact": "Somebody", "phone": "00000 12345", "email": "x@y.example", "address": "Pune"}, "goods")

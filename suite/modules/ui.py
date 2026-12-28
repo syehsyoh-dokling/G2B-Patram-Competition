@@ -447,10 +447,11 @@ async def enter_papers() -> None:
         vendors = (await ask("payments", "GET", "v1/vendors")).json()["vendors"]
         if p["state"] == "vendor" and _no_vendor.get(p["id"]) == (len(vendors), (accounts.company() or {}).get("name")):
             continue
-        with suppress(HTTPException):
-            await ask("inbox", "POST", f"v1/anything/{p['id']}/claim")
+        if (await ask("inbox", "POST", f"v1/anything/{p['id']}/claim")).status_code == 409:
+            continue  # removed or taken meanwhile
         x = anything.plan(p["kind"], p["values"], p["doubt"], accounts.company() or {}, vendors, p["vendor"])
-        out = {"state": "done", "why": x.get("said", ""), "places": []}
+        unsure = [anything.FIELDS[k] for k in p["doubt"] if k in anything.FIELDS and p["values"].get(k)]
+        out = {"state": "done", "why": x.get("said") or (f"Not entered, because two looks at the paper differ: {', '.join(unsure)}" if unsure else ""), "places": []}
         if "ask" in x or "vendor" in x:
             out = {"state": "ask" if "ask" in x else "vendor", "why": x.get("ask") or x["vendor"], "places": []}
             _no_vendor[p["id"]] = (len(vendors), (accounts.company() or {}).get("name"))
@@ -466,7 +467,7 @@ async def enter_papers() -> None:
 
 async def enter(p: dict, step: list, vendors: list[dict]) -> dict:
     """One paper into one place -> {"text", "link"} for the person who sent it"""
-    v, what = p["values"], step[0]
+    v, what = {k: x for k, x in p["values"].items() if k not in p["doubt"]}, step[0]
     if what == "company":
         us = accounts.company() or {}
         new = {"name": us.get("name") or v["name"], "about": us.get("about") or v.get("business") or "", "city": us.get("city") or v.get("city") or "", "gstin": us.get("gstin") or v.get("gstin") or "",
@@ -1385,8 +1386,6 @@ async def module_call(module: str, path: str, request: Request):
 
 async def agreed(path: str, request: Request) -> None:
     """No payment while the purchase does not keep to its order, or while the archive says that this invoice does not keep to what was agreed, unless a person accepted it with a reason."""
-    if "library" not in ADDRESS and "orders" not in ADDRESS:
-        return
     links = [(t["txn_id"], y) for t in (await ask("transactions", "GET", "v1/transactions")).json() for y in t["links"]]
     if path == "v1/records":
         await request.body()  # kept by the request, so that it can still be handed on
@@ -1400,14 +1399,25 @@ async def agreed(path: str, request: Request) -> None:
         if kind != "goods":  # the amount for a transport is worked out here, never taken from a page
             raise HTTPException(403, "the transport is paid from the page Freight & Rates")
         bill = json.loads((await request.form()).get("bill") or "{}")
+        await prices_agreed(txn, links)
         await as_in_the_books(txn, bill, [y for t, y in links if t == txn])
-        await by_order(txn, bill)
+        if "orders" in ADDRESS:
+            await by_order(txn, bill)
     elif m := re.fullmatch(r"v1/records/(\d+)/(approve|pay|account|proof|retry)", path):
         txn = next((t for t, y in links if y["module"] == "payments" and y["record_id"] == int(m[1])), None)
-        if txn and m[2] in ("approve", "pay"):
-            await by_order(txn)
-    else:
-        return
+        if m[2] in ("approve", "pay"):
+            bill = (await ask("payments", "GET", f"v1/records/{m[1]}")).json()["bill"]
+            if bill["kind"] == "goods":
+                if not txn:
+                    raise HTTPException(409, "This payment belongs to no purchase, so nothing shows what it is for")
+                await steps_passed(bill, {y["module"]: y["record_id"] for t, y in sorted(links, key=lambda x: x[1]["record_id"]) if t == txn})
+                if "orders" in ADDRESS:
+                    await by_order(txn)
+        await prices_agreed(txn, links)
+
+
+async def prices_agreed(txn: str | None, links: list) -> None:
+    """The archive has compared the invoice with the agreed prices, and nothing in it stops the payment."""
     if "library" not in ADDRESS:
         return
     record = max((y["record_id"] for t, y in links if t == txn and y["module"] == "invoices"), default=0)
@@ -1422,14 +1432,24 @@ async def agreed(path: str, request: Request) -> None:
         raise HTTPException(409, "This invoice does not fit to a paper in the archive. Look at both papers first")
 
 
+async def steps_passed(bill: dict, last: dict[str, int]) -> None:
+    """Every step that this purchase has is named by its payment, with its true state at this moment, and the truck has come."""
+    said = bill.get("steps") or {}
+    for m, name in MODULE_NAME.items():
+        if m in said and m not in last or said.get(m) == "ok" and not await passed(m, last[m]):
+            raise HTTPException(409, f"the step {name} has not passed for this purchase")
+        if m in last and m not in said:
+            raise HTTPException(409, f"the payment does not name the step {name} of this purchase")
+    if "trucks" in last and (await ask("trucks", "GET", f"v1/records/{last['trucks']}")).json()["arrived"] == AHEAD:
+        raise HTTPException(409, "The truck has not come yet. The payment follows when the gate has seen it")
+
+
 async def as_in_the_books(txn: str, bill: dict, links: list[dict]) -> None:
     """The amount, the numbers and the steps of a payment are those of the modules. A page that sends others is refused."""
     last = {y["module"]: y["record_id"] for y in sorted(links, key=lambda y: y["record_id"])}
-    for m, said in (bill.get("steps") or {}).items():
-        if said == "ok" and (m not in last or not await passed(m, last[m])):
-            raise HTTPException(409, f"the step {MODULE_NAME.get(m, m)} has not passed for this purchase")
     if "books" not in last:
-        return
+        raise HTTPException(409, "This purchase is not in the books yet, so there is nothing to pay" if last else "There is no such purchase")
+    await steps_passed(bill, last)
     v = (await ask("books", "GET", f"api/bills/{last['books']}")).json().get("values") or {}
     flat = lambda x: re.sub(r"[^A-Z0-9]", "", str(x or "").upper())  # noqa: E731
     same = all(flat(bill.get(k)) == flat(v.get(k)) for k in ("supplier_gstin", "invoice_number", "invoice_date"))

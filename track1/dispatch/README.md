@@ -37,7 +37,7 @@ Three papers travel with a truck in India: the seller's tax invoice, the e-way b
 2. **Add files**: one PDF per truck, page 1 invoice, page 2 e-way bill, page 3 lorry receipt. At most 8 at once, because 100 calls a minute is the limit. After about 83 trucks in 24 hours it answered "That is the limit for 24 hours".
 3. A truck costs 60 credits. The [pack of 15 trucks](pack/README.md) costs 900 of the 1,000 credits of a new account and lists the expected answers.
 
-Three examples with pictures: [`WALKTHROUGH.md`](../../WALKTHROUGH.md).
+Three examples with pictures: [`WALKTHROUGH.md`](WALKTHROUGH.md).
 
 ## How it works
 

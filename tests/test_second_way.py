@@ -131,3 +131,32 @@ def test_a_page_as_large_as_a_house_is_drawn_smaller():
     d = pdfium.PdfDocument.new()
     big, a4 = d.new_page(5000, 5000), d.new_page(595, 842)
     assert (5000 * common.sharp(big)) ** 2 <= 60_000_001 and common.sharp(a4) == 150 / 72
+
+
+def test_no_payment_before_the_truck_has_come(monkeypatch):
+    """Asked from the server itself, whatever a page sends."""
+    import asyncio
+
+    import pytest
+    from fastapi import HTTPException
+
+    from suite.modules import ui
+
+    class R:
+        def __init__(self, x):
+            self.x = x
+
+        def json(self):
+            return self.x
+
+    came = {"arrived": "ahead"}
+
+    async def ask(module, method, path, **kw):
+        return R({"state": "done"} if module == "books" else {"state": "ready", "decision": None, "outcome": "GO", **came})
+
+    monkeypatch.setattr(ui, "ask", ask)
+    go = lambda: asyncio.run(ui.steps_passed({"steps": {"trucks": "ok", "books": "ok"}}, {"trucks": 1, "books": 1}))  # noqa: E731
+    with pytest.raises(HTTPException, match="not come yet"):
+        go()
+    came["arrived"] = "2026-12-11"
+    go()

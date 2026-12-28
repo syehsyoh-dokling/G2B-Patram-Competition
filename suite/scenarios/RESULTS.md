@@ -98,7 +98,7 @@ python suite/scenarios/play.py --hosted   # Patram reads everything again
 | P06 | The same invoice a second time ([public case](https://www.gocomet.com/blog/freight-invoice-errors/)) | upload | STOP | not prepared | yes | TX-000048 |
 | P07 | Price higher than in the price memo | upload | STOP | not prepared | yes | TX-000049 |
 | P08 | Above the limit of the automation: a person approves | upload | READY | paid | yes | TX-000044 |
-| P09 | The invoice did not pass its check | upload | HOLD | rejected | yes | TX-000050 |
+| P09 | The invoice did not pass its check | upload | refused | refused | yes | TX-000050 |
 | P10 | No bank details on the invoice | upload | READY | paid | yes | TX-000051 |
 | P11 | A stamp covers the account number | upload | PERSON | paid | yes | TX-000052 |
 | P12 | The cancelled cheque is in another name ([public case](https://medicaldialogues.in/news/industry/pharma/ahmedabad-pharma-firm-duped-of-rs-50-lakh-in-email-spoofing-fraud-167203)) | upload | PERSON | rejected | yes | TX-000053 |

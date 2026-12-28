@@ -2769,8 +2769,8 @@
    "title": "The invoice did not pass its check",
    "how": "upload",
    "what": "failed",
-   "first": "HOLD",
-   "end": "rejected",
+   "first": "refused",
+   "end": "refused",
    "source": "",
    "file": "P09.jpg",
    "true": {

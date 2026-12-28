@@ -162,20 +162,33 @@ def test_samples_from_truck_to_books(app):
     for m, k in (("trucks", got["truck_1.pdf"]["id"]), ("invoices", i), ("books", b)):
         assert ui(url, "POST", "/api/transactions/v1/status", json={"module": m, "record_id": k, "status": "ok", "summary": "passed"}).status_code == 200
     values["grand_total"] += 1
-    assert send(txn=txn).status_code == 409  # another amount than in the books
-    values["grand_total"] -= 1
     for _ in range(120):  # first the invoice is compared with the agreed prices
-        p = send(txn=txn).json()
-        if "still being compared" not in str(p.get("detail")):
+        r = send(txn=txn)
+        if r.status_code != 425:
             break
         time.sleep(0.5)
+    assert r.status_code == 409 and "cannot be changed" in r.json()["detail"]  # another amount than in the books
+    values["grand_total"] -= 1
+    assert "no such purchase" in send(txn="TX-999999").json()["detail"]
+    steps, values["steps"] = values["steps"], {"books": "ok"}
+    assert "does not name the step Gate" in send(txn=txn).json()["detail"]  # a page cannot leave a step out
+    values["steps"] = steps
+    p = send(txn=txn).json()
     assert "id" in p, p
     p = wait(url, f"/api/payments/v1/records/{p['id']}")
     assert p["result"]["outcome"] == "READY" and p["result"]["due"] == "2026-12-26" and p["result"]["note"]["by"] == "patram" and "3,12,807.62" in p["result"]["note"]["text"]
     assert p["result"]["not_automatic"] == ["Automatic payment is switched off."]
-    ui(url, "POST", f"/api/payments/v1/records/{p['id']}/approve", json={"pay": True})
+    approve = lambda: ui(url, "POST", f"/api/payments/v1/records/{p['id']}/approve", json={"pay": True, "note": "seen by me"})  # noqa: E731
+    assert "already" in send(txn=txn).json()["detail"]  # one purchase, one payment for its goods
+    assert "no purchase" in approve().json()["detail"]
+    ui(url, "POST", f"/api/transactions/v1/transactions/{txn}/links", json={"module": "payments", "record_id": p["id"]})
+    r = approve()
+    assert r.status_code == 200, r.text
     paid = wait(url, f"/api/payments/v1/records/{p['id']}", ("paid", "returned"))
     assert paid["state"] == "paid" and paid["reference"].startswith("SANDBOX")
+    ui(url, "POST", f"/api/trucks/v1/records/{got['truck_1.pdf']['id']}/decision", json={"decision": "HOLD", "note": "looked again"})
+    r = approve()
+    assert r.status_code == 409 and "Gate has not passed" in r.json()["detail"]  # the gate is asked again at the release, not only when the payment is prepared
     d = ui(url, "POST", f"/api/trucks/v1/records/{got['truck_3.pdf']['id']}/decision", json={"decision": "HOLD", "note": "covered value"}).json()
     assert d["decision"] == "HOLD" and d["outcome"] == "PERSON"  # the module's own result stays
 
@@ -357,10 +370,10 @@ def test_a_price_that_was_not_agreed_holds_the_payment(app):
             break
         time.sleep(0.25)
     assert [(m["state"], m["rate"], m["price"]) for m in x["found"] if m["state"] != "TWICE"] == [("HIGHER", 2512.35, 2450.0)]  # other tests use the same invoice
-    assert send().status_code == 409 and x["found"][-1]["invoice"]["name"].endswith("/Tax invoice.jpg")
+    assert (r := send()).status_code == 409 and "archive" in r.json()["detail"] and x["found"][-1]["invoice"]["name"].endswith("/Tax invoice.jpg")
     for m in x["found"]:
         ui(url, "POST", "/api/library/v1/matches/accept", json={"key": m["key"], "note": "agreed by phone"})
-    assert send().status_code == 422  # now only the bill itself is missing
+    assert (r := send()).status_code == 409 and "not in the books" in r.json()["detail"]  # the price is accepted; now only the books are missing
     for _ in range(40):
         if any(e["kind"] == "archive" for e in ui(url, "GET", f"/api/transactions/v1/transactions/{txn}/events").json()):
             break
