@@ -7,10 +7,10 @@
 | | |
 |---|---|
 | **Live application** | **https://g2b.muwahid.org**, then the button **Demo only**. No account, no key, nothing to install |
-| **Video** | *(link follows: the video is being uploaded)* |
+| **Video** | **https://youtu.be/6277zZ02pHo**, 3 minutes |
 | **Source code** | https://github.com/syehsyoh-dokling/G2B-Patram-Competition |
 | **Write-ups**, two pages each | [Track 1](writeup/TRACK1.pdf), [Track 2](writeup/TRACK2.pdf), [Track 3](writeup/TRACK3.pdf), [Track 4](writeup/TRACK4.pdf) |
-| **Test results** | the button **Test results (demo only): see here** on the first page, or System Settings → Accuracy Results |
+| **Test results** | **https://g2b.muwahid.org/#/results**, without an account; or the button **Test results (demo only): see here** on the first page, or System Settings → Accuracy Results |
 | **Track 1 in the Playground** | import [`workflow6.json`](track1/dispatch/workflow6.json) and follow [this page](track1/dispatch/WALKTHROUGH.md) |
 
 **G2B in one minute.** A wholesaler in India receives goods by truck and pays for them later. G2B follows one purchase under one number: the order or contract, the papers of the truck, the invoice, the books and the payment. Patram 1.5 reads the papers, the program

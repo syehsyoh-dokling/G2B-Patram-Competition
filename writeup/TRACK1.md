@@ -2,7 +2,7 @@
 
 **G2B, Verify Prior to Pay. Three papers of a goods truck in, one answer out: GO, HOLD or PERSON.**
 
-Code: https://github.com/syehsyoh-dokling/G2B-Patram-Competition (`track1/dispatch/workflow6.json`). Demo: https://g2b.muwahid.org, button "Demo only". Video: (link)
+Code: https://github.com/syehsyoh-dokling/G2B-Patram-Competition (`track1/dispatch/workflow6.json`). Demo: https://g2b.muwahid.org, button "Demo only". Video, 3 minutes: https://youtu.be/6277zZ02pHo. Live test results: https://g2b.muwahid.org/#/results
 
 ## The problem
 
@@ -31,7 +31,7 @@ We tested that first. Patram reads well: 99.2% of the values on 126 trucks were 
 
 ## Results
 
-The expected answer of every truck was written down before anything was read.
+The expected answer of every truck was written down before anything was read. **Check it yourself, without an account:** https://g2b.muwahid.org/#/results/track-1 shows the trucks one by one with their papers, and Patram alone beside G2B.
 
 | | Right | Problem trucks let go | Clean trucks stopped |
 |---|---|---|---|

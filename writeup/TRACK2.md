@@ -2,7 +2,7 @@
 
 **G2B Live Archive. Questions in English and Hindi over scanned circulars, contracts and price memos.**
 
-Code: https://github.com/syehsyoh-dokling/G2B-Patram-Competition (`track2/`). Demo: https://g2b.muwahid.org, button "Demo only", then Live Archive. Video: (link)
+Code: https://github.com/syehsyoh-dokling/G2B-Patram-Competition (`track2/`). Demo: https://g2b.muwahid.org, button "Demo only", then Live Archive. Video, 3 minutes: https://youtu.be/6277zZ02pHo. Live test results: https://g2b.muwahid.org/#/results
 
 ## Our question
 
@@ -24,7 +24,7 @@ Every answer names its document and page.
 
 ## Results
 
-100 questions of our own over 29 documents, run once. 80 have an answer, 20 do not.
+100 questions of our own over 29 documents, run once. 80 have an answer, 20 do not. **Check it yourself, without an account:** https://g2b.muwahid.org/#/results/track-2 shows the result, the 66 newest questions one by one with their pages, and Patram alone beside G2B.
 
 | What Patram or OCR gives | Right answers (80) | Right "not found" (20) | Wrong answers shown (100) |
 |---|---|---|---|

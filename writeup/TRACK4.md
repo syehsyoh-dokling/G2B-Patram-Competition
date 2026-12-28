@@ -2,7 +2,7 @@
 
 **G2B purchase books, Built for Bharat. Bills in English and Hindi, on one small GPU.**
 
-Code: https://github.com/syehsyoh-dokling/G2B-Patram-Competition (`track4/`). Demo: https://g2b.muwahid.org, button "Demo only", then Purchase Register. Video: (link)
+Code: https://github.com/syehsyoh-dokling/G2B-Patram-Competition (`track4/`). Demo: https://g2b.muwahid.org, button "Demo only", then Purchase Register. Video, 3 minutes: https://youtu.be/6277zZ02pHo. Live test results: https://g2b.muwahid.org/#/results
 
 ## The problem
 
@@ -23,7 +23,7 @@ Every bill, payment, sale and expense becomes one entry with debit and credit. F
 
 ## Results
 
-288 new bills, each read once after the code was frozen.
+288 new bills, each read once after the code was frozen. **Check it yourself, without an account:** https://g2b.muwahid.org/#/results/track-4 shows the result, the 60 newest Hindi bills one by one with their pictures, and Patram alone beside G2B.
 
 | Bills | Patram alone: a wrong value got through | G2B: a wrong value got through | Faulty bills stopped |
 |---|---|---|---|

@@ -2,7 +2,7 @@
 
 **G2B invoice check. Every value says whether it may be trusted: accept, review or abstain.**
 
-Code: https://github.com/syehsyoh-dokling/G2B-Patram-Competition (`track3/`). Demo: https://g2b.muwahid.org, button "Demo only". Video: (link)
+Code: https://github.com/syehsyoh-dokling/G2B-Patram-Competition (`track3/`). Demo: https://g2b.muwahid.org, button "Demo only". Video, 3 minutes: https://youtu.be/6277zZ02pHo. Live test results: https://g2b.muwahid.org/#/results
 
 ## The problem
 
@@ -20,7 +20,7 @@ A payments clerk checks supplier invoices before money leaves. A wrong GSTIN, ta
 
 ## Results
 
-400 new invoices in eight sets, each read once after the code was frozen. They cover other layouts, discounts, several GST rates and six kinds of damage.
+400 new invoices in eight sets, each read once after the code was frozen. They cover other layouts, discounts, several GST rates and six kinds of damage. **Check it yourself, without an account:** https://g2b.muwahid.org/#/results/track-3 shows every invoice with its picture, and Patram alone beside G2B.
 
 | | Patram alone | G2B |
 |---|---|---|

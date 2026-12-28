@@ -198,7 +198,9 @@ All 18 steps, and which of them are new: [details](DETAILS.md#one-delivery-from-
 
 ## Try it
 
+- **Video, 3 minutes:** https://youtu.be/6277zZ02pHo
 - **Online, nothing to install:** https://g2b.muwahid.org, button **Demo only**.
+- **All test results, case by case, without an account:** https://g2b.muwahid.org/#/results
 - **How to use it,** from the address and the login to a paid purchase: [`WALKTHROUGH.md`](WALKTHROUGH.md).
 - **The workflow in the Playground,** three trucks with pictures: [`track1/dispatch/WALKTHROUGH.md`](track1/dispatch/WALKTHROUGH.md). The [pack of 15 trucks](track1/dispatch/pack/README.md) costs 900 of the 1,000 credits of a new account; its expected answers were written before any paper was read.
 - **On your computer,** without a key or a GPU:
