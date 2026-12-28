@@ -234,7 +234,8 @@ function starter(module, i) {
       const s = mine[pick.value], r = await fetch("/api/samples/" + s.file);
       if (!r.ok) throw new Error("The sample is missing");
       await begin(module, [[await r.blob(), s.file]], s.arrived);
-    })}, "Use sample")) : null);
+    })}, "Use sample")) : null,
+    mine.length && module === "trucks" && FRONT.who && FRONT.who.email === "visitor" ? el("p", {class: "muted"}, "Everybody shares this demo. If a sample was used before you, G2B notices it and asks a person: papers may bring goods in only once. Purchases that wait for a payment stand under ", el("a", {href: "#/payments"}, "Supplier Payments"), ".") : null);
 }
 const starters = () => el("div", {class: "cards"}, LINE.slice(0, 3).map(starter));
 
