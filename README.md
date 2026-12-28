@@ -53,7 +53,7 @@ In the Playground, Patram alone had all three pages and all rules in one Extract
 ## The process, step by step, with its results
 
 One purchase keeps one ID from the order to the payment. Each step below says what happens, then how it did in tests. **Patram alone** means that Patram gets the same pages and decides or fills in by itself. **Patram + orchestration** is G2B: Patram reads, engines check, Patram words the result.
-Cases are new to the program unless a line says otherwise, and papers are drawn by us unless it says public. How to click through all this: [`WALKTHROUGH.md`](WALKTHROUGH.md).
+Cases are new to the program unless a line says otherwise, and papers are drawn by us unless it says public. How to click through all this: [`WALKTHROUGH.md`](WALKTHROUGH.md). All of it on two pages: [the write-up](writeup/G2B.pdf).
 
 ### 1. Order or contract
 

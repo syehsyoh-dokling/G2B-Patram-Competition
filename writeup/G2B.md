@@ -2,7 +2,15 @@
 
 **Submitted to Track 1, the entry to one application for all four tracks. Patram 1.5 reads, fixed rules check, and a person decides only what is in doubt.**
 
-Demo: https://g2b.muwahid.org, button "Demo only". Test results, with single cases to open: https://g2b.muwahid.org/#/results. Video, 3 minutes: https://youtu.be/6277zZ02pHo. Code: https://github.com/syehsyoh-dokling/G2B-Patram-Competition (`track1/dispatch/workflow7.json`)
+**Start here.** These two pages join our separate documents into one. Each of them goes deeper:
+
+- **Try it:** https://g2b.muwahid.org, button "Demo only", no account needed, in English or Hindi. The example cloud of the gate camera: https://camera-g2b.muwahid.org
+- **Watch it:** the video, 3 minutes: https://youtu.be/6277zZ02pHo
+- **Read the guide:** [WALKTHROUGH](https://github.com/syehsyoh-dokling/G2B-Patram-Competition/blob/main/WALKTHROUGH.md) shows click by click how to use G2B, with five things to try in five minutes.
+- **Read the flow:** [README](https://github.com/syehsyoh-dokling/G2B-Patram-Competition/blob/main/README.md) follows one purchase step by step, with the result of each step; [DETAILS](https://github.com/syehsyoh-dokling/G2B-Patram-Competition/blob/main/DETAILS.md) has every test and limit.
+- **Check the results:** https://g2b.muwahid.org/#/results, with single cases to open.
+- **Run Track 1 in the Playground:** import [workflow7.json](https://github.com/syehsyoh-dokling/G2B-Patram-Competition/blob/main/track1/dispatch/workflow7.json) and follow [its guide](https://github.com/syehsyoh-dokling/G2B-Patram-Competition/blob/main/track1/dispatch/WALKTHROUGH.md). All code: https://github.com/syehsyoh-dokling/G2B-Patram-Competition
+- **One track in depth:** [Track 1](https://github.com/syehsyoh-dokling/G2B-Patram-Competition/blob/main/writeup/TRACK1.pdf), [Track 2](https://github.com/syehsyoh-dokling/G2B-Patram-Competition/blob/main/writeup/TRACK2.pdf), [Track 3](https://github.com/syehsyoh-dokling/G2B-Patram-Competition/blob/main/writeup/TRACK3.pdf), [Track 4](https://github.com/syehsyoh-dokling/G2B-Patram-Competition/blob/main/writeup/TRACK4.pdf), two pages each.
 
 ## The problem of a real business
 
@@ -73,7 +81,7 @@ Patram reads well: 99.2% of the values on 126 trucks were right at the first loo
 
 - **Most test papers are synthetic,** also the 120 bills from the public dataset. Not tested: a full set of real truck papers with stamps and handwriting, printed papers photographed with a phone, and real crumpled bills.
 - **Nobody uses it yet:** no transport company, no shop owner. No accountant has checked the reports.
-- **It can miss.** On 48 trucks drawn to be hard the application let 1 of 24 problem trucks go: one digit too many in a long number. 0 of 36 means that the true share is below about 8% (95% confidence), not zero.
+- **It can miss.** On 96 trucks drawn to be hard the application lets 1 of 44 problem trucks go, for one digit too many in a long number; at first reading it was 2 of 44, one through a mistake of ours that is corrected. 0 of 36 means that the true share is below about 8% (95% confidence), not zero.
 - **No gain on the public benchmark of Track 2:** 42% right on ViDoRe V3 against 39% with OCR, which is not proven. CORD-v2 has not run.
 - The Android app is built but was not tried on a real phone.
 

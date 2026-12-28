@@ -1,6 +1,6 @@
 # Walkthrough: how to use G2B
 
-*Verify Prior to Pay.* This page shows how to use the application, from its address to a paid purchase. What G2B does, how it works and how well it does it stands in the [README](README.md).
+*Verify Prior to Pay.* This page shows how to use the application, from its address to a paid purchase. What G2B does, how it works and how well it does it stands in the [README](README.md); [the write-up](writeup/G2B.pdf) joins both on two pages.
 
 ## Demo access & Testing
 
