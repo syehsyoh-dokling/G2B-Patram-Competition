@@ -167,7 +167,7 @@
 /* ---- Purchases: lanes by who has to act ---- */
 
 @media (max-width: 1150px) { .mailroom { grid-template-columns: 280px minmax(0, 1fr); } .ticket, .talk, .stack, .monitor { grid-template-columns: minmax(0, 1fr); } .ticket .stub { border-left: 0; border-top: 3px dashed #b9cbc1; } .ticket .stub::before, .ticket .stub::after { display: none; } .screen.empty, .reel { grid-column: 1; } :is([data-page=gate], [data-page=check]) .startwork { grid-template-columns: minmax(0, 1fr); } [data-page=gate] .startwork .pic { display: none; } .strips a { grid-template-columns: minmax(0, 1fr) auto; } .strips .said { grid-column: 1 / 3; } }
-@media (max-width: 800px) { .mailroom, .lanes { grid-template-columns: minmax(0, 1fr); } .post { border-right: 0; } .desk-top .letter { padding: 16px; } .lane { min-height: 0; padding: 10px 14px; } .lane + .lane { border-left: 0; border-top: 4px dashed #f3f6f4; } .station { padding: 4px 12px; overflow-x: auto; } .board5 section { min-height: 0; } .specimen { display: none; } }
+@media (max-width: 800px) { .mailroom, .lanes { grid-template-columns: minmax(0, 1fr); } .post { border-right: 0; } .desk-top .letter { padding: 16px; } .lane { min-height: 0; padding: 10px 14px; } .lane + .lane { border-left: 0; border-top: 4px dashed #f3f6f4; } .station { padding: 4px 12px; overflow-x: auto; } .specimen { display: none; } }
 
 /* ---- Vendor Directory: cards in a card index ---- */
 :is([data-page=vendors], [data-page=freight], [data-page=billing], [data-page=report], [data-page=report-payments], [data-page^=accounts]) #side main { max-width: 1500px; }
@@ -367,7 +367,7 @@ input[type=url] { font: inherit; padding: 8px 10px; border: 1px solid var(--edge
 @media print { .stated { display: block; background: none !important; padding: 0 !important; margin: 0 !important; } }
 
 /* ---- Accuracy Results: Patram alone beside G2B ---- */
-.sim { border-top: 3px solid var(--ink); padding: 20px 0 30px; } .sim h2 { font-size: 30px; } .sim h3 { font-size: 21px; } .sim .lead { margin: 4px 0 14px; } .bytrack { font-size: 30px; margin: 10px 0 14px; }
+.sim { border-top: 3px solid var(--ink); padding: 20px 0 30px; } .sim h2 { font-size: 30px; } .sim h3 { font-size: 21px; } .sim .lead { margin: 4px 0 14px; }
 .sim .key { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 22px; padding: 0; margin: 0 0 14px; font-size: 16px; } .sim .key li { display: flex; align-items: center; gap: 8px; } .sim .key svg { width: 16px; height: 16px; } .sim .key .dot { position: static; transform: none; }
 .pickers { display: flex; flex-wrap: wrap; gap: 12px 22px; margin: 0 0 14px; } .pickers label { display: grid; gap: 4px; font-size: 15px; } .pickers select { font: inherit; font-size: 16px; padding: 8px 10px; max-width: 100%; }
 .three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; } .three p { margin: 2px 0 8px; } .three .sum b { font: 600 44px/1 var(--sign); } .squares { margin: 12px 0 0; } .squares small { display: block; font-size: 15px; margin: 0 0 4px; } .squares svg { display: block; width: 100%; }

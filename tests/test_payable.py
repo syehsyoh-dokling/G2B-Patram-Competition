@@ -192,6 +192,20 @@ def test_another_account_must_be_confirmed_by_a_person(client):
     assert c.post(f"/v1/records/{i}/approve", json={}).json()["instruction"]["account_number"] == SAVED["account"]
 
 
+def test_the_first_account_of_a_supplier_that_is_not_the_one_on_the_bill_is_held(client):
+    """An invoice that asks for another account than the one the supplier gave on the telephone: seen before the payment, not after it."""
+    c, looks = client
+    new = {**BILL, "supplier_gstin": "27ZZZFX4208G6Z3", "supplier_name": "Yamuna Lighting", "invoice_number": "Y1"}
+    i = send(c, looks, {**OTHER, "holder": "Yamuna Lighting"}, **new)["id"]
+    a = {"holder": "Yamuna Lighting", "account": "8736224296", "ifsc": "SYNB0002951", "how": "called them"}
+    c.post(f"/v1/records/{i}/account", json=a)
+    r = ready(c, i)
+    assert r["result"]["outcome"] == "HOLD" and OTHER["account"][-4:] in r["result"]["why"][0] and "4296" in r["result"]["why"][0]
+    assert c.post(f"/v1/records/{i}/approve", json={"note": "it is fine", "pay": True}).status_code == 409
+    c.post(f"/v1/records/{i}/account", json={**a, "how": "called them again, the bill is wrong"})
+    assert ready(c, i)["result"]["outcome"] == "READY" and c.post(f"/v1/records/{i}/approve", json={}).json()["instruction"]["account_number"] == "8736224296"
+
+
 def test_a_missing_step_needs_a_reason_and_wrong_input_is_refused(client):
     c, looks = client
     i = send(c, looks, SAME, invoice_number="7", steps={"books": "ok"})["id"]

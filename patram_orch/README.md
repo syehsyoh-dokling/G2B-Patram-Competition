@@ -36,9 +36,9 @@ Add an engine by writing `run(read) -> EngineResult` and registering it in
 pip install -r requirements.txt
 python -m pytest -q tests                                        # no GPU (needs pytest)
 python data/make_synthetic_beams.py --n 60 --out data/synthetic_beams
-python run_eval.py --dataset synthetic_beams --data-dir data/synthetic_beams --reader mock   # pipeline test only
-python run_eval.py --dataset synthetic_beams --data-dir data/synthetic_beams --reader hf     # Patram, GPU
-python run_eval.py --dataset tatdqa --data-dir path/to/tatdqa --reader hf --limit 200
+python -m patram_orch.run_eval --dataset synthetic_beams --data-dir data/synthetic_beams --reader mock   # pipeline test only
+python -m patram_orch.run_eval --dataset synthetic_beams --data-dir data/synthetic_beams --reader hf     # Patram, GPU
+python -m patram_orch.run_eval --dataset tatdqa --data-dir path/to/tatdqa --reader hf --limit 200
 ```
 
 `run_eval.py` scores two systems on the same items and prints one table:

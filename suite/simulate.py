@@ -189,9 +189,11 @@ def buy(app, c: dict) -> dict:
     if r["result"]["need"]:
         w = c["supplier"]
         with app.first:  # two bills of one new supplier must not both confirm the account
-            if app.wait(path, open_)["result"]["need"]:
+            for _ in range(2):  # an account that is not the one on the bill is held once, and then confirmed again
+                if not app.wait(path, open_)["result"]["need"]:
+                    break
                 app.http.post(path + "/account", json={"holder": w["name"], "account": w["account"][:-4] + "0000" if end == "returned" else w["account"], "ifsc": w["ifsc"], "size": "small", "how": "Confirmed by telephone, on the number in the contract"}).raise_for_status()
-                app.wait(path, open_)
+            app.wait(path, open_)
     if end == "waits":
         app.status("payments", p, "person", "Waits for your approval")
         return {**out, "end": end}

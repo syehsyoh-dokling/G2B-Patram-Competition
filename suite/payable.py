@@ -127,6 +127,12 @@ def copy_of(bill: dict, p: dict) -> str:
     return "day and amount" if bill["invoice_date"] and bill["grand_total"] and (bill["invoice_date"], bill["grand_total"]) == (p["invoice_date"], p["grand_total"]) else ""
 
 
+def alike(bill: dict, p: dict) -> bool:
+    """Numbers that differ only by letters and digits that look the same, such as O and 0, or of which one is missing."""
+    a, b = (number(x["invoice_number"]).translate(str.maketrans("OQDILSBZG", "000115826")) for x in (bill, p))
+    return not a or not b or a == b
+
+
 def decide(bill: dict, read: dict, supplier: dict | None, paid: list[dict], today: date, proof: dict | None = None, like: list = ()) -> dict:
     """READY, HOLD or PERSON with the reasons. paid: earlier approved or paid bills of the same supplier. need: what a person has to do first.
     like: earlier payments with the same name of the supplier where a GSTIN is missing; they can only raise a question."""
@@ -147,6 +153,10 @@ def decide(bill: dict, read: dict, supplier: dict | None, paid: list[dict], toda
         hold.append(f"Invoice {bill['invoice_number']} of this supplier was already approved for payment on {day(date.fromisoformat(twin['approved'][:10]))}.")
     if not amount:
         hold.append("The amount to pay is not known.")
+    if not number(bill["invoice_number"]):
+        look.append("The bill has no number, so it cannot be compared with the bills that were paid. Compare the pictures first.")
+    if not twin and not freight(bill) and (near := next((p for p in paid if copy_of(bill, p) == "day and amount" and alike(bill, p)), None)):
+        look.append(f"Another bill of this supplier has the same day, the same amount and almost the same number: {near['invoice_number'] or 'none'}. Compare the two pictures first.")
     if not bill["supplier_gstin"] and not freight(bill):
         look.append("The bill has no supplier GSTIN, so the supplier cannot be compared with earlier bills.")
     if twin2 := next((p for p in like if copy_of(bill, p)), None):

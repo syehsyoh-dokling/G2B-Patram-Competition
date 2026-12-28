@@ -31,7 +31,6 @@ import readers
 
 TEST = {7: ["hindi3"], 6: ["hindi3"], 5: ["hindi2", "public2", "own2", "rates5"], 4: ["hindi"], 3: ["public3", "fresh5", "rates"], 2: ["public3", "fresh5", "rates"], 1: ["public", "fresh3"]}  # the pages each version was tested on
 TRACK3_READS = {"public": "final_public/reads_public.jsonl", "fresh3": "final_fresh3/reads_fresh3.jsonl"}
-TARGET = {"thermal": "thermal receipt", "handwritten": "handwritten-style bill book", "classic": "printed, ruled", "minimal": "printed, plain"}
 # Seconds of work: (low, middle, high). Assumptions, not measured with real users; see README.
 WORK = {"type_field": (4, 7, 10), "open_bill": (8, 12, 20),              # typing everything
         "photo": (5, 8, 15), "glance": (3, 6, 12), "confirm": (2, 4, 7), "fix": (6, 10, 16), "rows": (15, 30, 60)}  # with the app

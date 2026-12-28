@@ -389,7 +389,9 @@ def compare(order: dict, facts: dict, before: list[dict], printed: str | None) -
             stop(f"article{n}", f"{name}: the {what} says {ln['description']}. A person must say if this is the same article.")
         qty, rate, amount = (number(x.get(k)) for k in ("quantity", "rate", "amount"))
         price, agreed = amount / qty if qty and amount else rate, Decimal(ln["rate"]) * (1 - Decimal(ln.get("discount") or 0) / 100)
-        if price is not None and price > agreed + Decimal("0.011"):
+        if price is None:
+            stop(f"price{n}", f"{name}: the invoice shows no quantity with an amount and no price for one, so it cannot be compared with the {what}. Look at both papers.")
+        elif price > agreed + Decimal("0.011"):
             stop(f"price{n}", f"{name}: the invoice asks {rupees(float(price))} for one, the {what} says {rupees(float(agreed))}.")
         if ln.get("quantity") and qty:
             k = order["lines"].index(ln)

@@ -102,7 +102,7 @@ def test_an_older_database_makes_root(monkeypatch, tmp_path):
     db.close()
     m = fresh(monkeypatch, tmp_path, "suite.modules.ui", SUITE_MODE="own")
     a = sys.modules["suite.accounts"]
-    assert m and a.people()[0]["root"] and a.who(a.session("old@x", "Old"))["root"]
+    assert m and a.people()[0]["root"] and a.who(a.session("old@x", "Old", "*"))["root"]
 
 
 def test_the_demo_as_one_part(ui):

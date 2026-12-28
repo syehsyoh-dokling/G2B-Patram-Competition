@@ -126,6 +126,12 @@ def patram_text():
 
 
 # ---------------------------------------------------------------- pages
+def sharp(page) -> float:
+    """150 dots per inch, but never more dots than a picture may have."""
+    w, h = page.get_size()
+    return min(150 / 72, (60_000_000 / max(w * h, 1)) ** 0.5)
+
+
 def to_images(files: list[tuple[str, bytes]]) -> list:
     """The pages of pictures and PDFs, upright and not too large."""
     from PIL import Image, ImageOps
@@ -139,7 +145,7 @@ def to_images(files: list[tuple[str, bytes]]) -> list:
                 with PDF, pdfium.PdfDocument(data) as pdf:
                     if len(pdf) + len(out) > MAX_PAGES:
                         raise HTTPException(413, f"at most {MAX_PAGES} pages")
-                    images = [pdf[i].render(scale=150 / 72).to_pil() for i in range(len(pdf))]
+                    images = [pdf[i].render(scale=sharp(pdf[i])).to_pil() for i in range(len(pdf))]
             else:
                 img = Image.open(io.BytesIO(data))
                 if img.width * img.height > 60_000_000:

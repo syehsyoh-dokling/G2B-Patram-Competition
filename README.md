@@ -19,28 +19,23 @@ From the truck's papers to the payment, one unique ID follows the purchase throu
 
 ## The result
 
-On new cases. "Patram alone" got the same pages; for trucks it is the best of three ways of asking it, unless the row says otherwise.
+New cases, unless the row says otherwise. "Patram alone" got the same pages; for trucks it is the best of three ways of asking it, unless the row says otherwise.
 
 | | Patram alone | G2B |
 |---|---|---|
 | **60 new trucks, papers in other layouts**, `workflow6.json`, the one we submit, through the API | 36 right, 1 of 36 let go, 17 of 24 stopped | **53 right, 0 of 36 let go, 5 of 24 stopped** |
 | **Trucks, an earlier workflow in the BharatGen Playground** (75, `workflow4.json`, one layout) | not run there | **74 of 75 right, 0 of 52 problem trucks let go, 1 of 23 clean trucks stopped** |
-| Trucks through the API (126) | 85 right, 7 of 78 let go, 19 of 48 stopped | **126 right, 0 of 78 let go, 0 of 48 stopped** |
-| **The 72 newest trucks**, half of the papers with box names that nothing had seen ("Usable up to", "Moved by truck"), at the gate of G2B | 34 right, 17 of 48 let go, 12 of 24 stopped (one way of asking) | **68 right, 0 of 48 let go, 2 of 24 stopped.** The Playground workflow alone, on the same answers: 52 right, 0 let go, 16 stopped |
+| Trucks through the API (126, `workflow4.json`, one layout) | 85 right, 7 of 78 let go, 19 of 48 stopped | **126 right, 0 of 78 let go, 0 of 48 stopped** |
 | 504 trucks, one layout, at the gate of G2B (read once before by an older version) | not run | **497 right, 0 of 312 let go, 3 of 192 stopped** |
-| [Every truck that ran in the Playground, sent to the application too](suite/playground/LOG.md) (255). Most were seen while we built it, so this shows the same treatment, not fresh accuracy | 126 right, 20 of 158 let go, 59 of 97 stopped | In the Playground, all versions: 235 right, 0 let go, 16 stopped. **In G2B: 253 right, 0 of 158 let go, 1 of 97 stopped** |
-| [96 trucks drawn to be hard](track1/dispatch/HISTORY.md#96-trucks-drawn-to-be-hard-28-december-2026), sent to G2B on 28 December: a digit three to five times in a row in the e-way bill number, or a fourth page behind the papers | not run | 84 right, **1 of 44 let go**, 8 of 52 stopped |
+| [48 trucks drawn to be hard](track1/dispatch/HISTORY.md#96-trucks-drawn-to-be-hard-28-december-2026), new and read once: a digit three to five times in a row in the e-way bill number, or a fourth page behind the papers. The 48 before them: 40 right, 1 of 20 let go through a mistake of ours, since corrected | not run | 40 right, **1 of 24 let go**, 6 of 24 stopped |
 | Trucks with one value covered or struck out (48) | 4 let go; 45 if it is asked for one word | **0 let go, all to a person** |
 | Wrong invoice values accepted (24,276) | 1,009 | **12** |
 | Wrong or damaged invoices approved, the newest eight sets (212) | 18, and only 14 of 188 correct ones approved | **2, and 176 of 188 correct ones approved** |
 | Correct public invoices approved without a person (120, version 2 of the reader; an earlier public set gave 70.8%, the newest version has had no new public set) | 69.2% | **95.0%** |
 | Bills with a wrong value taken as sure (288, 60 of them Hindi) | 87 | **7** |
 | Questions about the books (65) | 16 | **62** |
-| Table questions, right number (26) | 21 | **26** |
-| Does the invoice keep to its contract and memos? (42) | 7 | **36** |
 | The whole way, truck to payment (three runs of 40 trucks) | not run | **120 ended as they should; 0 of 54 problem purchases paid** |
 | The whole application, 40 purchases with [the troubles the organisers name](suite/whole/LOG.md) | no to all 40 | **38 ended right; 0 of 21 problem purchases paid; 2 good ones waited for a person** |
-| The transport of the last 40 trucks, to the payment | not run | **18 of 18 due paid with the right amount; 0 of 22 others paid** |
 
 With 0 of 52, the true share let go in the Playground is below about 6%, not zero.
 The 60 trucks include forms that no version had ever seen: with one of those on the truck 27 of 34 were right, without 26 of 26. All seven misses went to a person.
@@ -58,7 +53,7 @@ Patram **reads** well: 99.2% of the values on 126 trucks were right at the first
 | **All 174** | **51 (29%)** | **93 (53%)** | **174 (100%)** |
 
 The equal first row is not a strength of Patram alone: the right trucks pass, and the wrong ones pass with them. A check is worth something only if it stops the wrong ones.
-These papers are drawn and were read through the API. 100% here does not mean never wrong: one clean truck was stopped in the Playground. All eight tests of Patram alone, and what it does with room to reason: [details](DETAILS.md#1-we-tested-patram-alone-first).
+These papers are drawn, have one layout, and were read through the API with the rules of `workflow4.json`. 100% here does not mean never wrong: one clean truck was stopped in the Playground. All eight tests of Patram alone, and what it does with room to reason: [details](DETAILS.md#1-we-tested-patram-alone-first).
 
 ## How it works
 
@@ -194,7 +189,9 @@ These are published cases. We have not interviewed clerks, and we do not know ho
 ## Known limits
 
 - **Mostly synthetic papers.** We have not tested printed papers photographed with a phone, or a full set of real truck papers with handwriting and stamps.
-- **A number with the same digit several times in a row** is Patram's weak spot: 1118 is easily read as 118 or 11118. One receipt with a digit too many passed as right, the only problem truck that G2B has let go in these tests.
+- **A number with the same digit several times in a row** is Patram's weak spot: 1118 is easily read as 118 or 11118. One receipt with a digit too many passed as right. A second problem truck passed the same day through a mistake of ours, which is corrected.
+- **A fourth page.** The Playground workflow reads pages 1 to 3 only. In a test with saved answers it let 8 of 8 trucks go that carried a paper of another truck on page 4. The application reads up to three pages more and sends such a truck to a person.
+- **The app on a phone** is built and can be installed, but we have not tried it on a real phone at a real gate.
 - **No users yet.** We do not know how many minutes a clerk needs for a truck today. In the runs from truck to payment the person was played by a program.
 - **Not run yet:** 28 of the 60 new trucks and the pack of 15 with `workflow6.json` in the Playground, and the CORD-v2 benchmark of Track 3.
 - **Weaker spots:** Hindi bills (4 of 60 with a wrong date or shop name taken as sure, no wrong amount) and hard questions about documents (12 of 66 without a right answer, 11 of them with none).

@@ -25,7 +25,7 @@ import httpx
 
 from suite import folders, quickfind
 from suite.archive import NOTE, inside, write
-from suite.common import PDF, now
+from suite.common import PDF, now, sharp
 
 ENDINGS = {".pdf", ".jpg", ".jpeg", ".png"}
 MAX_FILE, MAX_FILES, MAX_PAGES = 25_000_000, 300, 60
@@ -152,7 +152,7 @@ UPDATE documents SET state='waiting' WHERE state='reading';
                 names = [f"D{d['id']}-{k + 1}" for k in range(len(pdf))]
                 for k, n in enumerate(names):
                     if not (self.pages / f"{n}.jpg").exists():
-                        pdf[k].render(scale=150 / 72).to_pil().convert("RGB").save(self.pages / f"{n}.jpg", quality=88)
+                        pdf[k].render(scale=sharp(pdf[k])).to_pil().convert("RGB").save(self.pages / f"{n}.jpg", quality=88)
         else:
             names, img = [f"D{d['id']}-1"], Image.open(path)
             if img.format == "JPEG" and img.mode == "RGB" and max(img.size) <= 2600 and img.getexif().get(0x0112, 1) == 1:

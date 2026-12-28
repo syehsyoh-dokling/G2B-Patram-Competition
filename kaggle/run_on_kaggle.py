@@ -2,7 +2,7 @@
 
 Pushed by run_kaggle.ps1. It finds the code bundle attached as a private dataset,
 installs the pinned libraries, loads Patram 1.5 in FP16 split over both T4s, and
-runs track3/run_trust.py (GST invoices, main result) and run_eval.py. Results land in /kaggle/working/results (download with
+runs track3/run_trust.py (GST invoices, main result) and patram_orch/run_eval.py. Results land in /kaggle/working/results (download with
 `kaggle kernels output`).
 
 Before the first real run, the Kaggle account needs a secret named HF_TOKEN
@@ -188,7 +188,7 @@ def main():
         failed += samples(sys.executable, f"{WORK}/results/open")
     if RUN_BEAMS:
         sh([sys.executable, "data/make_synthetic_beams.py", "--n", "60", "--out", "data/synthetic_beams"], cwd=REPO)
-        sh([sys.executable, "run_eval.py", "--dataset", "synthetic_beams", "--data-dir", "data/synthetic_beams",
+        sh([sys.executable, "-m", "patram_orch.run_eval", "--dataset", "synthetic_beams", "--data-dir", "data/synthetic_beams",
             *common], cwd=REPO)
     if RUN_TATDQA:
         dirs = glob.glob(TATDQA_GLOB)
@@ -196,7 +196,7 @@ def main():
             sys.exit(f"RUN_TATDQA is on but nothing matches {TATDQA_GLOB}")
         # TAT-DQA input is read-only; copy so rendered page images can be cached.
         shutil.copytree(dirs[0], f"{WORK}/tatdqa", dirs_exist_ok=True)
-        sh([sys.executable, "run_eval.py", "--dataset", "tatdqa", "--data-dir", f"{WORK}/tatdqa", *common], cwd=REPO)
+        sh([sys.executable, "-m", "patram_orch.run_eval", "--dataset", "tatdqa", "--data-dir", f"{WORK}/tatdqa", *common], cwd=REPO)
     if RUN_TRACK1:
         t1 = [sys.executable, "track1/run_reference.py", "--reader", "hf", "--dtype", "float16",
               "--out", f"{WORK}/results/track1"]

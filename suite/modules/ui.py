@@ -73,10 +73,15 @@ async def life(_):
 app = FastAPI(title="G2B", docs_url=None, redoc_url=None, openapi_url=None, lifespan=life)
 
 
+ODD = re.compile(r"\s*[+\-]?[\d_.]+\s*")
+
+
 @app.middleware("http")
 async def only_this_page(request: Request, call_next):
     path = request.scope["path"]  # as the routes see it
     if ".." in path.split("/") or "\\" in path or "?" in path or "#" in path:  # no way around the rules below
+        return JSONResponse({"detail": "wrong address"}, 400)
+    if any(ODD.fullmatch(x) and not re.fullmatch(r"[0-9]+", x) for x in path.split("/")):  # "+9" is the record 9 for a module, but not for the rules about rights
         return JSONResponse({"detail": "wrong address"}, 400)
     # Another web page open in the same browser must not be able to read or change anything here.
     if request.url.hostname not in HOSTS:
@@ -674,6 +679,8 @@ async def by_order(txn: str, bill: dict | None = None) -> None:
     order, by_hand = (x["order"]["number"] if x and x["order"] else None), bool(x and not x["auto"])
     if bill is not None and ((bill.get("order") or None) != order or bool(bill.get("by_hand")) != by_hand):
         raise HTTPException(409, "the order of this purchase changed; open the page again")
+    if order:
+        await ask("orders", "POST", f"v1/deliveries/{txn}/release")
 
 
 @app.get("/api/po/{txn}")
@@ -1128,9 +1135,11 @@ async def documents_in(request: Request, files: list[UploadFile], folder: Annota
 
 
 @app.get("/api/documents/{i}")
-async def documents_state(i: int):
-    """Is it read yet? A key cannot read the documents themselves."""
+async def documents_state(i: int, request: Request):
+    """Is it read yet? A key cannot read the documents themselves, and it asks only for those that it sent."""
     d = (await ask("library", "GET", f"v1/documents/{i}")).json()
+    if d.get("origin") != request.state.program["name"]:
+        raise HTTPException(404, "no such document")
     return {k: d[k] for k in ("id", "name", "state", "pages", "said")}
 
 
@@ -1143,9 +1152,11 @@ async def orders_in(request: Request, files: list[UploadFile], kind: Annotated[L
 
 
 @app.get("/api/purchase-orders/{i}")
-async def orders_state(i: int):
-    """Is it read and confirmed yet? A key cannot read prices or vendors."""
+async def orders_state(i: int, request: Request):
+    """Is it read and confirmed yet? A key cannot read prices or vendors, and it asks only for the orders that it sent."""
     o = (await ask("orders", "GET", f"v1/orders/{i}")).json()
+    if o.get("via") != "api" or (o.get("came") or {}).get("sender") != request.state.program["name"]:
+        raise HTTPException(404, "no such order")
     return {"id": o["id"], "kind": o["kind"], "state": o["state"], "number": o["values"].get("order_number"), "confirmed": o["confirmed"]}
 
 
@@ -1257,7 +1268,7 @@ def sample(name: str):
 
 
 # what only the server itself tells the modules; a page has no business there
-INTERNAL = re.compile(r"freight/v1/trips(/\d+/payment)?|inbox/v1/items/\d+/(claim|started|release)|passes/v1/passes|trucks/v1/records/\d+/arrival|transactions/v1/transactions/[^/]+/events|(billing|orders)/company|ledger/feed|passes/v1/letters|orders/v1/deliveries|orders/v1/orders/\d+/(match|sent|came)")
+INTERNAL = re.compile(r"freight/v1/trips(/\d+/payment)?|inbox/v1/items/\d+/(claim|started|release)|passes/v1/passes|trucks/v1/records/\d+/arrival|transactions/v1/transactions/[^/]+/events|(billing|orders)/company|ledger/feed|passes/v1/letters|orders/v1/deliveries(/[^/]+/release)?|orders/v1/orders/\d+/(match|sent|came)")
 
 
 async def passed(module: str, i: int) -> bool:

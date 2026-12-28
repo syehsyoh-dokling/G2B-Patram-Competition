@@ -143,6 +143,7 @@ python track1/dispatch/run_cases.py --set layouts2 --flow workflow6.json --out m
 - **We drew all layouts ourselves.** A form that is new to the workflow often sends a clean truck to a person, see above. A form we did not draw is not tested, except for [three official e-way bills](HISTORY.md#three-e-way-bills-from-the-governments-own-manual): 17 of 26 values right, 2 wrong, 7 to a person, with a step that only the application has.
 - **No printed papers yet.** Photos taken casually with a phone camera are read well too: 18 photos of our sheets on a laptop screen gave the right decision for 5 of 5 trucks.
 - 100% on a set does not mean never wrong. `workflow4.json` had all 126 trucks of one layout right and then only 15 of 30 in other layouts.
+- **Pages behind the third are not read by the workflow.** On the 48 hard trucks of 28 December, scored with the saved answers, `workflow6.json` had 31 right and let 8 of 20 problem trucks go: all 8 carried a paper of another truck on page 4 (`results/results_gate_runs.json`). The application reads up to three more pages and sent all 8 to a person. In the Playground, upload the three papers only.
 - If a page is missing the Playground reads page 1 again, so the title of every paper is checked.
 - The rules are summarised for a demonstration; check them against the current law.
 

@@ -264,9 +264,10 @@ def payment(app: App, r: dict, seen: dict) -> dict:
             out["tried"] = app.post(path + "/approve", ok=(409,), json={"note": "tried on purpose", "pay": True})["why"]
         p = app.post(path + "/reject", json={"note": "Not to be paid: " + (p["result"]["why"] or ["refused"])[0]})
     elif not p["auto"]:
-        if p["result"]["need"]:
-            app.post(path + "/account", json={**w, "account": w["account"][:-4] + "0000"} if what == "returned" else w)
-            p = app.wait(path, open_)
+        for _ in range(2):  # an account that is not the one on the bill is held once, and then confirmed again
+            if p["result"]["need"]:
+                app.post(path + "/account", json={**w, "account": w["account"][:-4] + "0000"} if what == "returned" else w)
+                p = app.wait(path, open_)
         app.post(path + "/approve", json={"note": "Compared with the papers", "pay": True, "bank": "local"})
     end = lambda p: p["state"] in ("paid", "returned", "rejected")  # noqa: E731
     p = app.wait(path, end)

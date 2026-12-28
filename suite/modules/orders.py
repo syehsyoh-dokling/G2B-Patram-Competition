@@ -40,6 +40,8 @@ CREATE TABLE IF NOT EXISTS settings (name TEXT PRIMARY KEY, value TEXT);
 UPDATE orders SET state='queued' WHERE state='running'; UPDATE papers SET state='queued' WHERE state='running'; UPDATE formats SET state='queued' WHERE state='running';
 UPDATE deliveries SET number_state='queued' WHERE number_state='running';
 """)
+if "released" not in {r["name"] for r in db.execute("PRAGMA table_info(deliveries)")}:
+    db.execute("ALTER TABLE deliveries ADD COLUMN released INTEGER NOT NULL DEFAULT 0")
 if "came" not in {r["name"] for r in db.execute("PRAGMA table_info(orders)")}:
     db.execute("ALTER TABLE orders ADD COLUMN came TEXT")
 if "via" not in {r["name"] for r in db.execute("PRAGMA table_info(orders)")}:  # how it came in: upload, form, api, email, folder or phone
@@ -549,8 +551,9 @@ def set_must(m: Must):
 
 
 def before(o: dict, txn: str) -> list[dict]:
-    """The earlier deliveries of this order that count."""
-    return [{**d["facts"], "txn": d["txn"]} for d in rows("SELECT * FROM deliveries WHERE order_id=? AND txn<? ORDER BY txn", (o["id"], txn)) if d["facts"].get("counts")]
+    """The other deliveries of this order that count: those that went on to a payment, whatever their number; and the earlier ones, as long as this one did not go on itself."""
+    mine = rows("SELECT released FROM deliveries WHERE txn=? AND order_id=?", (txn, o["id"]))
+    return [{**d["facts"], "txn": d["txn"]} for d in rows("SELECT * FROM deliveries WHERE order_id=? AND txn<>? AND (released=1 OR txn<? AND ?=0) ORDER BY txn", (o["id"], txn, txn, mine[0]["released"] if mine else 0)) if d["facts"].get("counts")]
 
 
 def find(d: dict) -> None:
@@ -562,7 +565,7 @@ def find(d: dict) -> None:
         return
     o, how, _ = rules.pick(open_, d["facts"], d["number"])
     if o or not d["order_id"]:
-        run("UPDATE deliveries SET order_id=?, how=? WHERE txn=? AND person=0", (o["id"] if o else None, how, d["txn"]))
+        run("UPDATE deliveries SET order_id=?, how=?, released=0 WHERE txn=? AND person=0", (o["id"] if o else None, how, d["txn"]))
 
 
 def again() -> None:
@@ -641,7 +644,7 @@ def choose(txn: str, c: Choice):
         raise HTTPException(409, "this order is not open")
     if not c.order and len(c.why.strip()) < 3:
         raise HTTPException(422, "write a short reason first")
-    run("UPDATE deliveries SET order_id=?, how=?, person=1, accepted=NULL WHERE txn=?", (c.order, c.why.strip() or "chosen by a person", txn))
+    run("UPDATE deliveries SET order_id=?, how=?, person=1, accepted=NULL, released=0 WHERE txn=?", (c.order, c.why.strip() or "chosen by a person", txn))
     return check(txn)
 
 
@@ -649,8 +652,18 @@ def choose(txn: str, c: Choice):
 def unlink(txn: str):
     """The wrong order: the rules look again, and a person can choose."""
     one("deliveries", txn, "txn")
-    run("UPDATE deliveries SET order_id=NULL, how=NULL, person=0, accepted=NULL WHERE txn=?", (txn,))
+    run("UPDATE deliveries SET order_id=NULL, how=NULL, person=0, accepted=NULL, released=0 WHERE txn=?", (txn,))
     return check(txn)
+
+
+@app.post("/v1/deliveries/{txn}/release")
+def release(txn: str):
+    """Its payment begins: from now on this delivery takes its place on the order. Only the server says so; two at once cannot take the same place."""
+    with lock:
+        if (x := check(txn))["stop"]:
+            raise HTTPException(409, x["why"][0])
+        run("UPDATE deliveries SET released=1 WHERE txn=?", (txn,))
+    return {"ok": True}
 
 
 @app.post("/v1/deliveries/{txn}/accept")

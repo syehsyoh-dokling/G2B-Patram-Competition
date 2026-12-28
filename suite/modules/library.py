@@ -523,7 +523,7 @@ def vendor_papers(gstin: str = Query("", max_length=15, pattern=r"^[0-9A-Z]*$"),
 
 @app.get("/v1/documents/{i}")
 def document(i: int):
-    d = store.rows("SELECT id, name, state, said, pages, number, title, date FROM documents WHERE id=?", (i,))
+    d = store.rows("SELECT id, name, state, said, pages, number, title, date, origin FROM documents WHERE id=?", (i,))
     if not d:
         raise HTTPException(404, "no such document")
     return d[0]

@@ -185,7 +185,7 @@ R to V, right: +8 points (95% interval +2 to +14, documents drawn again)
 
 R to V, wrong answers shown: -9 points (95% interval -16 to -3, documents drawn again)
 
-# New questions, set 5: system V
+# Questions, set 5: system V, seen since then: today's program. The first reading stands in the README
 
 ### System R and system V, set `fresh5`
 
@@ -217,7 +217,7 @@ M to R, right: +13 points (95% interval +5 to +22, documents drawn again)
 
 M to R, wrong answers shown: -10 points (95% interval -16 to -3, documents drawn again)
 
-# New questions, set 3
+# Questions, set 3, seen since then: today's program. The first reading stands in the README
 
 ### System L and system M, set `fresh3`
 
@@ -233,7 +233,7 @@ L to M, right: +10 points (95% interval +3 to +16, documents drawn again)
 
 L to M, wrong answers shown: -7 points (95% interval -15 to +0, documents drawn again)
 
-# New questions, set 2
+# Questions, set 2, seen since then: today's program. The first reading stands in the README
 
 ### System L and system M, set `fresh2`
 
@@ -249,7 +249,7 @@ L to M, right: +17 points (95% interval +6 to +30, documents drawn again)
 
 L to M, wrong answers shown: -3 points (95% interval -12 to +6, documents drawn again)
 
-# New questions, set 1
+# Questions, set 1, seen since then: today's program. The first reading stands in the README
 
 ### System L and system M, set `fresh`
 

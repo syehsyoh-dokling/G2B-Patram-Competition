@@ -74,6 +74,16 @@ With room to reason Patram alone does better, as the first table says: [three wa
 
 After several rounds of testing, new engines + harness + Patram give the table in the [README](README.md#the-result).
 
+More results, each against Patram alone:
+
+| | Patram alone | G2B |
+|---|---|---|
+| **The 72 newest trucks**, half of the papers with box names that nothing had seen ("Usable up to", "Moved by truck"), at the gate of G2B | 34 right, 17 of 48 let go, 12 of 24 stopped (one way of asking) | **68 right, 0 of 48 let go, 2 of 24 stopped.** The Playground workflow alone, on the same answers: 52 right, 0 let go, 16 stopped |
+| [Every truck that ran in the Playground, sent to the application too](suite/playground/LOG.md) (255). Most were seen while we built it, so this shows the same treatment, not fresh accuracy | 126 right, 20 of 158 let go, 59 of 97 stopped | In the Playground, all versions: 235 right, 0 let go, 16 stopped. **In G2B: 253 right, 0 of 158 let go, 1 of 97 stopped** |
+| Table questions, right number (26) | 21 | **26** |
+| Does the invoice keep to its contract and memos? (42) | 7 | **36** |
+| The transport of the last 40 trucks, to the payment | not run | **18 of 18 due paid with the right amount; 0 of 22 others paid** |
+
 ### 4. Synthetic papers beside public and real ones
 
 The organisers give no test papers for trucks, and the rules forbid real PAN and bank data. So most of our papers are synthetic, and we looked for public ones to test against:
@@ -303,5 +313,5 @@ all 193 values of 10 invoices, and the same decision for all 10 trucks we compar
 - **Speed:** on one Tesla T4 a bill takes about half a minute (Track 4, 4-bit). The CORD-v2 benchmark (Track 3) has not run yet.
 - **Track 2:** right answers were measured on 29 synthetic documents we wrote ourselves. On public reports (ViDoRe V3 sample, 66 answers, clean and worn pages) Patram is not shown to be better than OCR. On 66 hard questions 54 are right, 1 answer shown is wrong and 11 get none; one run on questions we wrote ourselves. The first try of this system had brought nothing on 70 other questions.
 - **Track 3:** two wrong invoices of 212 got through the last tests; in both the check digit of the GSTIN was a look-alike (5 for S, O for 0). Large amounts that touch the line of a narrow column were misread on 2 of 28 correct invoices with discounts.
-- The first design, with beam problems and table engines, is in [`patram_orch`](patram_orch/README.md); no result is claimed for it.
+- The first design, with beam problems, table engines and its own `run_eval.py`, is in [`patram_orch`](patram_orch/README.md); no result is claimed for it.
 - `track1/README.md` describes an invoice approval workflow. The rules forbid that process for Track 1; it stays because Tracks 3 and 4 use its rules.

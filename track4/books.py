@@ -61,6 +61,11 @@ def _number(s) -> str:
     return B._name(s)
 
 
+def _year(v: dict) -> int | None:
+    d = str(v.get("invoice_date") or "")
+    return int(d[:4]) - (int(d[5:7]) < 4) if re.fullmatch(r"\d{4}-\d\d-\d\d", d) else None
+
+
 def duplicate_of(v: dict, digest: str, others: list[dict]) -> tuple[int | None, str | None]:
     """(id, kind) of an earlier bill. others: [{"id", "values", "digest"}]. kind `duplicate` is sure, `maybe` is a hint."""
     maybe = None
@@ -75,7 +80,7 @@ def duplicate_of(v: dict, digest: str, others: list[dict]) -> tuple[int | None, 
             continue
         if v["supplier_gstin"] != w["supplier_gstin"]:
             continue
-        if _number(v.get("invoice_number")) and _number(v.get("invoice_number")) == _number(w.get("invoice_number")):
+        if _number(v.get("invoice_number")) and _number(v.get("invoice_number")) == _number(w.get("invoice_number")) and _year(v) == _year(w):  # a new financial year may begin with number 1 again
             return o["id"], "duplicate"
         if v.get("grand_total") and (v["grand_total"], v.get("invoice_date")) == (w.get("grand_total"), w.get("invoice_date")):
             maybe = maybe or o["id"]

@@ -49,7 +49,7 @@ Patram reads the handwritten RJ09CD4406 every time. The e-way bill says RJ09CD94
 ### One that an older version got wrong: `pack_01`
 
 These papers are clean, and the truck passes. With `workflow4.json` it went to a person in the Playground, because Patram did not read all 12 digits of the e-way bill number on the lorry receipt. Since then the workflow asks for that number once more by itself.
-Needless looks still happen, mostly with a form that is new to the workflow: 5 of 24 clean trucks in our newest test. No problem truck was let go. The table of all 15 trucks is in the [README of the pack](track1/dispatch/pack/README.md).
+Needless looks still happen, mostly with a form that is new to the workflow: 5 of 24 clean trucks in the test of 60 trucks in other layouts. No problem truck of that test was let go. The table of all 15 trucks is in the [README of the pack](track1/dispatch/pack/README.md).
 
 ## Part 2. The same check in the application
 

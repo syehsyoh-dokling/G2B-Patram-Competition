@@ -1,8 +1,8 @@
 """One command that runs the evaluation and prints the results table.
 
-  python run_eval.py --dataset synthetic_beams --data-dir data/synthetic_beams --reader hf
-  python run_eval.py --dataset tatdqa --data-dir /kaggle/input/tatdqa --reader hf --limit 200
-  python run_eval.py --dataset synthetic_beams --data-dir data/synthetic_beams --reader mock   # no GPU
+  python -m patram_orch.run_eval --dataset synthetic_beams --data-dir data/synthetic_beams --reader hf
+  python -m patram_orch.run_eval --dataset tatdqa --data-dir /kaggle/input/tatdqa --reader hf --limit 200
+  python -m patram_orch.run_eval --dataset synthetic_beams --data-dir data/synthetic_beams --reader mock   # no GPU
 
 Two systems are scored on the same items:
   baseline     Patram answers the question directly (no engine, no checks).
@@ -27,8 +27,6 @@ from pathlib import Path
 from patram_orch.datasets import LOADERS, Item
 from patram_orch.graph import build, solve
 from patram_orch.units import normalise_unit, to_quantity
-
-SCALES = {"none", "thousand", "million", "billion", "percent", ""}
 
 
 def numbers_close(pred: float, gold: float, rel: float) -> bool:

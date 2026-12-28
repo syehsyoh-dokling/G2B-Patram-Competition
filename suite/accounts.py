@@ -106,7 +106,7 @@ def empty() -> bool:
         return db.execute("SELECT 1 FROM people").fetchone() is None
 
 
-def session(email: str, name: str, parts: str = "*") -> str:
+def session(email: str, name: str, parts: str) -> str:
     key = secrets.token_urlsafe(32)
     with lock, db:
         db.execute("DELETE FROM sessions WHERE until < ?", (time.time(),))
@@ -121,8 +121,10 @@ def who(key: str | None) -> dict | None:
     if not key:
         return None
     with lock:
-        r = db.execute("SELECT s.email, s.name, COALESCE(p.parts, s.parts) AS parts, COALESCE(p.pays, s.parts='*' OR s.email='visitor') AS pays FROM sessions s LEFT JOIN people p ON p.email=s.email WHERE s.key=? AND s.until>?",
+        r = db.execute("SELECT s.email, s.name, COALESCE(p.parts, s.parts) AS parts, COALESCE(p.pays, s.parts='*' OR s.email='visitor') AS pays, p.email IS NOT NULL AS known FROM sessions s LEFT JOIN people p ON p.email=s.email WHERE s.key=? AND s.until>?",
                        (hashlib.sha256(key.encode()).hexdigest(), time.time())).fetchone()  # what a person may do is looked up each time, so a change counts at once
+    if r and not r["known"] and r["email"] not in (DEMO, VISITOR):  # root removed this account, perhaps while it was logging in
+        return None
     return {"email": r["email"], "name": r["name"], "root": r["parts"] == "*", "parts": list(PARTS) if r["parts"] == "*" else r["parts"].split(","), "pays": bool(r["pays"])} if r else None
 
 
@@ -140,7 +142,7 @@ def setup(s: Setup) -> str:
         with db:
             db.execute("INSERT INTO people (email, name, salt, hash, created) VALUES (?,?,?,?,?)", (s.email.strip().lower(), s.name.strip(), salt, scrypt(s.password, salt), now()))
         save_company(Company(**{**(company() or {}), "name": s.company}) if demo() else Company(name=s.company))
-    return session(s.email.strip().lower(), s.name.strip())
+    return session(s.email.strip().lower(), s.name.strip(), "*")
 
 
 def login(x: Login) -> str:
@@ -159,7 +161,7 @@ def login(x: Login) -> str:
             missed[email] = [*late, time.time()]
         raise HTTPException(401, "The email or the password is not right")
     missed.pop(email, None)
-    return session(email, r["name"])
+    return session(email, r["name"], r["parts"])
 
 
 def enter_demo(part: str = "") -> str:

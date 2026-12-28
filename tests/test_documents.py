@@ -215,7 +215,7 @@ def test_a_key_can_add_documents_and_nothing_else(tmp_path, monkeypatch):
 
     async def asked(module, method, path, **kw):
         seen.append((module, method, path, kw.get("json")))
-        return httpx.Response(200, json={"id": 7, "kind": "po", "state": "check", "number": "PO-1", "values": {}, "confirmed": None, "read": {"values": {"grand_total": "9"}}})
+        return httpx.Response(200, json={"id": 7, "kind": "po", "state": "check", "number": "PO-1", "values": {}, "confirmed": None, "read": {"values": {"grand_total": "9"}}, "via": "api", "came": {"sender": "Scanner"}})
 
     monkeypatch.setattr(ui, "handed", handed)
     with TestClient(ui.app) as c:
@@ -237,6 +237,8 @@ def test_a_key_can_add_documents_and_nothing_else(tmp_path, monkeypatch):
         assert seen[0] == ("orders", "v1/orders", {"kind": "po"}, ["a.pdf"]) and seen[1][:3] == ("orders", "POST", "v1/orders/7/came") and (seen[1][3]["way"], seen[1][3]["sender"]) == ("api", "Scanner")
         assert c.post("/api/purchase-orders", files=f, data={"kind": "invoice"}, headers=h).status_code == 422
         assert c.get("/api/purchase-orders/7", headers=h).json() == {"id": 7, "kind": "po", "state": "check", "number": None, "confirmed": None}  # no prices
+        other = {"Authorization": f"Bearer {accounts.add_program(accounts.Program(name=chr(66)))}"}
+        assert c.get("/api/purchase-orders/7", headers=other).status_code == 404 and c.get("/api/documents/7", headers=other).status_code == 404  # sent by another program
         assert c.post("/api/purchase-orders", files=f).status_code == 401
         for path in ("/api/orders/v1/orders", "/api/library/v1/documents", "/api/programs", "/api/transactions/v1/transactions", "/api/phones"):
             assert c.get(path, headers=h).status_code == 401, path

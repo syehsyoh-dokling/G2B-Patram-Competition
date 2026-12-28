@@ -85,7 +85,7 @@ def view(b: dict, everyone: list[dict], own: str, today: date) -> dict:
         return out
     v = {n: f["value"] for n, f in b["fields"].items()}
     earlier = [{"id": o["id"], "digest": o["digest"], "values": {n: f["value"] for n, f in o["fields"].items()}}
-               for o in everyone if o["id"] < b["id"] and o["fields"]]
+               for o in everyone if o["fields"] and (o["id"] < b["id"] if o["state"] == b["state"] or "done" not in (o["state"], b["state"]) else o["state"] == "done")]  # what is in the books was there first
     other, kind = (None, None) if b["keep_duplicate"] else books.duplicate_of(v, b["digest"], earlier)
     state, why = books.itc(v, b["items"], b["title"], today, own, kind == "duplicate")
     split, _ = B.rate_split(v, b["items"])
@@ -342,6 +342,7 @@ def create_app(folder: Path, reader, mode: str = "demo", server: str = "", worke
 
     @app.get("/api/corrections")
     def corrections():
+        """What persons confirmed, changed or removed, for an auditor. No page shows it yet."""
         return store.corrections()
 
     def download(text: str, name: str, kind: str) -> Response:

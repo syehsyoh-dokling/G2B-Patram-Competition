@@ -32,7 +32,7 @@ In the application G2B the same search works on a company's archive of invoices,
 
 ## Run it
 
-From the folder `patram-orchestrator`:
+From the folder of this repository:
 
 ```
 pip install -r track2/requirements.txt

@@ -6,7 +6,7 @@ is results_gate_layouts3_first.json; after it other_name() learned to look for t
 layouts4: 72 more, with other words on that layout, for the repaired gate. Read once.
 layouts5: 72 more with a third choice of words, after other_name() had learned to look for ten values instead of three. Read once.
 
-runs: 48 trucks for the repairs of 28 December (make_runs.py): numbers with a digit several times in a row, and a fourth page behind the papers. Read once.
+runs: 48 trucks for the repairs of 28 December (make_runs.py). Its first reading is results_gate_runs.json; count it again with suite/playground_test.py --log.
 
 big: the 504 trucks of big_test.py, 312 of them with a problem. These trucks were drawn and read once before, by the older reader of the gate (two looks + third.py: 492 right). workflow6.json was built on other trucks, and no
 rule was changed after seeing these. So it is a test on trucks that did not shape the program, but not the first use of them. FROZEN_gate_big.txt holds the hashes from before.
@@ -123,7 +123,7 @@ def score() -> None:
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--set", choices=("big", "runs", "runs2", "layouts3", "layouts4", "layouts5"), default="big")
+    ap.add_argument("--set", choices=("big", "layouts3", "layouts4", "layouts5"), default="big")
     ap.add_argument("--ask", nargs="?", const="")
     ap.add_argument("--per-minute", type=int, default=88)
     a = ap.parse_args()

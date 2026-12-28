@@ -43,7 +43,7 @@ HARM = [
 ]
 # test, cases, as they should, what the others were, how to repeat it
 ONLY = [
-    (T1, "96 trucks drawn to be hard, sent to G2B", 96, 84, "1 of 44 problem trucks let go, 8 of 52 good ones stopped: the same digit up to five times in a row, or a page too many", "suite/playground_test.py --log"),
+    (T1, "48 new trucks drawn to be hard, sent to G2B", 48, 40, "1 of 24 problem trucks let go, 6 of 24 good ones stopped: the same digit up to five times in a row, or a page too many", "suite/playground_test.py --log"),
     (T1, "504 trucks at the gate of G2B", 504, 497, "0 of 312 problem trucks let go, 3 of 192 good ones stopped. An older version had read them once", "track1/dispatch/gate_test.py --set big"),
     (WHOLE, "Trucks from the gate to the payment, three runs", 120, 120, "0 of 54 problem purchases paid; a program played the person", "suite/flow_test.py --log third"),
     (WHOLE, "Transport of the last 40 trucks: paid or not paid as it should", 40, 40, "18 due and paid, 22 not due and not paid", "suite/flow_test.py --log third"),

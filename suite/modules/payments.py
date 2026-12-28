@@ -146,9 +146,14 @@ def decide(r: dict) -> dict:
     with lock:
         earlier = [shown(x) for x in db.execute("SELECT * FROM payments WHERE gstin=? AND id<>? AND state IN ('approved','paying','paid')", (k, r["id"]))]
         like = [] if payable.freight(r["bill"]) or not (name := payable.plain(r["bill"]["supplier_name"])) else \
-            [{**b, "payment": x["id"]} for x in db.execute("SELECT id, bill FROM payments WHERE id<? AND state<>'rejected' ORDER BY id", (r["id"],))
+            [{**b, "payment": x["id"]} for x in db.execute("SELECT id, bill FROM payments WHERE id<>? AND (id<? AND state<>'rejected' OR state IN ('approved','paying','paid')) ORDER BY id", (r["id"], r["id"]))
              if not payable.freight(b := json.loads(x["bill"])) and not (b["supplier_gstin"] and r["bill"]["supplier_gstin"]) and payable.plain(b["supplier_name"]) == name]
     return payable.decide(r["bill"], r["bank"], supplier(k), [{**e["bill"], "approved": e["approved"]} for e in earlier], today(), r["proof"], like)
+
+
+def other_account(change) -> bool:
+    old, new = json.loads(change["old"] or "null"), json.loads(change["new"])
+    return not old or [old["account"], old["ifsc"]] != new[3:5]
 
 
 def second(r: dict, by: str) -> None:
@@ -156,7 +161,7 @@ def second(r: dict, by: str) -> None:
     s = supplier(r["gstin"]) if auto()["two"] else None
     if s and not s["first_paid"]:
         with lock:
-            c = db.execute("SELECT who FROM changes WHERE gstin=? ORDER BY id DESC LIMIT 1", (r["gstin"],)).fetchone()
+            c = next((x for x in db.execute("SELECT * FROM changes WHERE gstin=? ORDER BY id DESC", (r["gstin"],)) if other_account(x)), None)  # new days or a new size are no new account
         if c and (c["who"] or "") == by:
             raise HTTPException(409, "You confirmed this new account yourself. Another person has to release the first payment to it")
 
@@ -259,9 +264,12 @@ def settle(r: dict, bank: bank_client.Bank) -> None:
     try:
         x = bank.look(t["id"]) if t["id"] else bank.send(t["request_id"], r["instruction"])
     except bank_client.Unknown as exc:
-        save(why=str(exc))
+        save(why=str(exc), asked=True)
         return
     except bank_client.Refused as exc:
+        if t["id"] or t.get("asked") and isinstance(exc, bank_client.NoEntry):  # the bank has this order, or may have it: wrong or missing keys say nothing about it
+            save(why=str(exc))
+            return
         save("returned", status="REFUSED", why=str(exc))
         return
     t.update(id=x["id"], status=x["status"], why=None)
@@ -496,7 +504,12 @@ def confirm(i: int, a: Account, by: Who = ""):
         r = one(i)
         if r["state"] not in ("ready", "returned"):
             raise HTTPException(409, "this payment is not open")
+        old, was = supplier(r["gstin"]), r["bank"]
         account, ifsc = save_account(r["gstin"], r["bill"]["supplier_name"], a, by)
+        if was.get("state") == "sure" and was.get("by") != "person" and (was["account"], was["ifsc"]) != (account, ifsc) and (not old or (old["account"], old["ifsc"]) != (account, ifsc)):
+            run("UPDATE payments SET state='queued' WHERE id=?", (i,))  # the bill clearly asks for another account: held, until the saved one is confirmed once more
+            wake.set()
+            return one(i)
         bank = {**r["bank"], "state": "sure", "account": account, "ifsc": ifsc, "holder": a.holder.strip()}  # the person's word replaces the reading
         run("UPDATE payments SET state='queued', bank=? WHERE id=?", (json.dumps({**bank, "read": r["bank"].get("read") or r["bank"], "by": "person"}), i))
     wake.set()

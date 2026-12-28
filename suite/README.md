@@ -54,7 +54,7 @@ python suite/run.py --mode hosted    # hosted Patram: pictures leave this comput
 
 How to use it, from the first login to a paid truck: [`WALKTHROUGH.md`](WALKTHROUGH.md).
 
-Open http://127.0.0.1:8100 (if another program uses these ports, add `--port 8200`) and press "Enter the demo". "Check the mail now" brings in four sample emails; start them under "Papers in".
+Open http://127.0.0.1:8100 (if another program uses these ports, add `--port 8200`) and press "Enter the demo". "Check the mail now" brings in four sample emails; start them under "Document Inbox".
 Or open "Gate Clearance", choose "Papers agree" and press "Use sample". When the goods may be received, "Check its invoice" hands page 1
 to the invoice module, and "Add to the books" hands the approved invoice to the register. Then "Prepare the payment"
 and approve it. All four steps share one ID.
@@ -72,7 +72,7 @@ With containers (not built or tested by us yet): `docker compose -f suite/compos
 
 ## Accounts, the place of the model, and papers by email
 
-**General Ledger.** The first page shows the company and the login. The demo has an account without a password; in the other modes the first start asks for a company and an account. Passwords are kept
+**Accounts.** The first page shows the company and the login. The demo has an account without a password; in the other modes the first start asks for a company and an account. Passwords are kept
 as scrypt hashes, a session ends after 12 hours. That first account is root; it makes the others, see [One company, four kinds of account](#one-company-four-kinds-of-account). Scripts such as `flow_test.py` need the application started with `--no-login`.
 
 **System Settings, AI Model.** Your own server, the hosted API, or the saved answers. "Use this" first tests the connection, then `run.py` starts the modules again with the new choice. Of a saved key only the
@@ -404,7 +404,7 @@ curl "http://127.0.0.1:8100/api/ledger/v1/reports/gsthistory?period=2026-27"
 
 Patram reads the bank details on the bill twice. Rules in `payable.py` then decide, and Patram writes the note:
 
-- **HOLD** if the bill asks for another account than the one saved for this supplier, if the same invoice was already approved, or if an earlier step did not pass.
+- **HOLD** if the bill asks for another account than the one saved for this supplier, if the same invoice was already approved, or if an earlier step did not pass. If the first account that a person confirms is not the one on the bill, the payment is held as well, until it is confirmed once more.
 - **PERSON** for the first payment to a supplier, a doubtful reading, a missing GSTIN, or a purchase that skipped a step.
   Without a GSTIN only the name can be compared: the same name with the same invoice number, or with the same day and amount, is shown as a possible copy.
 - **Two people for a new account** is a switch under Payment Automation, off at the start. With it, whoever confirmed a new account cannot release the first payment to it.
@@ -552,7 +552,7 @@ A price memo often never reaches the archive: it lies in a mailbox or on a share
 
 | Place | Where it is connected | What is searched |
 |---|---|---|
-| Email | the mailboxes of "Papers in" (Gmail, Zoho, Yahoo, Microsoft 365, IMAP); nothing new to set up | by the mail server. Gmail also looks into attachments; other servers know the subject, the text of the mail and usually the file names |
+| Email | the mailboxes of the "Document Inbox" (Gmail, Zoho, Yahoo, Microsoft 365, IMAP); nothing new to set up | by the mail server. Gmail also looks into attachments; other servers know the subject, the text of the mail and usually the file names |
 | Google Drive | System Settings, Folders & Drives: your own Google OAuth client, then "Sign in with Google" | by Google, also the text of scans; the whole Drive, or one folder and up to 100 folders in it |
 | Office folder | System Settings, Folders & Drives: a drive, `\\server\share`, or the folder of Google Drive for desktop. Folders connected for truck papers are searched too | an index on this computer: names, folders, and the text inside PDFs. A scan is found by its name only. At most 50,000 files |
 

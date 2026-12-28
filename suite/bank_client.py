@@ -33,6 +33,10 @@ class Refused(RuntimeError):
     """The bank said no, for sure: no money moved."""
 
 
+class NoEntry(Refused):
+    """The keys are missing or were not accepted. An order that is with the bank already stays there."""
+
+
 class Unknown(RuntimeError):
     """No clear answer. The order may have arrived, so it is asked for again under the same number and never sent as a new one."""
 
@@ -65,7 +69,7 @@ def address() -> str:
 def secret(name: str) -> str:
     v = bank_keys().get(name.replace("AIRWALLEX_", ""))
     if not v:
-        raise Refused("the keys of the Airwallex sandbox are missing")
+        raise NoEntry("the keys of the Airwallex sandbox are missing")
     return v
 
 
@@ -96,7 +100,7 @@ class Bank:
         if r.status_code >= 500:
             raise Unknown("the bank did not answer")
         if r.status_code not in (200, 201):
-            raise Refused("the bank did not accept the keys")
+            raise NoEntry("the bank did not accept the keys")
         self.token = r.json()["token"]
 
     def call(self, method: str, path: str, **kw) -> httpx.Response:
